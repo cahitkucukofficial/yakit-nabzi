@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-11-28T21:41:02.827Z",
+  "guncelleme": "2026-11-28T22:36:10.863Z",
   "kaynaklar": [
+    "DUNYA",
     "AKSAM",
     "TRTHABER",
     "ENSONHABER",
     "EKONOMIM",
     "HABER7",
     "BIRGUN",
-    "DUNYA",
     "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "California’da 5 büyüklüğünde deprem! Chevron rafinerisinden alevler yükseldi",
+      "ozet": "Los Angeles açıklarında meydana gelen 5 büyüklüğündeki depremi 13 binden fazla kişi hissettiğini bildirdi. Sarsıntının ardından Chevron’a ait El Segundo petrol rafinerisinden alevler ve siyah duman yükseldi. Alevlerin...",
+      "link": "https://www.dunya.com/video-galeri/gundem/californiada-5-buyuklugunde-deprem-chevron-rafinerisinden-alevler-yukseldi-video-849208",
+      "tarih": "2026-11-28T21:40:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenlediklerini duyurdu",
       "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
