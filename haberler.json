@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-11-28T22:36:10.863Z",
+  "guncelleme": "2026-11-28T23:31:24.052Z",
   "kaynaklar": [
+    "TRTHABER",
     "DUNYA",
     "AKSAM",
-    "TRTHABER",
     "ENSONHABER",
     "EKONOMIM",
     "HABER7",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html",
+      "tarih": "2026-11-28T22:47:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "California’da 5 büyüklüğünde deprem! Chevron rafinerisinden alevler yükseldi",
       "ozet": "Los Angeles açıklarında meydana gelen 5 büyüklüğündeki depremi 13 binden fazla kişi hissettiğini bildirdi. Sarsıntının ardından Chevron’a ait El Segundo petrol rafinerisinden alevler ve siyah duman yükseldi. Alevlerin...",
