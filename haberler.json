@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-11-29T00:26:26.202Z",
+  "guncelleme": "2026-11-29T01:21:32.863Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "HABER7",
     "TRTHABER",
     "DUNYA",
     "AKSAM",
-    "ENSONHABER",
     "EKONOMIM",
-    "HABER7",
     "BIRGUN",
     "HABERTURK",
     "CUMHURIYET",
@@ -27,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda petrol tankeri mayına çarparak alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.ensonhaber.com/iran-ordusu-hurmuz-bogazinda-petrol-tankeri-mayina-carparak-alev-aldi-h1586527",
+      "tarih": "2026-11-29T00:51:47.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.haber7.com/dunya/haber/3680680-iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi",
+      "tarih": "2026-11-29T00:29:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
