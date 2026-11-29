@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-11-29T12:23:04.956Z",
+  "guncelleme": "2026-11-29T13:18:14.621Z",
   "kaynaklar": [
+    "YENISAFAK",
     "TRTHABER",
     "HABER7",
     "BIRGUN",
     "HABERTURK",
     "CUMHURIYET",
-    "YENISAFAK",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -20,8 +20,30 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-11-29T12:36:34.000Z"
+    },
+    "benzin": {
+      "yon": "artis",
+      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-11-29T12:36:34.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
+      "ozet": "Almanya, akaryakıt fiyatlarındaki artışa karşı harekete geçti. Benzin ve motorinde yeni dönem başlatacak düzenlemenin ayrıntıları belli oldu.",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
+      "tarih": "2026-11-29T12:36:34.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak alev aldı",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
