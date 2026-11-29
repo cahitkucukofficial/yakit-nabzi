@@ -1,12 +1,14 @@
 {
-  "guncelleme": "2026-11-29T20:39:15.867Z",
+  "guncelleme": "2026-11-29T21:34:24.775Z",
   "kaynaklar": [
-    "DUNYA",
     "HABER7",
+    "SABAH",
+    "AKSAM",
+    "TRTHABER",
+    "DUNYA",
     "EKONOMIM",
     "BIRGUN",
     "YENISAFAK",
-    "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
     "BLOOMBERGHT"
@@ -40,6 +42,34 @@
   },
   "haberler": [
     {
+      "baslik": "3 petrol tankeri Hürmüz Boğazı'nda alev aldı!",
+      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın güneyindeki Ganem Adası yakınlarında bir petrol tankerinin daha deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.haber7.com/dunya/haber/3680895-3-petrol-tankeri-hurmuz-bogazinda-alev-aldi",
+      "tarih": "2026-11-29T21:12:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ",
+      "ozet": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ Sayı : 2026/262 Esas 23.11.2026 Konu : kamulaştırma ilanı KAMULAŞTIRMA İLANI Davacı , BOTAŞ BORU HATLARI İLE PETROL...Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/resmi-ilan/2026/11/29/tc-soke-3-asliye-hukuk-mahkemesi",
+      "tarih": "2026-11-29T21:00:23.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "İran Devrim Muhafızları duyurdu: Hürmüz'de petrol tankeri mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/iran-devrim-muhafizlari-duyurdu-hurmuzde-petrol-tankeri-mayina-carpti/haber-1718454",
+      "tarih": "2026-11-29T20:52:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda bugün 3 petrol tankeri mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carpti-964820.html",
+      "tarih": "2026-11-29T20:37:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "Petrol toplantısında Irak itirazı: OPEC+ yeni hedefleri erteledi",
       "ozet": "OPEC+ mevcut petrol üretim hedeflerini korurken, delegeler bu hedeflerin 2027’nin ilk çeyreğinde de geçerli olacağını belirtti. Irak’ın itiraz ettiği kapasite incelemesinin sonuçları ise yeni üretim hedeflerinin belir...",
       "link": "https://www.dunya.com/enerji/petrol-toplantisinda-irak-itirazi-opec-yeni-hedefleri-erteledi-haberi-849284",
@@ -58,13 +88,6 @@
       "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Ukrayna'nın petrol rafinerilerine yönelik saldırılarının ardından ülkede akaryakıt açığı oluştuğunu açıklayarak arzı artırmak için ithalat ve yerli üretimin artırılacağını du...",
       "link": "https://www.ekonomim.com/ekonomi/rusyada-akaryakit-acigi-ithalat-artirilacak-haberi-934156",
       "tarih": "2026-11-29T16:50:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrol piyasasında arz fazlası endişesi büyüyor: Gözler OPEC+'ın üretim kararında",
-      "ozet": "OPEC+'ın 2027'nin ilk çeyreğinde petrol üretim hedeflerini sabit tutması beklenirken, küresel petrol piyasasında günlük 5 milyon varile ulaşabilecek arz fazlası öngörülüyor.",
-      "link": "https://www.ekonomim.com/ekonomi/petrol-piyasasinda-arz-fazlasi-endisesi-buyuyor-haberi-934149",
-      "tarih": "2026-11-29T15:44:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
