@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-11-29T16:03:38.225Z",
+  "guncelleme": "2026-11-29T16:58:46.284Z",
   "kaynaklar": [
     "EKONOMIM",
+    "DUNYA",
     "BIRGUN",
     "YENISAFAK",
     "TRTHABER",
-    "HABER7",
     "HABERTURK",
     "CUMHURIYET",
     "BLOOMBERGHT"
@@ -39,11 +39,25 @@
   },
   "haberler": [
     {
+      "baslik": "Rusya'da akaryakıt açığı: İthalat artırılacak",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Ukrayna'nın petrol rafinerilerine yönelik saldırılarının ardından ülkede akaryakıt açığı oluştuğunu açıklayarak arzı artırmak için ithalat ve yerli üretimin artırılacağını du...",
+      "link": "https://www.ekonomim.com/ekonomi/rusyada-akaryakit-acigi-ithalat-artirilacak-haberi-934156",
+      "tarih": "2026-11-29T16:50:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Petrol piyasasında arz fazlası endişesi büyüyor: Gözler OPEC+'ın üretim kararında",
       "ozet": "OPEC+'ın 2027'nin ilk çeyreğinde petrol üretim hedeflerini sabit tutması beklenirken, küresel petrol piyasasında günlük 5 milyon varile ulaşabilecek arz fazlası öngörülüyor.",
       "link": "https://www.ekonomim.com/ekonomi/petrol-piyasasinda-arz-fazlasi-endisesi-buyuyor-haberi-934149",
       "tarih": "2026-11-29T15:44:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran ekonomisinde alarm: Pezeşkian'dan 'Paramız yok' açıklaması",
+      "ozet": "ABD'nin İran'a yönelik deniz ablukası 137 gündür devam ederken ülkenin petrol gelirlerinin kesilmesi ekonomik krizi derinleştirdi. Enflasyonun yüzde 90'a yaklaştığı, maaş ödemelerinin aksadığı ve temel ihtiyaçlara yön...",
+      "link": "https://www.dunya.com/dunya/iran-ekonomisinde-alarm-pezeskiandan-paramiz-yok-aciklamasi-haberi-849268",
+      "tarih": "2026-11-29T15:33:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Tahran Bağdat’ı uyardı, KDP ve KYB Türkiye’ye heyet gönderecek",
@@ -65,20 +79,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-alev-aldi-964796.html",
       "tarih": "2026-11-29T10:38:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Son dakika... Hürmüz'de 2 petrol tankeri patladı",
-      "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.haber7.com/dunya/haber/3680770-son-dakika-hurmuzde-2-petrol-tankeri-patladi",
-      "tarih": "2026-11-29T10:06:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Devrim Muhafızları duyurdu: Hürmüz'de mayınlar patladı!",
-      "ozet": "İran Devrim Muhafızları'ndan yapılan açıklamada, \"Hürmüz Boğazı'nın güneyinde iki petrol tankeri mayına çarparak patladı\" ifadeleri kullanıldı.",
-      "link": "https://www.haber7.com/dunya/haber/3680769-devrim-muhafizlari-duyurdu-hurmuzde-mayinlar-patladi",
-      "tarih": "2026-11-29T10:04:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Hürmüz Boğazı'nda petrol tankeri mayına çarptı: İran'dan açıklama",
@@ -121,13 +121,6 @@
       "link": "https://www.haberturk.com/ekonomi/borsa-altin-dolar-ve-petrolde-hareketli-hafta-3930828",
       "tarih": "2026-11-28T11:35:38.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Bandırmaspor-Batman Petrolspor maçı ne zaman, saat kaçta, hangi kanalda? Maç yayın bilgileri",
-      "ozet": "Bandırmaspor-Batman Petrolspor maçı için heyecanlı bekleyiş başladı. Trendyol 1. Lig'in 16. haftasında oynanacak mücadelede iki ekip, 28 Kasım 2026 Cumartesi günü Bandırma 17 Eylül Stadyumu'nda karşı karşıya gelecek. ...",
-      "link": "https://www.birgun.net/haber/bandirmaspor-batman-petrolspor-maci-ne-zaman-saat-kacta-hangi-kanalda-mac-yayin-bilgileri-748938",
-      "tarih": "2026-11-28T09:06:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
