@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-11-29T04:06:55.321Z",
+  "guncelleme": "2026-11-29T05:02:02.003Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "DUNYA",
     "ENSONHABER",
     "HABER7",
     "TRTHABER",
-    "DUNYA",
-    "AKSAM",
-    "EKONOMIM",
     "BIRGUN",
     "HABERTURK",
     "CUMHURIYET",
@@ -27,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-29-kasim-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934083",
+      "tarih": "2026-11-29T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (29 Kasım 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 29 Kasım 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-29-kasim-2026-haberi-849213",
+      "tarih": "2026-11-29T04:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda petrol tankeri mayına çarparak alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
@@ -54,13 +67,6 @@
       "link": "https://www.dunya.com/video-galeri/gundem/californiada-5-buyuklugunde-deprem-chevron-rafinerisinden-alevler-yukseldi-video-849208",
       "tarih": "2026-11-28T21:40:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenlediklerini duyurdu",
-      "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
-      "link": "https://www.aksam.com.tr/dunya/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenlediklerini-duyurdu/haber-1718213",
-      "tarih": "2026-11-28T21:35:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenlediklerini duyurdu",
@@ -110,13 +116,6 @@
       "link": "https://www.birgun.net/haber/muglaspor-mardin-1969-spor-maci-ne-zaman-saat-kacta-hangi-kanalda-mac-yayin-bilgileri-748947",
       "tarih": "2026-11-28T12:28:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Petrol devinden tarihi hamle: Afrika borsalarında dengeler değişiyor",
-      "ozet": "Nijeryalı milyarder Aliko Dangote'nin kurduğu dünyanın en büyük petrol rafinerilerinden Dangote Rafinerisi, 47 milyar dolarlık tahmini piyasa değeriyle Afrika'nın en büyük borsa listelemesine hazırlanıyor. Halka arza ...",
-      "link": "https://www.dunya.com/ekonomi/petrol-devinden-tarihi-hamle-afrika-borsalarinda-dengeler-degisiyor-haberi-849184",
-      "tarih": "2026-11-28T12:17:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Borsa, altın, dolar ve petrolde hareketli hafta",
