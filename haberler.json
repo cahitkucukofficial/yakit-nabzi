@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-11-29T07:47:51.871Z",
+  "guncelleme": "2026-11-29T08:42:33.871Z",
   "kaynaklar": [
     "HABER7",
     "BIRGUN",
-    "ENSONHABER",
     "EKONOMIM",
     "DUNYA",
     "TRTHABER",
@@ -27,6 +26,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "ABD'de deprem: Havalimanı hasar aldı, petrol tesisinden dumanlar yükseldi",
+      "ozet": "ABD'nin California eyaleti açıklarında meydana gelen 5 büyüklüğünde depremde Los Angeles yakınlarındaki havalimanında hasar oluştuğu bildirildi. Deprem sonrası bir petrol rafinerisinde alevlerin yükseldiği görüldü.",
+      "link": "https://www.haber7.com/dunya/haber/3680735-abdde-deprem-havalimani-hasar-aldi-petrol-tesisinden-dumanlar-yukseldi",
+      "tarih": "2026-11-29T07:54:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Suudi Arabistan'da kritik noktalar hedef alındı: Son 48 saatte 5 saldırı",
       "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
       "link": "https://www.haber7.com/dunya/haber/3680727-suudi-arabistanda-kritik-noktalar-hedef-alindi-son-48-saatte-5-saldiri",
@@ -39,13 +45,6 @@
       "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-petrol-tankeri-mayina-carpti-iran-dan-aciklama-749049",
       "tarih": "2026-11-29T06:13:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenledi",
-      "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
-      "link": "https://www.ensonhaber.com/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenledi-h1586551",
-      "tarih": "2026-11-29T06:05:02.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
@@ -74,13 +73,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html",
       "tarih": "2026-11-28T22:47:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "California’da 5 büyüklüğünde deprem! Chevron rafinerisinden alevler yükseldi",
-      "ozet": "Los Angeles açıklarında meydana gelen 5 büyüklüğündeki depremi 13 binden fazla kişi hissettiğini bildirdi. Sarsıntının ardından Chevron’a ait El Segundo petrol rafinerisinden alevler ve siyah duman yükseldi. Alevlerin...",
-      "link": "https://www.dunya.com/video-galeri/gundem/californiada-5-buyuklugunde-deprem-chevron-rafinerisinden-alevler-yukseldi-video-849208",
-      "tarih": "2026-11-28T21:40:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenlediklerini duyurdu",
