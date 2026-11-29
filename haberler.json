@@ -1,12 +1,9 @@
 {
-  "guncelleme": "2026-11-29T11:27:56.733Z",
+  "guncelleme": "2026-11-29T12:23:04.956Z",
   "kaynaklar": [
     "TRTHABER",
-    "AKSAM",
     "HABER7",
-    "ENSONHABER",
     "BIRGUN",
-    "EKONOMIM",
     "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
@@ -33,13 +30,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Hürmüz'de gerilim tırmanıyor! İki petrol tankeri alev aldı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzde-gerilim-tirmaniyor-iki-petrol-tankeri-alev-aldi/haber-1718340",
-      "tarih": "2026-11-29T10:31:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Son dakika... Hürmüz'de 2 petrol tankeri patladı",
       "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
       "link": "https://www.haber7.com/dunya/haber/3680770-son-dakika-hurmuzde-2-petrol-tankeri-patladi",
@@ -52,13 +42,6 @@
       "link": "https://www.haber7.com/dunya/haber/3680769-devrim-muhafizlari-duyurdu-hurmuzde-mayinlar-patladi",
       "tarih": "2026-11-29T10:04:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Almanya’da akaryakıta tavan fiyat uygulaması geliyor",
-      "ozet": "Federal hükümetin planına göre 4 Ocak’tan itibaren benzin ve motorin için hafta içi geçerli olacak ülke çapında azami litre fiyatları belirlenecek, ancak otoyol üzerindeki akaryakıt istasyonları uygulamanın dışında tu...",
-      "link": "https://www.ensonhaber.com/almanyada-akaryakita-tavan-fiyat-uygulamasi-geliyor-h1586623",
-      "tarih": "2026-11-29T09:19:00.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "ABD'de deprem: Havalimanı hasar aldı, petrol tesisinden dumanlar yükseldi",
@@ -75,13 +58,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-29-kasim-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934083",
-      "tarih": "2026-11-29T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri mayına çarparak alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi-964768.html",
@@ -93,13 +69,6 @@
       "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
       "link": "https://www.trthaber.com/haber/dunya/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenlediklerini-duyurdu-964767.html",
       "tarih": "2026-11-28T21:33:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Bakan Bayraktar: Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde devreye alacağız",
-      "ozet": "Gabar'da 2027'de günlük 100 bin varilin üzerinde petrol üreteceklerini belirten Bakan Bayraktar, \"Osman Gazi Yüzer Üretim Platformu'nu birkaç gün içerisinde, aralık ayı içerisinde Karadeniz'de ilk gazı yakmak suretiyl...",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-osman-gazi-yuzer-uretim-platformunu-birkac-gun-icerisinde-devreye-alacagiz-964753.html",
-      "tarih": "2026-11-28T16:13:00.000Z",
       "kaynak": "TRTHABER"
     },
     {
