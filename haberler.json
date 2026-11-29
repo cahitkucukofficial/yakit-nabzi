@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-11-29T05:57:11.369Z",
+  "guncelleme": "2026-11-29T06:52:22.867Z",
   "kaynaklar": [
+    "BIRGUN",
+    "ENSONHABER",
     "EKONOMIM",
     "DUNYA",
-    "ENSONHABER",
     "HABER7",
     "TRTHABER",
-    "BIRGUN",
     "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
@@ -26,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda petrol tankeri mayına çarptı: İran'dan açıklama",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda seyreden bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Tankerin navigasyon sistemlerini kapatarak geçişe izin verilmeyen bölgeye girdiğini belirten İran,...",
+      "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-petrol-tankeri-mayina-carpti-iran-dan-aciklama-749049",
+      "tarih": "2026-11-29T06:13:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Husiler, son 48 saatte Suudi Arabistan'a 5 saldırı düzenledi",
+      "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
+      "link": "https://www.ensonhaber.com/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenledi-h1586551",
+      "tarih": "2026-11-29T06:05:02.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -193,13 +207,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
       "tarih": "2026-11-27T06:32:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol dört haftalık düşüş serisini bitirmeye hazırlanıyor",
-      "ozet": "Ortadoğu'da enerji tesisleri ve tankerlere yönelik saldırılar arz risklerini artırırken, Brent ve WTI dört haftalık düşü...",
-      "link": "https://www.sozcu.com.tr/petrol-dort-haftalik-dusus-serisini-bitirmeye-hazirlaniyor-p384778",
-      "tarih": "2026-11-27T04:56:55.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorin fiyatlarına indirim geldi: Akaryakıtta gözler şimdi benzinde",
