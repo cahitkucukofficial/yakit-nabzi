@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-11-29T09:37:43.420Z",
+  "guncelleme": "2026-11-29T10:32:52.942Z",
   "kaynaklar": [
-    "ENSONHABER",
+    "AKSAM",
     "HABER7",
+    "ENSONHABER",
     "BIRGUN",
     "EKONOMIM",
     "TRTHABER",
@@ -25,6 +26,27 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz'de gerilim tırmanıyor! İki petrol tankeri alev aldı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzde-gerilim-tirmaniyor-iki-petrol-tankeri-alev-aldi/haber-1718340",
+      "tarih": "2026-11-29T10:31:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Son dakika... Hürmüz'de 2 petrol tankeri patladı",
+      "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.haber7.com/dunya/haber/3680770-son-dakika-hurmuzde-2-petrol-tankeri-patladi",
+      "tarih": "2026-11-29T10:06:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Devrim Muhafızları duyurdu: Hürmüz'de mayınlar patladı!",
+      "ozet": "İran Devrim Muhafızları'ndan yapılan açıklamada, \"Hürmüz Boğazı'nın güneyinde iki petrol tankeri mayına çarparak patladı\" ifadeleri kullanıldı.",
+      "link": "https://www.haber7.com/dunya/haber/3680769-devrim-muhafizlari-duyurdu-hurmuzde-mayinlar-patladi",
+      "tarih": "2026-11-29T10:04:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Almanya’da akaryakıta tavan fiyat uygulaması geliyor",
       "ozet": "Federal hükümetin planına göre 4 Ocak’tan itibaren benzin ve motorin için hafta içi geçerli olacak ülke çapında azami litre fiyatları belirlenecek, ancak otoyol üzerindeki akaryakıt istasyonları uygulamanın dışında tu...",
       "link": "https://www.ensonhaber.com/almanyada-akaryakita-tavan-fiyat-uygulamasi-geliyor-h1586623",
@@ -36,13 +58,6 @@
       "ozet": "ABD'nin California eyaleti açıklarında meydana gelen 5 büyüklüğünde depremde Los Angeles yakınlarındaki havalimanında hasar oluştuğu bildirildi. Deprem sonrası bir petrol rafinerisinde alevlerin yükseldiği görüldü.",
       "link": "https://www.haber7.com/dunya/haber/3680735-abdde-deprem-havalimani-hasar-aldi-petrol-tesisinden-dumanlar-yukseldi",
       "tarih": "2026-11-29T07:54:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Suudi Arabistan'da kritik noktalar hedef alındı: Son 48 saatte 5 saldırı",
-      "ozet": "Yemen'deki Husiler, son 48 saat içinde Suudi Arabistan'da başkent Riyad'daki Kral Halid Uluslararası Havalimanı, radar sistemleri, petrol rafinerisi, gaz tesisi ve elektrik santrallerini hedef alan 5 saldırı düzenledi...",
-      "link": "https://www.haber7.com/dunya/haber/3680727-suudi-arabistanda-kritik-noktalar-hedef-alindi-son-48-saatte-5-saldiri",
-      "tarih": "2026-11-29T07:27:00.000Z",
       "kaynak": "HABER7"
     },
     {
