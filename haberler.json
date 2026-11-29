@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-11-29T15:08:28.299Z",
+  "guncelleme": "2026-11-29T16:03:38.225Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "BIRGUN",
     "YENISAFAK",
     "TRTHABER",
     "HABER7",
-    "BIRGUN",
     "HABERTURK",
     "CUMHURIYET",
     "BLOOMBERGHT"
@@ -37,6 +38,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol piyasasında arz fazlası endişesi büyüyor: Gözler OPEC+'ın üretim kararında",
+      "ozet": "OPEC+'ın 2027'nin ilk çeyreğinde petrol üretim hedeflerini sabit tutması beklenirken, küresel petrol piyasasında günlük 5 milyon varile ulaşabilecek arz fazlası öngörülüyor.",
+      "link": "https://www.ekonomim.com/ekonomi/petrol-piyasasinda-arz-fazlasi-endisesi-buyuyor-haberi-934149",
+      "tarih": "2026-11-29T15:44:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Tahran Bağdat’ı uyardı, KDP ve KYB Türkiye’ye heyet gönderecek",
+      "ozet": "Irak’ta Başbakan Ali Zeydi hükümetinin petrol kaçakçılığını gerekçe göstererek Kürdistan Bölgesi’ndeki petrol sahaları ve sınırları kontrol altına alma kararı sonrası bölgede gerilim sürüyor. Gözler, federal hükümet i...",
+      "link": "https://www.birgun.net/haber/tahran-bagdati-uyardi-kdp-ve-kyb-turkiyeye-heyet-gonderecek-749117",
+      "tarih": "2026-11-29T14:45:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
       "ozet": "Almanya, akaryakıt fiyatlarındaki artışa karşı harekete geçti. Benzin ve motorinde yeni dönem başlatacak düzenlemenin ayrıntıları belli oldu.",
