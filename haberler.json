@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-11-29T22:29:37.360Z",
+  "guncelleme": "2026-11-29T23:24:43.835Z",
   "kaynaklar": [
     "HABER7",
     "SABAH",
-    "AKSAM",
     "TRTHABER",
     "DUNYA",
     "BIRGUN",
@@ -41,6 +40,13 @@
   },
   "haberler": [
     {
+      "baslik": "Petrol devinde akaryakıt krizi! Yeni planı duyurdular",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
+      "link": "https://www.haber7.com/dunya/haber/3680885-petrol-devinde-akaryakit-krizi-yeni-plani-duyurdular",
+      "tarih": "2026-11-29T21:15:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "3 petrol tankeri Hürmüz Boğazı'nda alev aldı!",
       "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın güneyindeki Ganem Adası yakınlarında bir petrol tankerinin daha deniz mayınına çarparak patladığını duyurdu.",
       "link": "https://www.haber7.com/dunya/haber/3680895-3-petrol-tankeri-hurmuz-bogazinda-alev-aldi",
@@ -55,13 +61,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "İran Devrim Muhafızları duyurdu: Hürmüz'de petrol tankeri mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/iran-devrim-muhafizlari-duyurdu-hurmuzde-petrol-tankeri-mayina-carpti/haber-1718454",
-      "tarih": "2026-11-29T20:52:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Hürmüz Boğazı'nda bugün 3 petrol tankeri mayına çarptı",
       "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carpti-964820.html",
@@ -74,13 +73,6 @@
       "link": "https://www.dunya.com/enerji/petrol-toplantisinda-irak-itirazi-opec-yeni-hedefleri-erteledi-haberi-849284",
       "tarih": "2026-11-29T20:33:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol devinde akaryakıt krizi! Yeni planı duyurdular",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
-      "link": "https://www.haber7.com/dunya/haber/3680885-petrol-devinde-akaryakit-krizi-yeni-plani-duyurdular",
-      "tarih": "2026-11-29T19:54:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "İran ekonomisinde alarm: Pezeşkian'dan 'Paramız yok' açıklaması",
