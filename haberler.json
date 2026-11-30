@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-11-30T18:42:37.650Z",
+  "guncelleme": "2026-11-30T19:37:45.014Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "ENSONHABER",
     "DUNYA",
     "HABER7",
@@ -10,8 +11,7 @@
     "HABERTURK",
     "STAR",
     "AA",
-    "BIRGUN",
-    "BLOOMBERGHT"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -53,6 +53,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Irak'tan OPEC'ten ayrılma iddialarına yalanlama",
+      "ozet": "Irak Petrol Bakanlığı, Suudi Arabistan ile anlaşmazlık yaşandığı ve Irak'ın OPEC'ten ayrılmayı değerlendirdiği iddialarını reddetti. Bakanlık, üretim kapasitesine ilişkin görüş farklılıklarının teknik nitelikte olduğu...",
+      "link": "https://www.bloomberght.com/irak-tan-opec-ten-ayrilma-iddialarina-yalanlama-3796130",
+      "tarih": "2026-11-30T19:12:13.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Irak'tan OPEC iddialarına yalanlama: Örgütten ayrılma gündemimizde yok",
+      "ozet": "Irak Petrol Bakanlığı, Suudi Arabistan ile üretim seviyeleri konusunda anlaşmazlık yaşandığı ve Irak'ın OPEC üyeliğini askıya almayı ya da örgütten ayrılmayı değerlendirdiği yönündeki haberleri yalanladı. Bakanlık, Ir...",
+      "link": "https://www.ensonhaber.com/iraktan-opec-iddialarina-yalanlama-orgutten-ayrilma-gundemimizde-yok-h1587112",
+      "tarih": "2026-11-30T19:10:04.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Bingöl'de konteyneri yakmak isterken yaralandı",
       "ozet": "Kentte çevresinde çöpler bulunan terk edilmiş konteyneri benzin dökerek yakan şahıs yaralanarak hastaneye kaldırıldı.",
