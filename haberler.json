@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-11-30T05:50:34.544Z",
+  "guncelleme": "2026-11-30T06:45:43.935Z",
   "kaynaklar": [
+    "YENISAFAK",
     "HABER7",
-    "BLOOMBERGHT",
-    "EKONOMIM",
-    "SOZCU",
     "DUNYA",
     "ENSONHABER",
+    "EKONOMIM",
+    "BLOOMBERGHT",
+    "SOZCU",
     "TRTHABER",
     "BIRGUN",
-    "YENISAFAK",
     "HABERTURK",
     "CUMHURIYET"
   ],
@@ -26,21 +26,56 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "artis",
-      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
-      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
-      "kaynak": "ENSONHABER",
-      "tarih": "2026-11-30T02:34:52.000Z"
+      "yon": "dusus",
+      "baslik": "Depoları doldurmadan önce dikkat: Akaryakıt tabelaları yeniden değişiyor",
+      "link": "https://www.yenisafak.com/ekonomi/depolari-doldurmadan-once-dikkat-akaryakit-tabelalari-yeniden-degisiyor-4877885",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-11-30T06:43:25.000Z"
     },
     "benzin": {
       "yon": "artis",
-      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
-      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
-      "kaynak": "ENSONHABER",
-      "tarih": "2026-11-30T02:34:52.000Z"
+      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-11-29T12:36:34.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Depoları doldurmadan önce dikkat: Akaryakıt tabelaları yeniden değişiyor",
+      "ozet": "Küresel piyasalarda petrol fiyatlarının gerilemesine rağmen akaryakıt cephesinde yeni bir fiyat hareketliliği bekleniyor. Geçtiğimiz hafta motorine yapılan 6,50 TL'lik indirimin ardından, bu hafta Özel Tüketim Vergisi...",
+      "link": "https://www.yenisafak.com/ekonomi/depolari-doldurmadan-once-dikkat-akaryakit-tabelalari-yeniden-degisiyor-4877885",
+      "tarih": "2026-11-30T06:43:25.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Akaryakıta zam ya da indirim var mı? İşte güncel rakamlar",
+      "ozet": "Akaryakıtta bu hafta Özel Tüketim Vergisi (ÖTV) kaynaklı fiyat artışı öngörülüyor ancak zamların ne zaman geçerli olacağı henüz netleşmedi. İstanbul, Ankara ve İzmir’de güncel pompa fiyatları belli oldu.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3680940-akaryakita-zam-ya-da-indirim-var-mi-iste-guncel-rakamlar",
+      "tarih": "2026-11-30T06:36:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Avrupa'da benzin fiyatları İran savaşının başlangıcından bu yana en düşük seviyede",
+      "ozet": "Avrupa'da toptan benzin fiyatları, ham petrol arzındaki artış ve mevsimsel talep düşüşünün etkisiyle İran savaşının ilk günlerinden bu yana en düşük seviyeye geriledi. Benzin üretim marjları yaklaşık altı yıl sonra il...",
+      "link": "https://www.dunya.com/dunya/avrupada-benzin-fiyatlari-iran-savasinin-baslangicindan-bu-yana-en-dusuk-seviyede-haberi-849313",
+      "tarih": "2026-11-30T06:27:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Brent petrolde kritik eşik: 92 dolara dayandı",
+      "ozet": "Kasım ayında yüzde 20'ye yakın değer kaybeden petrol fiyatlarında yeni haftayla birlikte toparlanma sinyalleri görüldü. WTI ham petrol fiyatları varil başına 84 dolara, Türkiye'nin kullandığı Brent petrol ise 92 dolar...",
+      "link": "https://www.ensonhaber.com/brent-petrolde-kritik-esik-92-dolara-dayandi-h1586849",
+      "tarih": "2026-11-30T06:05:10.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Bakır petrolün yerini alabilir mi? 5 soruda bakır denklemi",
+      "ozet": "Bakır, uzun yıllar inşaat ve beyaz eşyanın metali olarak bilindi. Bugün ise elektrikli araçlar, şebekeler ve veri merkezleri nedeniyle enerji dönüşümünün merkezine yerleşti. IEA verileri, talebin artmaya devam edeceği...",
+      "link": "https://www.ekonomim.com/ekonomi/bakir-petrolun-yerini-alabilir-mi-5-soruda-bakir-denklemi-haberi-934223",
+      "tarih": "2026-11-30T06:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Piyasalar hareketli! Altın fiyatlarında sıçrama! 1980'den beri ilk! Petrolde kritik eşik",
       "ozet": "Altın fiyatları, 15 ayın en düşük seviyelerinden sıçrama yaparak geçtiğimiz hafta kaydettiği kazanımlarını sürdürmeye devam etti. Petrol fiyatlarında yeni haftayla birlikte toparlanma sinyalleri görüldü.",
@@ -84,25 +119,11 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Petrolde beş aylık yükseliş sona eriyor: Kasım kaybı yüzde 20'ye yaklaştı",
-      "ozet": "Hürmüz Boğazı'nda tankerlere ve Suudi Arabistan'daki enerji tesislerine yönelik saldırılara rağmen petrol fiyatları geriliyor. Orta Doğu'dan ihracatın sürmesiyle petrol piyasası hazirandan bu yana ilk aylık kaybına ha...",
-      "link": "https://www.dunya.com/enerji/petrolde-bes-aylik-yukselis-sona-eriyor-kasim-kaybi-yuzde-20ye-yaklasti-haberi-849288",
-      "tarih": "2026-11-30T03:21:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Akaryakıta vergi zammı: Motorinin litresi 90 TL'yi aşacak",
       "ozet": "Benzin ve motorinden alınan özel tüketim vergisindeki kademeli uygulama kapsamında aralık ayına girilmesiyle fiyatlar ar...",
       "link": "https://www.sozcu.com.tr/motorinin-litresi-bazi-sehirlerde-90-lirayi-asacak-p385420",
       "tarih": "2026-11-30T02:43:37.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
-      "ozet": "Benzin ve motorinden alınan özel tüketim vergisinde kademeli uygulamaya geçilmişti. Aralık ayına girilmesiyle benzine 4,15 lira, motorine 3,60 lira zam yapılacak. Mazot fiyatları bazı şehirlerde 90 liranın üzerine çık...",
-      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
-      "tarih": "2026-11-30T02:34:52.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Petrol devinde akaryakıt krizi! Yeni planı duyurdular",
@@ -126,13 +147,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Petrol toplantısında Irak itirazı: OPEC+ yeni hedefleri erteledi",
-      "ozet": "OPEC+ mevcut petrol üretim hedeflerini korurken, delegeler bu hedeflerin 2027’nin ilk çeyreğinde de geçerli olacağını belirtti. Irak’ın itiraz ettiği kapasite incelemesinin sonuçları ise yeni üretim hedeflerinin belir...",
-      "link": "https://www.dunya.com/enerji/petrol-toplantisinda-irak-itirazi-opec-yeni-hedefleri-erteledi-haberi-849284",
-      "tarih": "2026-11-29T20:33:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Tahran Bağdat’ı uyardı, KDP ve KYB Türkiye’ye heyet gönderecek",
       "ozet": "Irak’ta Başbakan Ali Zeydi hükümetinin petrol kaçakçılığını gerekçe göstererek Kürdistan Bölgesi’ndeki petrol sahaları ve sınırları kontrol altına alma kararı sonrası bölgede gerilim sürüyor. Gözler, federal hükümet i...",
       "link": "https://www.birgun.net/haber/tahran-bagdati-uyardi-kdp-ve-kyb-turkiyeye-heyet-gonderecek-749117",
@@ -145,13 +159,6 @@
       "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
       "tarih": "2026-11-29T12:36:34.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak alev aldı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izinsiz güzergahta\" ilerleyen iki petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-alev-aldi-964796.html",
-      "tarih": "2026-11-29T10:38:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Hürmüz Boğazı'nda petrol tankeri mayına çarptı: İran'dan açıklama",
@@ -173,13 +180,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
       "tarih": "2026-11-28T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Irak, 12 yıldır kapalı Türkiye petrol boru hattını açmaya hazırlanıyor",
-      "ozet": "Irak, 12 yıldır kapalı olan eski Irak-Türkiye petrol boru hattını yeniden faaliyete geçirmek için çalışmalara başlarken, hattın ilk aşamada günlük 300 bin daha sonra ise 500 bin varil petrol taşıma kapasitesine ulaşma...",
-      "link": "https://www.bloomberght.com/irak-12-yildir-kapali-turkiye-petrol-boru-hattini-acmaya-hazirlaniyor-3795960",
-      "tarih": "2026-11-27T11:42:54.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
