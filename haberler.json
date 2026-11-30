@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-11-30T04:00:27.915Z",
+  "guncelleme": "2026-11-30T04:55:28.011Z",
   "kaynaklar": [
-    "DUNYA",
+    "EKONOMIM",
     "SOZCU",
+    "DUNYA",
     "ENSONHABER",
     "HABER7",
-    "SABAH",
     "TRTHABER",
     "BIRGUN",
     "YENISAFAK",
@@ -42,6 +42,27 @@
   },
   "haberler": [
     {
+      "baslik": "Benzine zam ya da indirim var mı? İşte 30 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-ya-da-indirim-var-mi-iste-30-kasim-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934212",
+      "tarih": "2026-11-30T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol gerilime rağmen düşüş: Aylık kayıp yüzde 20’yi aştı",
+      "ozet": "Hürmüz Boğazı’nda tankerlere ve Suudi Arabistan’daki enerji tesislerine yönelik saldırılara rağmen Orta Doğu’dan petrol ...",
+      "link": "https://www.sozcu.com.tr/petrol-gerilime-ragmen-dusus-aylik-kayip-yuzde-20yi-asti-p385431",
+      "tarih": "2026-11-30T04:33:08.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Kasım 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 30 Kasım 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-kasim-2026-haberi-849294",
+      "tarih": "2026-11-30T04:18:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Petrolde beş aylık yükseliş sona eriyor: Kasım kaybı yüzde 20'ye yaklaştı",
       "ozet": "Hürmüz Boğazı'nda tankerlere ve Suudi Arabistan'daki enerji tesislerine yönelik saldırılara rağmen petrol fiyatları geriliyor. Orta Doğu'dan ihracatın sürmesiyle petrol piyasası hazirandan bu yana ilk aylık kaybına ha...",
       "link": "https://www.dunya.com/enerji/petrolde-bes-aylik-yukselis-sona-eriyor-kasim-kaybi-yuzde-20ye-yaklasti-haberi-849288",
@@ -75,13 +96,6 @@
       "link": "https://www.haber7.com/dunya/haber/3680895-3-petrol-tankeri-hurmuz-bogazinda-alev-aldi",
       "tarih": "2026-11-29T21:12:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ",
-      "ozet": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ Sayı : 2026/262 Esas 23.11.2026 Konu : kamulaştırma ilanı KAMULAŞTIRMA İLANI Davacı , BOTAŞ BORU HATLARI İLE PETROL...Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/resmi-ilan/2026/11/29/tc-soke-3-asliye-hukuk-mahkemesi",
-      "tarih": "2026-11-29T21:00:23.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Hürmüz Boğazı'nda bugün 3 petrol tankeri mayına çarptı",
