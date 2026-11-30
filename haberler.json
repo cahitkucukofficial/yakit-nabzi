@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-11-30T02:10:05.120Z",
+  "guncelleme": "2026-11-30T03:05:19.085Z",
   "kaynaklar": [
+    "SOZCU",
+    "ENSONHABER",
     "HABER7",
     "SABAH",
     "TRTHABER",
@@ -25,20 +27,34 @@
   "gundem": {
     "motorin": {
       "yon": "artis",
-      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-11-29T12:36:34.000Z"
+      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
+      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
+      "kaynak": "ENSONHABER",
+      "tarih": "2026-11-30T02:34:52.000Z"
     },
     "benzin": {
       "yon": "artis",
-      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-11-29T12:36:34.000Z"
+      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
+      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
+      "kaynak": "ENSONHABER",
+      "tarih": "2026-11-30T02:34:52.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıta vergi zammı: Motorinin litresi 90 TL'yi aşacak",
+      "ozet": "Benzin ve motorinden alınan özel tüketim vergisindeki kademeli uygulama kapsamında aralık ayına girilmesiyle fiyatlar ar...",
+      "link": "https://www.sozcu.com.tr/motorinin-litresi-bazi-sehirlerde-90-lirayi-asacak-p385420",
+      "tarih": "2026-11-30T02:43:37.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aşacak",
+      "ozet": "Benzin ve motorinden alınan özel tüketim vergisinde kademeli uygulamaya geçilmişti. Aralık ayına girilmesiyle benzine 4,15 lira, motorine 3,60 lira zam yapılacak. Mazot fiyatları bazı şehirlerde 90 liranın üzerine çık...",
+      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asacak-h1586820",
+      "tarih": "2026-11-30T02:34:52.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Petrol devinde akaryakıt krizi! Yeni planı duyurdular",
       "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkenin iç piyasasındaki akaryakıt arzını artırmak için ithalatı ve yurt içi üretimi artırmayı planladıklarını söyledi.",
