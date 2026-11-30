@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-11-30T14:08:59.404Z",
+  "guncelleme": "2026-11-30T15:02:04.537Z",
   "kaynaklar": [
+    "HABER7",
     "AKSAM",
     "EKONOMIM",
     "YENISAFAK",
@@ -36,22 +37,40 @@
       "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332"
     },
     "benzin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 4.16,
+      "tarih": "2026-12-02",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-02"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+          "tarih": "2026-12-02"
+        }
+      ],
+      "kaynakBaslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak"
     },
     "lpg": {
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "artis",
-      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar bu gece değişecek",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-bu-gece-degisecek-2560642",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-11-30T08:48:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "ozet": "1 Aralık 2026 Salı günü gece yarısından itibaren geçerli olmak üzere ÖTV kaynaklı düzenlemeyle pompa fiyatlarında KDV dahil benzinde 4,16 TL, motorinde ise 3,60 TL artış yaşanacak.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+      "tarih": "2026-11-30T14:29:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Komşuda petrol seferberliği! 48 İHA görevlendirildi",
       "ozet": "Irak'ta petrol kuyuları ve sahalarının güvenliğinin sağlanması amacıyla 446 güvenlik kamerası kurulduğu, 48 insansız hava aracının (İHA) görevlendirildiği bildirildi.",
