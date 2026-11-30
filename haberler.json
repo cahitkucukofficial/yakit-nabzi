@@ -1,16 +1,20 @@
 {
-  "guncelleme": "2026-11-30T07:40:57.461Z",
+  "guncelleme": "2026-11-30T08:36:01.724Z",
   "kaynaklar": [
     "EKONOMIM",
-    "TRTHABER",
-    "DUNYA",
-    "CUMHURIYET",
-    "YENISAFAK",
+    "STAR",
     "HABER7",
     "ENSONHABER",
-    "BLOOMBERGHT",
     "SOZCU",
-    "BIRGUN"
+    "SABAH",
+    "AA",
+    "AKSAM",
+    "DUNYA",
+    "TRTHABER",
+    "BIRGUN",
+    "CUMHURIYET",
+    "YENISAFAK",
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -41,6 +45,76 @@
   },
   "haberler": [
     {
+      "baslik": "Piyasalarda haftanın haritası: Dr. Nuri Sevgen’den borsa, faiz ve altın değerlendirmesi",
+      "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Anadolu Yatırım ile Piyasalarda Açılışa Doğru programında açıklamalarda bulunan Anadolu Yatırım Genel Müdürü Dr. Nuri Sevgen, BIST 100 endeksindeki kritik teknik seviy...",
+      "link": "https://www.ekonomim.com/ekonomi/piyasalarda-haftanin-haritasi-dr-nuri-sevgenden-borsa-faiz-ve-altin-degerlendirmesi-haberi-934274",
+      "tarih": "2026-11-30T08:12:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Türkiye'nin petrol gücüne iki yeni takviye! Gabar'dan sonra çifte müjde",
+      "ozet": "Türkiye'nin yerli petrol üretimini artırmaya yönelik çalışmalarına iki yeni saha daha eklendi. Gabar çevresindeki Gaziler ve Çardaklı sahalarında toplam 135 milyon varillik petrol potansiyeli tespit edilirken, ekim ay...",
+      "link": "https://www.star.com.tr/ekonomi/turkiyenin-petrol-gucune-iki-yeni-takviye-gabardan-sonra-cifte-mujde-haber-2056690/",
+      "tarih": "2026-11-30T08:08:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Türkiye'nin petrol haritası genişliyor! Üretimde çifte hamle! İşte günlük güncel rakamlar",
+      "ozet": "Şırnak’ın Gabar bölgesinde kümülatif petrol üretimi 75 milyon varili aştı. 184 kuyudan günlük 84 bin varil üretim yapılırken, 135 milyon varillik Gaziler ve Çardaklı sahalarında Ekim’de üretim başladı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3680989-turkiyenin-petrol-haritasi-genisliyor-uretimde-cifte-hamle-iste-gunluk-guncel-rakamlar",
+      "tarih": "2026-11-30T08:08:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Enerji ithalatında yüzde 72,1'lik artış",
+      "ozet": "TÜİK ve Ticaret Bakanlığı'nın geçici dış ticaret verilerine göre Türkiye, ekimde enerji ithalatına 8 milyar 293 milyon 55 bin dolar ödedi. Geçen yılın aynı ayında bu tutar 4 milyar 817 milyon 892 bin dolar olurken ham...",
+      "link": "https://www.ensonhaber.com/enerji-ithalatinda-yuzde-721lik-artis-h1586908",
+      "tarih": "2026-11-30T08:05:21.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Türkiye’nin yerli petrol kaynakları genişliyor: 135 milyon varillik yeni keşif",
+      "ozet": "Şırnak’ta toplam 135 milyon varillik yerinde petrol potansiyeli tespit edilen Gaziler ve Çardaklı sahalarında ekim ayınd...",
+      "link": "https://www.sozcu.com.tr/turkiyenin-yerli-kaynaklari-genisliyor-135-milyon-varillik-yeni-kesif-p385528",
+      "tarih": "2026-11-30T08:00:10.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Gabar'da petrol üretimi 75 milyon varili aştı: Cari açığa 6 milyar dolarlık katkı",
+      "ozet": "Türkiye’nin en kaliteli petrolünün çıkarıldığı Şırnak’ın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin gerçekleştir...",
+      "link": "https://www.ensonhaber.com/gabarda-petrol-uretimi-75-milyon-varili-asti-2027-hedefi-gunluk-160-bin-varil-h1586906",
+      "tarih": "2026-11-30T07:58:49.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Gabar'da petrol miktarı 75 milyon varili aştı! Bakan Bayraktar: Hedef 100 bin varilin üzeri",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Gaziler ve Çardaklı sahalarında gerçekleştirdiğimiz 135 milyon varillik yeni petrol keşfi ve mevcut sahalarımızdaki geliştirme çalışmalarımızla 2027'nin...Devamı ...",
+      "link": "https://www.sabah.com.tr/ekonomi/gabarda-petrol-miktari-75-milyon-varili-asti-bakan-bayraktar-hedef-100-bin-varilin-uzeri-7712372",
+      "tarih": "2026-11-30T07:56:44.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Enerji ithalatı faturası ekimde yüzde 72,1 arttı",
+      "ozet": "Türkiye'nin enerji ithalatı için ödediği tutar, ekimde geçen yılın aynı ayına göre yüzde 72,1 artarak 8,29 milyar dolara yükseldi. Aynı dönemde ham petrol ithalatı da yüzde 20,3 artışla 3 milyon 195 bin tonu aştı.",
+      "link": "https://www.ekonomim.com/ekonomi/enerji-ithalati-faturasi-ekimde-yuzde-721-artti-haberi-934263",
+      "tarih": "2026-11-30T07:50:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Gabar'da bugüne kadar üretilen petrol miktarı 75 milyon varili aştı",
+      "ozet": "Şırnak'ın Gabar bölgesinde bugüne kadar üretilen petrol miktarı 75 milyon varili aşarken, toplam 135 milyon varillik yerinde petrol potansiyelinin tespit edildiği Gaziler ve Çardaklı sahalarında da ekim itibarıyla üre...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti/4142542",
+      "tarih": "2026-11-30T07:47:52.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Gabar'dan petrol müjdesi: Üretim 75 milyon varili aştı",
+      "ozet": "Gabar'da toplam petrol üretimi 75 milyon varili aşarken, bölge Türkiye'nin günlük ham petrol ihtiyacının yaklaşık yüzde 8'ini karşılıyor. Gaziler ve Çardaklı sahalarının da devreye girmesiyle Şırnak'ta günlük üretimin...",
+      "link": "https://www.aksam.com.tr/ekonomi/gabardan-petrol-mujdesi-uretim-75-milyon-varili-asti/haber-1718535",
+      "tarih": "2026-11-30T07:43:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "Gabar'da petrol üretimi 75 milyon varili aştı: Günlük üretim 84 bin varile ulaştı",
       "ozet": "Gabar bölgesinde bugüne kadar üretilen petrol miktarı 75 milyon varili aşarken günlük üretim 84 bin varile ulaştı. Toplam 135 milyon varillik keşfin yapıldığı Gaziler ve Çardaklı sahalarında ise ekim ayında üretime ba...",
       "link": "https://www.ekonomim.com/sektorler/enerji/gabarda-petrol-uretimi-75-milyon-varili-asti-gunluk-uretim-84-bin-varile-ulasti-haberi-934261",
@@ -48,11 +122,25 @@
       "kaynak": "EKONOMIM"
     },
     {
+      "baslik": "Gabar'da petrol üretimi 75 milyon varili aştı: Yeni hedef günlük 100 bin varil",
+      "ozet": "Şırnak'ın Gabar bölgesinde 184 kuyudan günlük 84 bin varil petrol üretilirken, toplam üretim 75 milyon varili aştı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki üretimin cari açığın azaltılmasına y...",
+      "link": "https://www.dunya.com/enerji/gabarda-petrol-uretimi-75-milyon-varili-asti-yeni-hedef-gunluk-100-bin-varil-haberi-849333",
+      "tarih": "2026-11-30T07:37:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Gabar'da üretim 75 milyon varili aştı",
       "ozet": "Türkiyenin en kaliteli petrolünün çıkarıldığı Şırnakın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin gerçekleştiril...",
       "link": "https://www.trthaber.com/haber/ekonomi/gabarda-uretim-75-milyon-varili-asti-964863.html",
       "tarih": "2026-11-30T07:22:00.000Z",
       "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Havayolu şirketleri nakit sıkıntısında: Uçaklarını satmaya başladılar",
+      "ozet": "Petrol fiyatlarındaki gerilemeye rağmen jet yakıtı maliyetlerinin savaş öncesi seviyelerin yüzde 50'den fazla üzerinde seyretmesi, havayolu şirketlerini alternatif finansman yöntemlerine yöneltti. Nakit sıkıntısını ha...",
+      "link": "https://www.dunya.com/ekonomi/havayolu-sirketleri-nakit-sikintisinda-ucaklarini-satmaya-basladilar-haberi-849336",
+      "tarih": "2026-11-30T07:20:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Brent petrolün varili 92,32 dolardan işlem görüyor",
@@ -67,6 +155,13 @@
       "link": "https://www.dunya.com/finans/emtia/suudi-arabistandan-hurmuze-karsi-iki-hamle-petrol-ihracatina-yeni-rota-araniyor-haberi-849325",
       "tarih": "2026-11-30T07:06:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "30 Kasım 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "30 Kasım 2026 Pazartesi günü akaryakıt fiyatları araç sahiplerinin en çok araştırdığı konular arasında yer alıyor. Benzin, motorin ve LPG litre fiyatlarını takip eden sürücüler, 1 Aralık'ta beklenen ÖTV artışının pomp...",
+      "link": "https://www.birgun.net/haber/30-kasim-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-749182",
+      "tarih": "2026-11-30T06:56:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -90,27 +185,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Avrupa'da benzin fiyatları İran savaşının başlangıcından bu yana en düşük seviyede",
-      "ozet": "Avrupa'da toptan benzin fiyatları, ham petrol arzındaki artış ve mevsimsel talep düşüşünün etkisiyle İran savaşının ilk günlerinden bu yana en düşük seviyeye geriledi. Benzin üretim marjları yaklaşık altı yıl sonra il...",
-      "link": "https://www.dunya.com/dunya/avrupada-benzin-fiyatlari-iran-savasinin-baslangicindan-bu-yana-en-dusuk-seviyede-haberi-849313",
-      "tarih": "2026-11-30T06:27:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Brent petrolde kritik eşik: 92 dolara dayandı",
-      "ozet": "Kasım ayında yüzde 20'ye yakın değer kaybeden petrol fiyatlarında yeni haftayla birlikte toparlanma sinyalleri görüldü. WTI ham petrol fiyatları varil başına 84 dolara, Türkiye'nin kullandığı Brent petrol ise 92 dolar...",
-      "link": "https://www.ensonhaber.com/brent-petrolde-kritik-esik-92-dolara-dayandi-h1586849",
-      "tarih": "2026-11-30T06:05:10.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Bakır petrolün yerini alabilir mi? 5 soruda bakır denklemi",
-      "ozet": "Bakır, uzun yıllar inşaat ve beyaz eşyanın metali olarak bilindi. Bugün ise elektrikli araçlar, şebekeler ve veri merkezleri nedeniyle enerji dönüşümünün merkezine yerleşti. IEA verileri, talebin artmaya devam edeceği...",
-      "link": "https://www.ekonomim.com/ekonomi/bakir-petrolun-yerini-alabilir-mi-5-soruda-bakir-denklemi-haberi-934223",
-      "tarih": "2026-11-30T06:00:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Piyasalar hareketli! Altın fiyatlarında sıçrama! 1980'den beri ilk! Petrolde kritik eşik",
       "ozet": "Altın fiyatları, 15 ayın en düşük seviyelerinden sıçrama yaparak geçtiğimiz hafta kaydettiği kazanımlarını sürdürmeye devam etti. Petrol fiyatlarında yeni haftayla birlikte toparlanma sinyalleri görüldü.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-ilk-petrolde-kritik-esik",
@@ -123,13 +197,6 @@
       "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-fiyatlari-baskiliyor-3796018",
       "tarih": "2026-11-30T05:28:50.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatlarında beş ay sonra bir ilk: Aylık kayıp kapıda",
-      "ozet": "Petrol fiyatları, Orta Doğu’da artan jeopolitik risklere karşın kasım ayını yaklaşık yüzde 20 oranında düşüşle kapatmaya hazırlanıyor. Bölgedeki petrol üreticilerinin ihracat faaliyetlerine kesintisiz devam etmesi, fi...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-bes-ay-sonra-bir-ilk-aylik-kayip-kapida-haberi-934217",
-      "tarih": "2026-11-30T05:27:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol gerilime rağmen düşüş: Aylık kayıp yüzde 20’yi aştı",
@@ -151,20 +218,6 @@
       "link": "https://www.haber7.com/dunya/haber/3680885-petrol-devinde-akaryakit-krizi-yeni-plani-duyurdular",
       "tarih": "2026-11-29T21:15:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "3 petrol tankeri Hürmüz Boğazı'nda alev aldı!",
-      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın güneyindeki Ganem Adası yakınlarında bir petrol tankerinin daha deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.haber7.com/dunya/haber/3680895-3-petrol-tankeri-hurmuz-bogazinda-alev-aldi",
-      "tarih": "2026-11-29T21:12:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda bugün 3 petrol tankeri mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın güneyinde, Umman'a ait Ganem Adası yakınlarında bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carpti-964820.html",
-      "tarih": "2026-11-29T20:37:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Tahran Bağdat’ı uyardı, KDP ve KYB Türkiye’ye heyet gönderecek",
