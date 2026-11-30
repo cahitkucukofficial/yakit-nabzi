@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-11-30T15:02:04.537Z",
+  "guncelleme": "2026-11-30T15:57:10.062Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "DUNYA",
     "HABER7",
-    "AKSAM",
     "EKONOMIM",
     "YENISAFAK",
     "SOZCU",
@@ -15,26 +16,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 5.52,
-      "tarih": "2026-12-01",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-01"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332",
-          "tarih": "2026-12-01"
-        }
-      ],
-      "kaynakBaslik": "Motorine çifte zam, benzin ve LPG'ye indirim bekleniyor: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332"
+      "expected": false
     },
     "benzin": {
       "expected": true,
@@ -62,8 +44,30 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+      "kaynak": "HABER7",
+      "tarih": "2026-11-30T14:29:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "7 gemiyi batırıp şehir kurdular: Futbol sahası bile var",
+      "ozet": "Bakü’den yaklaşık 100 kilometre açıkta, Hazar Denizi’nin tabanına çakılan çelik direkler üzerinde bir yerleşim yükseliyor. Neft Daşları adı verilen bu petrol şehrinde fırından tiyatroya, futbol sahasından parka kadar ...",
+      "link": "https://www.ensonhaber.com/7-gemiyi-batirip-sehir-kurdular-futbol-sahasi-bile-var-h1587075",
+      "tarih": "2026-11-30T15:32:08.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Mazota zam mı gelecek? Benzin fiyatları artacak mı? Akaryakıta zam var mı?",
+      "ozet": "Akaryakıt fiyatları sürekli olarak takip ediliyor. Aralık ayına girilirken zam gelip gelmeyeceği araştırılıyor. Bugün yoğun şekilde \"Mazota zam mı gelecek? Benzine fiyatları artacak mı\" sorusu geliyor.",
+      "link": "https://www.dunya.com/gundem/mazota-zam-mi-gelecek-benzin-fiyatlari-artacak-mi-akaryakita-zam-var-mi-haberi-849391",
+      "tarih": "2026-11-30T15:01:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
       "ozet": "1 Aralık 2026 Salı günü gece yarısından itibaren geçerli olmak üzere ÖTV kaynaklı düzenlemeyle pompa fiyatlarında KDV dahil benzinde 4,16 TL, motorinde ise 3,60 TL artış yaşanacak.",
@@ -72,24 +76,10 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Komşuda petrol seferberliği! 48 İHA görevlendirildi",
-      "ozet": "Irak'ta petrol kuyuları ve sahalarının güvenliğinin sağlanması amacıyla 446 güvenlik kamerası kurulduğu, 48 insansız hava aracının (İHA) görevlendirildiği bildirildi.",
-      "link": "https://www.aksam.com.tr/dunya/komsuda-petrol-seferberligi-48-iha-gorevlendirildi/haber-1718633",
-      "tarih": "2026-11-30T13:45:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Riyad yönetimi petrol ihracatında Hürmüz bağımlılığını azaltmak için rota değiştiriyor",
       "ozet": "Hürmüz Boğazı'nda yaşanan güvenlik tehditleri nedeniyle petrol sevkiyat kanallarını çeşitlendirmeyi amaçlayan Suudi Arabistan, Umman üzerinden açık denize uzanan yeni bir boru hattı seçeneğini değerlendirirken yurt dı...",
       "link": "https://www.ekonomim.com/dunya/riyad-yonetimi-petrol-ihracatinda-hurmuz-bagimliligini-azaltmak-icin-rota-degistiriyor-haberi-934340",
       "tarih": "2026-11-30T12:16:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Motorine çifte zam, benzin ve LPG'ye indirim bekleniyor: Tarih belli oldu",
-      "ozet": "Sektör kaynaklarından edinilen bilgilere göre, akaryakıt tabelalarının 1 Aralık'tan itibaren yeniden değişmesi bekleniyor. Motorine iki gün içinde toplam 5,52 TL zam yapılması gündemdeyken, benzin ve LPG fiyatlarında ...",
-      "link": "https://www.ekonomim.com/ekonomi/motorine-cifte-zam-benzin-ve-lpgye-indirim-bekleniyor-tarih-belli-oldu-haberi-934332",
-      "tarih": "2026-11-30T11:24:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
