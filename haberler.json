@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-11-30T19:37:45.014Z",
+  "guncelleme": "2026-11-30T20:32:54.023Z",
   "kaynaklar": [
+    "HABER7",
     "BLOOMBERGHT",
     "ENSONHABER",
     "DUNYA",
-    "HABER7",
     "YENISAFAK",
     "SOZCU",
     "CUMHURIYET",
@@ -54,6 +54,13 @@
   },
   "haberler": [
     {
+      "baslik": "OPEC'te Irak krizi! Suudi Arabistan'dan ayrılık iddialarına cevap geldi",
+      "ozet": "Irak Petrol Bakanlığı, Suudi Arabistan ile anlaşmazlık yaşandığı bu nedenle ülkesinin Petrol İhraç Eden Ülkeler Örgütü (OPEC) üyeliğini askıya alma veya örgütten çekilme eğiliminde olduğu yönündeki haberlerin gerçeği ...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681177-opecte-irak-krizi-suudi-arabistandan-ayrilik-iddialarina-cevap-geldi",
+      "tarih": "2026-11-30T20:13:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Irak'tan OPEC'ten ayrılma iddialarına yalanlama",
       "ozet": "Irak Petrol Bakanlığı, Suudi Arabistan ile anlaşmazlık yaşandığı ve Irak'ın OPEC'ten ayrılmayı değerlendirdiği iddialarını reddetti. Bakanlık, üretim kapasitesine ilişkin görüş farklılıklarının teknik nitelikte olduğu...",
       "link": "https://www.bloomberght.com/irak-tan-opec-ten-ayrilma-iddialarina-yalanlama-3796130",
@@ -72,13 +79,6 @@
       "ozet": "Kentte çevresinde çöpler bulunan terk edilmiş konteyneri benzin dökerek yakan şahıs yaralanarak hastaneye kaldırıldı.",
       "link": "https://www.ensonhaber.com/bingolde-konteyneri-yakmak-isterken-yaralandi-h1587092",
       "tarih": "2026-11-30T17:23:27.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "7 gemiyi batırıp şehir kurdular: Futbol sahası bile var",
-      "ozet": "Bakü’den yaklaşık 100 kilometre açıkta, Hazar Denizi’nin tabanına çakılan çelik direkler üzerinde bir yerleşim yükseliyor. Neft Daşları adı verilen bu petrol şehrinde fırından tiyatroya, futbol sahasından parka kadar ...",
-      "link": "https://www.ensonhaber.com/7-gemiyi-batirip-sehir-kurdular-futbol-sahasi-bile-var-h1587075",
-      "tarih": "2026-11-30T15:32:08.000Z",
       "kaynak": "ENSONHABER"
     },
     {
