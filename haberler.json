@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-11-30T04:55:28.011Z",
+  "guncelleme": "2026-11-30T05:50:34.544Z",
   "kaynaklar": [
+    "HABER7",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "SOZCU",
     "DUNYA",
     "ENSONHABER",
-    "HABER7",
     "TRTHABER",
     "BIRGUN",
     "YENISAFAK",
     "HABERTURK",
-    "CUMHURIYET",
-    "BLOOMBERGHT"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -41,6 +41,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Piyasalar hareketli! Altın fiyatlarında sıçrama! 1980'den beri ilk! Petrolde kritik eşik",
+      "ozet": "Altın fiyatları, 15 ayın en düşük seviyelerinden sıçrama yaparak geçtiğimiz hafta kaydettiği kazanımlarını sürdürmeye devam etti. Petrol fiyatlarında yeni haftayla birlikte toparlanma sinyalleri görüldü.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-ilk-petrolde-kritik-esik",
+      "tarih": "2026-11-30T05:40:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrolde arz fazlası fiyatları baskılıyor",
+      "ozet": "Petrol fiyatları, Orta Doğu'dan yapılan ihracattaki süregelen toparlanmanın küresel bir arz fazlası ihtimalini gündeme getirmesiyle Haziran ayından bu yana ilk aylık düşüşünü kaydetmeye yöneldi.",
+      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-fiyatlari-baskiliyor-3796018",
+      "tarih": "2026-11-30T05:28:50.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Petrol fiyatlarında beş ay sonra bir ilk: Aylık kayıp kapıda",
+      "ozet": "Petrol fiyatları, Orta Doğu’da artan jeopolitik risklere karşın kasım ayını yaklaşık yüzde 20 oranında düşüşle kapatmaya hazırlanıyor. Bölgedeki petrol üreticilerinin ihracat faaliyetlerine kesintisiz devam etmesi, fi...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-bes-ay-sonra-bir-ilk-aylik-kayip-kapida-haberi-934217",
+      "tarih": "2026-11-30T05:27:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Benzine zam ya da indirim var mı? İşte 30 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -112,13 +133,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "İran ekonomisinde alarm: Pezeşkian'dan 'Paramız yok' açıklaması",
-      "ozet": "ABD'nin İran'a yönelik deniz ablukası 137 gündür devam ederken ülkenin petrol gelirlerinin kesilmesi ekonomik krizi derinleştirdi. Enflasyonun yüzde 90'a yaklaştığı, maaş ödemelerinin aksadığı ve temel ihtiyaçlara yön...",
-      "link": "https://www.dunya.com/dunya/iran-ekonomisinde-alarm-pezeskiandan-paramiz-yok-aciklamasi-haberi-849268",
-      "tarih": "2026-11-29T15:33:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Tahran Bağdat’ı uyardı, KDP ve KYB Türkiye’ye heyet gönderecek",
       "ozet": "Irak’ta Başbakan Ali Zeydi hükümetinin petrol kaçakçılığını gerekçe göstererek Kürdistan Bölgesi’ndeki petrol sahaları ve sınırları kontrol altına alma kararı sonrası bölgede gerilim sürüyor. Gözler, federal hükümet i...",
       "link": "https://www.birgun.net/haber/tahran-bagdati-uyardi-kdp-ve-kyb-turkiyeye-heyet-gonderecek-749117",
@@ -165,20 +179,6 @@
       "ozet": "Irak, 12 yıldır kapalı olan eski Irak-Türkiye petrol boru hattını yeniden faaliyete geçirmek için çalışmalara başlarken, hattın ilk aşamada günlük 300 bin daha sonra ise 500 bin varil petrol taşıma kapasitesine ulaşma...",
       "link": "https://www.bloomberght.com/irak-12-yildir-kapali-turkiye-petrol-boru-hattini-acmaya-hazirlaniyor-3795960",
       "tarih": "2026-11-27T11:42:54.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Irak: IKBY üzerinden petrol kaçakçılığının ülkeye maliyeti yaklaşık 100 milyar dolar",
-      "ozet": "Irak Hükümet Sözcüsü Haydar el-Abbudi, 2008-2025 yıllarında Irak Kürt Bölgesel Yönetimi (IKBY) üzerinden gerçekleştirilen petrol kaçakçılığı nedeniyle ülkenin yaklaşık 100 milyar dolar zarara uğradığını belirtti.",
-      "link": "https://www.bloomberght.com/irak-ikby-uzerinden-petrol-kacakciliginin-ulkeye-maliyeti-yaklasik-100-milyar-dolar-3795956",
-      "tarih": "2026-11-27T11:04:06.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Gazprom ve BOTAŞ doğalgaz sözleşmesini 3 yıl uzattı",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Rus enerji şirketi Gazprom ile Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) Türkiye'ye doğalgaz sevkiyatına yönelik sözleşmeyi mevcut koşullarla 3 yıl uzattığını açıkladı.",
-      "link": "https://www.bloomberght.com/gazprom-ve-botas-dogalgaz-sozlesmesini-3-yil-uzatti-3795954",
-      "tarih": "2026-11-27T10:51:37.000Z",
       "kaynak": "BLOOMBERGHT"
     },
     {
