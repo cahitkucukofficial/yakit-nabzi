@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-11-30T13:11:43.804Z",
+  "guncelleme": "2026-11-30T14:06:54.394Z",
   "kaynaklar": [
+    "AKSAM",
     "EKONOMIM",
     "YENISAFAK",
     "SOZCU",
@@ -9,7 +10,6 @@
     "STAR",
     "SABAH",
     "AA",
-    "TRTHABER",
     "BIRGUN",
     "BLOOMBERGHT"
   ],
@@ -53,6 +53,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Komşuda petrol seferberliği! 48 İHA görevlendirildi",
+      "ozet": "Irak'ta petrol kuyuları ve sahalarının güvenliğinin sağlanması amacıyla 446 güvenlik kamerası kurulduğu, 48 insansız hava aracının (İHA) görevlendirildiği bildirildi.",
+      "link": "https://www.aksam.com.tr/dunya/komsuda-petrol-seferberligi-48-iha-gorevlendirildi/haber-1718633",
+      "tarih": "2026-11-30T13:45:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Riyad yönetimi petrol ihracatında Hürmüz bağımlılığını azaltmak için rota değiştiriyor",
       "ozet": "Hürmüz Boğazı'nda yaşanan güvenlik tehditleri nedeniyle petrol sevkiyat kanallarını çeşitlendirmeyi amaçlayan Suudi Arabistan, Umman üzerinden açık denize uzanan yeni bir boru hattı seçeneğini değerlendirirken yurt dı...",
@@ -122,20 +129,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti/4142542",
       "tarih": "2026-11-30T07:47:52.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Gabar'da üretim 75 milyon varili aştı",
-      "ozet": "Türkiyenin en kaliteli petrolünün çıkarıldığı Şırnakın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin gerçekleştiril...",
-      "link": "https://www.trthaber.com/haber/ekonomi/gabarda-uretim-75-milyon-varili-asti-964863.html",
-      "tarih": "2026-11-30T07:22:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Brent petrolün varili 92,32 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varili, uluslararası piyasalarda 92,32 dolardan işlem görüyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9232-dolardan-islem-goruyor-964860.html",
-      "tarih": "2026-11-30T07:16:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "30 Kasım 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
