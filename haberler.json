@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-11-30T06:45:43.935Z",
+  "guncelleme": "2026-11-30T07:40:57.461Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "TRTHABER",
+    "DUNYA",
+    "CUMHURIYET",
     "YENISAFAK",
     "HABER7",
-    "DUNYA",
     "ENSONHABER",
-    "EKONOMIM",
     "BLOOMBERGHT",
     "SOZCU",
-    "TRTHABER",
-    "BIRGUN",
-    "HABERTURK",
-    "CUMHURIYET"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -41,6 +40,41 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Gabar'da petrol üretimi 75 milyon varili aştı: Günlük üretim 84 bin varile ulaştı",
+      "ozet": "Gabar bölgesinde bugüne kadar üretilen petrol miktarı 75 milyon varili aşarken günlük üretim 84 bin varile ulaştı. Toplam 135 milyon varillik keşfin yapıldığı Gaziler ve Çardaklı sahalarında ise ekim ayında üretime ba...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/gabarda-petrol-uretimi-75-milyon-varili-asti-gunluk-uretim-84-bin-varile-ulasti-haberi-934261",
+      "tarih": "2026-11-30T07:37:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Gabar'da üretim 75 milyon varili aştı",
+      "ozet": "Türkiyenin en kaliteli petrolünün çıkarıldığı Şırnakın Gabar bölgesinde, bugüne kadar elde edilen miktar 75 milyon varili aştı. Günlük üretimin 84 bin varile ulaştığı bölgede, 135 milyon varillik keşfin gerçekleştiril...",
+      "link": "https://www.trthaber.com/haber/ekonomi/gabarda-uretim-75-milyon-varili-asti-964863.html",
+      "tarih": "2026-11-30T07:22:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Brent petrolün varili 92,32 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varili, uluslararası piyasalarda 92,32 dolardan işlem görüyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9232-dolardan-islem-goruyor-964860.html",
+      "tarih": "2026-11-30T07:16:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Suudi Arabistan'dan Hürmüz'e karşı iki hamle: Petrol ihracatına yeni rota aranıyor",
+      "ozet": "Hürmüz Boğazı'ndaki güvenlik riskleri nedeniyle petrol ihracat yollarını çeşitlendirmeye çalışan Suudi Arabistan, Umman'a uzanacak yeni bir boru hattını değerlendiriyor. Riyad, yurt dışındaki ham petrol depolama kapas...",
+      "link": "https://www.dunya.com/finans/emtia/suudi-arabistandan-hurmuze-karsi-iki-hamle-petrol-ihracatina-yeni-rota-araniyor-haberi-849325",
+      "tarih": "2026-11-30T07:06:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-kasim-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560578",
+      "tarih": "2026-11-30T06:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Depoları doldurmadan önce dikkat: Akaryakıt tabelaları yeniden değişiyor",
       "ozet": "Küresel piyasalarda petrol fiyatlarının gerilemesine rağmen akaryakıt cephesinde yeni bir fiyat hareketliliği bekleniyor. Geçtiğimiz hafta motorine yapılan 6,50 TL'lik indirimin ardından, bu hafta Özel Tüketim Vergisi...",
@@ -98,25 +132,11 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Benzine zam ya da indirim var mı? İşte 30 Kasım 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-ya-da-indirim-var-mi-iste-30-kasim-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934212",
-      "tarih": "2026-11-30T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Petrol gerilime rağmen düşüş: Aylık kayıp yüzde 20’yi aştı",
       "ozet": "Hürmüz Boğazı’nda tankerlere ve Suudi Arabistan’daki enerji tesislerine yönelik saldırılara rağmen Orta Doğu’dan petrol ...",
       "link": "https://www.sozcu.com.tr/petrol-gerilime-ragmen-dusus-aylik-kayip-yuzde-20yi-asti-p385431",
       "tarih": "2026-11-30T04:33:08.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Kasım 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 30 Kasım 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-kasim-2026-haberi-849294",
-      "tarih": "2026-11-30T04:18:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Akaryakıta vergi zammı: Motorinin litresi 90 TL'yi aşacak",
@@ -166,13 +186,6 @@
       "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-petrol-tankeri-mayina-carpti-iran-dan-aciklama-749049",
       "tarih": "2026-11-29T06:13:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Borsa, altın, dolar ve petrolde hareketli hafta",
-      "ozet": "Fed'e ilişkin parasal sıkılaşma beklentileriyle Eylül 2025'ten bu yana ilk defa 3 bin 500 doların altına inen altının onsu daha sonra gelen tepki alımlarıyla haftayı yüzde 2,5 artışla 3 bin 654 dolardan tamamladı. Hür...",
-      "link": "https://www.haberturk.com/ekonomi/borsa-altin-dolar-ve-petrolde-hareketli-hafta-3930828",
-      "tarih": "2026-11-28T11:35:38.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
