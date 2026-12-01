@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-01T18:36:22.191Z",
+  "guncelleme": "2026-12-01T19:31:29.986Z",
   "kaynaklar": [
+    "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
     "ENSONHABER",
     "HABER7",
-    "EKONOMIM",
     "DUNYA",
     "SOZCU",
     "HABERTURK",
@@ -53,6 +53,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran'dan petrol resti: Eğer biz ihraç edemiyorsak hiç kimse edememeli",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD'nin İran'a yönelik deniz ablukasına ilişkin \"Eğer biz petrol ihraç edemiyorsak hiç kimse edememeli.\" dedi.",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/irandan-petrol-resti-eger-biz-ihrac-edemiyorsak-hic-kimse-edememeli-haberi-934692",
+      "tarih": "2026-12-01T19:03:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "İran: Biz petrol ihraç edemiyorsak hiç kimse edememeli",
       "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD'nin deniz ablukasına tepki göstererek, \"Eğer biz petrol ihraç edemiyorsak, hiç kimse edememeli\" dedi. Kalibaf, abluka kaldırılmadığı sürece Hürmüz Boğazı'nı açmayacaklar...",
