@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-01T12:10:18.747Z",
+  "guncelleme": "2026-12-01T13:05:26.380Z",
   "kaynaklar": [
     "SOZCU",
+    "HABERTURK",
     "BIRGUN",
     "ENSONHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "AA",
-    "YENISAFAK",
-    "TRTHABER",
-    "HABERTURK"
+    "YENISAFAK"
   ],
   "beklenti": {
     "motorin": {
@@ -59,6 +58,13 @@
       "kaynak": "SOZCU"
     },
     {
+      "baslik": "Petrol kasımda yüzde 20 eridi",
+      "ozet": "Orta Doğu'daki savaşın gölgesinde yıl boyunca arz güvenliğine ilişkin endişelerin yön verdiği küresel petrol piyasalarında üretimdeki toparlanmayla tersine dönen dengeler, Brent petrolün varil fiyatını kasımda yüzde 2...",
+      "link": "https://www.haberturk.com/ekonomi/petrol-kasimda-yuzde-20-eridi-3931504",
+      "tarih": "2026-12-01T12:05:35.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "Tarla-market arasındaki uçurum derinleşti: Üreticide 7 lira, markette 42 lira!",
       "ozet": "TZOB'un kasım ayı raporu, tarımda üretici ile tüketici arasındaki uçurumu bir kez daha ortaya koydu. Limon üreticide 6 lira 80 kuruştan çıkarken markette 41 lira 99 kuruşa satıldı. Üretici artan maliyetlerin altında e...",
       "link": "https://www.birgun.net/haber/tarla-market-arasindaki-ucurum-derinlesti-ureticide-7-lira-markette-42-lira-749505",
@@ -101,25 +107,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Brent petrolün varili 92,24 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,24 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9224-dolardan-islem-goruyor-964995.html",
-      "tarih": "2026-12-01T07:34:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "LPG'ye indirim bekleniyor: Gözler perşembe gününde",
       "ozet": "Akaryakıtta fiyat hareketliliği sürüyor. LPG'ye perşembe gününden itibaren 4 lira 20 kuruş indirim beklenirken motorine bugünden geçerli 3 lira 60 kuruş ÖTV zammı yapıldı. Motorine yeni bir zam daha gelebileceği belir...",
       "link": "https://www.birgun.net/haber/lpg-ye-indirim-bekleniyor-gozler-persembe-gununde-749396",
       "tarih": "2026-12-01T07:22:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
-      "ozet": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
-      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-964990.html",
-      "tarih": "2026-12-01T07:21:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "1 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
@@ -204,13 +196,6 @@
       "link": "https://www.bloomberght.com/irak-tan-opec-ten-ayrilma-iddialarina-yalanlama-3796130",
       "tarih": "2026-11-30T19:12:13.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Harita değişti yeni rakam dikkat çekti: Türkiye'de milyonlarca varillik potansiyel bulundu",
-      "ozet": "Türkiye'nin enerjide dışa bağımlılığını azaltmaya yönelik petrol arama ve üretim çalışmaları hız kesmeden devam ediyor. Şırnak Gabar'da elde edilen üretim başarısı yeni keşiflerle büyürken, bölgedeki iki yeni sahada d...",
-      "link": "https://www.yenisafak.com/ekonomi/harita-degisti-yeni-rakam-dikkat-cekti-turkiyede-milyonlarca-varillik-potansiyel-bulundu-4877987",
-      "tarih": "2026-11-30T09:18:51.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Hava yolu şirketlerinde nakit krizi: Uçaklarını satmaya başladılar",
