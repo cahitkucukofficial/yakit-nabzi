@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-01T14:55:44.882Z",
+  "guncelleme": "2026-12-01T15:50:56.752Z",
   "kaynaklar": [
+    "YENISAFAK",
     "ENSONHABER",
     "EKONOMIM",
     "DUNYA",
@@ -10,8 +11,7 @@
     "BIRGUN",
     "CUMHURIYET",
     "BLOOMBERGHT",
-    "AA",
-    "YENISAFAK"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -53,6 +53,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Türkiye’nin enerji hamlesinde yeni dönem: Bakan Bayraktar müjdeyi duyurdu, Osman Gazi Platformu için tarih verdi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, AK Parti İstanbul İl Gençlik Kolları tarafından Haliç Kongre Merkezi’nde düzenlenen “Yüzyılın Gençliği | Enerji” programında Türkiye’nin enerji yatırımlarına ilişk...",
+      "link": "https://www.yenisafak.com/ekonomi/bakan-bayraktar-acikladi-osman-gazi-platformu-ne-zaman-devreye-girecek-4878610",
+      "tarih": "2026-12-01T15:19:34.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Avrupa'da elektrikli otomobil satışları tarihi eşiği aştı: İşte benzinli ve dizel araçlarda son durum",
       "ozet": "Avrupa Birliği otomobil pazarında enerji dönüşümü hız kesmeden sürerken ekim ayında tescil edilen tam elektrikli otomobillerin sayısı, benzinli ve dizel modellerin toplamını geride bıraktı.",
@@ -157,13 +164,6 @@
       "link": "https://www.sozcu.com.tr/irak-66-yillik-gruptan-ayrilacak-mi-beklenen-aciklama-geldi-p385773",
       "tarih": "2026-12-01T06:51:20.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin ve motorine zam",
-      "ozet": "Benzinin litre fiyatına yaklaşık 4 lira 15 kuruş, motorine ise yaklaşık 3 lira 60 kuruş zam geldi. Zamlı fiyatlar pompaya bugün itibarıyla yansıdı",
-      "link": "https://www.haberturk.com/ekonomi/benzin-ve-motorine-zam-3931375",
-      "tarih": "2026-12-01T06:47:11.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin ve motorine zam geldi: Otogaza indirim yolda",
