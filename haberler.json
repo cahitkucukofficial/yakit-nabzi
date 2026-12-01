@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T06:28:32.900Z",
+  "guncelleme": "2026-12-01T06:31:50.638Z",
   "kaynaklar": [
     "CUMHURIYET",
     "EKONOMIM",
@@ -24,22 +24,7 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "artis",
-      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
-      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
-      "kaynak": "BIRGUN",
-      "tarih": "2026-12-01T04:32:00.000Z"
-    },
-    "benzin": {
-      "yon": "artis",
-      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
-      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
-      "kaynak": "BIRGUN",
-      "tarih": "2026-12-01T04:32:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -152,13 +137,6 @@
       "link": "https://www.sozcu.com.tr/akaryakita-vergi-zammi-motorinin-litresi-bazi-sehirlerde-90-lirayi-asti-p385717",
       "tarih": "2026-11-30T22:53:08.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin ve motorine vergi zammı: Mazotun litresi 90 lirayı aştı",
-      "ozet": "Benzin ve motorinden alınan özel tüketim vergisinde kademeli uygulamaya geçilmişti. Aralık ayına girilmesiyle benzine 4,15 lira, motorine 3,60 lira zam yapıldı. Mazot fiyatları bazı şehirlerde 90 liranın üzerine çıktı.",
-      "link": "https://www.ensonhaber.com/benzin-ve-motorine-vergi-zammi-mazotun-litresi-90-lirayi-asti-h1587140",
-      "tarih": "2026-11-30T22:46:19.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "OPEC'te Irak krizi! Suudi Arabistan'dan ayrılık iddialarına cevap geldi",
