@@ -580,7 +580,7 @@ async function claudeBeklenti(haberler) {
 }
 
 /* ---------- ortak dogrulama yardimcilari ---------- */
-const BEKLENTI_OMRU_SAAT = 36; // kaynak haber bu kadar saatten eskiyse "beklenti" artik guncel degildir
+const BEKLENTI_OMRU_SAAT = 120; // yalniz emniyet siniri: kaynak haber 5 gunden eskiyse at. Asil kural: yururluk gununun (TR) gece yarisinda kalkar
 function fiyatGecmisiniAl(fiyat, urun) {
   const satirlar = fiyat ? (fiyat.ilceler || []).filter((x) => x.il === "Ankara" || x.il === "İstanbul") : [];
   const gec = (satirlar.find((x) => x[urun] && Array.isArray(x[urun].history)) || {})[urun];
@@ -901,7 +901,7 @@ async function main() {
   let fiyatVerisiDogrulama = null;
   try { fiyatVerisiDogrulama = JSON.parse(fs.readFileSync(path.join(path.dirname(hedefYol), "fiyatlar.json"), "utf-8")); } catch (e) { console.error("[uyari] fiyatlar.json okunamadi, fiyat capraz kontrolu atlandi: " + e.message); }
   try {
-    const bugunIso = new Date().toISOString().slice(0, 10);
+    const bugunIso = istanbulTarih(new Date()); // Turkiye takvimi (UTC degil)
     for (const urun of ["motorin", "benzin", "lpg"]) {
       const b = beklenti[urun];
       if (!b || !b.expected) continue;
@@ -912,7 +912,7 @@ async function main() {
       const enEski = zamanlar.length ? Math.min(...zamanlar) : 0;
       const kaldir = (neden) => { console.log("[beklenti] " + urun + " kaldirildi: " + neden); beklenti[urun] = { expected: false }; };
       if (!enYeni) { kaldir("kaynak haberin yayin zamani bulunamadi (dogrulanamaz)"); continue; }
-      if (Date.now() - enYeni > BEKLENTI_OMRU_SAAT * 3600 * 1000) { kaldir("kaynak haber " + BEKLENTI_OMRU_SAAT + " saatten eski"); continue; }
+      if (Date.now() - enYeni > BEKLENTI_OMRU_SAAT * 3600 * 1000) { kaldir("kaynak haber " + BEKLENTI_OMRU_SAAT + " saatten eski (emniyet siniri)"); continue; }
       // 2) acik tarih tutarliligi
       const acik = new Set();
       for (const h of kaynakHaberler) for (const t of tarihleriBul((h.baslik || "") + " " + (h.ozet || ""))) if (t.iso) acik.add(t.iso);
@@ -922,7 +922,8 @@ async function main() {
         b.tarih = dogru; b.tarihAdaylari = [dogru];
         if (Array.isArray(b.kaynaklar)) b.kaynaklar = b.kaynaklar.map((k) => ({ ...k, tarih: dogru }));
       }
-      if (b.tarih < bugunIso) { kaldir("tarih gecmiste (" + b.tarih + ")"); continue; }
+      // Yururluk tarihi D ise degisim D gununun 00:00'inda (TR) olur: o andan itibaren "beklenti" bitmistir.
+      if (b.tarih <= bugunIso) { kaldir("yururluk gunu geldi/gecti (" + b.tarih + ", bugun TR " + bugunIso + ")"); continue; }
       // 3) fiyat capraz kontrolu (en eski kaynak haber zamanina gore)
       const gerc = gerceklesmisMi(fiyatVerisiDogrulama, urun, b.direction, b.amount, enEski);
       if (gerc) { kaldir("zaten gerceklesmis (" + gerc + ")"); continue; }
