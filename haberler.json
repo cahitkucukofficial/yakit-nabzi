@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-01T15:50:56.752Z",
+  "guncelleme": "2026-12-01T16:46:13.156Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "YENISAFAK",
     "ENSONHABER",
+    "HABER7",
     "EKONOMIM",
     "DUNYA",
-    "HABER7",
     "SOZCU",
     "HABERTURK",
     "BIRGUN",
     "CUMHURIYET",
-    "BLOOMBERGHT",
     "AA"
   ],
   "beklenti": {
@@ -54,6 +54,13 @@
   },
   "haberler": [
     {
+      "baslik": "İran: Biz petrol ihraç edemiyorsak hiç kimse edememeli",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD'nin deniz ablukasına tepki göstererek, \"Eğer biz petrol ihraç edemiyorsak, hiç kimse edememeli\" dedi. Kalibaf, abluka kaldırılmadığı sürece Hürmüz Boğazı'nı açmayacaklar...",
+      "link": "https://www.bloomberght.com/iran-biz-petrol-ihrac-edemiyorsak-hic-kimse-edememeli-3796238",
+      "tarih": "2026-12-01T16:19:21.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Türkiye’nin enerji hamlesinde yeni dönem: Bakan Bayraktar müjdeyi duyurdu, Osman Gazi Platformu için tarih verdi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, AK Parti İstanbul İl Gençlik Kolları tarafından Haliç Kongre Merkezi’nde düzenlenen “Yüzyılın Gençliği | Enerji” programında Türkiye’nin enerji yatırımlarına ilişk...",
       "link": "https://www.yenisafak.com/ekonomi/bakan-bayraktar-acikladi-osman-gazi-platformu-ne-zaman-devreye-girecek-4878610",
@@ -66,6 +73,13 @@
       "link": "https://www.ensonhaber.com/avrupada-elektrikli-otomobil-satislari-tarihi-esigi-asti-iste-benzinli-ve-dizel-araclarla-h1587364",
       "tarih": "2026-12-01T14:40:04.000Z",
       "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "1915 Çanakkale Köprüsü'nde tehlikeli anlar: Petrol tankeri köprü ayağına sürttü",
+      "ozet": "Çanakkale Boğazı'ndan geçen 274 metre uzunluğundaki boş ham petrol tankeri, makine arızası nedeniyle sürüklenerek 1915 Çanakkale Köprüsü'nün ayağına sürttü. Olayın ardından boğaz trafiğe kapatıldı.",
+      "link": "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
+      "tarih": "2026-12-01T14:14:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "Döviz çıkışı faiz indirimi beklentilerini altüst etti",
