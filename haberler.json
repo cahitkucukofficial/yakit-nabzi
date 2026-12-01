@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-12-01T14:00:37.480Z",
+  "guncelleme": "2026-12-01T14:55:44.882Z",
   "kaynaklar": [
-    "DUNYA",
     "ENSONHABER",
+    "EKONOMIM",
+    "DUNYA",
     "HABER7",
     "SOZCU",
     "HABERTURK",
@@ -52,6 +53,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Avrupa'da elektrikli otomobil satışları tarihi eşiği aştı: İşte benzinli ve dizel araçlarda son durum",
+      "ozet": "Avrupa Birliği otomobil pazarında enerji dönüşümü hız kesmeden sürerken ekim ayında tescil edilen tam elektrikli otomobillerin sayısı, benzinli ve dizel modellerin toplamını geride bıraktı.",
+      "link": "https://www.ensonhaber.com/avrupada-elektrikli-otomobil-satislari-tarihi-esigi-asti-iste-benzinli-ve-dizel-araclarla-h1587364",
+      "tarih": "2026-12-01T14:40:04.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Döviz çıkışı faiz indirimi beklentilerini altüst etti",
+      "ozet": "Merkez Bankasının 10 Aralık'ta açıklayacağı yılın son faiz kararı öncesinde ekonomistlerin beklentileri değişti. ForInvest Haber'in anketine katılan 17 ekonomist ve kuruluştan 16'sı politika faizinin yüzde 36'da sabit...",
+      "link": "https://www.ekonomim.com/ekonomi/doviz-cikisi-faiz-indirimi-beklentilerini-altust-etti-haberi-934642",
+      "tarih": "2026-12-01T14:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Petrol tankeri 1915 Çanakkale Köprüsü'nün ayağına sürttü! Boğaz trafiğe kapatıldı",
       "ozet": "Çanakkale Boğazı'nda makine arızası nedeniyle sürüklenen 274 metre uzunluğundaki Rus bayraklı boş ham petrol tankeri, 1915 Çanakkale Köprüsü'nün Lapseki tarafındaki ayağına sürttükten sonra karaya oturdu.",
