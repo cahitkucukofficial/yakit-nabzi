@@ -616,7 +616,7 @@ function gerceklesmisMi(fiyat, urun, yon, tutar, haberZamani) {
    "yolda/geliyor/bekleniyor" gibi gelecek ifadesi + zam/indirim yonu varsa haberin yalnizca basligi ve
    baglantisi uygulamaya yazilir (tutar/tarih uydurulmaz, makale indirilmez). Gunluk "fiyatlar ne kadar /
    indirim var mi" listeleme basliklari ve gerceklesmis degisiklikler elenir. */
-const GUNDEM_YANSIDI = /yans[ıi]d[ıi]|yans[ıi]yor|yans[ıi]t[ıi]ld[ıi]|tabela de[ğg]i[şs]ti|ge[çc]erli oldu|y[üu]r[üu]rl[üu][ğg]e girdi|ba[şs]lad[ıi]/i;
+const GUNDEM_YANSIDI = /yans[ıi]d[ıi]|yans[ıi]yor|yans[ıi]t[ıi]ld[ıi]|tabela de[ğg]i[şs]ti|ge[çc]erli oldu|y[üu]r[üu]rl[üu][ğg]e girdi|ba[şs]lad[ıi]|tabela\w*\s+(?:yeniden\s+)?de[ğg]i[şs]ti|zam(?:l[ıi])?\s+geldi|zamm[ıi]\s+geldi|zam\s+yap[ıi]ld[ıi]/i;
 const GUNDEM_SIYAH = /var m[ıi]\??|ne kadar|ka[çc] ?TL|g[üu]ncel (?:akaryak[ıi]t|yak[ıi]t)|fiyatlar[ıi] ne/i;
 const DUSUS_KELIME = /indirim|d[üu][şs][üu][şs]|d[üu][şs]ecek|geriley|ucuzl/i;
 const ARTIS_KELIME = /\bzam|zamm|art[ıi][şs]|artacak|y[üu]kselecek/i;
