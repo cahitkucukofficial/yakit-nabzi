@@ -591,8 +591,9 @@ function fiyatGecmisiniAl(fiyat, urun) {
 // 2) sonDegisim yoksa (eski dosya) ~14 calismalik history'ye bak (zaman bilgisi yok).
 // tutar null ise (gundem) yalniz yon + belirgin fark (>=0.3 TL) aranir.
 function gerceklesmisMi(fiyat, urun, yon, tutar, haberZamani) {
-  if (!fiyat || (yon !== "artis" && yon !== "dusus")) return null;
-  const yonOk = (f) => (yon === "dusus" && f < 0) || (yon === "artis" && f > 0);
+  if (!fiyat || (tutar != null && yon !== "artis" && yon !== "dusus")) return null;
+  // Gundem (tutar yok): haberden SONRA urun fiyati belirgin degistiyse haber artik "yaklasan" degildir; yon yanlis okunmus olsa da elenir.
+  const yonOk = (f) => tutar == null || (yon === "dusus" && f < 0) || (yon === "artis" && f > 0);
   const tutarOk = (f) => (tutar == null ? Math.abs(f) >= 0.3 : Math.abs(Math.abs(f) - tutar) <= Math.max(0.5, tutar * 0.12));
   const sd = fiyat.sonDegisim && fiyat.sonDegisim[urun];
   if (sd && typeof sd.fark === "number") {
