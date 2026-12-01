@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-01T08:29:43.817Z",
+  "guncelleme": "2026-12-01T09:24:57.410Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "BLOOMBERGHT",
     "AA",
     "YENISAFAK",
     "TRTHABER",
@@ -8,9 +10,7 @@
     "BIRGUN",
     "SOZCU",
     "HABERTURK",
-    "DUNYA",
-    "CUMHURIYET",
-    "BLOOMBERGHT"
+    "DUNYA"
   ],
   "beklenti": {
     "motorin": {
@@ -58,6 +58,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
+      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
+      "tarih": "2026-12-01T08:57:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "ABD'de benzin fiyatları Mart'tan beri ilk kez 3,50 doların altında",
+      "ozet": "ABD'de yurt içi stokların artmasıyla benzin fiyatları Mart ayından bu yana ilk kez galon başına 3,50 doların altına geriledi.",
+      "link": "https://www.bloomberght.com/abdde-benzin-fiyatlari-mart-tan-beri-ilk-kez-3-50-dolarin-altinda-3796185",
+      "tarih": "2026-12-01T08:51:13.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Üretimdeki toparlanma kasımda petrol fiyatlarını yüzde 20'ye yakın eritti",
       "ozet": "Orta Doğu'daki savaşın gölgesinde yıl boyunca arz güvenliğine ilişkin endişelerin yön verdiği küresel petrol piyasalarında üretimdeki toparlanmayla tersine dönen dengeler, Brent petrolün varil fiyatını kasımda yüzde 2...",
@@ -253,13 +267,6 @@
       "link": "https://www.yenisafak.com/ekonomi/depolari-doldurmadan-once-dikkat-akaryakit-tabelalari-yeniden-degisiyor-4877885",
       "tarih": "2026-11-30T06:43:25.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol gerilime rağmen düşüş: Aylık kayıp yüzde 20’yi aştı",
-      "ozet": "Hürmüz Boğazı’nda tankerlere ve Suudi Arabistan’daki enerji tesislerine yönelik saldırılara rağmen Orta Doğu’dan petrol ...",
-      "link": "https://www.sozcu.com.tr/petrol-gerilime-ragmen-dusus-aylik-kayip-yuzde-20yi-asti-p385431",
-      "tarih": "2026-11-30T04:33:08.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
