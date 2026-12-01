@@ -1,15 +1,17 @@
 {
-  "guncelleme": "2026-12-01T06:39:26.176Z",
+  "guncelleme": "2026-12-01T07:34:31.611Z",
   "kaynaklar": [
-    "YENISAFAK",
     "HABER7",
+    "AKSAM",
+    "TRTHABER",
+    "SOZCU",
+    "HABERTURK",
+    "ENSONHABER",
+    "YENISAFAK",
     "DUNYA",
     "CUMHURIYET",
     "EKONOMIM",
     "BLOOMBERGHT",
-    "ENSONHABER",
-    "SOZCU",
-    "HABERTURK",
     "BIRGUN"
   ],
   "beklenti": {
@@ -20,11 +22,99 @@
       "expected": false
     },
     "lpg": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 4.2,
+      "tarih": "2026-12-02",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
+      "tarihAdaylari": [
+        "2026-12-02"
+      ],
+      "dogrulayanKaynakSayisi": 2,
+      "kaynaklar": [
+        {
+          "kaynak": "ENSONHABER",
+          "kaynakLink": "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
+          "tarih": "2026-12-02"
+        },
+        {
+          "kaynak": "DUNYA",
+          "kaynakLink": "https://www.dunya.com/enerji/otogaza-indirim-geliyor-akaryakit-tabelalari-yeniden-degisecek-haberi-849454",
+          "tarih": "2026-12-02"
+        }
+      ],
+      "kaynakBaslik": "Otogaza indirim geliyor: Litresi 4,20 TL ucuzlayacak",
+      "kaynak": "ENSONHABER",
+      "kaynakLink": "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192"
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Otogaza indirim geliyor: Litresi 4,20 TL ucuzlayacak",
+      "link": "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
+      "kaynak": "ENSONHABER",
+      "tarih": "2026-12-01T06:41:36.000Z"
+    },
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Otogaza indirim geliyor: Litresi 4,20 TL ucuzlayacak",
+      "link": "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
+      "kaynak": "ENSONHABER",
+      "tarih": "2026-12-01T06:41:36.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Son dakika... Hürmüz'de patlama: İki petrol tankeri mayına çarptı!",
+      "ozet": "Son dakika....İran Devrim Muhafızları Ordusu Hürmüz Boğazı'nda iki petrol tankerinin mayına çarparak patladığını açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3681266-son-dakika-hurmuzde-patlama-iki-petrol-tankeri-mayina-carpti",
+      "tarih": "2026-12-01T07:25:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi/haber-1718797",
+      "tarih": "2026-12-01T07:23:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları: Hürmüz Boğazı'nda iki petrol tankeri mayına çarparak patladı",
+      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-964990.html",
+      "tarih": "2026-12-01T07:21:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Brent petrolün varili 92,24 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,24 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681254-brent-petrolun-varili-9224-dolardan-islem-goruyor",
+      "tarih": "2026-12-01T07:11:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Irak 66 yıllık gruptan ayrılacak mı? Beklenen açıklama geldi",
+      "ozet": "Irak Petrol Bakanlığı, ülkenin OPEC üyeliğini askıya almayı veya örgütten ayrılmayı değerlendirdiği yönündeki haberleri ...",
+      "link": "https://www.sozcu.com.tr/irak-66-yillik-gruptan-ayrilacak-mi-beklenen-aciklama-geldi-p385773",
+      "tarih": "2026-12-01T06:51:20.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzin ve motorine zam",
+      "ozet": "Benzinin litre fiyatına yaklaşık 4 lira 15 kuruş, motorine ise yaklaşık 3 lira 60 kuruş zam geldi. Zamlı fiyatlar pompaya bugün itibarıyla yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/benzin-ve-motorine-zam-3931375",
+      "tarih": "2026-12-01T06:47:11.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Otogaza indirim geliyor: Litresi 4,20 TL ucuzlayacak",
+      "ozet": "Akaryakıt fiyatlarına gece yarısı yansıyan ÖTV kaynaklı benzin ve motorin zamlarının ardından bu kez otogaz kullanan araç sahiplerine indirim haberi geldi. Çarşamba gününden itibaren geçerli olmak üzere otogazın litre...",
+      "link": "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
+      "tarih": "2026-12-01T06:41:36.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Benzin ve motorine zam geldi: Otogaza indirim yolda",
       "ozet": "Akaryakıtta ÖTV düzenlemesi 1 Aralık 2026 itibarıyla pompa fiyatlarına yansıdı. Benzine ve motorine çifte zam geldi. Öte yandan otogaza da indirim gelmesi bekleniyor. 1 Aralık 2026 benzin, motorin (mazot), LPG fiyatla...",
@@ -89,20 +179,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Benzin ve motorine zam",
-      "ozet": "Benzinin litre fiyatına yaklaşık 4 lira 15 kuruş, motorine ise yaklaşık 3 lira 60 kuruş zam geldi. Zamlı fiyatlar pompaya bugün itibarıyla yansıdı",
-      "link": "https://www.haberturk.com/ekonomi/benzin-ve-motorine-zam-3931375",
-      "tarih": "2026-12-01T05:24:30.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Petrolde arz fazlası beklentisi sarsıldı! Saldırılar fiyatları yukarı taşıdı",
-      "ozet": "Hürmüz Boğazı'nda gemilere yönelik saldırılar ve Orta Doğu'daki enerji altyapısını hedef alan gelişmeler, petrol piyasasında arz fazlası endişelerini geri plana itti. Brent petrol ve ABD ham petrolü, kasım ayındaki ka...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-arz-fazlasi-beklentisi-sarsildi-saldirilar-fiyatlari-yukari-tasidi-haberi-934450",
-      "tarih": "2026-12-01T04:52:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Son dakika haberi! Benzin ve motorine ÖTV zammı! Yeni fiyatlar belli oldu",
       "ozet": "ÖTV düzenlemesi kapsamında 1 Aralık'tan itibaren benzinin litre fiyatına yaklaşık 4,16 TL, motorine ise yaklaşık 3,60 TL zam yansıtılırken, zamlı tarifenin ardından İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlar...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3681204-son-dakika-haberi-benzin-ve-motorine-otv-zammi-yeni-fiyatlar-belli-oldu",
@@ -110,25 +186,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Akaryakıta çifte zam geldi: İşte 1 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-cifte-zam-geldi-iste-1-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934447",
-      "tarih": "2026-12-01T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
       "ozet": "Akaryakıta aralık ayıyla birlikte zam geldi. Benzinin litre fiyatı 4,15 TL, motorinin litre fiyatı 3,60 TL arttı. Zamların ardından motorinin litre fiyatı doğu illerinde 91,10 TL'ye, benzinin litre fiyatı ise 75,30 TL...",
       "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
       "tarih": "2026-12-01T04:32:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Benzin ve motorine çifte zam geldi: Pompada fiyatlar değişti",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Akaryakıtta ÖTV artışı pompaya yansıdı. Benzine 4,15 TL, motorine 3,60 TL zam geldi. 1 Ar...",
-      "link": "https://www.dunya.com/enerji/benzin-ve-motorine-cifte-zam-geldi-pompada-fiyatlar-degisti-haberi-849436",
-      "tarih": "2026-12-01T04:17:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Gabar’da üretim 75 milyon varili aştı",
@@ -222,13 +284,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Benzin ve motorine tavan fiyat geliyor: Almanya'da akaryakıt fiyatlarında yeni dönem",
-      "ozet": "Almanya, akaryakıt fiyatlarındaki artışa karşı harekete geçti. Benzin ve motorinde yeni dönem başlatacak düzenlemenin ayrıntıları belli oldu.",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-yeni-donem-benzin-ve-motorine-tavan-fiyat-geliyor-4877708",
-      "tarih": "2026-11-29T12:36:34.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
@@ -282,13 +337,6 @@
       "ozet": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından zam bekliyor. Küresel piyasalardaki gelişmelerle vergi düzenlemesinin peş peşe etkili olacağı fiyat değişimlerinde, pompaya yansıyacak yeni tutarlar merak konus...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakitta-once-indirim-sonra-zam-yolda-benzin-ve-motorin-fiyatlari-yeniden-degisiyor-2558996",
       "tarih": "2026-11-24T12:50:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 24 Kasım 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 24 Kasım 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-24-kasim-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2558813",
-      "tarih": "2026-11-24T06:34:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
