@@ -875,7 +875,8 @@ async function main() {
       const gec = (satirlar.find((x) => x[urun] && Array.isArray(x[urun].history)) || {})[urun];
       const h = gec && gec.history;
       if (!h || h.length < 2) continue;
-      const son = h.slice(-6);
+      // history gunluk degil, her EPDK calismasinda eklenen ~14 degerlik bir pencere; slice(-6) yeni zammi 6 calisma sonra kaciriyordu
+      const son = h.slice(-14);
       for (let i = 1; i < son.length; i++) {
         const fark = son[i] - son[i - 1];
         const yonAyni = (b.direction === "dusus" && fark < 0) || (b.direction === "artis" && fark > 0);
