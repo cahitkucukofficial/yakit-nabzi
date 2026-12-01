@@ -1,12 +1,14 @@
 {
-  "guncelleme": "2026-12-01T03:54:02.846Z",
+  "guncelleme": "2026-12-01T04:49:09.908Z",
   "kaynaklar": [
+    "HABER7",
+    "EKONOMIM",
     "DUNYA",
     "YENISAFAK",
     "SOZCU",
     "ENSONHABER",
-    "HABER7",
     "BLOOMBERGHT",
+    "SABAH",
     "CUMHURIYET",
     "BIRGUN"
   ],
@@ -50,6 +52,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Son dakika haberi! Benzin ve motorine ÖTV zammı! Yeni fiyatlar belli oldu",
+      "ozet": "ÖTV düzenlemesi kapsamında 1 Aralık'tan itibaren benzinin litre fiyatına yaklaşık 4,16 TL, motorine ise yaklaşık 3,60 TL zam yansıtılırken, zamlı tarifenin ardından İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlar...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681204-son-dakika-haberi-benzin-ve-motorine-otv-zammi-yeni-fiyatlar-belli-oldu",
+      "tarih": "2026-12-01T04:41:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıta çifte zam geldi: İşte 1 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-cifte-zam-geldi-iste-1-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934447",
+      "tarih": "2026-12-01T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin ve motorine çifte zam geldi: Pompada fiyatlar değişti",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Akaryakıtta ÖTV artışı pompaya yansıdı. Benzine 4,15 TL, motorine 3,60 TL zam geldi. 1 Ar...",
+      "link": "https://www.dunya.com/enerji/benzin-ve-motorine-cifte-zam-geldi-pompada-fiyatlar-degisti-haberi-849436",
+      "tarih": "2026-12-01T04:17:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol fiyatları yeniden yükseldi: Suudi Arabistan'dan yeni indirim beklentisi",
       "ozet": "Petrol fiyatları kasım ayında yaşanan sert düşüşün ardından aralık ayına yükselişle başladı. Orta Doğu'daki arz riskleri fiyatları desteklerken Suudi Arabistan'ın Asyalı müşterilerine yönelik yeni bir fiyat indirimine...",
@@ -98,6 +121,13 @@
       "link": "https://www.ensonhaber.com/iraktan-opec-iddialarina-yalanlama-orgutten-ayrilma-gundemimizde-yok-h1587112",
       "tarih": "2026-11-30T19:10:04.000Z",
       "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Türkiye’nin petrol başkenti Gabar",
+      "ozet": "Gabar’da petrol üretimi 75 milyon varili aştı. Gaziler ve Çardaklı’da keşfin ardından üretim başladı. Enerji ve Tabii Kaynaklar Bakanı Bayraktar, “2027’nin ikinci yarısında Şırnak’ın günlük petrol üretimini...Devamı i...",
+      "link": "https://www.sabah.com.tr/ekonomi/turkiyenin-petrol-baskenti-gabar-7712664",
+      "tarih": "2026-11-30T18:28:44.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
