@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-01T11:15:08.129Z",
+  "guncelleme": "2026-12-01T12:10:18.747Z",
   "kaynaklar": [
+    "SOZCU",
+    "BIRGUN",
     "ENSONHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "AA",
     "YENISAFAK",
     "TRTHABER",
-    "HABER7",
-    "BIRGUN",
-    "SOZCU",
     "HABERTURK"
   ],
   "beklenti": {
@@ -53,6 +52,20 @@
   },
   "haberler": [
     {
+      "baslik": "1 ay sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon haneyi ilgilendiriyor",
+      "ozet": "Elektrik faturalarında 1 Ocak 2027 itibarıyla yeni bir uygulama başlayacak. Enerji Piyasası Düzenleme Kurumu (EPDK), kon...",
+      "link": "https://www.sozcu.com.tr/1-ay-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-haneyi-ilgilendiriyor-p385895",
+      "tarih": "2026-12-01T12:07:53.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Tarla-market arasındaki uçurum derinleşti: Üreticide 7 lira, markette 42 lira!",
+      "ozet": "TZOB'un kasım ayı raporu, tarımda üretici ile tüketici arasındaki uçurumu bir kez daha ortaya koydu. Limon üreticide 6 lira 80 kuruştan çıkarken markette 41 lira 99 kuruşa satıldı. Üretici artan maliyetlerin altında e...",
+      "link": "https://www.birgun.net/haber/tarla-market-arasindaki-ucurum-derinlesti-ureticide-7-lira-markette-42-lira-749505",
+      "tarih": "2026-12-01T11:47:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Toyota'nın Çin için hazırladığı ilk menzil uzatıcılı SUV: Highlander 9X",
       "ozet": "Toyota, benzinli motoru yalnızca elektrik üretmek için kullanan yeni SUV modeli Highlander 9X'in ilk görüntüsünü Guangzhou Otomobil Fuarı'nda paylaştı.",
       "link": "https://www.ensonhaber.com/toyotanin-cin-icin-hazirladigi-ilk-menzil-uzaticili-suv-highlander-9x-h1587296",
@@ -93,13 +106,6 @@
       "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9224-dolardan-islem-goruyor-964995.html",
       "tarih": "2026-12-01T07:34:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Son dakika... Hürmüz'de patlama: İki petrol tankeri mayına çarptı!",
-      "ozet": "Son dakika....İran Devrim Muhafızları Ordusu Hürmüz Boğazı'nda iki petrol tankerinin mayına çarparak patladığını açıkladı.",
-      "link": "https://www.haber7.com/dunya/haber/3681266-son-dakika-hurmuzde-patlama-iki-petrol-tankeri-mayina-carpti",
-      "tarih": "2026-12-01T07:25:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "LPG'ye indirim bekleniyor: Gözler perşembe gününde",
