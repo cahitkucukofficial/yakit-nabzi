@@ -1,10 +1,12 @@
 {
-  "guncelleme": "2026-12-01T13:05:26.380Z",
+  "guncelleme": "2026-12-01T14:00:37.480Z",
   "kaynaklar": [
+    "DUNYA",
+    "ENSONHABER",
+    "HABER7",
     "SOZCU",
     "HABERTURK",
     "BIRGUN",
-    "ENSONHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "AA",
@@ -51,6 +53,27 @@
   },
   "haberler": [
     {
+      "baslik": "Petrol tankeri 1915 Çanakkale Köprüsü'nün ayağına sürttü! Boğaz trafiğe kapatıldı",
+      "ozet": "Çanakkale Boğazı'nda makine arızası nedeniyle sürüklenen 274 metre uzunluğundaki Rus bayraklı boş ham petrol tankeri, 1915 Çanakkale Köprüsü'nün Lapseki tarafındaki ayağına sürttükten sonra karaya oturdu.",
+      "link": "https://www.dunya.com/gundem/petrol-tankeri-1915-canakkale-koprusunun-ayagina-surttu-bogaz-trafige-kapatildi-haberi-849516",
+      "tarih": "2026-12-01T13:52:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Markette salatalık fiyatı bir ayda yüzde 87 arttı! Limon üreticide 7, markette 42 lira",
+      "ozet": "Kasım ayında markette fiyatı en fazla artan ürün salatalık olurken, üretici ile market arasındaki fiyat farkında limon ilk sırada yer aldı. Üreticide 6 lira 80 kuruş olan limonun markette 41 lira 99 kuruşa satılması d...",
+      "link": "https://www.ensonhaber.com/markette-salatalik-fiyati-bir-ayda-yuzde-87-artti-limon-ureticide-7-markette-42-lira-h1587340",
+      "tarih": "2026-12-01T13:43:52.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Sıcak su ararken servet buldular! Yerin altından 427 milyon ton petrol çıktı",
+      "ozet": "Çin’in Henan eyaletine bağlı Sanmenxia bölgesinde, sıcak su kaynaklarına ulaşmak için yapılan sondaj çalışmaları sırasında petrol izlerine rastlandı. Yerin altından tam tamına 427 milyon ton petrol çıktı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3678015-sicak-su-ararken-servet-buldular-yerin-altindan-427-milyon-ton-petrol-cikti",
+      "tarih": "2026-12-01T13:40:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "1 ay sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon haneyi ilgilendiriyor",
       "ozet": "Elektrik faturalarında 1 Ocak 2027 itibarıyla yeni bir uygulama başlayacak. Enerji Piyasası Düzenleme Kurumu (EPDK), kon...",
       "link": "https://www.sozcu.com.tr/1-ay-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-haneyi-ilgilendiriyor-p385895",
@@ -70,13 +93,6 @@
       "link": "https://www.birgun.net/haber/tarla-market-arasindaki-ucurum-derinlesti-ureticide-7-lira-markette-42-lira-749505",
       "tarih": "2026-12-01T11:47:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Toyota'nın Çin için hazırladığı ilk menzil uzatıcılı SUV: Highlander 9X",
-      "ozet": "Toyota, benzinli motoru yalnızca elektrik üretmek için kullanan yeni SUV modeli Highlander 9X'in ilk görüntüsünü Guangzhou Otomobil Fuarı'nda paylaştı.",
-      "link": "https://www.ensonhaber.com/toyotanin-cin-icin-hazirladigi-ilk-menzil-uzaticili-suv-highlander-9x-h1587296",
-      "tarih": "2026-12-01T11:06:32.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
