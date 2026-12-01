@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-01T05:59:03.978Z",
+  "guncelleme": "2026-12-01T06:28:32.900Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "EKONOMIM",
+    "BLOOMBERGHT",
     "ENSONHABER",
     "SOZCU",
-    "BLOOMBERGHT",
     "HABERTURK",
     "AKSAM",
-    "EKONOMIM",
     "HABER7",
     "BIRGUN",
     "DUNYA",
-    "YENISAFAK",
-    "CUMHURIYET"
+    "YENISAFAK"
   ],
   "beklenti": {
     "motorin": {
@@ -42,8 +42,29 @@
   },
   "haberler": [
     {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+      "tarih": "2026-12-01T06:24:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Otogaz fiyatlarına büyük indirim geliyor",
+      "ozet": "Petrol piyasalarında yaşanan hareketlilik akaryakıt fiyatlarına yansımaya devam ediyor. Otogaz (LPG) kullanan araç sahiplerini sevindirecek indirim kararı alındı. LPG'nin litre fiyatı, yarından itibaren geçerli olmak ...",
+      "link": "https://www.ekonomim.com/ekonomi/otogaz-fiyatlarina-buyuk-indirim-geliyor-haberi-934478",
+      "tarih": "2026-12-01T06:18:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrolde eğilim aylık düşüşün ardından yukarı yönlü",
+      "ozet": "Petrol fiyatları, Orta Doğu'da yeniden başlayan saldırıların ihracatın toparlanmasını engelleme tehdidi yaratmasıyla Haziran ayından bu yana ilk aylık düşüşünü kaydettikten sonra yükseldi.",
+      "link": "https://www.bloomberght.com/petrolde-egilim-aylik-dususun-ardindan-yukari-yonlu-3796142",
+      "tarih": "2026-12-01T05:59:45.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Benzin ve motorinin fiyatı arttı: 90 lira yine aşıldı",
-      "ozet": "Akaryakıt ürünlerinden benzin ve motorine Özel Tüketim Vergisi (ÖTV) kaynaklı artış yapıldı. Bugünden itibaren geçerli olmak üzere benzine 4,16 lira, motorine ise 3,6 lira artış yapıldı.",
+      "ozet": "Akaryakıt ürünlerinden benzin ve motorine Özel Tüketim Vergisi kaynaklı artış yapıldı. Bugünden itibaren geçerli olmak üzere benzine 4,16 lira, motorine ise 3,6 lira artış yapıldı.",
       "link": "https://www.ensonhaber.com/benzin-ve-motorinin-fiyati-artti-90-lira-yine-asildi-h1587162",
       "tarih": "2026-12-01T05:54:43.000Z",
       "kaynak": "ENSONHABER"
