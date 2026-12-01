@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-01T00:13:25.825Z",
+  "guncelleme": "2026-12-01T01:08:32.042Z",
   "kaynaklar": [
+    "YENISAFAK",
     "SOZCU",
     "ENSONHABER",
     "HABER7",
     "BLOOMBERGHT",
     "DUNYA",
-    "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN"
   ],
@@ -23,14 +23,28 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "dusus",
-      "baslik": "Depoları doldurmadan önce dikkat: Akaryakıt tabelaları yeniden değişiyor",
-      "link": "https://www.yenisafak.com/ekonomi/depolari-doldurmadan-once-dikkat-akaryakit-tabelalari-yeniden-degisiyor-4877885",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-11-30T06:43:25.000Z"
+      "yon": "artis",
+      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+      "kaynak": "HABER7",
+      "tarih": "2026-11-30T14:29:00.000Z"
+    },
+    "benzin": {
+      "yon": "artis",
+      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+      "kaynak": "HABER7",
+      "tarih": "2026-11-30T14:29:00.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Gabar’da üretim 75 milyon varili aştı",
+      "ozet": "Gabar’da petrol üretimi 75 milyon varili aştı. Gaziler ve Çardaklı’da 135 milyon varillik keşfin ardından üretim başladı. Bakan Bayraktar, \"Yeni keşiflerle üretime hız kazandırıyoruz. 2027’nin ikinci yarısında Şırnak’...",
+      "link": "https://www.yenisafak.com/ekonomi/gabarda-uretim-75-milyon-varili-asti-4878256",
+      "tarih": "2026-12-01T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Akaryakıta vergi zammı: Motorinin litresi bazı şehirlerde 90 lirayı aştı",
       "ozet": "Aralık ayına girilmesiyle benzinin litre fiyatına 4,15 lira, motorinin litre fiyatına 3,60 lira zam yapıldı. ÖTV artışın...",
