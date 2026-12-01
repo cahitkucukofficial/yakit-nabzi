@@ -1,42 +1,25 @@
 {
-  "guncelleme": "2026-12-01T04:49:09.908Z",
+  "guncelleme": "2026-12-01T05:44:17.923Z",
   "kaynaklar": [
-    "HABER7",
+    "BLOOMBERGHT",
+    "HABERTURK",
+    "AKSAM",
     "EKONOMIM",
+    "HABER7",
+    "BIRGUN",
     "DUNYA",
     "YENISAFAK",
     "SOZCU",
     "ENSONHABER",
-    "BLOOMBERGHT",
     "SABAH",
-    "CUMHURIYET",
-    "BIRGUN"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
       "expected": false
     },
     "benzin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 4.16,
-      "tarih": "2026-12-02",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-02"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
-          "tarih": "2026-12-02"
-        }
-      ],
-      "kaynakBaslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
-      "kaynak": "HABER7",
-      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak"
+      "expected": false
     },
     "lpg": {
       "expected": false
@@ -45,13 +28,48 @@
   "gundem": {
     "motorin": {
       "yon": "artis",
-      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
-      "kaynak": "HABER7",
-      "tarih": "2026-11-30T14:29:00.000Z"
+      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
+      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
+      "kaynak": "BIRGUN",
+      "tarih": "2026-12-01T04:32:00.000Z"
+    },
+    "benzin": {
+      "yon": "artis",
+      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
+      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
+      "kaynak": "BIRGUN",
+      "tarih": "2026-12-01T04:32:00.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıta çifte zam",
+      "ozet": "Motorin ve benzinin litre fiyatına 1 Aralık tarihinden itibaren geçerli olmak üzere zam yapıldı.",
+      "link": "https://www.bloomberght.com/akaryakita-cifte-zam-3796140",
+      "tarih": "2026-12-01T05:35:27.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Benzin ve motorine zam",
+      "ozet": "Benzinin litre fiyatına yaklaşık 4 lira 15 kuruş, motorine ise yaklaşık 3 lira 60 kuruş zam geldi. Zamlı fiyatlar pompaya bugün itibarıyla yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/benzin-ve-motorine-zam-3931375",
+      "tarih": "2026-12-01T05:24:30.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Petrolde 160 bin varil hedefi",
+      "ozet": "Türkiye, 2027'de günlük petrol üretimini 160 bin varilin üzerine çıkarmaya hazırlanıyor. Gabar ve yeni sahalardaki üretim hamlesiyle cari açığın azaltılmasına yıllık 5.6 milyar dolarlık katkı hedefleniyor.",
+      "link": "https://www.aksam.com.tr/ekonomi/petrolde-160-bin-varil-hedefi/haber-1718762",
+      "tarih": "2026-12-01T04:55:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Petrolde arz fazlası beklentisi sarsıldı! Saldırılar fiyatları yukarı taşıdı",
+      "ozet": "Hürmüz Boğazı'nda gemilere yönelik saldırılar ve Orta Doğu'daki enerji altyapısını hedef alan gelişmeler, petrol piyasasında arz fazlası endişelerini geri plana itti. Brent petrol ve ABD ham petrolü, kasım ayındaki ka...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-arz-fazlasi-beklentisi-sarsildi-saldirilar-fiyatlari-yukari-tasidi-haberi-934450",
+      "tarih": "2026-12-01T04:52:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Son dakika haberi! Benzin ve motorine ÖTV zammı! Yeni fiyatlar belli oldu",
       "ozet": "ÖTV düzenlemesi kapsamında 1 Aralık'tan itibaren benzinin litre fiyatına yaklaşık 4,16 TL, motorine ise yaklaşık 3,60 TL zam yansıtılırken, zamlı tarifenin ardından İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlar...",
@@ -65,6 +83,13 @@
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-cifte-zam-geldi-iste-1-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934447",
       "tarih": "2026-12-01T04:40:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
+      "ozet": "Akaryakıta aralık ayıyla birlikte zam geldi. Benzinin litre fiyatı 4,15 TL, motorinin litre fiyatı 3,60 TL arttı. Zamların ardından motorinin litre fiyatı doğu illerinde 91,10 TL'ye, benzinin litre fiyatı ise 75,30 TL...",
+      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
+      "tarih": "2026-12-01T04:32:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin ve motorine çifte zam geldi: Pompada fiyatlar değişti",
@@ -128,13 +153,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/turkiyenin-petrol-baskenti-gabar-7712664",
       "tarih": "2026-11-30T18:28:44.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
-      "ozet": "1 Aralık 2026 Salı günü gece yarısından itibaren geçerli olmak üzere ÖTV kaynaklı düzenlemeyle pompa fiyatlarında KDV dahil benzinde 4,16 TL, motorinde ise 3,60 TL artış yaşanacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
-      "tarih": "2026-11-30T14:29:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Harita değişti yeni rakam dikkat çekti: Türkiye'de milyonlarca varillik potansiyel bulundu",
