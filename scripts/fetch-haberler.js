@@ -579,6 +579,38 @@ async function claudeBeklenti(haberler) {
   return sonuc;
 }
 
+/* ---------- ortak dogrulama yardimcilari ---------- */
+const BEKLENTI_OMRU_SAAT = 120; // yalniz emniyet siniri: kaynak haber 5 gunden eskiyse at. Asil kural: yururluk gununun (TR) gece yarisinda kalkar
+function fiyatGecmisiniAl(fiyat, urun) {
+  const satirlar = fiyat ? (fiyat.ilceler || []).filter((x) => x.il === "Ankara" || x.il === "İstanbul") : [];
+  const gec = (satirlar.find((x) => x[urun] && Array.isArray(x[urun].history)) || {})[urun];
+  return (gec && gec.history) || [];
+}
+// Haberde beklenen degisim fiyatlara zaten yansidi mi?
+// 1) fiyatlar.json "sonDegisim" (kalici, zaman damgali): haber, degisimden ONCE yayinlandiysa gerceklesmistir.
+// 2) sonDegisim yoksa (eski dosya) ~14 calismalik history'ye bak (zaman bilgisi yok).
+// tutar null ise (gundem) yalniz yon + belirgin fark (>=0.3 TL) aranir.
+function gerceklesmisMi(fiyat, urun, yon, tutar, haberZamani) {
+  if (!fiyat || (tutar != null && yon !== "artis" && yon !== "dusus")) return null;
+  // Gundem (tutar yok): haberden SONRA urun fiyati belirgin degistiyse haber artik "yaklasan" degildir; yon yanlis okunmus olsa da elenir.
+  const yonOk = (f) => tutar == null || (yon === "dusus" && f < 0) || (yon === "artis" && f > 0);
+  const tutarOk = (f) => (tutar == null ? Math.abs(f) >= 0.3 : Math.abs(Math.abs(f) - tutar) <= Math.max(0.5, tutar * 0.12));
+  const sd = fiyat.sonDegisim && fiyat.sonDegisim[urun];
+  if (sd && typeof sd.fark === "number") {
+    if (yonOk(sd.fark) && tutarOk(sd.fark)) {
+      const t = new Date(sd.tarih).getTime();
+      if (!haberZamani || (!Number.isNaN(t) && t >= haberZamani)) return "sonDegisim " + sd.fark.toFixed(2) + " TL @" + sd.tarih;
+    }
+    return null;
+  }
+  const h = fiyatGecmisiniAl(fiyat, urun).slice(-14);
+  for (let i = 1; i < h.length; i++) {
+    const f = h[i] - h[i - 1];
+    if (yonOk(f) && tutarOk(f)) return "history " + f.toFixed(2) + " TL";
+  }
+  return null;
+}
+
 /* ---------- "gundem": tutar/tarih cikarilamasa bile haberlerde zam/indirim gundemde mi? ----------
    Kesin beklenti (tutar + tarih) bulunamayan urunler icin, son ~30 saatteki haberlerin BASLIK+OZET'inde
    "yolda/geliyor/bekleniyor" gibi gelecek ifadesi + zam/indirim yonu varsa haberin yalnizca basligi ve
@@ -591,14 +623,7 @@ const ARTIS_KELIME = /\bzam|zamm|art[ıi][şs]|artacak|y[üu]kselecek/i;
 function gundemCikar(haberler, fiyatVerisi) {
   const sonuc = {};
   const simdi = Date.now();
-  const guncelleme = fiyatVerisi && fiyatVerisi.guncelleme ? new Date(fiyatVerisi.guncelleme).getTime() : 0;
-  const satirlar = fiyatVerisi ? (fiyatVerisi.ilceler || []).filter((x) => x.il === "Ankara" || x.il === "İstanbul") : [];
   for (const urun of Object.keys(URUN_DESENLERI)) {
-    const gec = (satirlar.find((x) => x[urun] && Array.isArray(x[urun].history)) || {})[urun];
-    const h = gec && gec.history;
-    // son 3 gunun en belirgin degisimi (gunun fiyati bir gun once degismis olabilir)
-    let sonFark = 0;
-    if (h && h.length >= 2) for (let i = h.length - 1; i >= Math.max(1, h.length - 3); i--) { const f = h[i] - h[i - 1]; if (Math.abs(f) > Math.abs(sonFark)) sonFark = f; }
     const adaylar = haberler
       .filter((n) => n.tarih && simdi - new Date(n.tarih).getTime() < 30 * 3600 * 1000)
       .filter((n) => {
@@ -607,6 +632,8 @@ function gundemCikar(haberler, fiyatVerisi) {
         if (GUNDEM_SIYAH.test(n.baslik || "") || GUNDEM_YANSIDI.test(n.baslik || "")) return false; // gerceklesmis degisiklik
         if (!YON_KAPISI.test(metin) || !BEKLENTI_KAPISI.test(metin)) return false;
         if (GECMIS_ZAMAN.test(n.baslik || "")) return false;
+        // Ham petrol/Brent/OPEC haberi pompa fiyati beklentisi degildir (urun adi baslikta yoksa ele)
+        if (/petrol|brent|varil|opec/i.test(n.baslik || "") && !URUN_DESENLERI[urun].some((d) => d.test(n.baslik || ""))) return false;
         return true;
       })
       .sort((a, b) => new Date(b.tarih) - new Date(a.tarih));
@@ -617,9 +644,18 @@ function gundemCikar(haberler, fiyatVerisi) {
       let yon;
       if (bd !== ba) yon = bd ? "dusus" : "artis"; // baslik tek yonlu: onu esas al
       else { const md = DUSUS_KELIME.test(metin), ma = ARTIS_KELIME.test(metin); yon = md && !ma ? "dusus" : ma && !md ? "artis" : "belirsiz"; }
+      // Haberdeki degisim gunu (acik tarih ya da yayin gunune gore "bu gece/yarin") gectiyse "gundemde" denmez.
+      const trBugun = istanbulTarih(new Date());
+      const acikTarihler = tarihleriBul(metin).map((t) => t.iso).filter(Boolean).sort();
+      const hedefGun = acikTarihler.length ? acikTarihler[acikTarihler.length - 1] : goreliTarihBul(metin, n.tarih);
+      if (hedefGun && (hedefGun < trBugun || (hedefGun === trBugun && /itibaren|ge[çc]erli|y[üu]r[üu]rl[üu][ğg]e|ba[şs]layarak|g[üu]n[üu]nde/i.test(metin) && !/yar[ıi]n|bu gece/i.test(metin) || (hedefGun === trBugun && !acikTarihler.length)))) {
+        console.log("[gundem] " + urun + " haberinin degisim gunu gecti (" + hedefGun + ") -> elendi: " + baslik);
+        continue;
+      }
       // Haber, fiyatlara zaten yansimis bir degisimden ONCE yazildiysa (EPDK'da son gunde ayni yonde belirgin degisim) eleme
       const haberZamani = new Date(n.tarih).getTime();
-      if (guncelleme && haberZamani < guncelleme && ((yon === "dusus" && sonFark <= -0.3) || (yon === "artis" && sonFark >= 0.3))) continue;
+      const gerc = gerceklesmisMi(fiyatVerisi, urun, yon, null, haberZamani);
+      if (gerc) { console.log("[gundem] " + urun + " haberi zaten gerceklesmis (" + gerc + ") -> elendi: " + baslik); continue; }
       sonuc[urun] = { yon, baslik, link: n.link, kaynak: n.kaynak, tarih: n.tarih };
       break;
     }
@@ -657,7 +693,9 @@ async function beklentileriBirlestir(haberler) {
     // en cok dogrulanan kombinasyonu goster.
     const gruplu = {};
     for (const a of liste) {
-      const anahtar = a.yon + "|" + a.tutar;
+      // 4,15 / 4,16 gibi kurus farkli (yuvarlama) tutarlar ayni beklenti sayilir -> kaynaklar birlesir
+      const yakin = Object.keys(gruplu).find((k) => { const [y, t] = k.split("|"); return y === a.yon && Math.abs(Number(t) - a.tutar) <= 0.05; });
+      const anahtar = yakin || (a.yon + "|" + a.tutar);
       (gruplu[anahtar] = gruplu[anahtar] || []).push(a);
     }
     const kaynakSay = (g) => new Set(g.map((e) => e.kaynak)).size;
@@ -862,32 +900,47 @@ async function main() {
     }
   } catch (e) { console.error("[claude] beklenen hata, kural tabanli kullaniliyor: " + e.message); }
 
-  /* Gerçekleşmiş indirim/zam hâlâ "bekleniyor" görünmesin: EPDK fiyat geçmişinde son günlerde
-     aynı yönde ve bu tutara yakın bir değişim zaten olduysa beklenti gerçekleşmiş sayılır.
-     (örnek: gece yarısı gelen 6,50 TL motorin indirimi aynı haberde geçen "21 Kasım benzin" tarihiyle
-     yanlışlıkla gelecek beklentisi sanılıyordu) */
+  /* Beklenti doğrulama (tutarlılık + çapraz kontrol). Her ürün için:
+     1) Kaynak haberlerin en yenisi BEKLENTI_OMRU_SAAT'ten eskiyse kalkar (haber güncelliğini yitirdi).
+     2) Haberin metninde açık bir tarih varsa (ör. "1 Aralık 2026 gece yarısından itibaren") ve seçilen tarih
+        bununla uyuşmuyorsa açık tarih esas alınır; açık tarih geçmişteyse beklenti kalkar.
+     3) EPDK fiyatlarında (kalıcı sonDegisim, zaman damgalı) haberden sonra aynı yönde/tutarda değişim olduysa kalkar.
+     4) Aynı ürün için kaynak haberden SONRA yayımlanmış bir "yansıdı/uygulandı" haberi varsa kalkar. */
+  let fiyatVerisiDogrulama = null;
+  try { fiyatVerisiDogrulama = JSON.parse(fs.readFileSync(path.join(path.dirname(hedefYol), "fiyatlar.json"), "utf-8")); } catch (e) { console.error("[uyari] fiyatlar.json okunamadi, fiyat capraz kontrolu atlandi: " + e.message); }
   try {
-    const fiyat = JSON.parse(fs.readFileSync(path.join(path.dirname(hedefYol), "fiyatlar.json"), "utf-8"));
-    const satirlar = (fiyat.ilceler || []).filter((x) => x.il === "Ankara" || x.il === "İstanbul");
+    const bugunIso = istanbulTarih(new Date()); // Turkiye takvimi (UTC degil)
     for (const urun of ["motorin", "benzin", "lpg"]) {
       const b = beklenti[urun];
       if (!b || !b.expected) continue;
-      const gec = (satirlar.find((x) => x[urun] && Array.isArray(x[urun].history)) || {})[urun];
-      const h = gec && gec.history;
-      if (!h || h.length < 2) continue;
-      const son = h.slice(-6);
-      for (let i = 1; i < son.length; i++) {
-        const fark = son[i] - son[i - 1];
-        const yonAyni = (b.direction === "dusus" && fark < 0) || (b.direction === "artis" && fark > 0);
-        if (yonAyni && Math.abs(Math.abs(fark) - b.amount) <= Math.max(0.5, b.amount * 0.12)) {
-          console.log("[beklenti] " + urun + " beklentisi zaten gerceklesmis (EPDK gecmisinde " + fark.toFixed(2) + " TL degisim) -> kaldirildi");
-          beklenti[urun] = { expected: false };
-          break;
-        }
+      const kaynakLinkleri = new Set([b.kaynakLink, ...(b.kaynaklar || []).map((k) => k.kaynakLink)].filter(Boolean));
+      const kaynakHaberler = haberler.filter((h) => kaynakLinkleri.has(h.link) && h.tarih);
+      const zamanlar = kaynakHaberler.map((h) => new Date(h.tarih).getTime()).filter((t) => !Number.isNaN(t));
+      const enYeni = zamanlar.length ? Math.max(...zamanlar) : 0;
+      const enEski = zamanlar.length ? Math.min(...zamanlar) : 0;
+      const kaldir = (neden) => { console.log("[beklenti] " + urun + " kaldirildi: " + neden); beklenti[urun] = { expected: false }; };
+      if (!enYeni) { kaldir("kaynak haberin yayin zamani bulunamadi (dogrulanamaz)"); continue; }
+      if (Date.now() - enYeni > BEKLENTI_OMRU_SAAT * 3600 * 1000) { kaldir("kaynak haber " + BEKLENTI_OMRU_SAAT + " saatten eski (emniyet siniri)"); continue; }
+      // 2) acik tarih tutarliligi
+      const acik = new Set();
+      for (const h of kaynakHaberler) for (const t of tarihleriBul((h.baslik || "") + " " + (h.ozet || ""))) if (t.iso) acik.add(t.iso);
+      if (acik.size === 1 && !acik.has(b.tarih)) {
+        const dogru = [...acik][0];
+        console.log("[beklenti] " + urun + " tarihi haber metniyle uyusmuyor (" + b.tarih + " -> " + dogru + ") duzeltildi");
+        b.tarih = dogru; b.tarihAdaylari = [dogru];
+        if (Array.isArray(b.kaynaklar)) b.kaynaklar = b.kaynaklar.map((k) => ({ ...k, tarih: dogru }));
       }
+      // Yururluk tarihi D ise degisim D gununun 00:00'inda (TR) olur: o andan itibaren "beklenti" bitmistir.
+      if (b.tarih <= bugunIso) { kaldir("yururluk gunu geldi/gecti (" + b.tarih + ", bugun TR " + bugunIso + ")"); continue; }
+      // 3) fiyat capraz kontrolu (en eski kaynak haber zamanina gore)
+      const gerc = gerceklesmisMi(fiyatVerisiDogrulama, urun, b.direction, b.amount, enEski);
+      if (gerc) { kaldir("zaten gerceklesmis (" + gerc + ")"); continue; }
+      // 4) haber capraz kontrolu
+      const yansiyan = haberler.find((h) => h.tarih && new Date(h.tarih).getTime() > enYeni && URUN_DESENLERI[urun].some((d) => d.test(h.baslik || "")) && GUNDEM_YANSIDI.test(h.baslik || "") && !GUNDEM_SIYAH.test(h.baslik || "") && (b.direction === "dusus" ? DUSUS_KELIME : ARTIS_KELIME).test(h.baslik || ""));
+      if (yansiyan) { kaldir("sonraki haber degisimin yansidigini soyluyor: " + yansiyan.baslik); continue; }
     }
   } catch (e) {
-    console.error("[uyari] gerceklesen-beklenti kontrolu atlandi: " + e.message);
+    console.error("[uyari] beklenti dogrulama atlandi: " + e.message);
   }
   console.log("[beklenti] " + Object.entries(beklenti).map(([u, v]) => v.expected ? (u + ": " + (v.direction === "dusus" ? "-" : "+") + v.amount + " @" + v.tarih + " [" + v.tarihDurumu + ", tarihi " + v.tarihDogrulayanSayisi + " kaynak soyluyor; adaylar: " + (v.tarihAdaylari || []).join("/") + "] (" + v.dogrulayanKaynakSayisi + " kaynak)") : (u + ": yok")).join(" | ") + " | tam makale istegi: " + tamMetinKullanilan);
   saglikKontroluYap(haberler); // sessiz caprazdogrulama - sadece log, JSON'a yazilmiyor

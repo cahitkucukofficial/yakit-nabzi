@@ -576,6 +576,17 @@ async function main() {
   }
   const eskiVeri = eskiVeriyiOku();
 
+  // Kalici "son fiyat degisimi" kaydi: history yalnizca ~14 calismayi tutuyor (birkac saat); haber
+  // betigi eski bir zam/indirim haberinin gerceklesip gerceklesmedigini bununla zaman damgali kontrol eder.
+  function eskiSonDegisimOku() {
+    try {
+      const veri = JSON.parse(fs.readFileSync(CIKTI_YOLU, "utf-8"));
+      return veri.sonDegisim && typeof veri.sonDegisim === "object" ? veri.sonDegisim : {};
+    } catch {
+      return {};
+    }
+  }
+
   function eskiUlusalOku() {
     try {
       const ham = fs.readFileSync(CIKTI_YOLU, "utf-8");
@@ -649,8 +660,20 @@ async function main() {
     }
   }
 
+  // Il medyani degisimi: Ankara/Istanbul ilcelerinin ilk gecerli satirindan, onceki dosyaya gore.
+  const sonDegisim = eskiSonDegisimOku();
+  const simdiIso = new Date().toISOString();
+  for (const urun of ["benzin", "motorin", "lpg"]) {
+    const yeni = ilceler.find((x) => (x.il === "Ankara" || x.il === "İstanbul") && x[urun] && typeof x[urun].today === "number" && typeof x[urun].yesterday === "number");
+    if (!yeni) continue;
+    const once = yeni[urun].yesterday, sonra = yeni[urun].today;
+    const fark = Math.round((sonra - once) * 100) / 100;
+    if (Math.abs(fark) >= 0.05) sonDegisim[urun] = { tarih: simdiIso, once, sonra, fark };
+  }
+
   const cikti = {
-    guncelleme: new Date().toISOString(),
+    guncelleme: simdiIso,
+    sonDegisim,
     not: "Benzin, motorin ve LPG (Otogaz) fiyatlari EPDK'nin resmi bayi fiyat raporlarindan (bildirim.epdk.gov.tr) alinir; o ildeki tum firmalarin bildirdigi fiyatlarin MEDYANI kullanilir. EPDK ilce bazinda veri yayinlamadigindan, ilce fiyatlari il medyanina ilce adindan turetilen kucuk (+/-" + ILCE_OFSET_TL.toFixed(2) + " TL) deterministik bir tahmini sapma eklenerek hesaplanir; gercek ilce-bazli bildirim degildir (bkz. \"kaynak\": \"il_medyani_tahmini\").",
     ulusal: bultenSonuc
       ? { ...bultenSonuc, kaynak: "epdk_resmi_bulten" }
