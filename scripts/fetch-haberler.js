@@ -644,6 +644,14 @@ function gundemCikar(haberler, fiyatVerisi) {
       let yon;
       if (bd !== ba) yon = bd ? "dusus" : "artis"; // baslik tek yonlu: onu esas al
       else { const md = DUSUS_KELIME.test(metin), ma = ARTIS_KELIME.test(metin); yon = md && !ma ? "dusus" : ma && !md ? "artis" : "belirsiz"; }
+      // Haberdeki degisim gunu (acik tarih ya da yayin gunune gore "bu gece/yarin") gectiyse "gundemde" denmez.
+      const trBugun = istanbulTarih(new Date());
+      const acikTarihler = tarihleriBul(metin).map((t) => t.iso).filter(Boolean).sort();
+      const hedefGun = acikTarihler.length ? acikTarihler[acikTarihler.length - 1] : goreliTarihBul(metin, n.tarih);
+      if (hedefGun && (hedefGun < trBugun || (hedefGun === trBugun && /itibaren|ge[çc]erli|y[üu]r[üu]rl[üu][ğg]e|ba[şs]layarak|g[üu]n[üu]nde/i.test(metin) && !/yar[ıi]n|bu gece/i.test(metin) || (hedefGun === trBugun && !acikTarihler.length)))) {
+        console.log("[gundem] " + urun + " haberinin degisim gunu gecti (" + hedefGun + ") -> elendi: " + baslik);
+        continue;
+      }
       // Haber, fiyatlara zaten yansimis bir degisimden ONCE yazildiysa (EPDK'da son gunde ayni yonde belirgin degisim) eleme
       const haberZamani = new Date(n.tarih).getTime();
       const gerc = gerceklesmisMi(fiyatVerisi, urun, yon, null, haberZamani);
