@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-01T06:31:50.638Z",
+  "guncelleme": "2026-12-01T06:39:26.176Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "HABER7",
+    "DUNYA",
     "CUMHURIYET",
     "EKONOMIM",
     "BLOOMBERGHT",
     "ENSONHABER",
     "SOZCU",
     "HABERTURK",
-    "AKSAM",
-    "HABER7",
-    "BIRGUN",
-    "DUNYA",
-    "YENISAFAK"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +25,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzin ve motorine zam geldi: Otogaza indirim yolda",
+      "ozet": "Akaryakıtta ÖTV düzenlemesi 1 Aralık 2026 itibarıyla pompa fiyatlarına yansıdı. Benzine ve motorine çifte zam geldi. Öte yandan otogaza da indirim gelmesi bekleniyor. 1 Aralık 2026 benzin, motorin (mazot), LPG fiyatla...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/son-dakika-akaryakita-zam-geldi-iste-1-aralik-2026-guncel-benzin-motorin-lpg-fiyatlari-4878325",
+      "tarih": "2026-12-01T06:35:38.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Araç sahiplerine müjde: LPG'ye indirim geliyor!",
+      "ozet": "Petrol piyasalarında yaşanan hareketlilik akaryakıt fiyatlarına yansımaya devam ediyor. Otogaz (LPG) kullanan araç sahiplerini sevindirecek indirim kararı alındı. LPG'nin litre fiyatı, yarından itibaren geçerli olmak ...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681233-arac-sahiplerine-mujde-lpgye-indirim-geliyor",
+      "tarih": "2026-12-01T06:32:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Otogaza indirim geliyor: Akaryakıt tabelaları yeniden değişecek",
+      "ozet": "Küresel petrol fiyatlarındaki dalgalanma akaryakıt fiyatlarına yansımaya devam ediyor. Otogazın (LPG) litre fiyatına 2 Aralık Çarşamba gününden itibaren geçerli olmak üzere 4 lira 20 kuruş indirim yapılacak. İndirimle...",
+      "link": "https://www.dunya.com/enerji/otogaza-indirim-geliyor-akaryakit-tabelalari-yeniden-degisecek-haberi-849454",
+      "tarih": "2026-12-01T06:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
@@ -76,13 +96,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Petrolde 160 bin varil hedefi",
-      "ozet": "Türkiye, 2027'de günlük petrol üretimini 160 bin varilin üzerine çıkarmaya hazırlanıyor. Gabar ve yeni sahalardaki üretim hamlesiyle cari açığın azaltılmasına yıllık 5.6 milyar dolarlık katkı hedefleniyor.",
-      "link": "https://www.aksam.com.tr/ekonomi/petrolde-160-bin-varil-hedefi/haber-1718762",
-      "tarih": "2026-12-01T04:55:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Petrolde arz fazlası beklentisi sarsıldı! Saldırılar fiyatları yukarı taşıdı",
       "ozet": "Hürmüz Boğazı'nda gemilere yönelik saldırılar ve Orta Doğu'daki enerji altyapısını hedef alan gelişmeler, petrol piyasasında arz fazlası endişelerini geri plana itti. Brent petrol ve ABD ham petrolü, kasım ayındaki ka...",
       "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-arz-fazlasi-beklentisi-sarsildi-saldirilar-fiyatlari-yukari-tasidi-haberi-934450",
@@ -115,13 +128,6 @@
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Akaryakıtta ÖTV artışı pompaya yansıdı. Benzine 4,15 TL, motorine 3,60 TL zam geldi. 1 Ar...",
       "link": "https://www.dunya.com/enerji/benzin-ve-motorine-cifte-zam-geldi-pompada-fiyatlar-degisti-haberi-849436",
       "tarih": "2026-12-01T04:17:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol fiyatları yeniden yükseldi: Suudi Arabistan'dan yeni indirim beklentisi",
-      "ozet": "Petrol fiyatları kasım ayında yaşanan sert düşüşün ardından aralık ayına yükselişle başladı. Orta Doğu'daki arz riskleri fiyatları desteklerken Suudi Arabistan'ın Asyalı müşterilerine yönelik yeni bir fiyat indirimine...",
-      "link": "https://www.dunya.com/ekonomi/petrol-fiyatlari-yeniden-yukseldi-suudi-arabistandan-yeni-indirim-beklentisi-haberi-849430",
-      "tarih": "2026-12-01T03:47:00.000Z",
       "kaynak": "DUNYA"
     },
     {
