@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-01T01:08:32.042Z",
+  "guncelleme": "2026-12-01T02:03:41.372Z",
   "kaynaklar": [
     "YENISAFAK",
     "SOZCU",
@@ -15,7 +15,26 @@
       "expected": false
     },
     "benzin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 4.16,
+      "tarih": "2026-12-02",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-02"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
+          "tarih": "2026-12-02"
+        }
+      ],
+      "kaynakBaslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak"
     },
     "lpg": {
       "expected": false
@@ -23,13 +42,6 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "artis",
-      "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
-      "kaynak": "HABER7",
-      "tarih": "2026-11-30T14:29:00.000Z"
-    },
-    "benzin": {
       "yon": "artis",
       "baslik": "Akaryakıtta tabela değişiyor: Gece yarısından sonra pompaya yansıyacak",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
