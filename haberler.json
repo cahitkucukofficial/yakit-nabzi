@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-12-01T20:26:38.862Z",
+  "guncelleme": "2026-12-01T21:21:50.218Z",
   "kaynaklar": [
     "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
     "ENSONHABER",
     "HABER7",
-    "DUNYA",
     "SOZCU",
     "HABERTURK",
     "BIRGUN",
@@ -54,6 +53,13 @@
   },
   "haberler": [
     {
+      "baslik": "Irak'ta güvenlik ve petrol pazarlığı kritik dönemeçte",
+      "ozet": "Irak’ta merkezi hükümetin tüm ülkede otoriteyi sağlamak, petrol ve sınır kontrollerini ele geçirmek için başlattığı girişimde, Kürdistan Bölgesel Yönetimi ile gergin pazarlık devam ediyor.",
+      "link": "https://www.ekonomim.com/ekonomi/irakta-guvenlik-ve-petrol-pazarligi-kritik-donemecte-haberi-934701",
+      "tarih": "2026-12-01T21:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "İran'dan petrol resti: Eğer biz ihraç edemiyorsak hiç kimse edememeli",
       "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD'nin İran'a yönelik deniz ablukasına ilişkin \"Eğer biz petrol ihraç edemiyorsak hiç kimse edememeli.\" dedi.",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/irandan-petrol-resti-eger-biz-ihrac-edemiyorsak-hic-kimse-edememeli-haberi-934692",
@@ -86,20 +92,6 @@
       "ozet": "Çanakkale Boğazı'ndan geçen 274 metre uzunluğundaki boş ham petrol tankeri, makine arızası nedeniyle sürüklenerek 1915 Çanakkale Köprüsü'nün ayağına sürttü. Olayın ardından boğaz trafiğe kapatıldı.",
       "link": "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
       "tarih": "2026-12-01T14:14:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Petrol tankeri 1915 Çanakkale Köprüsü'nün ayağına sürttü! Boğaz trafiğe kapatıldı",
-      "ozet": "Çanakkale Boğazı'nda makine arızası nedeniyle sürüklenen 274 metre uzunluğundaki Rus bayraklı boş ham petrol tankeri, 1915 Çanakkale Köprüsü'nün Lapseki tarafındaki ayağına sürttükten sonra karaya oturdu.",
-      "link": "https://www.dunya.com/gundem/petrol-tankeri-1915-canakkale-koprusunun-ayagina-surttu-bogaz-trafige-kapatildi-haberi-849516",
-      "tarih": "2026-12-01T13:52:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Sıcak su ararken servet buldular! Yerin altından 427 milyon ton petrol çıktı",
-      "ozet": "Çin’in Henan eyaletine bağlı Sanmenxia bölgesinde, sıcak su kaynaklarına ulaşmak için yapılan sondaj çalışmaları sırasında petrol izlerine rastlandı. Yerin altından tam tamına 427 milyon ton petrol çıktı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3678015-sicak-su-ararken-servet-buldular-yerin-altindan-427-milyon-ton-petrol-cikti",
-      "tarih": "2026-12-01T13:40:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -206,13 +198,6 @@
       "link": "https://www.bloomberght.com/akaryakita-cifte-zam-3796140",
       "tarih": "2026-12-01T05:35:27.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Tabela yeniden değişti: Benzin ve motorine ÖTV zammı",
-      "ozet": "Akaryakıta aralık ayıyla birlikte zam geldi. Benzinin litre fiyatı 4,15 TL, motorinin litre fiyatı 3,60 TL arttı. Zamların ardından motorinin litre fiyatı doğu illerinde 91,10 TL'ye, benzinin litre fiyatı ise 75,30 TL...",
-      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-benzin-ve-motorine-otv-zammi-749367",
-      "tarih": "2026-12-01T04:32:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Gabar’da üretim 75 milyon varili aştı",
