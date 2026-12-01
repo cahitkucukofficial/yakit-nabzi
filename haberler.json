@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-01T05:44:17.923Z",
+  "guncelleme": "2026-12-01T05:59:03.978Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "SOZCU",
     "BLOOMBERGHT",
     "HABERTURK",
     "AKSAM",
@@ -9,9 +11,6 @@
     "BIRGUN",
     "DUNYA",
     "YENISAFAK",
-    "SOZCU",
-    "ENSONHABER",
-    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -42,6 +41,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Benzin ve motorinin fiyatı arttı: 90 lira yine aşıldı",
+      "ozet": "Akaryakıt ürünlerinden benzin ve motorine Özel Tüketim Vergisi (ÖTV) kaynaklı artış yapıldı. Bugünden itibaren geçerli olmak üzere benzine 4,16 lira, motorine ise 3,6 lira artış yapıldı.",
+      "link": "https://www.ensonhaber.com/benzin-ve-motorinin-fiyati-artti-90-lira-yine-asildi-h1587162",
+      "tarih": "2026-12-01T05:54:43.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Akaryakıta indirim geliyor: Tarih belli oldu",
+      "ozet": "Küresel piyasalardaki çalkantıların ardından akaryakıta ilk indirim haberi LPG'den geldi. Sektör kaynaklarının aktardığı...",
+      "link": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tarih-belli-oldu-p385750",
+      "tarih": "2026-12-01T05:52:41.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Akaryakıta çifte zam",
       "ozet": "Motorin ve benzinin litre fiyatına 1 Aralık tarihinden itibaren geçerli olmak üzere zam yapıldı.",
@@ -139,20 +152,6 @@
       "link": "https://www.bloomberght.com/irak-tan-opec-ten-ayrilma-iddialarina-yalanlama-3796130",
       "tarih": "2026-11-30T19:12:13.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Irak'tan OPEC iddialarına yalanlama: Örgütten ayrılma gündemimizde yok",
-      "ozet": "Irak Petrol Bakanlığı, Suudi Arabistan ile üretim seviyeleri konusunda anlaşmazlık yaşandığı ve Irak'ın OPEC üyeliğini askıya almayı ya da örgütten ayrılmayı değerlendirdiği yönündeki haberleri yalanladı. Bakanlık, Ir...",
-      "link": "https://www.ensonhaber.com/iraktan-opec-iddialarina-yalanlama-orgutten-ayrilma-gundemimizde-yok-h1587112",
-      "tarih": "2026-11-30T19:10:04.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Türkiye’nin petrol başkenti Gabar",
-      "ozet": "Gabar’da petrol üretimi 75 milyon varili aştı. Gaziler ve Çardaklı’da keşfin ardından üretim başladı. Enerji ve Tabii Kaynaklar Bakanı Bayraktar, “2027’nin ikinci yarısında Şırnak’ın günlük petrol üretimini...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/turkiyenin-petrol-baskenti-gabar-7712664",
-      "tarih": "2026-11-30T18:28:44.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Harita değişti yeni rakam dikkat çekti: Türkiye'de milyonlarca varillik potansiyel bulundu",
