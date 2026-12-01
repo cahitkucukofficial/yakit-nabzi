@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-01T10:20:01.801Z",
+  "guncelleme": "2026-12-01T11:15:08.129Z",
   "kaynaklar": [
+    "ENSONHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "AA",
@@ -51,6 +52,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Toyota'nın Çin için hazırladığı ilk menzil uzatıcılı SUV: Highlander 9X",
+      "ozet": "Toyota, benzinli motoru yalnızca elektrik üretmek için kullanan yeni SUV modeli Highlander 9X'in ilk görüntüsünü Guangzhou Otomobil Fuarı'nda paylaştı.",
+      "link": "https://www.ensonhaber.com/toyotanin-cin-icin-hazirladigi-ilk-menzil-uzaticili-suv-highlander-9x-h1587296",
+      "tarih": "2026-12-01T11:06:32.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
       "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
@@ -106,13 +114,6 @@
       "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-964990.html",
       "tarih": "2026-12-01T07:21:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Brent petrolün varili 92,24 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,24 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681254-brent-petrolun-varili-9224-dolardan-islem-goruyor",
-      "tarih": "2026-12-01T07:11:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "1 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
