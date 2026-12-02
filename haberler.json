@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-02T22:10:52.836Z",
+  "guncelleme": "2026-12-02T23:05:58.136Z",
   "kaynaklar": [
+    "ENSONHABER",
     "AA",
     "STAR",
     "HABERTURK",
@@ -31,6 +32,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine 3,10 lira zam, LPG'ye 4,20 lira indirim geldi",
+      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 3 lira 10 lira kuruş zam, LPG'ye 4 lira 20 kuruş indirim yapıldı. Motorin fiyatları yeniden 90 liranın üzerine çıktı.",
+      "link": "https://www.ensonhaber.com/motorine-310-lira-zam-lpgye-420-lira-indirim-geldi-h1587743",
+      "tarih": "2026-12-02T22:38:40.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Venezuela Geçici Devlet Başkanı Rodriguez: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
       "ozet": "Venezuela Geçici Devlet Başkanı Delcy Rodriguez, hükümetin bugüne kadar 16 ülkeden 44 şirketle petrol alanında 85 anlaşma imzaladığını, 9 ülkeden 21 şirketle de müzakerelerin sürdüğünü bildirdi.",
