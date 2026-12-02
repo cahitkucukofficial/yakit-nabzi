@@ -1,19 +1,19 @@
 {
-  "guncelleme": "2026-12-02T08:23:25.107Z",
+  "guncelleme": "2026-12-02T09:18:34.769Z",
   "kaynaklar": [
+    "AKSAM",
+    "HABERTURK",
+    "HABER7",
+    "TRTHABER",
+    "SOZCU",
     "ENSONHABER",
     "EKONOMIM",
     "SABAH",
-    "HABER7",
     "YENISAFAK",
-    "TRTHABER",
+    "DUNYA",
     "BLOOMBERGHT",
     "AA",
-    "DUNYA",
     "CUMHURIYET",
-    "HABERTURK",
-    "AKSAM",
-    "SOZCU",
     "BIRGUN"
   ],
   "beklenti": {
@@ -86,7 +86,56 @@
   },
   "haberler": [
     {
+      "baslik": "Komşuda petrol vee sınır kapısı gerilimi! Uzlaşı mesajı verdiler",
+      "ozet": "Irak Kürt Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani, Bağdat'ta sınır kapıları ve petrol kuyularının merkezi hükümete devredilmesiyle ilgili yapılan görüşmelerde çözüm bekleyen birçok konuda uzlaşı sağlandığını...",
+      "link": "https://www.aksam.com.tr/dunya/komsuda-petrol-vee-sinir-kapisi-gerilimi-uzlasi-mesaji-verdiler/haber-1719086",
+      "tarih": "2026-12-02T09:08:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Otomobilde 4 yılın en düşük satışı",
+      "ozet": "Türkiye'de otomobil ve hafif ticari araç satışları Kasım ayında geçen yılın aynı dönemine göre yüzde 29.3 azalarak 94 bin 19 adede geriledi. Böylece pazar, 2022'den bu yana en düşük Kasım ayı seviyesine indi. Yılın il...",
+      "link": "https://www.haberturk.com/ekonomi/otomobil-satislari-kasimda-yuzde-29-30-geriledi-kasim-2026-odmd-verileri-3931705",
+      "tarih": "2026-12-02T09:06:43.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Şeker piyasasında tatlı günler sona erdi",
+      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681602-seker-piyasasinda-tatli-gunler-sona-erdi",
+      "tarih": "2026-12-02T08:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Barzaniden, petrol sahaları ve sınır kapıları gerilimi sonrası \"Bağdat ile uzlaşı\" mesajı",
+      "ozet": "IKBY Başbakanı Mesrur Barzani, Bağdat'taki görüşmelerde sınır kapıları ve petrol kuyularının devri dahil birçok konuda uzlaşı sağlandığını, bölgenin anayasal statüsünün korunacağını ve tüm tarafların onayı olmadan sil...",
+      "link": "https://www.trthaber.com/haber/dunya/barzaniden-petrol-sahalari-ve-sinir-kapilari-gerilimi-sonrasi-bagdat-ile-uzlasi-mesaji-965177.html",
+      "tarih": "2026-12-02T08:51:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Şeker piyasasında tatlı günler sona erdi",
+      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/seker-piyasasinda-tatli-gunler-sona-erdi-965168.html",
+      "tarih": "2026-12-02T08:47:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "Petrol fiyatlarındaki düşüş şeker yatırımcısının tadını kaçırdı",
+      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına k...",
+      "link": "https://www.sozcu.com.tr/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-p386122",
+      "tarih": "2026-12-02T08:44:57.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "AB'de elektrikli otomobil satışları tam bir yılda ilk kez benzinli araçları geçti",
+      "ozet": "Analistlerin daha temiz araçlara küresel geçişte bir dönüm noktası olarak nitelendirdiği gelişmeyle birlikte, Avrupa Birliği'nde AB elektrikli otomobil satışları tam bir yıllık dönemde ilk kez benzinli otomobilleri ge...",
+      "link": "https://www.trthaber.com/haber/dunya/abde-elektrikli-otomobil-satislari-tam-bir-yilda-ilk-kez-benzinli-araclari-gecti-965159.html",
+      "tarih": "2026-12-02T08:27:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Şekerde üç aylık yükseliş sona erdi",
       "ozet": "Şeker fiyatları, kasım ayında yüzde 3,6 gerileyerek 0,1866 dolara indi ve üç ayın ardından yatırımcısına kaybettirdi. Uzmanlara göre petrol fiyatlarındaki düşüş, etanol üretimini daha az cazip hâle getirerek şeker arz...",
       "link": "https://www.ensonhaber.com/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-h1587541",
       "tarih": "2026-12-02T08:23:02.000Z",
@@ -128,6 +177,13 @@
       "kaynak": "TRTHABER"
     },
     {
+      "baslik": "Şeker yatırımcısının tadı kaçtı: Fiyatlar neden düşüyor?",
+      "ozet": "Üç aylık yükselişin ardından kasımda yüzde 3,6 değer kaybeden şeker, yatırımcısına kaybettirdi. Petrol fiyatlarındaki gerileme, güçlenen dolar ve küresel büyümeye ilişkin endişeler değer kaybında etkili oldu.",
+      "link": "https://www.dunya.com/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-neden-dusuyor-haberi-849610",
+      "tarih": "2026-12-02T08:08:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
       "ozet": "İran'ın, ABD'nin Hürmüz Boğazı'nda uyguladığı deniz ablukasını aşarak ülkeden petrol ve yakıt çıkarmak için kara ve deniz yollarını kullandığı öne sürüldü.",
       "link": "https://www.bloomberght.com/wsj-iran-abd-ablukasini-asarak-petrolu-ulkeden-cikariyor-3796301",
@@ -147,6 +203,13 @@
       "link": "https://www.yenisafak.com/dunya/iranin-abd-ablukasini-astigi-one-suruldu-4878848",
       "tarih": "2026-12-02T08:05:21.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
+      "ozet": "Avrupa Birliği'nde AB bataryalı elektrikli araçlar Ekim 2025Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı.",
+      "link": "https://www.trthaber.com/haber/ekonomi/abde-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-965162.html",
+      "tarih": "2026-12-02T08:04:00.000Z",
+      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Avrupa otomobil pazarında dengeler değişti: 12 aylık satışta bir ilk",
@@ -177,13 +240,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Son 4 yılın en düşük kasım satışı",
-      "ozet": "Türkiye'de otomobil ve hafif ticari araç satışları kasım ayında geçen yılın aynı dönemine göre yüzde 29,30 azalarak 94 bin 19 adede geriledi. Böylece pazar, 2022'den bu yana en düşük kasım ayı seviyesine indi. Yılın i...",
-      "link": "https://www.haberturk.com/ekonomi/otomobil-satislari-kasimda-yuzde-29-30-geriledi-kasim-2026-odmd-verileri-3931705",
-      "tarih": "2026-12-02T07:51:45.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "AB'de bataryalı elektrikli araç satışları ilk kez benzinlileri geride bıraktı",
       "ozet": "Ember'in verilerine göre Avrupa Birliği'nde Ekim 2025-Ekim 2026 döneminde 2,6 milyon bataryalı elektrikli araç satıldı, benzinli araç satışları ise 2,5 milyonda kaldı. Elektrikli araçlar yeni tescillerin yüzde 23'ünü ...",
       "link": "https://www.yenisafak.com/ekonomi/abde-elektrikli-arac-satislari-benzinlileri-gecti-4878839",
@@ -205,13 +261,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda mayın tehlikesi! 2 petrol tankeri havaya uçtu",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda biri Umman'ın Hasab Limanı yakınlarında, diğeri boğazın doğu kesiminde olmak üzere 2 petrol tankerinin deniz mayınlarına çarparak patladığını duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayin-tehlikesi-2-petrol-tankeri-havaya-uctu/haber-1719053",
-      "tarih": "2026-12-02T07:33:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Brent petrolün varili 95,49 dolara yükseldi: Hürmüz'de arz endişesi",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.21 itibarıyla önceki kapanışa göre yaklaşık yüzde 0,7 artarak 95,49 dolara yükseldi. Yükselişte Hürmüz Boğazı'ndaki saldırıların arz endişelerini artırması etkil...",
       "link": "https://www.yenisafak.com/ekonomi/brent-petrol-9549-dolara-yukseldi-hurmuzde-arz-endisesi-4878806",
@@ -220,7 +269,7 @@
     },
     {
       "baslik": "Hürmüz Boğazı'nda peş peşe patlamalar",
-      "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda biri Umman'ın Hasab Limanı yakınlarında, diğeri boğazın doğu kesiminde olmak üzere 2 petrol tankerinin deniz mayınlarına çarparak patladığını duyurdu.",
+      "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu tarafından yapılan açıklamada Hürmüz Boğazı'nda 3 petrol tankerinin deniz mayınlarına çarparak patladığı açıklandı.",
       "link": "https://www.haber7.com/dunya/haber/3681546-hurmuz-bogazinda-pes-pese-patlamalar",
       "tarih": "2026-12-02T07:00:00.000Z",
       "kaynak": "HABER7"
@@ -315,55 +364,6 @@
       "link": "https://www.yenisafak.com/ekonomi/bakan-bayraktar-acikladi-osman-gazi-platformu-ne-zaman-devreye-girecek-4878610",
       "tarih": "2026-12-01T15:19:34.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "1 ay sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon haneyi ilgilendiriyor",
-      "ozet": "Elektrik faturalarında 1 Ocak 2027 itibarıyla yeni bir uygulama başlayacak. Enerji Piyasası Düzenleme Kurumu (EPDK), kon...",
-      "link": "https://www.sozcu.com.tr/1-ay-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-haneyi-ilgilendiriyor-p385895",
-      "tarih": "2026-12-01T12:07:53.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol kasımda yüzde 20 eridi",
-      "ozet": "Orta Doğu'daki savaşın gölgesinde yıl boyunca arz güvenliğine ilişkin endişelerin yön verdiği küresel petrol piyasalarında üretimdeki toparlanmayla tersine dönen dengeler, Brent petrolün varil fiyatını kasımda yüzde 2...",
-      "link": "https://www.haberturk.com/ekonomi/petrol-kasimda-yuzde-20-eridi-3931504",
-      "tarih": "2026-12-01T12:05:35.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Tarla-market arasındaki uçurum derinleşti: Üreticide 7 lira, markette 42 lira!",
-      "ozet": "TZOB'un kasım ayı raporu, tarımda üretici ile tüketici arasındaki uçurumu bir kez daha ortaya koydu. Limon üreticide 6 lira 80 kuruştan çıkarken markette 41 lira 99 kuruşa satıldı. Üretici artan maliyetlerin altında e...",
-      "link": "https://www.birgun.net/haber/tarla-market-arasindaki-ucurum-derinlesti-ureticide-7-lira-markette-42-lira-749505",
-      "tarih": "2026-12-01T11:47:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
-      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
-      "tarih": "2026-12-01T08:57:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 92,24 dolara çıktı: Hürmüz Boğazı'ndaki saldırılar etkili",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.56 itibarıyla önceki kapanışa göre yaklaşık yüzde 2 artarak 92,24 dolara yükseldi. Yükselişte Hürmüz Boğazı'ndaki saldırıların sürmesi etkili oldu.",
-      "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varili-9224-dolara-yukseldi-4878376",
-      "tarih": "2026-12-01T07:43:38.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Irak 66 yıllık gruptan ayrılacak mı? Beklenen açıklama geldi",
-      "ozet": "Irak Petrol Bakanlığı, ülkenin OPEC üyeliğini askıya almayı veya örgütten ayrılmayı değerlendirdiği yönündeki haberleri ...",
-      "link": "https://www.sozcu.com.tr/irak-66-yillik-gruptan-ayrilacak-mi-beklenen-aciklama-geldi-p385773",
-      "tarih": "2026-12-01T06:51:20.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
-      "tarih": "2026-12-01T06:24:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
