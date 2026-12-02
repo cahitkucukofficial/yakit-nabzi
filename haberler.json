@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-12-02T12:04:03.147Z",
+  "guncelleme": "2026-12-02T12:59:08.082Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABERTURK",
-    "DUNYA",
     "HABER7",
     "TRTHABER",
     "SOZCU",
@@ -20,27 +19,22 @@
       "direction": "artis",
       "amount": 3.09,
       "tarih": "2026-12-03",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-03"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
-        {
-          "kaynak": "DUNYA",
-          "kaynakLink": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619",
-          "tarih": "2026-12-03"
-        },
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
           "tarih": "2026-12-03"
         }
       ],
-      "kaynakBaslik": "Motorine bir zam daha geliyor: Litre fiyatı 94 TL'yi aşacak",
-      "kaynak": "DUNYA",
-      "kaynakLink": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619"
+      "kaynakBaslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624"
     },
     "benzin": {
       "expected": false
@@ -71,6 +65,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Dolar endeksi 21 ayın zirvesinde: Fed'den daha sert faiz artırımı beklentisi güçleniyor",
+      "ozet": "ABD ekonomisinin güçlü seyrini koruduğuna işaret eden veriler, Fed'in faiz artırımlarını hızlandıracağı yönündeki beklentileri güçlendirirken dolar endeksi Mart 2025'ten bu yana en yüksek seviyesine ulaştı. Para piyas...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/dolar-endeksi-21-ayin-zirvesinde-fedden-daha-sert-faiz-artirimi-beklentisi-gucleniyor-haberi-934907",
+      "tarih": "2026-12-02T12:17:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "HESİAD Başkanı Güven: Hidroelektrik santrallerde üretim artışına rağmen fiyat baskısı sektöre zorluyor",
       "ozet": "Türkiye'nin pompaj depolamalı hidroelektrik santrali (HES) potansiyelinin 17 bin megavat olduğu açıklanırken, sektör temsilcileri 6 bin megavatlık hedef için yatırımların hızlandırılması çağrısı yaptı. EPDK ise mevcut...",
       "link": "https://www.ekonomim.com/sektorler/hesiad-baskani-guven-hidroelektrik-santrallerde-uretim-artisina-ragmen-fiyat-baskisi-sektore-zorluyor-haberi-934891",
@@ -90,13 +91,6 @@
       "link": "https://www.ekonomim.com/sektorler/enerji/bakan-bayraktar-acikladi-karadeniz-gazi-17-milyon-haneye-ulasacak-haberi-934873",
       "tarih": "2026-12-02T10:12:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Motorine bir zam daha geliyor: Litre fiyatı 94 TL'yi aşacak",
-      "ozet": "Akaryakıt fiyatlarında yeni bir artış gündeme geldi. Motorinin litre fiyatına 3,09 TL zam yapılması beklenirken artışın 3 Aralık Perşembe gününden itibaren pompaya yansıması öngörülüyor. Zammın uygulanması halinde mot...",
-      "link": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619",
-      "tarih": "2026-12-02T09:18:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Otomobilde 4 yılın en düşük satışı",
@@ -127,13 +121,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "AB'de elektrikli otomobil satışları tam bir yılda ilk kez benzinli araçları geçti",
-      "ozet": "Analistlerin daha temiz araçlara küresel geçişte bir dönüm noktası olarak nitelendirdiği gelişmeyle birlikte, Avrupa Birliği'nde AB elektrikli otomobil satışları tam bir yıllık dönemde ilk kez benzinli otomobilleri ge...",
-      "link": "https://www.trthaber.com/haber/dunya/abde-elektrikli-otomobil-satislari-tam-bir-yilda-ilk-kez-benzinli-araclari-gecti-965159.html",
-      "tarih": "2026-12-02T08:27:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Şeker yatırımcısının tadı kaçtı! Fiyatlar 3 ay sonra kaybettirdi",
       "ozet": "Petrol piyasalarındaki gelişmeler emtia fiyatlanmalarını da etkiledi. Petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle şeker fiyatları düşüşe geçti. Vadeli işlem ve emtia piyasaları uzmanı...Devamı için ...",
       "link": "https://www.sabah.com.tr/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-3-ay-sonra-kaybettirdi-7713756",
@@ -141,25 +128,11 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Bağdat-Erbil hattında kritik gelişme: Kriz masasında 3 düğüm çözüldü!",
-      "ozet": "Bağdat ile Erbil arasındaki kriz masasında dört sorundan üçünde uzlaşma sağlandı. Petrol, gaz ve bütçede mutabakata varılırken, IKBY kontrolündeki uluslararası sınırlarda Irak ordusunun konuşlandırılması konusunda anl...",
-      "link": "https://www.haber7.com/dunya/haber/3681583-bagdat-erbil-hattinda-kritik-gelisme-kriz-masasinda-3-dugum-cozuldu",
-      "tarih": "2026-12-02T08:16:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Akaryakıt tabelaları bu gece yarısı değişiyor: Birine indirim birine zam gelecek",
       "ozet": "Orta Doğu’da tırmanan jeopolitik gerilim ve Hürmüz Boğazı’ndan gelen son gelişmeler, küresel petrol piyasasını hareketlendirerek Brent petrolü son iki haftanın en yüksek seviyesine taşıdı. Küresel piyasalardaki bu yük...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-bu-gece-yarisi-degisiyor-birine-indirim-birine-zam-gelecek-iste-il-il-benzin-lpg-ve-motorin-litre-fiyati-4878855",
       "tarih": "2026-12-02T08:10:17.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "WSJ: İran, petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor",
-      "ozet": "İran'ın, ABD'nin Hürmüz Boğazı'nda uyguladığı deniz ablukasını aşarak ülkeden petrol ve yakıt çıkarmak için kara ve deniz yollarını kullandığı öne sürüldü.",
-      "link": "https://www.trthaber.com/haber/dunya/wsj-iran-petrolu-abdnin-hurmuz-bogazindaki-ablukasini-kara-ve-deniz-yoluyla-asarak-ulkeden-cikariyor-965150.html",
-      "tarih": "2026-12-02T08:10:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
@@ -181,13 +154,6 @@
       "link": "https://www.yenisafak.com/dunya/iranin-abd-ablukasini-astigi-one-suruldu-4878848",
       "tarih": "2026-12-02T08:05:21.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
-      "ozet": "Avrupa Birliği'nde AB bataryalı elektrikli araçlar Ekim 2025Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı.",
-      "link": "https://www.trthaber.com/haber/ekonomi/abde-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-965162.html",
-      "tarih": "2026-12-02T08:04:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
@@ -348,6 +314,34 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
       "tarih": "2026-11-27T06:32:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorin fiyatlarına indirim geldi: Akaryakıtta gözler şimdi benzinde",
+      "ozet": "Akaryakıt fiyatlarında peş peşe indirimler yaşanırken benzin için de yeni bir düşüş beklentisi oluştu. Küresel petrol piyasalarındaki gelişmelerin pompaya yansımasıyla sürücüleri önümüzdeki günlerde yeni fiyat değişik...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-indirim-geldi-akaryakitta-gozler-simdi-benzinde-2559526",
+      "tarih": "2026-11-26T06:35:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine indirim geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-kasim-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559520",
+      "tarih": "2026-11-26T06:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Kasım 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Kasım 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-kasim-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559261",
+      "tarih": "2026-11-25T08:43:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine indirim tarihi belli oldu: Fiyatlar ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından yeni bir zam bekliyor. Motorin fiyatlarında kısa aralıklarla yaşanacak değişikliklerin pompa fiyatlarına nasıl yansıyacağı belli oldu.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-tarihi-belli-oldu-fiyatlar-ne-kadar-olacak-2559213",
+      "tarih": "2026-11-25T07:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
