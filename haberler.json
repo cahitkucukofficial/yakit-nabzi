@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-02T21:15:42.576Z",
+  "guncelleme": "2026-12-02T22:10:52.836Z",
   "kaynaklar": [
     "AA",
     "STAR",
     "HABERTURK",
     "SOZCU",
+    "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
     "CUMHURIYET"
@@ -57,6 +58,13 @@
       "link": "https://www.sozcu.com.tr/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-p386122",
       "tarih": "2026-12-02T08:44:57.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Şeker yatırımcısının tadı kaçtı! Fiyatlar 3 ay sonra kaybettirdi",
+      "ozet": "Petrol piyasalarındaki gelişmeler emtia fiyatlanmalarını da etkiledi. Petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle şeker fiyatları düşüşe geçti. Vadeli işlem ve emtia piyasaları uzmanı...Devamı için ...",
+      "link": "https://www.sabah.com.tr/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-3-ay-sonra-kaybettirdi-7713756",
+      "tarih": "2026-12-02T08:16:32.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Akaryakıt tabelaları bu gece yarısı değişiyor: Birine indirim birine zam gelecek",
