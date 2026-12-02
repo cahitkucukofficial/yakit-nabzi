@@ -1,10 +1,8 @@
 {
-  "guncelleme": "2026-12-02T12:59:08.082Z",
+  "guncelleme": "2026-12-02T13:54:21.220Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABERTURK",
-    "HABER7",
-    "TRTHABER",
     "SOZCU",
     "SABAH",
     "YENISAFAK",
@@ -86,34 +84,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Bakan Bayraktar açıkladı: Karadeniz gazı 17 milyon haneye ulaşacak",
-      "ozet": "Bayraktar, TPAO'nun günlük petrol üretimini önce 1 milyon varile, ardından yurt içi ve yurt dışı faaliyetlerle 1,7 milyon varil petrol eşdeğerine çıkarmayı hedeflediklerini belirtti. Bayraktar, Karadeniz'de üretilen d...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/bakan-bayraktar-acikladi-karadeniz-gazi-17-milyon-haneye-ulasacak-haberi-934873",
-      "tarih": "2026-12-02T10:12:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Otomobilde 4 yılın en düşük satışı",
-      "ozet": "Türkiye'de otomobil ve hafif ticari araç satışları Kasım ayında geçen yılın aynı dönemine göre yüzde 29.3 azalarak 94 bin 19 adede geriledi. Böylece pazar, 2022'den bu yana en düşük Kasım ayı seviyesine indi. Yılın il...",
-      "link": "https://www.haberturk.com/ekonomi/otomobil-satislari-kasimda-yuzde-29-30-geriledi-kasim-2026-odmd-verileri-3931705",
-      "tarih": "2026-12-02T09:06:43.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Şeker piyasasında tatlı günler sona erdi",
-      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681602-seker-piyasasinda-tatli-gunler-sona-erdi",
-      "tarih": "2026-12-02T08:53:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Şeker piyasasında tatlı günler sona erdi",
-      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
-      "link": "https://www.trthaber.com/haber/ekonomi/seker-piyasasinda-tatli-gunler-sona-erdi-965168.html",
-      "tarih": "2026-12-02T08:47:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Petrol fiyatlarındaki düşüş şeker yatırımcısının tadını kaçırdı",
       "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına k...",
       "link": "https://www.sozcu.com.tr/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-p386122",
@@ -163,13 +133,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "WSJ: İran, petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor",
-      "ozet": "İran'ın, ABD'nin Hürmüz Boğazı'nda uyguladığı deniz ablukasını aşarak ülkeden petrol ve yakıt çıkarmak için kara ve deniz yollarını kullandığı öne sürüldü.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/wsj-iran-petrolu-abdnin-hurmuz-bogazindaki-ablukasini-kara-ve-deniz-yoluyla-asarak-ulkeden-cikariyor/4144911",
-      "tarih": "2026-12-02T07:55:25.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "AB'de bataryalı elektrikli araç satışları ilk kez benzinlileri geride bıraktı",
       "ozet": "Ember'in verilerine göre Avrupa Birliği'nde Ekim 2025-Ekim 2026 döneminde 2,6 milyon bataryalı elektrikli araç satıldı, benzinli araç satışları ise 2,5 milyonda kaldı. Elektrikli araçlar yeni tescillerin yüzde 23'ünü ...",
       "link": "https://www.yenisafak.com/ekonomi/abde-elektrikli-arac-satislari-benzinlileri-gecti-4878839",
@@ -182,13 +145,6 @@
       "link": "https://www.bloomberght.com/ab-de-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-3796299",
       "tarih": "2026-12-02T07:37:50.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
-      "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/abde-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti/4144876",
-      "tarih": "2026-12-02T07:34:57.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Brent petrolün varili 95,49 dolara yükseldi: Hürmüz'de arz endişesi",
