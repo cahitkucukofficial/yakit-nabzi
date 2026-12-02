@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-02T01:57:31.967Z",
+  "guncelleme": "2026-12-02T02:52:37.168Z",
   "kaynaklar": [
+    "BIRGUN",
     "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
     "HABER7",
     "SOZCU",
     "HABERTURK",
-    "BIRGUN",
     "CUMHURIYET",
     "AA"
   ],
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Zeydi ile Talabani görüştü: Irak'ta gerilimi düşürme çabaları sürüyor",
+      "ozet": "Irak'ta merkezi yönetimin Irak Kürt Bölgesel Yönetimi'nin petrol ve sınır haklarına yönelik aldığı kararın ardından büyüyen gerilim görüşmelerle dindirilmeye çalışılıyor. Başbakan Ali Zeydi ile Kürdistan Yurtseverler ...",
+      "link": "https://www.birgun.net/haber/zeydi-ile-talabani-gorustu-irak-ta-gerilimi-dusurme-cabalari-suruyor-749592",
+      "tarih": "2026-12-02T02:00:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Bağdat ile IKBY arasında petrol sahaları ve sınır kapıları anlaşmazlığında mutabakat",
       "ozet": "Irak merkezi hükümeti ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında sınır kapıları ve petrol sahalarının Bağdat yönetimine devredilmesi konusunda yaşanan anlaşmazlıkların çözümü için düzenlenen Ulusal Diyalog Toplan...",
