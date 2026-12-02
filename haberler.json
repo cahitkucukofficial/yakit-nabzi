@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-02T10:13:45.289Z",
+  "guncelleme": "2026-12-02T11:08:53.225Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "HABERTURK",
     "ENSONHABER",
     "DUNYA",
-    "HABERTURK",
     "HABER7",
     "TRTHABER",
     "SOZCU",
-    "EKONOMIM",
     "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
@@ -72,6 +72,27 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "HESİAD Başkanı Güven: Hidroelektrik santrallerde üretim artışına rağmen fiyat baskısı sektöre zorluyor",
+      "ozet": "Türkiye'nin pompaj depolamalı hidroelektrik santrali (HES) potansiyelinin 17 bin megavat olduğu açıklanırken, sektör temsilcileri 6 bin megavatlık hedef için yatırımların hızlandırılması çağrısı yaptı. EPDK ise mevcut...",
+      "link": "https://www.ekonomim.com/sektorler/hesiad-baskani-guven-hidroelektrik-santrallerde-uretim-artisina-ragmen-fiyat-baskisi-sektore-zorluyor-haberi-934891",
+      "tarih": "2026-12-02T10:51:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "AB'de elektrikli satışları benzinlileri geçti",
+      "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı",
+      "link": "https://www.haberturk.com/ekonomi/ab-de-elektrikli-arac-satislari-benzinlileri-gecti-3931789",
+      "tarih": "2026-12-02T10:12:41.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Bakan Bayraktar açıkladı: Karadeniz gazı 17 milyon haneye ulaşacak",
+      "ozet": "Bayraktar, TPAO'nun günlük petrol üretimini önce 1 milyon varile, ardından yurt içi ve yurt dışı faaliyetlerle 1,7 milyon varil petrol eşdeğerine çıkarmayı hedeflediklerini belirtti. Bayraktar, Karadeniz'de üretilen d...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/bakan-bayraktar-acikladi-karadeniz-gazi-17-milyon-haneye-ulasacak-haberi-934873",
+      "tarih": "2026-12-02T10:12:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Mesrur Barzani'den 'Bağdat ile uzlaşı' mesajı: Birkaç konuda anlaşmaya vardık",
       "ozet": "Irak Kürt Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani, Bağdat'ta sınır kapıları ve petrol kuyularının merkezi hükümete devredilmesiyle ilgili yapılan görüşmelerde, çözüm bekleyen birçok konuda uzlaşı sağlandığın...",
       "link": "https://www.ensonhaber.com/mesrur-barzaniden-bagdat-ile-uzlasi-mesaji-birkac-konuda-anlasmaya-vardik-h1587588",
@@ -121,13 +142,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Avrupa'da elektrikli otomobil satışları 12 ayda benzinli araçları geride bıraktı",
-      "ozet": "Avrupa Birliği genelinde son 12 aylık dönemde bataryalı elektrikli otomobil satışları benzinli araç satışlarını aşarken, yakıt maliyetleri ve model çeşitliliğindeki artış tüketici tercihlerini değiştirdi.",
-      "link": "https://www.ekonomim.com/dunya/avrupada-elektrikli-otomobil-satislari-12-ayda-benzinli-araclari-geride-birakti-haberi-934824",
-      "tarih": "2026-12-02T08:20:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Şeker yatırımcısının tadı kaçtı! Fiyatlar 3 ay sonra kaybettirdi",
       "ozet": "Petrol piyasalarındaki gelişmeler emtia fiyatlanmalarını da etkiledi. Petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle şeker fiyatları düşüşe geçti. Vadeli işlem ve emtia piyasaları uzmanı...Devamı için ...",
       "link": "https://www.sabah.com.tr/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-3-ay-sonra-kaybettirdi-7713756",
@@ -154,13 +168,6 @@
       "link": "https://www.trthaber.com/haber/dunya/wsj-iran-petrolu-abdnin-hurmuz-bogazindaki-ablukasini-kara-ve-deniz-yoluyla-asarak-ulkeden-cikariyor-965150.html",
       "tarih": "2026-12-02T08:10:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Şeker yatırımcısının tadı kaçtı: Fiyatlar neden düşüyor?",
-      "ozet": "Üç aylık yükselişin ardından kasımda yüzde 3,6 değer kaybeden şeker, yatırımcısına kaybettirdi. Petrol fiyatlarındaki gerileme, güçlenen dolar ve küresel büyümeye ilişkin endişeler değer kaybında etkili oldu.",
-      "link": "https://www.dunya.com/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-neden-dusuyor-haberi-849610",
-      "tarih": "2026-12-02T08:08:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
@@ -233,13 +240,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda peş peşe patlamalar",
-      "ozet": "Son dakika haberi: İran Devrim Muhafızları Ordusu tarafından yapılan açıklamada Hürmüz Boğazı'nda 3 petrol tankerinin deniz mayınlarına çarparak patladığı açıklandı.",
-      "link": "https://www.haber7.com/dunya/haber/3681546-hurmuz-bogazinda-pes-pese-patlamalar",
-      "tarih": "2026-12-02T07:00:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
@@ -252,13 +252,6 @@
       "link": "https://www.sozcu.com.tr/petrol-yeniden-yukselise-gecti-p386066",
       "tarih": "2026-12-02T06:50:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Brent petrolün varili 95,49 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 95,49 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681540-brent-petrolun-varili-9549-dolardan-islem-goruyor",
-      "tarih": "2026-12-02T06:48:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
@@ -324,13 +317,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Brent petrolün varili 92,24 dolara çıktı: Hürmüz Boğazı'ndaki saldırılar etkili",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.56 itibarıyla önceki kapanışa göre yaklaşık yüzde 2 artarak 92,24 dolara yükseldi. Yükselişte Hürmüz Boğazı'ndaki saldırıların sürmesi etkili oldu.",
-      "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varili-9224-dolara-yukseldi-4878376",
-      "tarih": "2026-12-01T07:43:38.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
@@ -349,6 +335,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-kasim-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560578",
       "tarih": "2026-11-30T06:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
+      "tarih": "2026-11-28T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
+      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
+      "tarih": "2026-11-27T10:03:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
