@@ -1,68 +1,34 @@
 {
-  "guncelleme": "2026-12-02T20:20:23.971Z",
+  "guncelleme": "2026-12-02T21:15:42.576Z",
   "kaynaklar": [
     "AA",
     "STAR",
-    "EKONOMIM",
-    "DUNYA",
     "HABERTURK",
     "SOZCU",
-    "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
-    "CUMHURIYET",
-    "BIRGUN"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 3.09,
-      "tarih": "2026-12-03",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-03"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
-          "tarih": "2026-12-03"
-        }
-      ],
-      "kaynakBaslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624"
+      "expected": false
     },
     "benzin": {
       "expected": false
     },
     "lpg": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 4.2,
-      "tarih": "2026-12-03",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-03"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
-          "tarih": "2026-12-03"
-        }
-      ],
-      "kaynakBaslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624"
+      "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Motorine fiyat artışı geliyor",
+      "link": "https://www.sozcu.com.tr/motorine-fiyat-artisi-geliyor-p386039",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-02T05:59:26.000Z"
+    }
+  },
   "haberler": [
     {
       "baslik": "Venezuela Geçici Devlet Başkanı Rodriguez: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
@@ -79,20 +45,6 @@
       "kaynak": "STAR"
     },
     {
-      "baslik": "İran'dan sert misilleme tehdidi: Hürmüz'ü kapatmaya bile gerek kalmaz",
-      "ozet": "İran Genelkurmay Başkanı Tümgeneral Ali Abdollahi, ülkesinin enerji altyapısının hedef alınması halinde bölgedeki enerji tesislerine yönelik kapsamlı misilleme saldırıları düzenleyeceklerini açıkladı. Petrol terminall...",
-      "link": "https://www.ekonomim.com/gundem/irandan-sert-misilleme-tehdidi-hurmuzu-kapatmaya-bile-gerek-kalmaz-haberi-934944",
-      "tarih": "2026-12-02T14:20:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Mazota zam mı gelecek, mazot fiyatları artacak mı? Benzine zam var mı?",
-      "ozet": "1 Aralık'ta mazota ve benzine ÖTV zammı gelmişti. Brent petrol fiyatları artarken araç sahipleri de zam gelip gelmeyeceğini merak ediliyor. Bugün sıkça gelen sorular \"Mazota zam mı gelecek, mazot fiyatları artacak mı\"...",
-      "link": "https://www.dunya.com/gundem/mazota-zam-mi-gelecek-mazot-fiyatlari-artacak-mi-benzine-zam-var-mi-haberi-849659",
-      "tarih": "2026-12-02T13:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "AB'de elektrikli satışları benzinlileri geçti",
       "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı",
       "link": "https://www.haberturk.com/ekonomi/ab-de-elektrikli-arac-satislari-benzinlileri-gecti-3931789",
@@ -105,13 +57,6 @@
       "link": "https://www.sozcu.com.tr/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-p386122",
       "tarih": "2026-12-02T08:44:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Şeker yatırımcısının tadı kaçtı! Fiyatlar 3 ay sonra kaybettirdi",
-      "ozet": "Petrol piyasalarındaki gelişmeler emtia fiyatlanmalarını da etkiledi. Petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle şeker fiyatları düşüşe geçti. Vadeli işlem ve emtia piyasaları uzmanı...Devamı için ...",
-      "link": "https://www.sabah.com.tr/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-3-ay-sonra-kaybettirdi-7713756",
-      "tarih": "2026-12-02T08:16:32.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Akaryakıt tabelaları bu gece yarısı değişiyor: Birine indirim birine zam gelecek",
@@ -175,13 +120,6 @@
       "link": "https://www.sozcu.com.tr/petrol-yeniden-yukselise-gecti-p386066",
       "tarih": "2026-12-02T06:50:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
-      "ozet": "Akaryakıt fiyatlarında yeni bir değişiklik gündemde. Sektör kaynaklarına göre motorinin litre fiyatına 3 lira 9 kuruş zam, LPG'ye ise 4 lira 20 kuruş indirim yapılması bekleniyor. Düzenlemenin 3 Aralık Perşembe günü p...",
-      "link": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
-      "tarih": "2026-12-02T06:21:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol ani yükselişin ardından istikrar kazandı",
