@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-02T13:54:21.220Z",
+  "guncelleme": "2026-12-02T14:49:26.027Z",
   "kaynaklar": [
     "EKONOMIM",
+    "DUNYA",
     "HABERTURK",
     "SOZCU",
     "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
-    "AA",
     "CUMHURIYET",
     "BIRGUN"
   ],
@@ -63,17 +63,24 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran'dan sert misilleme tehdidi: Hürmüz'ü kapatmaya bile gerek kalmaz",
+      "ozet": "İran Genelkurmay Başkanı Tümgeneral Ali Abdollahi, ülkesinin enerji altyapısının hedef alınması halinde bölgedeki enerji tesislerine yönelik kapsamlı misilleme saldırıları düzenleyeceklerini açıkladı. Petrol terminall...",
+      "link": "https://www.ekonomim.com/gundem/irandan-sert-misilleme-tehdidi-hurmuzu-kapatmaya-bile-gerek-kalmaz-haberi-934944",
+      "tarih": "2026-12-02T14:20:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Mazota zam mı gelecek, mazot fiyatları artacak mı? Benzine zam var mı?",
+      "ozet": "1 Aralık'ta mazota ve benzine ÖTV zammı gelmişti. Brent petrol fiyatları artarken araç sahipleri de zam gelip gelmeyeceğini merak ediliyor. Bugün sıkça gelen sorular \"Mazota zam mı gelecek, mazot fiyatları artacak mı\"...",
+      "link": "https://www.dunya.com/gundem/mazota-zam-mi-gelecek-mazot-fiyatlari-artacak-mi-benzine-zam-var-mi-haberi-849659",
+      "tarih": "2026-12-02T13:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Dolar endeksi 21 ayın zirvesinde: Fed'den daha sert faiz artırımı beklentisi güçleniyor",
       "ozet": "ABD ekonomisinin güçlü seyrini koruduğuna işaret eden veriler, Fed'in faiz artırımlarını hızlandıracağı yönündeki beklentileri güçlendirirken dolar endeksi Mart 2025'ten bu yana en yüksek seviyesine ulaştı. Para piyas...",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/dolar-endeksi-21-ayin-zirvesinde-fedden-daha-sert-faiz-artirimi-beklentisi-gucleniyor-haberi-934907",
       "tarih": "2026-12-02T12:17:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "HESİAD Başkanı Güven: Hidroelektrik santrallerde üretim artışına rağmen fiyat baskısı sektöre zorluyor",
-      "ozet": "Türkiye'nin pompaj depolamalı hidroelektrik santrali (HES) potansiyelinin 17 bin megavat olduğu açıklanırken, sektör temsilcileri 6 bin megavatlık hedef için yatırımların hızlandırılması çağrısı yaptı. EPDK ise mevcut...",
-      "link": "https://www.ekonomim.com/sektorler/hesiad-baskani-guven-hidroelektrik-santrallerde-uretim-artisina-ragmen-fiyat-baskisi-sektore-zorluyor-haberi-934891",
-      "tarih": "2026-12-02T10:51:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -110,13 +117,6 @@
       "link": "https://www.bloomberght.com/wsj-iran-abd-ablukasini-asarak-petrolu-ulkeden-cikariyor-3796301",
       "tarih": "2026-12-02T08:06:37.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatlarındaki gerilemeyle geçen ay şeker yatırımcısının tadı kaçtı",
-      "ozet": "Şeker fiyatları, petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle kasımda üç ayın ardından yatırımcısına kaybettirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlarindaki-gerilemeyle-gecen-ay-seker-yatirimcisinin-tadi-kacti/4144924",
-      "tarih": "2026-12-02T08:05:55.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "WSJ: İran petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor",
@@ -291,13 +291,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Kasım 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-kasim-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559261",
       "tarih": "2026-11-25T08:43:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine indirim tarihi belli oldu: Fiyatlar ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında sürücüleri önce indirim, ardından yeni bir zam bekliyor. Motorin fiyatlarında kısa aralıklarla yaşanacak değişikliklerin pompa fiyatlarına nasıl yansıyacağı belli oldu.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-tarihi-belli-oldu-fiyatlar-ne-kadar-olacak-2559213",
-      "tarih": "2026-11-25T07:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
