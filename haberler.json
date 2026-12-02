@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-02T04:42:54.087Z",
+  "guncelleme": "2026-12-02T05:38:03.494Z",
   "kaynaklar": [
     "EKONOMIM",
     "SOZCU",
@@ -61,6 +61,13 @@
   },
   "haberler": [
     {
+      "baslik": "Petrolde 100 dolar alarmı: Hürmüz'deki saldırılar fiyatları ateşledi",
+      "ozet": "Petrol piyasasında jeopolitik gerilim ve arz endişeleri fiyatları yukarı taşımaya devam ediyor. Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar sonrası yükselişe geçen Brent petrolün varil fiyatı 95 doların ü...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-100-dolar-alarmi-hurmuzdeki-saldirilar-fiyatlari-atesledi-haberi-934754",
+      "tarih": "2026-12-02T04:59:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Akaryakıta indirim gelecek mi? İşte 2 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751",
@@ -114,13 +121,6 @@
       "ozet": "Irak merkezi hükümeti ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında sınır kapıları ve petrol sahalarının Bağdat yönetimine devredilmesi konusunda yaşanan anlaşmazlıkların çözümü için düzenlenen Ulusal Diyalog Toplan...",
       "link": "https://www.ekonomim.com/dunya/bagdat-ile-ikby-arasinda-petrol-sahalari-ve-sinir-kapilari-anlasmazliginda-mutabakat-haberi-934729",
       "tarih": "2026-12-01T21:45:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Irak'ta güvenlik ve petrol pazarlığı kritik dönemeçte",
-      "ozet": "Irak’ta merkezi hükümetin tüm ülkede otoriteyi sağlamak, petrol ve sınır kontrollerini ele geçirmek için başlattığı girişimde, Kürdistan Bölgesel Yönetimi ile gergin pazarlık devam ediyor.",
-      "link": "https://www.ekonomim.com/ekonomi/irakta-guvenlik-ve-petrol-pazarligi-kritik-donemecte-haberi-934701",
-      "tarih": "2026-12-01T21:00:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -215,20 +215,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrolde eğilim aylık düşüşün ardından yukarı yönlü",
-      "ozet": "Petrol fiyatları, Orta Doğu'da yeniden başlayan saldırıların ihracatın toparlanmasını engelleme tehdidi yaratmasıyla Haziran ayından bu yana ilk aylık düşüşünü kaydettikten sonra yükseldi.",
-      "link": "https://www.bloomberght.com/petrolde-egilim-aylik-dususun-ardindan-yukari-yonlu-3796142",
-      "tarih": "2026-12-01T05:59:45.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Akaryakıta çifte zam",
-      "ozet": "Motorin ve benzinin litre fiyatına 1 Aralık tarihinden itibaren geçerli olmak üzere zam yapıldı.",
-      "link": "https://www.bloomberght.com/akaryakita-cifte-zam-3796140",
-      "tarih": "2026-12-01T05:35:27.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Gabar’da üretim 75 milyon varili aştı",
       "ozet": "Gabar’da petrol üretimi 75 milyon varili aştı. Gaziler ve Çardaklı’da 135 milyon varillik keşfin ardından üretim başladı. Bakan Bayraktar, \"Yeni keşiflerle üretime hız kazandırıyoruz. 2027’nin ikinci yarısında Şırnak’...",
       "link": "https://www.yenisafak.com/ekonomi/gabarda-uretim-75-milyon-varili-asti-4878256",
@@ -240,13 +226,6 @@
       "ozet": "Aralık ayına girilmesiyle benzinin litre fiyatına 4,15 lira, motorinin litre fiyatına 3,60 lira zam yapıldı. ÖTV artışın...",
       "link": "https://www.sozcu.com.tr/akaryakita-vergi-zammi-motorinin-litresi-bazi-sehirlerde-90-lirayi-asti-p385717",
       "tarih": "2026-11-30T22:53:08.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Hava yolu şirketlerinde nakit krizi: Uçaklarını satmaya başladılar",
-      "ozet": "Ham petrol fiyatlarındaki gerilemeye karşın jet yakıtı maliyetlerinin savaş öncesi seviyelerin yüzde 50'den fazla üzerin...",
-      "link": "https://www.sozcu.com.tr/hava-yolu-sirketlerinde-nakit-krizi-ucaklarini-satmaya-basladilar-p385554",
-      "tarih": "2026-11-30T08:59:32.000Z",
       "kaynak": "SOZCU"
     },
     {
