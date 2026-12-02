@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-02T09:18:34.769Z",
+  "guncelleme": "2026-12-02T10:13:45.289Z",
   "kaynaklar": [
-    "AKSAM",
+    "ENSONHABER",
+    "DUNYA",
     "HABERTURK",
     "HABER7",
     "TRTHABER",
     "SOZCU",
-    "ENSONHABER",
     "EKONOMIM",
     "SABAH",
     "YENISAFAK",
-    "DUNYA",
     "BLOOMBERGHT",
     "AA",
     "CUMHURIYET",
@@ -30,67 +29,61 @@
       "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
         {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
+          "kaynak": "DUNYA",
+          "kaynakLink": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619",
           "tarih": "2026-12-03"
         },
         {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+          "kaynak": "BIRGUN",
+          "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
           "tarih": "2026-12-03"
         }
       ],
-      "kaynakBaslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624"
+      "kaynakBaslik": "Motorine bir zam daha geliyor: Litre fiyatı 94 TL'yi aşacak",
+      "kaynak": "DUNYA",
+      "kaynakLink": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619"
     },
     "benzin": {
       "expected": false
     },
     "lpg": {
       "expected": true,
-      "direction": "dusus",
+      "direction": "artis",
       "amount": 4.2,
       "tarih": "2026-12-03",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-03"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
-          "tarih": "2026-12-03"
-        },
-        {
-          "kaynak": "SOZCU",
-          "kaynakLink": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021",
+          "kaynak": "BIRGUN",
+          "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
           "tarih": "2026-12-03"
         }
       ],
-      "kaynakBaslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
-      "kaynak": "HABER7",
-      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim"
+      "kaynakBaslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624"
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "belirsiz",
-      "baslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
-      "kaynak": "HABER7",
-      "tarih": "2026-12-02T06:07:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
-      "baslik": "Komşuda petrol vee sınır kapısı gerilimi! Uzlaşı mesajı verdiler",
-      "ozet": "Irak Kürt Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani, Bağdat'ta sınır kapıları ve petrol kuyularının merkezi hükümete devredilmesiyle ilgili yapılan görüşmelerde çözüm bekleyen birçok konuda uzlaşı sağlandığını...",
-      "link": "https://www.aksam.com.tr/dunya/komsuda-petrol-vee-sinir-kapisi-gerilimi-uzlasi-mesaji-verdiler/haber-1719086",
-      "tarih": "2026-12-02T09:08:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Mesrur Barzani'den 'Bağdat ile uzlaşı' mesajı: Birkaç konuda anlaşmaya vardık",
+      "ozet": "Irak Kürt Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani, Bağdat'ta sınır kapıları ve petrol kuyularının merkezi hükümete devredilmesiyle ilgili yapılan görüşmelerde, çözüm bekleyen birçok konuda uzlaşı sağlandığın...",
+      "link": "https://www.ensonhaber.com/mesrur-barzaniden-bagdat-ile-uzlasi-mesaji-birkac-konuda-anlasmaya-vardik-h1587588",
+      "tarih": "2026-12-02T09:54:51.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Motorine bir zam daha geliyor: Litre fiyatı 94 TL'yi aşacak",
+      "ozet": "Akaryakıt fiyatlarında yeni bir artış gündeme geldi. Motorinin litre fiyatına 3,09 TL zam yapılması beklenirken artışın 3 Aralık Perşembe gününden itibaren pompaya yansıması öngörülüyor. Zammın uygulanması halinde mot...",
+      "link": "https://www.dunya.com/enerji/motorine-bir-zam-daha-geliyor-litre-fiyati-94-tlyi-asacak-haberi-849619",
+      "tarih": "2026-12-02T09:18:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Otomobilde 4 yılın en düşük satışı",
@@ -105,13 +98,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3681602-seker-piyasasinda-tatli-gunler-sona-erdi",
       "tarih": "2026-12-02T08:53:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Barzaniden, petrol sahaları ve sınır kapıları gerilimi sonrası \"Bağdat ile uzlaşı\" mesajı",
-      "ozet": "IKBY Başbakanı Mesrur Barzani, Bağdat'taki görüşmelerde sınır kapıları ve petrol kuyularının devri dahil birçok konuda uzlaşı sağlandığını, bölgenin anayasal statüsünün korunacağını ve tüm tarafların onayı olmadan sil...",
-      "link": "https://www.trthaber.com/haber/dunya/barzaniden-petrol-sahalari-ve-sinir-kapilari-gerilimi-sonrasi-bagdat-ile-uzlasi-mesaji-965177.html",
-      "tarih": "2026-12-02T08:51:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Şeker piyasasında tatlı günler sona erdi",
@@ -133,13 +119,6 @@
       "link": "https://www.trthaber.com/haber/dunya/abde-elektrikli-otomobil-satislari-tam-bir-yilda-ilk-kez-benzinli-araclari-gecti-965159.html",
       "tarih": "2026-12-02T08:27:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Şekerde üç aylık yükseliş sona erdi",
-      "ozet": "Şeker fiyatları, kasım ayında yüzde 3,6 gerileyerek 0,1866 dolara indi ve üç ayın ardından yatırımcısına kaybettirdi. Uzmanlara göre petrol fiyatlarındaki düşüş, etanol üretimini daha az cazip hâle getirerek şeker arz...",
-      "link": "https://www.ensonhaber.com/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-h1587541",
-      "tarih": "2026-12-02T08:23:02.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Avrupa'da elektrikli otomobil satışları 12 ayda benzinli araçları geride bıraktı",
@@ -212,25 +191,11 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Avrupa otomobil pazarında dengeler değişti: 12 aylık satışta bir ilk",
-      "ozet": "Avrupa Birliği otomobil pazarında 12 aylık satış tablosu değişti. Ekim 2026'da sona eren dönemde tam elektrikli otomobillerin tescili yüzde 49 artarken benzinli modellerde yüzde 20 düşüş kaydedildi. Elektrikli araç sa...",
-      "link": "https://www.dunya.com/sektorler/otomotiv/avrupa-otomobil-pazarinda-dengeler-degisti-12-aylik-satista-bir-ilk-haberi-849606",
-      "tarih": "2026-12-02T07:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
       "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
       "tarih": "2026-12-02T07:56:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol 95,59 dolara yükseldi",
-      "ozet": "Uluslararası piyasalarda Brent petrolün şubat vadeli varil fiyatı, bugün yüzde 0,88 artışla 95,59 dolardan işlem görüyor. Hürmüz Boğazı'ndaki saldırılar ve ABD ham petrol stoklarının beklentilerin üzerinde azalması, a...",
-      "link": "https://www.ensonhaber.com/brent-petrol-9559-dolara-yukseldi-h1587526",
-      "tarih": "2026-12-02T07:55:55.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "WSJ: İran, petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor",
@@ -275,13 +240,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda 2 petrol tankeri patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın doğusunda 2 petrol tankeri deniz mayınlarına çarparak patladı.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-2-petrol-tankeri-patladi-965134.html",
-      "tarih": "2026-12-02T06:59:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
@@ -303,13 +261,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Brent petrolün varili 95,49 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 95,49 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9549-dolardan-islem-goruyor-965126.html",
-      "tarih": "2026-12-02T06:24:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Akaryakıt fiyatları yeniden değişiyor: Motorine zam bekleniyor",
       "ozet": "Akaryakıt fiyatlarında yeni bir değişiklik gündemde. Sektör kaynaklarına göre motorinin litre fiyatına 3 lira 9 kuruş zam, LPG'ye ise 4 lira 20 kuruş indirim yapılması bekleniyor. Düzenlemenin 3 Aralık Perşembe günü p...",
       "link": "https://www.birgun.net/haber/akaryakit-fiyatlari-yeniden-degisiyor-motorine-zam-bekleniyor-749624",
@@ -322,13 +273,6 @@
       "link": "https://www.bloomberght.com/petrol-ani-yukselisin-ardindan-istikrar-kazandi-3796272",
       "tarih": "2026-12-02T06:20:56.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
-      "ozet": "Brent petroldeki dalgalanma sonrası 3 Aralık Perşembe’den itibaren motorine 3,09 TL zam, otogaza ise yaklaşık 4,20 TL indirim bekleniyor; benzinde değişiklik öngörülmüyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
-      "tarih": "2026-12-02T06:07:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Motorine fiyat artışı geliyor",
@@ -364,6 +308,48 @@
       "link": "https://www.yenisafak.com/ekonomi/bakan-bayraktar-acikladi-osman-gazi-platformu-ne-zaman-devreye-girecek-4878610",
       "tarih": "2026-12-01T15:19:34.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "1 ay sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon haneyi ilgilendiriyor",
+      "ozet": "Elektrik faturalarında 1 Ocak 2027 itibarıyla yeni bir uygulama başlayacak. Enerji Piyasası Düzenleme Kurumu (EPDK), kon...",
+      "link": "https://www.sozcu.com.tr/1-ay-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-haneyi-ilgilendiriyor-p385895",
+      "tarih": "2026-12-01T12:07:53.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
+      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
+      "tarih": "2026-12-01T08:57:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 92,24 dolara çıktı: Hürmüz Boğazı'ndaki saldırılar etkili",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.56 itibarıyla önceki kapanışa göre yaklaşık yüzde 2 artarak 92,24 dolara yükseldi. Yükselişte Hürmüz Boğazı'ndaki saldırıların sürmesi etkili oldu.",
+      "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varili-9224-dolara-yukseldi-4878376",
+      "tarih": "2026-12-01T07:43:38.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+      "tarih": "2026-12-01T06:24:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar bu gece değişecek",
+      "ozet": "Benzin ve motorin fiyatlarına 1 Aralık'tan itibaren ÖTV düzenlemesi kaynaklı zam yapılması bekleniyor. Son indirimlerle gerileyen motorin fiyatları, yeni artışla birlikte yeniden 90 lira sınırına dayanacak.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-bu-gece-degisecek-2560642",
+      "tarih": "2026-11-30T08:48:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-kasim-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560578",
+      "tarih": "2026-11-30T06:56:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
