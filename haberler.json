@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-12-02T11:08:53.225Z",
+  "guncelleme": "2026-12-02T12:04:03.147Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABERTURK",
-    "ENSONHABER",
     "DUNYA",
     "HABER7",
     "TRTHABER",
@@ -91,13 +90,6 @@
       "link": "https://www.ekonomim.com/sektorler/enerji/bakan-bayraktar-acikladi-karadeniz-gazi-17-milyon-haneye-ulasacak-haberi-934873",
       "tarih": "2026-12-02T10:12:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Mesrur Barzani'den 'Bağdat ile uzlaşı' mesajı: Birkaç konuda anlaşmaya vardık",
-      "ozet": "Irak Kürt Bölgesel Yönetimi (IKBY) Başbakanı Mesrur Barzani, Bağdat'ta sınır kapıları ve petrol kuyularının merkezi hükümete devredilmesiyle ilgili yapılan görüşmelerde, çözüm bekleyen birçok konuda uzlaşı sağlandığın...",
-      "link": "https://www.ensonhaber.com/mesrur-barzaniden-bagdat-ile-uzlasi-mesaji-birkac-konuda-anlasmaya-vardik-h1587588",
-      "tarih": "2026-12-02T09:54:51.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Motorine bir zam daha geliyor: Litre fiyatı 94 TL'yi aşacak",
@@ -349,6 +341,13 @@
       "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
       "tarih": "2026-11-27T10:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
+      "tarih": "2026-11-27T06:32:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
