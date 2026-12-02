@@ -1,21 +1,51 @@
 {
-  "guncelleme": "2026-12-02T05:38:03.494Z",
+  "guncelleme": "2026-12-02T06:33:11.322Z",
   "kaynaklar": [
-    "EKONOMIM",
-    "SOZCU",
+    "TRTHABER",
+    "BLOOMBERGHT",
     "ENSONHABER",
+    "EKONOMIM",
+    "HABER7",
+    "SOZCU",
     "DUNYA",
     "BIRGUN",
-    "BLOOMBERGHT",
     "YENISAFAK",
-    "HABER7",
     "HABERTURK",
     "CUMHURIYET",
     "AA"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 3.09,
+      "tarih": "2026-12-03",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 3,
+      "tarihAdaylari": [
+        "2026-12-03"
+      ],
+      "dogrulayanKaynakSayisi": 3,
+      "kaynaklar": [
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tarih-belli-oldu-haberi-934774",
+          "tarih": "2026-12-03"
+        },
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+          "tarih": "2026-12-03"
+        },
+        {
+          "kaynak": "ENSONHABER",
+          "kaynakLink": "https://www.ensonhaber.com/motorin-fiyatlarina-zam-geliyor-90-lirayi-gececek-h1587431",
+          "tarih": "2026-12-03"
+        }
+      ],
+      "kaynakBaslik": "Motorine zam geliyor: Tarih belli oldu",
+      "kaynak": "EKONOMIM",
+      "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tarih-belli-oldu-haberi-934774"
     },
     "benzin": {
       "expected": false
@@ -25,41 +55,88 @@
       "direction": "dusus",
       "amount": 4.2,
       "tarih": "2026-12-03",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-03"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+          "tarih": "2026-12-03"
+        },
         {
           "kaynak": "SOZCU",
           "kaynakLink": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021",
           "tarih": "2026-12-03"
         }
       ],
-      "kaynakBaslik": "Akaryakıta indirim geliyor: Tabelalar değişecek",
-      "kaynak": "SOZCU",
-      "kaynakLink": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021"
+      "kaynakBaslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim"
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıta indirim gelecek mi? İşte 2 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751",
-      "kaynak": "EKONOMIM",
-      "tarih": "2026-12-02T04:40:00.000Z"
-    },
     "benzin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıta indirim gelecek mi? İşte 2 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751",
-      "kaynak": "EKONOMIM",
-      "tarih": "2026-12-02T04:40:00.000Z"
+      "yon": "belirsiz",
+      "baslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-02T06:07:00.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrolün varili 95,49 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 95,49 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9549-dolardan-islem-goruyor-965126.html",
+      "tarih": "2026-12-02T06:24:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol ani yükselişin ardından istikrar kazandı",
+      "ozet": "Petrol fiyatları, iki ayı aşın süredir kaydettiği en büyük yükselişin ardından istikrar kazandı. Petrol fiyatlarında arz fazlası endişelerinin ardından, Basra Körfezi'nde artan tanker saldırıları jeopolitik riskleri a...",
+      "link": "https://www.bloomberght.com/petrol-ani-yukselisin-ardindan-istikrar-kazandi-3796272",
+      "tarih": "2026-12-02T06:20:56.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Yeni Chery Tiggo 8 Plus tanıtıldı: Daha büyük gövde ve hibrit motor seçeneği",
+      "ozet": "Chery, yenilenen Tiggo 8 Plus SUV modelini benzinli ve hibrit motor seçenekleriyle Guangzhou Otomobil Fuarı'nda tanıttı.",
+      "link": "https://www.ensonhaber.com/yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-govde-ve-hibrit-motor-secenegi-h1587451",
+      "tarih": "2026-12-02T06:09:22.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Motorine zam geliyor: Tarih belli oldu",
+      "ozet": "Petrol fiyatlarındaki hareketliliğin etkisiyle motorin grubunda litre başına 3,09 liralık zam bekleniyor. Artışın gerçekleşmesi halinde motorin fiyatları İstanbul, Ankara ve İzmir'de 90 liranın üzerine çıkacak.",
+      "link": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tarih-belli-oldu-haberi-934774",
+      "tarih": "2026-12-02T06:08:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıtta tabela değişiyor! Gece yarısı yansıyacak: Bir zam bir indirim",
+      "ozet": "Brent petroldeki dalgalanma sonrası 3 Aralık Perşembe’den itibaren motorine 3,09 TL zam, otogaza ise yaklaşık 4,20 TL indirim bekleniyor; benzinde değişiklik öngörülmüyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+      "tarih": "2026-12-02T06:07:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Motorine fiyat artışı geliyor",
+      "ozet": "Akaryakıt fiyatlarındaki dalgalanma sürüyor; motorine bu hafta içinde ikinci kez fiyat artışı yansıtılması bekleniyor. G...",
+      "link": "https://www.sozcu.com.tr/motorine-fiyat-artisi-geliyor-p386039",
+      "tarih": "2026-12-02T05:59:26.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Motorin fiyatlarına zam geliyor: 90 lirayı geçecek",
+      "ozet": "Petrol fiyatlarındaki dalgalanmayla birlikte akaryakıt ürünlerinden motorine 3,09 lira fiyat artışı bekleniyor. Fiyat güncellemesiyle birlikte motorinin litresi; İstanbul, Ankara ve İzmir'de 90 lira eşiğini geçecek.",
+      "link": "https://www.ensonhaber.com/motorin-fiyatlarina-zam-geliyor-90-lirayi-gececek-h1587431",
+      "tarih": "2026-12-02T05:46:54.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Petrolde 100 dolar alarmı: Hürmüz'deki saldırılar fiyatları ateşledi",
       "ozet": "Petrol piyasasında jeopolitik gerilim ve arz endişeleri fiyatları yukarı taşımaya devam ediyor. Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar sonrası yükselişe geçen Brent petrolün varil fiyatı 95 doların ü...",
@@ -68,9 +145,9 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıta indirim gelecek mi? İşte 2 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "baslik": "Akaryakıta zam ya da indirim var mı? İşte 2 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-2-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-934751",
       "tarih": "2026-12-02T04:40:00.000Z",
       "kaynak": "EKONOMIM"
     },
@@ -80,13 +157,6 @@
       "link": "https://www.sozcu.com.tr/akaryakita-indirim-geliyor-tabelalar-degisecek-p386021",
       "tarih": "2026-12-02T04:38:07.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Çanakkale Boğazı'nda karaya oturan tanker kurtarıldı",
-      "ozet": "Çanakkale Boğazı'ndan geçen SENATOR isimli boş ham petrol tankeri, makine arızası nedeniyle sürüklenerek 1915 Çanakkale Köprüsü'nün ayağına sürttü. Ardından karaya oturan tanker kurtarılarak Şevketiye Demir Sahası'na ...",
-      "link": "https://www.ensonhaber.com/canakkale-bogazinda-karaya-oturan-tanker-kurtarildi-h1587420",
-      "tarih": "2026-12-02T04:35:12.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Akaryakıta indirim geliyor: Tarih belli oldu",
@@ -117,13 +187,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Bağdat ile IKBY arasında petrol sahaları ve sınır kapıları anlaşmazlığında mutabakat",
-      "ozet": "Irak merkezi hükümeti ile Irak Kürt Bölgesel Yönetimi (IKBY) arasında sınır kapıları ve petrol sahalarının Bağdat yönetimine devredilmesi konusunda yaşanan anlaşmazlıkların çözümü için düzenlenen Ulusal Diyalog Toplan...",
-      "link": "https://www.ekonomim.com/dunya/bagdat-ile-ikby-arasinda-petrol-sahalari-ve-sinir-kapilari-anlasmazliginda-mutabakat-haberi-934729",
-      "tarih": "2026-12-01T21:45:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran: Biz petrol ihraç edemiyorsak hiç kimse edememeli",
       "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD'nin deniz ablukasına tepki göstererek, \"Eğer biz petrol ihraç edemiyorsak, hiç kimse edememeli\" dedi. Kalibaf, abluka kaldırılmadığı sürece Hürmüz Boğazı'nı açmayacaklar...",
       "link": "https://www.bloomberght.com/iran-biz-petrol-ihrac-edemiyorsak-hic-kimse-edememeli-3796238",
@@ -136,13 +199,6 @@
       "link": "https://www.yenisafak.com/ekonomi/bakan-bayraktar-acikladi-osman-gazi-platformu-ne-zaman-devreye-girecek-4878610",
       "tarih": "2026-12-01T15:19:34.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "1915 Çanakkale Köprüsü'nde tehlikeli anlar: Petrol tankeri köprü ayağına sürttü",
-      "ozet": "Çanakkale Boğazı'ndan geçen 274 metre uzunluğundaki boş ham petrol tankeri, makine arızası nedeniyle sürüklenerek 1915 Çanakkale Köprüsü'nün ayağına sürttü. Olayın ardından boğaz trafiğe kapatıldı.",
-      "link": "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
-      "tarih": "2026-12-01T14:14:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "1 ay sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon haneyi ilgilendiriyor",
