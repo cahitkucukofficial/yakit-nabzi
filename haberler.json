@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-03T10:07:53.024Z",
+  "guncelleme": "2026-12-03T11:02:59.402Z",
   "kaynaklar": [
     "AKSAM",
     "HABER7",
@@ -9,7 +9,6 @@
     "SABAH",
     "EKONOMIM",
     "AA",
-    "ENSONHABER",
     "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
@@ -140,13 +139,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Hürmüz Boğazı’nda bir petrol tankeri daha mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nda izinsiz geçiş yapan bir petrol tankerinde mayına çarpması sonucu yangın çıktığını bildirdi.",
-      "link": "https://www.ensonhaber.com/hurmuz-bogazinda-bir-petrol-tankeri-daha-mayina-carpti-h1587891",
-      "tarih": "2026-12-03T09:15:18.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
       "baslik": "Kripto para piyasasında işler tersine döndü! Gözler Fed'in faiz kararında",
       "ozet": "Kripto para piyasasında günün ilk saatlerinde kaydedilen yükseliş yerini sert satışlara bıraktı. ABD'de açıklanan ekonomik verilerin ardından Fed'in faiz artırımına ilişkin beklentiler güçlenirken yüksek petrol fiyatl...",
       "link": "https://www.dunya.com/finans/haberler/kripto-para-piyasasinda-isler-tersine-dondu-gozler-fedin-faiz-kararinda-haberi-849770",
@@ -222,13 +214,6 @@
       "link": "https://www.sozcu.com.tr/alman-devinden-2027-piyasa-rehberi-iste-altin-petrol-borsa-ve-faiz-beklentileri-p386328",
       "tarih": "2026-12-03T06:12:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol fiyatlarında Hürmüz etkisi! Motorine zam, LPG'ye indirim kesinleşti",
-      "ozet": "Hürmüz Boğazı çevresindeki ticari gemi saldırılarıyla Brent petrol 95,53 dolara çıkarken, ABD’de stokların 422,2 milyon varile ulaşması yükselişi sınırladı. 3 Aralık gecesi motorine 3,09 TL zam, LPG’ye 4,22 TL indirim...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681826-petrol-fiyatlarinda-hurmuz-etkisi-motorine-zam-lpgye-indirim-kesinlesti",
-      "tarih": "2026-12-03T06:10:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Venezuela: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
@@ -354,6 +339,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-kasim-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560578",
       "tarih": "2026-11-30T06:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
+      "tarih": "2026-11-28T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
+      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
+      "tarih": "2026-11-27T10:03:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
