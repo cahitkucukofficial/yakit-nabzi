@@ -1,7 +1,6 @@
 {
-  "guncelleme": "2026-12-03T11:02:59.402Z",
+  "guncelleme": "2026-12-03T11:58:07.732Z",
   "kaynaklar": [
-    "AKSAM",
     "HABER7",
     "TRTHABER",
     "STAR",
@@ -76,13 +75,6 @@
   },
   "haberler": [
     {
-      "baslik": "Petrol ve gazda yeni dönem! Türkiye üçüncü safhaya geçiyor",
-      "ozet": "Türkiye, petrol ve doğal gaz aramacılığında yerlileştirdiği kritik ekipman ve yazılımların ardından üçüncü aşamaya geçiyor. \"Milli Teknolojiler Zirvesi\"nde konuşan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar,...",
-      "link": "https://www.aksam.com.tr/ekonomi/petrol-ve-gazda-yeni-donem-turkiye-ucuncu-safhaya-geciyor/haber-1719373",
-      "tarih": "2026-12-03T10:03:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Kerem Kazaz'ın Türkiye Ralli Şampiyonası'ndaki üst üste üçüncü zaferi kutlandı",
       "ozet": "Türkiye’nin en genç ralli şampiyonu olan Team Petrol Ofisi pilotu ve Red Bull sporcusu Kerem Kazaz’ın üst üste üçüncü Türkiye ralli şampiyonluğu, İstanbul’da düzenlenen özel bir gecede kutlandı.",
       "link": "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
@@ -146,13 +138,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Dr. Nuri Sevgen’den piyasa analizi: Borsa İstanbul, Fed ve emtia piyasasında son durum",
-      "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Anadolu Yatırım ile Piyasalarda Açılışa Doğru programında; Borsa İstanbul'daki kritik teknik seviyeleri, ABD Merkez Bankası (Fed) faiz kararı beklentilerini ve emtia p...",
-      "link": "https://www.ekonomim.com/ekonomi/dr-nuri-sevgenden-piyasa-analizi-borsa-istanbul-fed-ve-emtia-piyasasinda-son-durum-haberi-935104",
-      "tarih": "2026-12-03T08:12:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Macaristan, Türkiye ile gaz anlaşmasını 2027'yi kapsayacak şekilde yenilemeyi hedefliyor",
       "ozet": "MVM ONEnergy Genel Müdür Yardımcısı Laszlo Fritsch, Boru Hatları ile Petrol Taşıma AŞ (BOTAŞ) ile yürürlükte olan doğal gaz tedarik sözleşmesini en az 2027'yi kapsayacak şekilde yenilemeyi planladıklarını belirtti.",
       "link": "https://www.aa.com.tr/tr/ekonomi/macaristan-turkiye-ile-gaz-anlasmasini-2027yi-kapsayacak-sekilde-yenilemeyi-hedefliyor/4146240",
@@ -188,13 +173,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Brent petrol 95 doların altında!",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 94,90 dolardan işlem görüyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681841-brent-petrol-95-dolarin-altinda",
-      "tarih": "2026-12-03T06:38:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Akaryakıtta tabela yine değişti: Birine indirim diğerine zam İşte il il güncel benzin motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarına yansırken motorinin litre fiyatına 3,09 TL zam, LPG'ye ise 4,20 TL indirim geldi. Gece yarısından itibaren geçerli olan yeni fiyat tarifesin...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabela-yine-degisti-birine-indirim-digerine-zam-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4879296",
@@ -202,11 +180,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Brent petrolün varili 94,90 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 94,90 dolardan işlem görüyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9490-dolardan-islem-goruyor-965284.html",
-      "tarih": "2026-12-03T06:33:00.000Z",
-      "kaynak": "TRTHABER"
+      "baslik": "Akaryakıt fiyatları son durum: 3 Aralık 2026 İstanbul, Ankara ve İzmir’de benzin, motorin ve LPG kaç TL?",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Motorinin litre fiyatına yaklaşık 3 lira 10 kuruş zam yapılırken, LPG'ye ise yaklaşık 4 lira 20 kuruş indirim geldi. Güncel fiyatlar ...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-fiyatlari-son-durum-3-aralik-2026-istanbul-ankara-ve-izmirde-benzin-motorin-ve-lpg-kac-tl-4879289",
+      "tarih": "2026-12-03T06:32:37.000Z",
+      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Alman devinden 2027 piyasa rehberi! İşte altın, petrol, borsa ve faiz beklentileri...",
@@ -353,6 +331,13 @@
       "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
       "tarih": "2026-11-27T10:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
+      "tarih": "2026-11-27T06:32:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
