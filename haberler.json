@@ -1,19 +1,21 @@
 {
-  "guncelleme": "2026-12-03T09:12:46.287Z",
+  "guncelleme": "2026-12-03T10:07:53.024Z",
   "kaynaklar": [
     "AKSAM",
+    "HABER7",
+    "TRTHABER",
+    "STAR",
+    "DUNYA",
+    "SABAH",
     "EKONOMIM",
     "AA",
-    "DUNYA",
+    "ENSONHABER",
     "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
-    "HABER7",
-    "TRTHABER",
     "BLOOMBERGHT",
     "HABERTURK",
-    "BIRGUN",
-    "STAR"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -75,11 +77,81 @@
   },
   "haberler": [
     {
-      "baslik": "Karar bir kaç gün içinde açıklanacak! Türkiye ile doğal gaz anlaşmasını uzatmak istiyorlar",
-      "ozet": "Macaristan devlet enerji şirketi MVM Grubu'nun iştiraki MVM ONEnergy Genel Müdür Yardımcısı Laszlo Fritsch, Boru Hatları ile Petrol Taşıma AŞ (BOTAŞ) ile yürürlükte olan doğal gaz tedarik sözleşmesini en az 2027'yi ka...",
-      "link": "https://www.aksam.com.tr/ekonomi/kara-bir-kac-gun-icinde-aciklanacak-turkiye-ile-dogal-gaz-anlasmasini-uzatmak-istiyorlar/haber-1719344",
-      "tarih": "2026-12-03T08:28:00.000Z",
+      "baslik": "Petrol ve gazda yeni dönem! Türkiye üçüncü safhaya geçiyor",
+      "ozet": "Türkiye, petrol ve doğal gaz aramacılığında yerlileştirdiği kritik ekipman ve yazılımların ardından üçüncü aşamaya geçiyor. \"Milli Teknolojiler Zirvesi\"nde konuşan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar,...",
+      "link": "https://www.aksam.com.tr/ekonomi/petrol-ve-gazda-yeni-donem-turkiye-ucuncu-safhaya-geciyor/haber-1719373",
+      "tarih": "2026-12-03T10:03:00.000Z",
       "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Kerem Kazaz'ın Türkiye Ralli Şampiyonası'ndaki üst üste üçüncü zaferi kutlandı",
+      "ozet": "Türkiye’nin en genç ralli şampiyonu olan Team Petrol Ofisi pilotu ve Red Bull sporcusu Kerem Kazaz’ın üst üste üçüncü Türkiye ralli şampiyonluğu, İstanbul’da düzenlenen özel bir gecede kutlandı.",
+      "link": "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
+      "tarih": "2026-12-03T09:58:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "TPAO'nun yerlileştirme kapsamındaki alımlarıyla yüzde 35 tasarruf sağlandı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının TPAO geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını ve bu alımlard...",
+      "link": "https://www.trthaber.com/haber/ekonomi/tpaonun-yerlilestirme-kapsamindaki-alimlariyla-yuzde-35-tasarruf-saglandi-965321.html",
+      "tarih": "2026-12-03T09:45:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Dışa bağımlılığı azaltacak önemli adım! Türkiye petrol ve gazda üçüncü aşamaya geçiyor",
+      "ozet": "Hidrokarbon sondajında kullanılan uzaktan kumandalı su altı araçları ile kara sondaj kuleleri gibi kritik ekipmanları yerlileştirdiklerini, sismik veri işleme yazılımıyla da hidrokarbon aramacılığında teknoloji alanın...",
+      "link": "https://www.star.com.tr/ekonomi/disa-bagimliligi-azaltacak-onemli-adim-turkiye-petrol-ve-gazda-ucuncu-asamaya-geciyor-haber-2057408/",
+      "tarih": "2026-12-03T09:37:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Bakan Bayraktar: TPAO'nun yerli alımlarında yüzde 35 tasarruf sağladık",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarının 2025'te 1 milyar 261 milyon liraya ulaştığını ve bu alımlarda ortalama yüzde 35 tasarruf sağlandığını açıkladı. Bay...",
+      "link": "https://www.dunya.com/enerji/bakan-bayraktar-tpaonun-yerli-alimlarinda-yuzde-35-tasarruf-sagladik-haberi-849772",
+      "tarih": "2026-12-03T09:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Bakan Bayraktar açıkladı: Enerjide dışa bağımlılığı azaltacak hamle! TPAO'nun yerli alımları 1,2 milyar lirayı buldu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-enerjide-disa-bagimliligi-azaltacak-hamle-tpaonun-yerli-alimlari-12-milyar-lirayi-buldu-7714509",
+      "tarih": "2026-12-03T09:30:03.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Bakan Bayraktar açıkladı: TPAO'nun yerlileştirme alımları 1,2 milyar liraya yükseldi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) yerlileştirme çalışmaları kapsamında geçen yıl 23 projede toplam 1 milyar 261 milyon liralık alım gerçekleştirdiğini ...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/bakan-bayraktar-acikladi-tpaonun-yerlilestirme-alimlari-12-milyar-liraya-yukseldi-haberi-935127",
+      "tarih": "2026-12-03T09:26:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Bakan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarında yüzde 35 tasarruf sağlandığını bildirdi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Bayraktar, \"Türkiye Petrolleri'nin yerlileştirme kapsamındaki alımları 2020'de sadece 87 milyon liraydı. 2025'te 23 proje için bu tutar 1 milyar 261 milyon liraya ulaştı.\" dedi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-tpaonun-yerlilestirme-kapsamindaki-alimlarinda-yuzde-35-tasarruf-saglandigini-bildirdi/4146431",
+      "tarih": "2026-12-03T09:22:22.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir petrol tankeri deniz mayınına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izin verilmeyen\" güzergahtan geçmeye çalışan bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-petrol-tankeri-deniz-mayinina-carparak-patladi-965317.html",
+      "tarih": "2026-12-03T09:17:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Hürmüz Boğazı’nda bir petrol tankeri daha mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nda izinsiz geçiş yapan bir petrol tankerinde mayına çarpması sonucu yangın çıktığını bildirdi.",
+      "link": "https://www.ensonhaber.com/hurmuz-bogazinda-bir-petrol-tankeri-daha-mayina-carpti-h1587891",
+      "tarih": "2026-12-03T09:15:18.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Kripto para piyasasında işler tersine döndü! Gözler Fed'in faiz kararında",
+      "ozet": "Kripto para piyasasında günün ilk saatlerinde kaydedilen yükseliş yerini sert satışlara bıraktı. ABD'de açıklanan ekonomik verilerin ardından Fed'in faiz artırımına ilişkin beklentiler güçlenirken yüksek petrol fiyatl...",
+      "link": "https://www.dunya.com/finans/haberler/kripto-para-piyasasinda-isler-tersine-dondu-gozler-fedin-faiz-kararinda-haberi-849770",
+      "tarih": "2026-12-03T09:00:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Dr. Nuri Sevgen’den piyasa analizi: Borsa İstanbul, Fed ve emtia piyasasında son durum",
@@ -94,13 +166,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/macaristan-turkiye-ile-gaz-anlasmasini-2027yi-kapsayacak-sekilde-yenilemeyi-hedefliyor/4146240",
       "tarih": "2026-12-03T08:02:59.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "TÜİK açıkladı! Kasımda en çok neye zam geldi, ne ucuzladı?",
-      "ozet": "Türkiye İstatistik Kurumu'nun (TÜİK) kasım ayı enflasyon verilerini açıklamasıyla fiyatı en fazla artan ve düşen ürünler de belli oldu. Geçen ay bazı ürünlerde fiyat artışı yüzde 23'ü aşarken bazılarında yüzde 13'ü ge...",
-      "link": "https://www.dunya.com/ekonomi/tuik-acikladi-kasimda-en-cok-neye-zam-geldi-ne-ucuzladi-haberi-849750",
-      "tarih": "2026-12-03T07:46:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Brent petrol 94,90 dolardan işlem görüyor: ABD'de stoklar arttı",
@@ -229,13 +294,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Türkiye petrol ve doğal gazda vites artırıyor! Bakan Bayraktar: Enerji bağımsızlığımız bizim Kızılelmamız",
-      "ozet": "Dünyanın enerjide büyük bir krizden geçtiğini ifade eden, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Türkiye olarak yatırımlarımızı sürdürüyoruz. Türkiye'nin enerji arz güvenliği ilk önceliğimizdir. Türkiy...",
-      "link": "https://www.star.com.tr/ekonomi/turkiye-petrol-ve-dogal-gazda-vites-artiriyor-bakan-bayraktar-enerji-bagimsizligimiz-bizim-haber-2057274/",
-      "tarih": "2026-12-02T16:59:00.000Z",
-      "kaynak": "STAR"
-    },
-    {
       "baslik": "AB'de elektrikli satışları benzinlileri geçti",
       "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı",
       "link": "https://www.haberturk.com/ekonomi/ab-de-elektrikli-arac-satislari-benzinlileri-gecti-3931789",
@@ -271,13 +329,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Motorine fiyat artışı geliyor",
-      "ozet": "Akaryakıt fiyatlarındaki dalgalanma sürüyor; motorine bu hafta içinde ikinci kez fiyat artışı yansıtılması bekleniyor. G...",
-      "link": "https://www.sozcu.com.tr/motorine-fiyat-artisi-geliyor-p386039",
-      "tarih": "2026-12-02T05:59:26.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
       "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
@@ -303,41 +354,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Kasım 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-kasim-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560578",
       "tarih": "2026-11-30T06:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesirtesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
-      "tarih": "2026-11-28T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
-      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
-      "tarih": "2026-11-27T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
-      "tarih": "2026-11-27T06:32:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarına indirim geldi: Akaryakıtta gözler şimdi benzinde",
-      "ozet": "Akaryakıt fiyatlarında peş peşe indirimler yaşanırken benzin için de yeni bir düşüş beklentisi oluştu. Küresel petrol piyasalarındaki gelişmelerin pompaya yansımasıyla sürücüleri önümüzdeki günlerde yeni fiyat değişik...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-indirim-geldi-akaryakitta-gozler-simdi-benzinde-2559526",
-      "tarih": "2026-11-26T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine indirim geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-kasim-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559520",
-      "tarih": "2026-11-26T06:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
