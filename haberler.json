@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-03T03:41:44.827Z",
+  "guncelleme": "2026-12-03T04:36:57.900Z",
   "kaynaklar": [
-    "SOZCU",
     "DUNYA",
+    "SOZCU",
     "BIRGUN",
     "ENSONHABER",
     "AA",
+    "SABAH",
     "STAR",
     "HABERTURK",
-    "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
     "CUMHURIYET"
@@ -53,6 +53,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (3 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Akaryakıtta zam ve indirim bir arada geldi. Motorinin litre fiyatı 3,09 TL artarken, LPG'...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-3-aralik-2026-haberi-849709",
+      "tarih": "2026-12-03T04:23:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Brent petrol 95 doları aştı",
       "ozet": "Hürmüz Boğazı çevresinde ticari gemilere yönelik saldırıların arz endişelerini artırmasıyla petrol fiyatları yükselişini...",
@@ -101,6 +108,13 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/venezuela-gecici-devlet-baskani-rodriguez-16-ulkeden-44-sirketle-85-petrol-anlasmasi-imzaladik/4145942",
       "tarih": "2026-12-02T19:29:56.000Z",
       "kaynak": "AA"
+    },
+    {
+      "baslik": "Terörden temizlendi petrol fışkırıyor",
+      "ozet": "SABAH Cumhurbaşkanı Recep Tayyip Erdoğan'ın bir süre önce müjdesini verdiği Gabar'daki 136 milyon varillik petrol sahaları görüntüledi. TPAO tarafından geçtiğimiz ekim ayında üretime alınan sahaların,...Devamı için tı...",
+      "link": "https://www.sabah.com.tr/ekonomi/terorden-temizlendi-petrol-fiskiriyor-7714121",
+      "tarih": "2026-12-02T18:52:58.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Türkiye petrol ve doğal gazda vites artırıyor! Bakan Bayraktar: Enerji bağımsızlığımız bizim Kızılelmamız",
