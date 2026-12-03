@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-03T13:48:26.505Z",
+  "guncelleme": "2026-12-03T14:43:34.087Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "TRTHABER",
     "STAR",
@@ -72,6 +73,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Fed'in yeni faiz hamlesi dünya ekonomisini nasıl etkileyecek?",
+      "ozet": "ABD Merkez Bankasının aralık ayındaki faiz toplantısı öncesinde piyasalarda faiz artırımı beklentisi güçlendi. Enflasyonun hedef seviyenin üzerinde kalması ve istihdam piyasasının dirençli görünümü, Fed'in para politi...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/fedin-yeni-faiz-hamlesi-dunya-ekonomisini-nasil-etkileyecek-galeri-935217",
+      "tarih": "2026-12-03T14:30:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Citigroup altın fiyatı tahminlerini sert düşürdü",
+      "ozet": "Citigroup, 2027 yılına ilişkin emtia piyasası görünümünde değerli metal fiyatlarına yönelik tahminlerini önemli ölçüde düşürdü. Ons altında kısa vadeli fiyat hedefini 4.500 dolardan 3.700 dolara, gümüşte ise 70 dolard...",
+      "link": "https://www.ekonomim.com/finans/haberler/altin/citigroup-altin-fiyati-tahminlerini-sert-dusurdu-haberi-935208",
+      "tarih": "2026-12-03T14:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Kerem Kazaz'ın Türkiye Ralli Şampiyonası'ndaki üst üste üçüncü zaferi kutlandı",
       "ozet": "Türkiye’nin en genç ralli şampiyonu olan Team Petrol Ofisi pilotu ve Red Bull sporcusu Kerem Kazaz’ın üst üste üçüncü Türkiye ralli şampiyonluğu, İstanbul’da düzenlenen özel bir gecede kutlandı.",
