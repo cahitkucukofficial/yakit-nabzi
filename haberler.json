@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-03T21:13:42.767Z",
+  "guncelleme": "2026-12-03T22:08:50.997Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "YENISAFAK",
+    "SABAH",
     "AA",
     "CUMHURIYET",
     "SOZCU",
-    "BLOOMBERGHT",
     "HABERTURK",
     "BIRGUN"
   ],
@@ -23,6 +24,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Bayraktar: Kalıcı mıknatıs üretimi için dörtlü konsorsiyum planlıyoruz",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2040'ta Türkiye'yi enerjide bağımsız hale getirmeyi hedeflediklerini açıkladı. Bayraktar, yenilenebilir enerjiden petrol ve doğalgaz üretimine uzanan dönüşüm için ...",
+      "link": "https://www.bloomberght.com/bayraktar-kalici-miknatis-uretimi-icin-dortlu-konsorsiyum-planliyoruz-3796512",
+      "tarih": "2026-12-03T21:15:33.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "918 bin TL'ye varan indirimle listelendi: Toyota aralık ayı tarifesini açıkladı",
       "ozet": "Toyota aralık ayı fiyat listesiyle benzinli Corolla, Corolla Hybrid ve Corolla Cross Hybrid modellerinde güncel kampanya rakamlarını duyurdu. Liste fiyatlarına kıyasla 918 bin TL'ye ulaşan indirim avantajları ve engel...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/918-bin-tlye-varan-indirimle-listelendi-toyota-aralik-ayi-tarifesini-acikladi-4879665",
@@ -35,6 +43,13 @@
       "link": "https://www.yenisafak.com/ekonomi/irakin-necef-kentinde-yeni-petrol-kesfi-yapildi-4879624",
       "tarih": "2026-12-03T17:12:16.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Bakan Bayraktar açıkladı: Enerjide dışa bağımlılığı azaltacak hamle! TPAO'nun yerli alımları 1,2 milyar lirayı buldu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-enerjide-disa-bagimliligi-azaltacak-hamle-tpaonun-yerli-alimlari-12-milyar-lirayi-buldu-7714509",
+      "tarih": "2026-12-03T09:30:03.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Bakan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarında yüzde 35 tasarruf sağlandığını bildirdi",
@@ -145,13 +160,6 @@
       "baslik": "İktidarın COP31 çelişkisi: Zirve sürerken 11 fosil yakıt projesine kapı açıldı",
       "ozet": "Antalya'daki COP31 zirvesinde iklim kriziyle mücadele mesajları veren iktidar, aynı günlerde fosil yakıt yatırımlarına hız verdi. Zirvenin başladığı 9 Kasım'dan bu yana tarım arazileri, meralar ve su havzalarını kapsa...",
       "link": "https://www.birgun.net/haber/iktidarin-cop31-celiskisi-zirve-surerken-11-fosil-yakit-projesine-kapi-acildi-749826",
-      "tarih": "2026-12-03T02:00:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Irak'ta zoraki anlaşma: Dört başlıktan üçünde uzlaşıldı",
-      "ozet": "Bağdat yönetiminin havalimanı yasakları ve artan gerilimin ardından yapılan \"Ulusal Diyalog\" toplantısında dört başlıktan üçünde uzlaşma sağlandı. Tartışmalı bölgelerdeki petrol sahaları federal hükümete devredilirken...",
-      "link": "https://www.birgun.net/haber/irak-ta-zoraki-anlasma-dort-basliktan-ucunde-uzlasildi-749847",
       "tarih": "2026-12-03T02:00:00.000Z",
       "kaynak": "BIRGUN"
     },
