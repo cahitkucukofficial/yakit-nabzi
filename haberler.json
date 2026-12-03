@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-03T16:33:52.854Z",
+  "guncelleme": "2026-12-03T17:29:00.901Z",
   "kaynaklar": [
+    "YENISAFAK",
     "AKSAM",
     "EKONOMIM",
     "TRTHABER",
     "STAR",
     "SABAH",
     "AA",
-    "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
     "BLOOMBERGHT",
@@ -74,6 +74,13 @@
   },
   "haberler": [
     {
+      "baslik": "Irak'ta yeni petrol rezervi tespiti: Necef'te 3 ila 4 milyar varil rezerv tahmin ediliyor",
+      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını duyurdu.",
+      "link": "https://www.yenisafak.com/ekonomi/irakin-necef-kentinde-yeni-petrol-kesfi-yapildi-4879624",
+      "tarih": "2026-12-03T17:12:16.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "Ukrayna'dan Tataristan'daki petrol rafinerisine saldırı",
       "ozet": "Ukrayna Genelkurmay Başkanlığı, Rusya'ya bağlı Tataristan Cumhuriyeti'ndeki Nijnekamsk şehrinde bulunan Taneko petrol rafinerisinin hedef alındığını açıkladı. Hedeflerin vurulduğu doğrulandı.",
       "link": "https://www.aksam.com.tr/dunya/ukraynadan-tataristandaki-petrol-rafinerisine-saldiri/haber-1719472",
@@ -121,13 +128,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-tpaonun-yerlilestirme-kapsamindaki-alimlarinda-yuzde-35-tasarruf-saglandigini-bildirdi/4146431",
       "tarih": "2026-12-03T09:22:22.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir petrol tankeri deniz mayınına çarparak patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde \"izin verilmeyen\" güzergahtan geçmeye çalışan bir petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-petrol-tankeri-deniz-mayinina-carparak-patladi-965317.html",
-      "tarih": "2026-12-03T09:17:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Macaristan, Türkiye ile gaz anlaşmasını 2027'yi kapsayacak şekilde yenilemeyi hedefliyor",
