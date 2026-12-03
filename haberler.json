@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-03T15:38:46.294Z",
+  "guncelleme": "2026-12-03T16:33:52.854Z",
   "kaynaklar": [
+    "AKSAM",
     "EKONOMIM",
     "TRTHABER",
     "STAR",
@@ -72,6 +73,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Ukrayna'dan Tataristan'daki petrol rafinerisine saldırı",
+      "ozet": "Ukrayna Genelkurmay Başkanlığı, Rusya'ya bağlı Tataristan Cumhuriyeti'ndeki Nijnekamsk şehrinde bulunan Taneko petrol rafinerisinin hedef alındığını açıkladı. Hedeflerin vurulduğu doğrulandı.",
+      "link": "https://www.aksam.com.tr/dunya/ukraynadan-tataristandaki-petrol-rafinerisine-saldiri/haber-1719472",
+      "tarih": "2026-12-03T16:31:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Fed'in yeni faiz hamlesi dünya ekonomisini nasıl etkileyecek?",
       "ozet": "ABD Merkez Bankasının aralık ayındaki faiz toplantısı öncesinde piyasalarda faiz artırımı beklentisi güçlendi. Enflasyonun hedef seviyenin üzerinde kalması ve istihdam piyasasının dirençli görünümü, Fed'in para politi...",
