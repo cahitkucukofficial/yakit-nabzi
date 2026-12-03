@@ -1,10 +1,7 @@
 {
-  "guncelleme": "2026-12-03T20:14:33.785Z",
+  "guncelleme": "2026-12-03T21:13:42.767Z",
   "kaynaklar": [
-    "AKSAM",
     "YENISAFAK",
-    "EKONOMIM",
-    "SABAH",
     "AA",
     "CUMHURIYET",
     "SOZCU",
@@ -14,69 +11,23 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 3.1,
-      "tarih": "2026-12-04",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-04"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "SOZCU",
-          "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
-          "tarih": "2026-12-04"
-        }
-      ],
-      "kaynakBaslik": "Motorine 3,10 lira fiyat artışı, LPG’ye 4,20 lira indirim",
-      "kaynak": "SOZCU",
-      "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279"
+      "expected": false
     },
     "benzin": {
       "expected": false
     },
     "lpg": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 4.2,
-      "tarih": "2026-12-04",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-04"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "SOZCU",
-          "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
-          "tarih": "2026-12-04"
-        }
-      ],
-      "kaynakBaslik": "Motorine 3,10 lira fiyat artışı, LPG’ye 4,20 lira indirim",
-      "kaynak": "SOZCU",
-      "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279"
+      "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "belirsiz",
-      "baslik": "Akaryakıtta tabela yine değişti: Birine indirim diğerine zam İşte il il güncel benzin motorin ve LPG fiyatları",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabela-yine-degisti-birine-indirim-digerine-zam-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4879296",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-03T06:37:15.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
-      "baslik": "Türkiye enerjide dışa bağımlılığı azaltıyor! 2028'de 17 milyon haneye yerli gaz hedefi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2028 yılında 17 milyon evin doğal gaz ihtiyacının yerli kaynaklardan karşılanacağını açıkladı. Bayraktar, 2040 yılında Türkiye Petrollerini günlük 1,7 milyon varil...",
-      "link": "https://www.aksam.com.tr/guncel/turkiye-enerjide-disa-bagimliligi-azaltiyor-2028de-17-milyon-haneye-yerli-gaz-hedefi/haber-1719483",
-      "tarih": "2026-12-03T18:26:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "918 bin TL'ye varan indirimle listelendi: Toyota aralık ayı tarifesini açıkladı",
+      "ozet": "Toyota aralık ayı fiyat listesiyle benzinli Corolla, Corolla Hybrid ve Corolla Cross Hybrid modellerinde güncel kampanya rakamlarını duyurdu. Liste fiyatlarına kıyasla 918 bin TL'ye ulaşan indirim avantajları ve engel...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/918-bin-tlye-varan-indirimle-listelendi-toyota-aralik-ayi-tarifesini-acikladi-4879665",
+      "tarih": "2026-12-03T21:11:39.000Z",
+      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Irak'ta yeni petrol rezervi tespiti: Necef'te 3 ila 4 milyar varil rezerv tahmin ediliyor",
@@ -84,27 +35,6 @@
       "link": "https://www.yenisafak.com/ekonomi/irakin-necef-kentinde-yeni-petrol-kesfi-yapildi-4879624",
       "tarih": "2026-12-03T17:12:16.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Fed'in yeni faiz hamlesi dünya ekonomisini nasıl etkileyecek?",
-      "ozet": "ABD Merkez Bankasının aralık ayındaki faiz toplantısı öncesinde piyasalarda faiz artırımı beklentisi güçlendi. Enflasyonun hedef seviyenin üzerinde kalması ve istihdam piyasasının dirençli görünümü, Fed'in para politi...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/fedin-yeni-faiz-hamlesi-dunya-ekonomisini-nasil-etkileyecek-galeri-935217",
-      "tarih": "2026-12-03T14:30:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Citigroup altın fiyatı tahminlerini sert düşürdü",
-      "ozet": "Citigroup, 2027 yılına ilişkin emtia piyasası görünümünde değerli metal fiyatlarına yönelik tahminlerini önemli ölçüde düşürdü. Ons altında kısa vadeli fiyat hedefini 4.500 dolardan 3.700 dolara, gümüşte ise 70 dolard...",
-      "link": "https://www.ekonomim.com/finans/haberler/altin/citigroup-altin-fiyati-tahminlerini-sert-dusurdu-haberi-935208",
-      "tarih": "2026-12-03T14:00:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Bakan Bayraktar açıkladı: Enerjide dışa bağımlılığı azaltacak hamle! TPAO'nun yerli alımları 1,2 milyar lirayı buldu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını...Devamı içi...",
-      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-enerjide-disa-bagimliligi-azaltacak-hamle-tpaonun-yerli-alimlari-12-milyar-lirayi-buldu-7714509",
-      "tarih": "2026-12-03T09:30:03.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Bakan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarında yüzde 35 tasarruf sağlandığını bildirdi",
