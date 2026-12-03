@@ -1,6 +1,9 @@
 {
-  "guncelleme": "2026-12-03T08:17:29.725Z",
+  "guncelleme": "2026-12-03T09:12:46.287Z",
   "kaynaklar": [
+    "AKSAM",
+    "EKONOMIM",
+    "AA",
     "DUNYA",
     "YENISAFAK",
     "CUMHURIYET",
@@ -10,8 +13,6 @@
     "BLOOMBERGHT",
     "HABERTURK",
     "BIRGUN",
-    "AA",
-    "SABAH",
     "STAR"
   ],
   "beklenti": {
@@ -73,6 +74,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Karar bir kaç gün içinde açıklanacak! Türkiye ile doğal gaz anlaşmasını uzatmak istiyorlar",
+      "ozet": "Macaristan devlet enerji şirketi MVM Grubu'nun iştiraki MVM ONEnergy Genel Müdür Yardımcısı Laszlo Fritsch, Boru Hatları ile Petrol Taşıma AŞ (BOTAŞ) ile yürürlükte olan doğal gaz tedarik sözleşmesini en az 2027'yi ka...",
+      "link": "https://www.aksam.com.tr/ekonomi/kara-bir-kac-gun-icinde-aciklanacak-turkiye-ile-dogal-gaz-anlasmasini-uzatmak-istiyorlar/haber-1719344",
+      "tarih": "2026-12-03T08:28:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Dr. Nuri Sevgen’den piyasa analizi: Borsa İstanbul, Fed ve emtia piyasasında son durum",
+      "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Anadolu Yatırım ile Piyasalarda Açılışa Doğru programında; Borsa İstanbul'daki kritik teknik seviyeleri, ABD Merkez Bankası (Fed) faiz kararı beklentilerini ve emtia p...",
+      "link": "https://www.ekonomim.com/ekonomi/dr-nuri-sevgenden-piyasa-analizi-borsa-istanbul-fed-ve-emtia-piyasasinda-son-durum-haberi-935104",
+      "tarih": "2026-12-03T08:12:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Macaristan, Türkiye ile gaz anlaşmasını 2027'yi kapsayacak şekilde yenilemeyi hedefliyor",
+      "ozet": "MVM ONEnergy Genel Müdür Yardımcısı Laszlo Fritsch, Boru Hatları ile Petrol Taşıma AŞ (BOTAŞ) ile yürürlükte olan doğal gaz tedarik sözleşmesini en az 2027'yi kapsayacak şekilde yenilemeyi planladıklarını belirtti.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/macaristan-turkiye-ile-gaz-anlasmasini-2027yi-kapsayacak-sekilde-yenilemeyi-hedefliyor/4146240",
+      "tarih": "2026-12-03T08:02:59.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "TÜİK açıkladı! Kasımda en çok neye zam geldi, ne ucuzladı?",
       "ozet": "Türkiye İstatistik Kurumu'nun (TÜİK) kasım ayı enflasyon verilerini açıklamasıyla fiyatı en fazla artan ve düşen ürünler de belli oldu. Geçen ay bazı ürünlerde fiyat artışı yüzde 23'ü aşarken bazılarında yüzde 13'ü ge...",
@@ -207,13 +229,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Terörden temizlendi petrol fışkırıyor",
-      "ozet": "SABAH Cumhurbaşkanı Recep Tayyip Erdoğan'ın bir süre önce müjdesini verdiği Gabar'daki 136 milyon varillik petrol sahaları görüntüledi. TPAO tarafından geçtiğimiz ekim ayında üretime alınan sahaların,...Devamı için tı...",
-      "link": "https://www.sabah.com.tr/ekonomi/terorden-temizlendi-petrol-fiskiriyor-7714121",
-      "tarih": "2026-12-02T18:52:58.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Türkiye petrol ve doğal gazda vites artırıyor! Bakan Bayraktar: Enerji bağımsızlığımız bizim Kızılelmamız",
       "ozet": "Dünyanın enerjide büyük bir krizden geçtiğini ifade eden, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Türkiye olarak yatırımlarımızı sürdürüyoruz. Türkiye'nin enerji arz güvenliği ilk önceliğimizdir. Türkiy...",
       "link": "https://www.star.com.tr/ekonomi/turkiye-petrol-ve-dogal-gazda-vites-artiriyor-bakan-bayraktar-enerji-bagimsizligimiz-bizim-haber-2057274/",
@@ -235,46 +250,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Akaryakıt tabelaları bu gece yarısı değişiyor: Birine indirim birine zam gelecek",
-      "ozet": "Orta Doğu’da tırmanan jeopolitik gerilim ve Hürmüz Boğazı’ndan gelen son gelişmeler, küresel petrol piyasasını hareketlendirerek Brent petrolü son iki haftanın en yüksek seviyesine taşıdı. Küresel piyasalardaki bu yük...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-bu-gece-yarisi-degisiyor-birine-indirim-birine-zam-gelecek-iste-il-il-benzin-lpg-ve-motorin-litre-fiyati-4878855",
-      "tarih": "2026-12-02T08:10:17.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "WSJ: İran, ABD ablukasını aşarak petrolü ülkeden çıkarıyor",
-      "ozet": "İran'ın, ABD'nin Hürmüz Boğazı'nda uyguladığı deniz ablukasını aşarak ülkeden petrol ve yakıt çıkarmak için kara ve deniz yollarını kullandığı öne sürüldü.",
-      "link": "https://www.bloomberght.com/wsj-iran-abd-ablukasini-asarak-petrolu-ulkeden-cikariyor-3796301",
-      "tarih": "2026-12-02T08:06:37.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "WSJ: İran petrolü ABD'nin Hürmüz Boğazı'ndaki ablukasını kara ve deniz yoluyla aşarak ülkeden çıkarıyor",
-      "ozet": "Wall Street Journal'ın haberine göre İran, ABD'nin Hürmüz Boğazı'nda uyguladığı deniz ablukasını aşarak ülkeden petrol ve yakıt çıkarmak için kara ve deniz yollarını kullanıyor. Sevkiyatların değeri yaklaşık 1 milyar ...",
-      "link": "https://www.yenisafak.com/dunya/iranin-abd-ablukasini-astigi-one-suruldu-4878848",
-      "tarih": "2026-12-02T08:05:21.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
       "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
       "tarih": "2026-12-02T07:56:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "AB'de bataryalı elektrikli araç satışları ilk kez benzinlileri geride bıraktı",
-      "ozet": "Ember'in verilerine göre Avrupa Birliği'nde Ekim 2025-Ekim 2026 döneminde 2,6 milyon bataryalı elektrikli araç satıldı, benzinli araç satışları ise 2,5 milyonda kaldı. Elektrikli araçlar yeni tescillerin yüzde 23'ünü ...",
-      "link": "https://www.yenisafak.com/ekonomi/abde-elektrikli-arac-satislari-benzinlileri-gecti-4878839",
-      "tarih": "2026-12-02T07:45:20.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
-      "ozet": "Avrupa Birliği'nde (AB) bataryalı elektrikli araçlar Ekim 2025-Ekim 2026 döneminde 2,6 milyonla ilk kez benzinli araçlardan daha fazla satıldı.",
-      "link": "https://www.bloomberght.com/ab-de-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-3796299",
-      "tarih": "2026-12-02T07:37:50.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -351,6 +331,13 @@
       "ozet": "Akaryakıt fiyatlarında peş peşe indirimler yaşanırken benzin için de yeni bir düşüş beklentisi oluştu. Küresel petrol piyasalarındaki gelişmelerin pompaya yansımasıyla sürücüleri önümüzdeki günlerde yeni fiyat değişik...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-indirim-geldi-akaryakitta-gozler-simdi-benzinde-2559526",
       "tarih": "2026-11-26T06:35:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine indirim geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-kasim-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559520",
+      "tarih": "2026-11-26T06:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
