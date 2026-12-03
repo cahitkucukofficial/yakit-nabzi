@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-12-03T02:51:33.717Z",
+  "guncelleme": "2026-12-03T03:41:44.827Z",
   "kaynaklar": [
-    "BIRGUN",
     "SOZCU",
+    "DUNYA",
+    "BIRGUN",
     "ENSONHABER",
     "AA",
     "STAR",
@@ -52,6 +53,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrol 95 doları aştı",
+      "ozet": "Hürmüz Boğazı çevresinde ticari gemilere yönelik saldırıların arz endişelerini artırmasıyla petrol fiyatları yükselişini...",
+      "link": "https://www.sozcu.com.tr/brent-95-dolari-asti-abd-stoklari-yukselisi-frenledi-p386288",
+      "tarih": "2026-12-03T03:36:02.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrolde yükseliş üçüncü güne taşındı: ABD'den gelen veri fiyatları frenledi",
+      "ozet": "Hürmüz Boğazı çevresinde ticari gemilere yönelik saldırıların petrol arzına ilişkin endişeleri artırmasıyla Brent petrol 95 doların üzerine çıktı. ABD'nin ham petrol stoklarında beklentileri aşan artış ise fiyatlardak...",
+      "link": "https://www.dunya.com/ekonomi/petrolde-yukselis-ucuncu-gune-tasindi-abdden-gelen-veri-fiyatlari-frenledi-haberi-849701",
+      "tarih": "2026-12-03T03:15:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Irak'ta zoraki anlaşma: Dört başlıktan üçünde uzlaşıldı",
       "ozet": "Bağdat yönetiminin havalimanı yasakları ve artan gerilimin ardından yapılan \"Ulusal Diyalog\" toplantısında dört başlıktan üçünde uzlaşma sağlandı. Tartışmalı bölgelerdeki petrol sahaları federal hükümete devredilirken...",
