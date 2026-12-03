@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-02T23:05:58.136Z",
+  "guncelleme": "2026-12-03T00:01:11.534Z",
   "kaynaklar": [
+    "SOZCU",
     "ENSONHABER",
     "AA",
     "STAR",
     "HABERTURK",
-    "SOZCU",
     "SABAH",
     "YENISAFAK",
     "BLOOMBERGHT",
@@ -13,7 +13,26 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 3.1,
+      "tarih": "2026-12-04",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-04"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "SOZCU",
+          "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
+          "tarih": "2026-12-04"
+        }
+      ],
+      "kaynakBaslik": "Motorine 3,10 lira zam, LPG’ye 4,20 lira indirim",
+      "kaynak": "SOZCU",
+      "kaynakLink": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279"
     },
     "benzin": {
       "expected": false
@@ -23,15 +42,22 @@
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "artis",
-      "baslik": "Motorine fiyat artışı geliyor",
-      "link": "https://www.sozcu.com.tr/motorine-fiyat-artisi-geliyor-p386039",
+    "lpg": {
+      "yon": "belirsiz",
+      "baslik": "Motorine 3,10 lira zam, LPG’ye 4,20 lira indirim",
+      "link": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
       "kaynak": "SOZCU",
-      "tarih": "2026-12-02T05:59:26.000Z"
+      "tarih": "2026-12-02T23:59:18.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine 3,10 lira zam, LPG’ye 4,20 lira indirim",
+      "ozet": "Gece yarısından itibaren motorine 3 lira 10 kuruş zam, LPG’ye 4 lira 20 kuruş indirim yapıldı. Zamla birlikte motorin fi...",
+      "link": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
+      "tarih": "2026-12-02T23:59:18.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Motorine 3,10 lira zam, LPG'ye 4,20 lira indirim geldi",
       "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 3 lira 10 lira kuruş zam, LPG'ye 4 lira 20 kuruş indirim yapıldı. Motorin fiyatları yeniden 90 liranın üzerine çıktı.",
