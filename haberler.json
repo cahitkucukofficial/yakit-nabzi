@@ -1,18 +1,19 @@
 {
-  "guncelleme": "2026-12-03T05:32:09.286Z",
+  "guncelleme": "2026-12-03T06:27:14.673Z",
   "kaynaklar": [
-    "AKSAM",
+    "ENSONHABER",
     "SOZCU",
-    "HABERTURK",
+    "HABER7",
+    "YENISAFAK",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "DUNYA",
+    "AKSAM",
+    "HABERTURK",
     "BIRGUN",
-    "ENSONHABER",
     "AA",
     "SABAH",
     "STAR",
-    "YENISAFAK",
-    "BLOOMBERGHT",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -48,13 +49,76 @@
   "gundem": {
     "lpg": {
       "yon": "belirsiz",
-      "baslik": "Motorine 3,10 lira fiyat artışı, LPG’ye 4,20 lira indirim",
-      "link": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-03T04:45:21.000Z"
+      "baslik": "Petrol fiyatlarında Hürmüz etkisi! Motorine zam, LPG'ye indirim kesinleşti",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681826-petrol-fiyatlarinda-hurmuz-etkisi-motorine-zam-lpgye-indirim-kesinlesti",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-03T06:10:00.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine 3,10 lira zam, LPG'ye 4,20 lira indirim geldi",
+      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 3 lira 10 kuruş zam, LPG'ye 4 lira 20 kuruş indirim yapıldı. Motorin fiyatları yeniden 90 liranın üzerine çıktı.",
+      "link": "https://www.ensonhaber.com/motorine-310-lira-zam-lpgye-420-lira-indirim-geldi-h1587743",
+      "tarih": "2026-12-03T06:19:48.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Alman devinden 2027 piyasa rehberi! İşte altın, petrol, borsa ve faiz beklentileri...",
+      "ozet": "Deutsche Bank, ons altının 2027'nin son çeyreğinde 5 bin dolara, 2028'in aynı döneminde ise 6 bin 250 dolara ulaşmasını ...",
+      "link": "https://www.sozcu.com.tr/alman-devinden-2027-piyasa-rehberi-iste-altin-petrol-borsa-ve-faiz-beklentileri-p386328",
+      "tarih": "2026-12-03T06:12:57.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Suudi Arabistan'da işler iyi gitmiyor: Petrol gelirleri azaldı",
+      "ozet": "Suudi Arabistan'da petrol dışı özel sektör büyümesi 7 ayın en düşük seviyesine geriledi. Tedarik zinciri aksamaları ve yüksek navlun maliyetleri nedeniyle ihracat siparişleri dokuzuncu ay üst üste düşerken talep, büyü...",
+      "link": "https://www.ensonhaber.com/suudi-arabistanda-isler-iyi-gitmiyor-petrol-gelirleri-azaldi-h1587794",
+      "tarih": "2026-12-03T06:12:53.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Petrol fiyatlarında Hürmüz etkisi! Motorine zam, LPG'ye indirim kesinleşti",
+      "ozet": "Hürmüz Boğazı çevresindeki ticari gemi saldırılarıyla Brent petrol 95,53 dolara çıkarken, ABD’de stokların 422,2 milyon varile ulaşması yükselişi sınırladı. 3 Aralık gecesi motorine 3,09 TL zam, LPG’ye 4,22 TL indirim...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3681826-petrol-fiyatlarinda-hurmuz-etkisi-motorine-zam-lpgye-indirim-kesinlesti",
+      "tarih": "2026-12-03T06:10:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Venezuela: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
+      "ozet": "Venezuela Geçici Devlet Başkanı Delcy Rodriguez, Ulusal Meclis'te hükümetin 16 ülkeden 44 şirketle petrol alanında 85 anlaşma imzaladığını, 9 ülkeden 21 şirketle müzakerelerin sürdüğünü bildirdi.",
+      "link": "https://www.yenisafak.com/ekonomi/venezuela-44-sirketle-85-petrol-anlasmasi-imzaladi-4879277",
+      "tarih": "2026-12-03T06:05:31.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "ABD'nin ticari ham petrol stokları 3 milyon 300 bin varil arttı",
+      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), ülkenin ticari ham petrol stoklarının geçen hafta yaklaşık 3 milyon 300 bin varil artışla 422 milyon 200 bin varil seviyesine çıktığını açıkladı. Piyasa beklentisi stokların yakla...",
+      "link": "https://www.yenisafak.com/ekonomi/abdde-ticari-ham-petrol-stoklari-33-milyon-varil-artti-4879274",
+      "tarih": "2026-12-03T06:01:46.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrolde Hürmüz gerginliği",
+      "ozet": "Petrol fiyatları, ABD ile İran arasında Hürmüz Boğazı üzerindeki çatışmaların tırmanacağına dair endişelerle birlikte iki günlük yükselişini korudu.",
+      "link": "https://www.bloomberght.com/petrolde-hurmuz-gerginligi-3796362",
+      "tarih": "2026-12-03T05:49:18.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Petrol fiyatlarında 3 günlük ralli: Hürmüz gerilimi Brent'i 95 dolara taşıdı",
+      "ozet": "Petrol fiyatları, Ortadoğu'da tırmanan gerilim ve Hürmüz Boğazı çevresindeki güvenlik endişelerinin etkisiyle aralık ayında yükselişini hızlandırdı. İran'ın Körfez'deki tankerlere yönelik saldırıları ve bölgesel enerj...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-3-gunluk-ralli-hurmuz-gerilimi-brenti-95-dolara-tasidi-haberi-935046",
+      "tarih": "2026-12-03T05:36:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Alman bankası 2027'nin yol haritasını açıkladı! İşte altın, dolar, petrol ve faiz tahminleri...",
+      "ozet": "Deutsche Bank, 2027 yılına ilişkin küresel ekonomi ve finansal piyasa beklentilerini açıkladı. Yapay zeka yatırımlarının desteğiyle küresel büyümenin hızlanmasını bekleyen banka, büyük merkez bankalarının faiz politik...",
+      "link": "https://www.dunya.com/ekonomi/alman-bankasi-2027nin-yol-haritasini-acikladi-iste-altin-dolar-petrol-ve-faiz-tahminleri-haberi-849722",
+      "tarih": "2026-12-03T05:10:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Bağdat ile Erbil petrol için birbirine girdi! \"Kamu malını yağmaladılar\"",
       "ozet": "Bağdat ile Erbil arasında petrol sahalarının yönetimi ve sınır kapılarının kontrolü üzerinden başlayan kriz sertleşti. Irak Başbakanı Ali ez-Zeydi'nin yolsuzluk ve kamu malını yağmalama suçlamalarıyla Kürdistan Demokr...",
@@ -105,13 +169,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Petrolde yükseliş üçüncü güne taşındı: ABD'den gelen veri fiyatları frenledi",
-      "ozet": "Hürmüz Boğazı çevresinde ticari gemilere yönelik saldırıların petrol arzına ilişkin endişeleri artırmasıyla Brent petrol 95 doların üzerine çıktı. ABD'nin ham petrol stoklarında beklentileri aşan artış ise fiyatlardak...",
-      "link": "https://www.dunya.com/ekonomi/petrolde-yukselis-ucuncu-gune-tasindi-abdden-gelen-veri-fiyatlari-frenledi-haberi-849701",
-      "tarih": "2026-12-03T03:15:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Irak'ta zoraki anlaşma: Dört başlıktan üçünde uzlaşıldı",
       "ozet": "Bağdat yönetiminin havalimanı yasakları ve artan gerilimin ardından yapılan \"Ulusal Diyalog\" toplantısında dört başlıktan üçünde uzlaşma sağlandı. Tartışmalı bölgelerdeki petrol sahaları federal hükümete devredilirken...",
       "link": "https://www.birgun.net/haber/irak-ta-zoraki-anlasma-dort-basliktan-ucunde-uzlasildi-749847",
@@ -124,13 +181,6 @@
       "link": "https://www.birgun.net/haber/iktidarin-cop31-celiskisi-zirve-surerken-11-fosil-yakit-projesine-kapi-acildi-749826",
       "tarih": "2026-12-03T02:00:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Motorine 3,10 lira zam, LPG'ye 4,20 lira indirim geldi",
-      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 3 lira 10 kuruş zam, LPG'ye 4 lira 20 kuruş indirim yapıldı. Motorin fiyatları yeniden 90 liranın üzerine çıktı.",
-      "link": "https://www.ensonhaber.com/motorine-310-lira-zam-lpgye-420-lira-indirim-geldi-h1587743",
-      "tarih": "2026-12-02T22:38:40.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Venezuela Geçici Devlet Başkanı Rodriguez: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
@@ -166,13 +216,6 @@
       "link": "https://www.sozcu.com.tr/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-p386122",
       "tarih": "2026-12-02T08:44:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Şeker yatırımcısının tadı kaçtı! Fiyatlar 3 ay sonra kaybettirdi",
-      "ozet": "Petrol piyasalarındaki gelişmeler emtia fiyatlanmalarını da etkiledi. Petrol fiyatlarındaki gerileme ve küresel büyüme endişeleriyle şeker fiyatları düşüşe geçti. Vadeli işlem ve emtia piyasaları uzmanı...Devamı için ...",
-      "link": "https://www.sabah.com.tr/ekonomi/seker-yatirimcisinin-tadi-kacti-fiyatlar-3-ay-sonra-kaybettirdi-7713756",
-      "tarih": "2026-12-02T08:16:32.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Akaryakıt tabelaları bu gece yarısı değişiyor: Birine indirim birine zam gelecek",
@@ -291,41 +334,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
       "tarih": "2026-11-28T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
-      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
-      "tarih": "2026-11-27T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
-      "tarih": "2026-11-27T06:32:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarına indirim geldi: Akaryakıtta gözler şimdi benzinde",
-      "ozet": "Akaryakıt fiyatlarında peş peşe indirimler yaşanırken benzin için de yeni bir düşüş beklentisi oluştu. Küresel petrol piyasalarındaki gelişmelerin pompaya yansımasıyla sürücüleri önümüzdeki günlerde yeni fiyat değişik...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-indirim-geldi-akaryakitta-gozler-simdi-benzinde-2559526",
-      "tarih": "2026-11-26T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine indirim geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Kasım 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-kasim-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559520",
-      "tarih": "2026-11-26T06:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Kasım 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Kasım 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-kasim-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559261",
-      "tarih": "2026-11-25T08:43:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
