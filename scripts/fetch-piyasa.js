@@ -21,7 +21,8 @@ const fs = require("fs");
 const UA = "YakitNabzi/1.0 (+https://www.hudhudapps.com; destek@hudhudapps.com)";
 
 async function sembolCek(sembol) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sembol)}?range=5d&interval=1d`;
+  // 1mo: 7 gun onceki kapanisi da bulabilmek icin yeterli gecmis (hafta sonu/tatil bosluklarina dayanikli)
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(sembol)}?range=1mo&interval=1d`;
   const yanit = await fetch(url, {
     headers: { "User-Agent": UA, "Accept": "application/json" },
   });
@@ -34,9 +35,26 @@ async function sembolCek(sembol) {
   // Yahoo'nun "previousClose" alani cogu sembolde gelmiyor; "chartPreviousClose"
   // her zaman dolu geliyor (grafik baz noktasi) - once onu, yoksa digerini kullan.
   const kapanis = [sonuc.meta.chartPreviousClose, sonuc.meta.previousClose].find((v) => typeof v === "number");
+
+  // 7 gun onceki kapanis: timestamp dizisinde "simdiden 7 gun once"ye en yakin olani bul
+  let yediGunOnce = null;
+  try {
+    const zamanlar = sonuc.timestamp || [];
+    const kapanislar = (sonuc.indicators && sonuc.indicators.quote && sonuc.indicators.quote[0] && sonuc.indicators.quote[0].close) || [];
+    const hedef = Date.now() / 1000 - 7 * 86400;
+    let enYakinIdx = -1, enYakinFark = Infinity;
+    for (let i = 0; i < zamanlar.length; i++) {
+      if (typeof kapanislar[i] !== "number") continue;
+      const fark = Math.abs(zamanlar[i] - hedef);
+      if (fark < enYakinFark) { enYakinFark = fark; enYakinIdx = i; }
+    }
+    if (enYakinIdx >= 0) yediGunOnce = kapanislar[enYakinIdx];
+  } catch (e) { /* veri eksikse 7 gunluk karsilastirma atlanir */ }
+
   return {
     fiyat: sonuc.meta.regularMarketPrice,
     oncekiKapanis: typeof kapanis === "number" ? kapanis : null,
+    yediGunOnce,
     paraBirimi: sonuc.meta.currency || null,
   };
 }
@@ -84,6 +102,9 @@ async function main() {
     brentOncekiSayi: brent && brent.oncekiKapanis != null ? brent.oncekiKapanis : mevcut.brentOncekiSayi ?? null,
     usdTrySayi: usdTry ? usdTry.fiyat : mevcut.usdTrySayi ?? null,
     usdTryOncekiSayi: usdTry && usdTry.oncekiKapanis != null ? usdTry.oncekiKapanis : mevcut.usdTryOncekiSayi ?? null,
+    // 7 gun onceki deger - haftalik trend satiri icin
+    brent7GunSayi: brent && brent.yediGunOnce != null ? brent.yediGunOnce : mevcut.brent7GunSayi ?? null,
+    usdTry7GunSayi: usdTry && usdTry.yediGunOnce != null ? usdTry.yediGunOnce : mevcut.usdTry7GunSayi ?? null,
     kaynak: "Yahoo Finance (BZ=F, TRY=X)",
   };
 
