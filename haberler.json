@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T07:20:18.083Z",
+  "guncelleme": "2026-12-04T08:15:29.536Z",
   "kaynaklar": [
     "HABERTURK",
     "HABER7",
@@ -13,7 +13,6 @@
     "BIRGUN",
     "SABAH",
     "EKONOMIM",
-    "AKSAM",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -128,32 +127,11 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "EPDK duyurdu: Akaryakıt ve LPG'de yeni tarife belli oldu",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.",
-      "link": "https://www.aksam.com.tr/ekonomi/epdk-duyurdu-akaryakit-ve-lpgde-yeni-tarife-belli-oldu/haber-1719565",
-      "tarih": "2026-12-04T06:04:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
       "ozet": "Petrol, ABD-İran gerilimine rağmen arz fazlası endişeleriyle gerilerken, azalan likidite fiyat dalgalanmalarını artırıyor.",
       "link": "https://www.bloomberght.com/petrol-arz-fazlasi-endiseleriyle-dususunu-surdurdu-3796521",
       "tarih": "2026-12-04T05:25:04.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatlarında düşüş ikinci güne taşındı: Hürmüz'deki savaş riski piyasaları tedirgin ediyor",
-      "ozet": "Petrol fiyatlarında düşüş eğilimi ikinci işlem gününde de devam etti. ABD'de ham petrol ve yakıt stoklarının artması, küresel arz endişelerini hafifleterek fiyatlar üzerinde baskı oluşturdu. Ancak Orta Doğu'da tırmana...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-dusus-ikinci-gune-tasindi-hurmuzdeki-savas-riski-piyasalari-tedirgin-ediyor-haberi-935302",
-      "tarih": "2026-12-04T05:21:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum: İşte 4 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-4-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935291",
-      "tarih": "2026-12-04T04:41:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Yerlileşmeyle yüzde 35 tasarruf",
@@ -189,13 +167,6 @@
       "link": "https://www.yenisafak.com/ekonomi/irakin-necef-kentinde-yeni-petrol-kesfi-yapildi-4879624",
       "tarih": "2026-12-03T17:12:16.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Bakan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarında yüzde 35 tasarruf sağlandığını bildirdi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Bayraktar, \"Türkiye Petrolleri'nin yerlileştirme kapsamındaki alımları 2020'de sadece 87 milyon liraydı. 2025'te 23 proje için bu tutar 1 milyar 261 milyon liraya ulaştı.\" dedi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-tpaonun-yerlilestirme-kapsamindaki-alimlarinda-yuzde-35-tasarruf-saglandigini-bildirdi/4146431",
-      "tarih": "2026-12-03T09:22:22.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Akaryakıt fiyatlarında yeni tablo: Motorine zam, LPG'ye indirim",
