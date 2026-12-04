@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-04T11:01:15.578Z",
+  "guncelleme": "2026-12-04T11:56:25.157Z",
   "kaynaklar": [
+    "EKONOMIM",
     "YENISAFAK",
+    "BIRGUN",
     "DUNYA",
     "TRTHABER",
-    "BIRGUN",
     "HABERTURK",
-    "HABER7",
     "SOZCU",
     "CUMHURIYET",
     "AA",
     "STAR",
-    "SABAH",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -28,11 +27,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Rusya, LPG ihracatına kısıtlama getirmeye hazırlanıyor",
+      "ozet": "Rusya Enerji Bakanlığı, sıvılaştırılmış petrol gazının (LPG) üretici olmayan şirketler tarafından ihracatının yasaklanmasına yönelik tekliflerin hazırlandığını bildirdi.",
+      "link": "https://www.ekonomim.com/ekonomi/rusya-lpg-ihracatina-kisitlama-getirmeye-hazirlaniyor-haberi-935425",
+      "tarih": "2026-12-04T11:50:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Necef vilayetinde petrol keşfi: 3 ila 4 milyar varil rezerv tahmin ediliyor",
       "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayr, Necef vilayetinde ilk kez 4 arama ve değerlendirme petrol kuyusunun sondajının tamamlandığını bildirdi. Keşifte 3 ila 4 milyar varil arasında rezerv tahmin ediliyor.",
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankeri patladı!",
+      "ozet": "İran, Hürmüz Boğazı’nda, \"izin verilmeyen\" güzergahı kullanan 3 petrol tankerinin deniz mayınlarına çarparak patladığını bildirdi. Patlamaların ardından tankerlerde yangın çıktığı belirtildi.",
+      "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-deniz-mayinlarina-carpan-3-petrol-tankeri-patladi-750104",
+      "tarih": "2026-12-04T10:30:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Citi'den 2027 tahmini: Borsada yükseliş, petrolde düşüş bekliyor",
@@ -63,13 +76,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Brent petrolün varili 92,47 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682115-brent-petrolun-varili-9247-dolardan-islem-goruyor",
-      "tarih": "2026-12-04T06:50:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Petrol yeniden düşüşe geçti",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor.",
       "link": "https://www.sozcu.com.tr/petrol-yeniden-dususe-gecti-p386651",
@@ -89,13 +95,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
       "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt ve LPG'de 2027 tarifesi belli oldu! EPDK yeni bedelleri açıkladı",
-      "ozet": "EPDK, 2027 yılında petrol ve LPG piyasalarında uygulanacak gelir payı bedellerini belirledi. Resmi Gazete’de yayımlanan ilana göre benzin ve motorinde metreküp başına 58,39 lira, LPG’de ton başına 130,50 lira uygulana...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682109-akaryakit-ve-lpgde-2027-tarifesi-belli-oldu-epdk-yeni-bedelleri-acikladi",
-      "tarih": "2026-12-04T06:21:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
@@ -124,13 +123,6 @@
       "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-epdk-2027-nin-petrol-ve-lpg-gelir-paylarini-belirledi-750051",
       "tarih": "2026-12-04T06:08:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "EPDK 2027 gelir payı bedellerini belirledi! Benzin, motorin ve LPG'de yeni tarife",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-gelir-payi-bedellerini-belirledi-benzin-motorin-ve-lpgde-yeni-tarife-7715123",
-      "tarih": "2026-12-04T06:07:28.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
