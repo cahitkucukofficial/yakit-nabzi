@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-04T09:10:32.568Z",
+  "guncelleme": "2026-12-04T10:06:08.004Z",
   "kaynaklar": [
+    "DUNYA",
     "TRTHABER",
     "BIRGUN",
     "HABERTURK",
     "HABER7",
     "SOZCU",
     "CUMHURIYET",
-    "DUNYA",
     "AA",
     "STAR",
     "YENISAFAK",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Citi'den 2027 tahmini: Borsada yükseliş, petrolde düşüş bekliyor",
+      "ozet": "ABD merkezli yatırım bankası Citi, Avrupa borsalarının 2027 sonuna kadar yaklaşık yüzde 11 yükselmesini bekliyor. Banka, petrol fiyatlarının 65 dolara doğru gerilemesinin ve şirket kârlarındaki artışın borsaları deste...",
+      "link": "https://www.dunya.com/finans/haberler/citiden-2027-tahmini-borsada-yukselis-petrolde-dusus-bekliyor-haberi-849892",
+      "tarih": "2026-12-04T09:40:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda deniz mayına çarpan 3 petrol tankeri patladı",
       "ozet": "İran Devrim Muhafızları: Hürmüz Boğazı'nda deniz mayına çarpan 3 petrol tankeri patladı",
@@ -75,13 +82,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
       "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "İran'dan ekonomik kuşatmaya karşı Türkiye'nin de aralarında bulunduğu komşularına yöneldi",
-      "ozet": "ABD'nin deniz ablukası nedeniyle petrol gelirlerini kaybetme riskiyle karşı karşıya kalan İran, bölgesel ticarete ağırlık veriyor. Tahran'daki Ekonomik İşbirliği Teşkilatı zirvesinde 276 milyar dolarlık ticaret hedefi...",
-      "link": "https://www.dunya.com/gundem/irandan-ekonomik-kusatmaya-karsi-turkiyenin-de-aralarinda-bulundugu-komsularina-yoneldi-haberi-849862",
-      "tarih": "2026-12-04T06:25:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Akaryakıt ve LPG'de 2027 tarifesi belli oldu! EPDK yeni bedelleri açıkladı",
@@ -138,13 +138,6 @@
       "link": "https://www.yenisafak.com/ekonomi/yerlilesmeyle-yuzde-35-tasarruf-4879689",
       "tarih": "2026-12-04T01:00:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Komşuda petrol keşfi! Necef'te 4 milyar varil rezerv bulundu",
-      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını açıkladı.",
-      "link": "https://www.haber7.com/dunya/haber/3682070-komsuda-petrol-kesfi-necefte-4-milyar-varil-rezerv-bulundu",
-      "tarih": "2026-12-04T00:02:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Bayraktar: Kalıcı mıknatıs üretimi için dörtlü konsorsiyum planlıyoruz",
@@ -242,13 +235,6 @@
       "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
       "tarih": "2026-11-27T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 27 Kasım 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-27-kasim-2027-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2559823",
-      "tarih": "2026-11-27T06:32:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
