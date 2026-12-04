@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-04T14:41:52.932Z",
+  "guncelleme": "2026-12-04T15:11:49.787Z",
   "kaynaklar": [
+    "EKONOMIM",
     "STAR",
     "YENISAFAK",
-    "EKONOMIM",
     "BIRGUN",
-    "DUNYA",
     "TRTHABER",
     "HABERTURK",
     "SOZCU",
@@ -25,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Irak'ın güneyinde milyarlarca varillik petrol rezervi keşfedildi",
+      "ozet": "Irak'ın güneyindeki Necef kentinde gerçekleştirilen petrol arama çalışmaları sonucunda 3 ila 4 milyar varil arasında petrol rezervi bulunduğu tahmin edildi. Irak Petrol Bakanı Basim Muhammed Hudayyır, dört keşif ve de...",
+      "link": "https://www.ekonomim.com/dunya/irakin-guneyinde-milyarlarca-varillik-petrol-rezervi-kesfedildi-haberi-935459",
+      "tarih": "2026-12-04T14:41:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "34 yıl aradan sonra toplanacaklar! Türkiye'nin 2040 haritası çiziliyor",
       "ozet": "Türkiye'nin 2040'a yönelik madencilik stratejisi ve vizyon belgesini oluşturmak amacıyla 34 yıl aradan sonra 2027 Mayıs sonunda düzenlenmesi planlanan 3. Madencilik Şurası'nın hazırlıkları kapsamında 7 ilde çalıştay y...",
@@ -59,13 +65,6 @@
       "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-deniz-mayinlarina-carpan-3-petrol-tankeri-patladi-750104",
       "tarih": "2026-12-04T10:30:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Citi'den 2027 tahmini: Borsada yükseliş, petrolde düşüş bekliyor",
-      "ozet": "ABD merkezli yatırım bankası Citi, Avrupa borsalarının 2027 sonuna kadar yaklaşık yüzde 11 yükselmesini bekliyor. Banka, petrol fiyatlarının 65 dolara doğru gerilemesinin ve şirket kârlarındaki artışın borsaları deste...",
-      "link": "https://www.dunya.com/finans/haberler/citiden-2027-tahmini-borsada-yukselis-petrolde-dusus-bekliyor-haberi-849892",
-      "tarih": "2026-12-04T09:40:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Hürmüz Boğazı'nda deniz mayına çarpan 3 petrol tankeri patladı",
