@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-04T21:11:46.930Z",
+  "guncelleme": "2026-12-04T22:06:51.225Z",
   "kaynaklar": [
+    "HABER7",
     "ENSONHABER",
     "AKSAM",
     "TRTHABER",
@@ -27,6 +28,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Tartıştığı eşini ve iki oğlunu benzin dökerek ateşe verdi!",
+      "ozet": "Kahramanmaraş’ta bir kişi, eşini ve iki oğlunu üzerine benzin dökerek ateşe verdi. Anne ve iki oğlu hastaneye kaldırılırken, baba gözaltına alındı.",
+      "link": "https://www.haber7.com/guncel/haber/3682327-tartistigi-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi",
+      "tarih": "2026-12-04T21:23:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Kahramanmaraş'ta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi",
       "ozet": "Kahramanmaraş’ta 57 yaşındaki bir kişi, eşi ve 29 ile 18 yaşlarındaki iki oğlunun üzerine benzin dökerek ateşe verdi. Yaralanan anne ve iki oğlu hastaneye kaldırılırken, şüpheli baba gözaltına alındı.",
       "link": "https://www.ensonhaber.com/kahramanmarasta-bir-sahis-tartistigi-esini-ve-iki-oglunu-benzin-dokup-atese-verdi-h1588298",
@@ -52,13 +60,6 @@
       "ozet": "Rusya'nın petrol ve doğal gazdan elde ettiği bütçe gelirleri, kasımda geçen yılın aynı dönemine göre yüzde 45 artarak 769 milyar rubleye (yaklaşık 9,2 milyar dolar) yükseldi.",
       "link": "https://www.ensonhaber.com/rusyanin-enerji-gelirleri-kasimda-yuzde-45-artti-h1588284",
       "tarih": "2026-12-04T18:10:43.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Borsa İstanbul günü yükselişle tamamladı",
-      "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan kapattı. Bankacılık endeksi yüzde 2,07 gerilerken, sektör endeksleri arasında en fazla kazandıran kimya, petrol ve plastik oldu.",
-      "link": "https://www.ensonhaber.com/borsa-istanbul-gunu-yukselisle-tamamladi-32990-h1588262",
-      "tarih": "2026-12-04T15:26:06.000Z",
       "kaynak": "ENSONHABER"
     },
     {
@@ -157,13 +158,6 @@
       "ozet": "Toyota aralık ayı fiyat listesiyle benzinli Corolla, Corolla Hybrid ve Corolla Cross Hybrid modellerinde güncel kampanya rakamlarını duyurdu. Liste fiyatlarına kıyasla 918 bin TL'ye ulaşan indirim avantajları ve engel...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/918-bin-tlye-varan-indirimle-listelendi-toyota-aralik-ayi-tarifesini-acikladi-4879665",
       "tarih": "2026-12-03T21:11:39.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Irak'ta yeni petrol rezervi tespiti: Necef'te 3 ila 4 milyar varil rezerv tahmin ediliyor",
-      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını duyurdu.",
-      "link": "https://www.yenisafak.com/ekonomi/irakin-necef-kentinde-yeni-petrol-kesfi-yapildi-4879624",
-      "tarih": "2026-12-03T17:12:16.000Z",
       "kaynak": "YENISAFAK"
     },
     {
