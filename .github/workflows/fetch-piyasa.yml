@@ -1,0 +1,39 @@
+name: Piyasa Verilerini Guncelle (Brent + Dolar)
+
+on:
+  schedule:
+    - cron: "15 5 * * *"   # 08:15 (TR)
+  workflow_dispatch: {}      # Actions sekmesinden elle calistirip demo/test icin kullan
+
+permissions:
+  contents: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu cek
+        uses: actions/checkout@v4
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Brent + USD/TRY cek
+        run: node scripts/fetch-piyasa.js
+
+      - name: Degisiklik varsa commit'le ve gonder
+        run: |
+          git config user.name "piyasa-botu"
+          git config user.email "piyasa-botu@users.noreply.github.com"
+          # Bu is SADECE piyasa.json'u yazar/commitler; fiyatlar.json ve
+          # haberler.json'a hic dokunmaz, onlarin isine karismaz.
+          git add piyasa.json
+          git diff --cached --quiet || git commit -m "Piyasa verisi guncellemesi (Brent + dolar)"
+          for i in 1 2 3; do
+            git fetch origin main
+            git rebase -X theirs origin/main && git push && break
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
