@@ -31,9 +31,12 @@ async function sembolCek(sembol) {
   if (!sonuc || !sonuc.meta || typeof sonuc.meta.regularMarketPrice !== "number") {
     throw new Error(`${sembol}: beklenen alan bulunamadi`);
   }
+  // Yahoo'nun "previousClose" alani cogu sembolde gelmiyor; "chartPreviousClose"
+  // her zaman dolu geliyor (grafik baz noktasi) - once onu, yoksa digerini kullan.
+  const kapanis = [sonuc.meta.chartPreviousClose, sonuc.meta.previousClose].find((v) => typeof v === "number");
   return {
     fiyat: sonuc.meta.regularMarketPrice,
-    oncekiKapanis: typeof sonuc.meta.previousClose === "number" ? sonuc.meta.previousClose : null,
+    oncekiKapanis: typeof kapanis === "number" ? kapanis : null,
     paraBirimi: sonuc.meta.currency || null,
   };
 }
@@ -75,6 +78,12 @@ async function main() {
     brentOncekiKapanis: brent && brent.oncekiKapanis != null ? trFormat(brent.oncekiKapanis) : mevcut.brentOncekiKapanis || null,
     usdTry: usdTry ? trFormat(usdTry.fiyat) : mevcut.usdTry || null,
     usdTryOncekiKapanis: usdTry && usdTry.oncekiKapanis != null ? trFormat(usdTry.oncekiKapanis) : mevcut.usdTryOncekiKapanis || null,
+    // Trend okunu (artis/azalis) hesaplamak icin ham sayilar - virgullu metni
+    // uygulama tarafinda tekrar sayiya cevirmeye gerek kalmasin.
+    brentSayi: brent ? brent.fiyat : mevcut.brentSayi ?? null,
+    brentOncekiSayi: brent && brent.oncekiKapanis != null ? brent.oncekiKapanis : mevcut.brentOncekiSayi ?? null,
+    usdTrySayi: usdTry ? usdTry.fiyat : mevcut.usdTrySayi ?? null,
+    usdTryOncekiSayi: usdTry && usdTry.oncekiKapanis != null ? usdTry.oncekiKapanis : mevcut.usdTryOncekiSayi ?? null,
     kaynak: "Yahoo Finance (BZ=F, TRY=X)",
   };
 
