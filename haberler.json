@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-04T10:06:08.004Z",
+  "guncelleme": "2026-12-04T11:01:15.578Z",
   "kaynaklar": [
+    "YENISAFAK",
     "DUNYA",
     "TRTHABER",
     "BIRGUN",
@@ -10,7 +11,6 @@
     "CUMHURIYET",
     "AA",
     "STAR",
-    "YENISAFAK",
     "SABAH",
     "BLOOMBERGHT"
   ],
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Necef vilayetinde petrol keşfi: 3 ila 4 milyar varil rezerv tahmin ediliyor",
+      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayr, Necef vilayetinde ilk kez 4 arama ve değerlendirme petrol kuyusunun sondajının tamamlandığını bildirdi. Keşifte 3 ila 4 milyar varil arasında rezerv tahmin ediliyor.",
+      "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
+      "tarih": "2026-12-04T10:32:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Citi'den 2027 tahmini: Borsada yükseliş, petrolde düşüş bekliyor",
       "ozet": "ABD merkezli yatırım bankası Citi, Avrupa borsalarının 2027 sonuna kadar yaklaşık yüzde 11 yükselmesini bekliyor. Banka, petrol fiyatlarının 65 dolara doğru gerilemesinin ve şirket kârlarındaki artışın borsaları deste...",
