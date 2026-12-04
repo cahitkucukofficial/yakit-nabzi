@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-04T03:39:46.133Z",
+  "guncelleme": "2026-12-04T04:34:55.584Z",
   "kaynaklar": [
+    "DUNYA",
     "ENSONHABER",
     "YENISAFAK",
     "HABER7",
@@ -24,6 +25,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (4 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 4 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-4-aralik-2026-haberi-849843",
+      "tarih": "2026-12-04T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrolde savaş riskini gölgede bırakan gelişme: 2027 için arz fazlası beklentisi güçleniyor",
+      "ozet": "ABD'de petrol üretiminin rekor seviyeye ulaşması ve stokların artması, Orta Doğu'daki arz endişelerini gölgede bıraktı. Brent petrol 93 dolar çevresinde işlem görürken uluslararası finans kuruluşları 2027'de arz fazla...",
+      "link": "https://www.dunya.com/finans/emtia/petrolde-savas-riskini-golgede-birakan-gelisme-2027-icin-arz-fazlasi-beklentisi-gucleniyor-haberi-849844",
+      "tarih": "2026-12-04T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG için yeni karar: Akaryakıtta gelir payları yüzde 28 artırıldı",
+      "ozet": "Enerji Piyasası Düzenleme Kurulu, benzin, motorin ve LPG için 2027 yılında uygulanacak gelir payı bedellerini belirledi. Resmi Gazete'de yayımlanan kararlarla yaklaşık yüzde 28 artırılan bedeller 1 Ocak'tan itibaren g...",
+      "link": "https://www.dunya.com/ekonomi/benzin-motorin-ve-lpg-icin-yeni-karar-akaryakitta-gelir-paylari-yuzde-28-artirildi-haberi-849840",
+      "tarih": "2026-12-04T04:05:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Irak'ta 4 milyar varile kadar petrol rezervi tespit edildi",
       "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını belirtti.",
