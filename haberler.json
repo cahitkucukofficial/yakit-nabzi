@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-04T00:54:36.103Z",
+  "guncelleme": "2026-12-04T01:49:31.904Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "YENISAFAK",
     "HABER7",
     "BLOOMBERGHT",
-    "YENISAFAK",
     "SABAH",
     "AA",
     "CUMHURIYET",
@@ -23,6 +24,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Irak'ta 4 milyar varile kadar petrol rezervi tespit edildi",
+      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını belirtti.",
+      "link": "https://www.ensonhaber.com/irakta-4-milyar-varile-kadar-petrol-rezervi-tespit-edildi-h1588042",
+      "tarih": "2026-12-04T01:47:22.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Yerlileşmeyle yüzde 35 tasarruf",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri’nin yerlileştirme kapsamındaki alımlarının 2025’te 1 milyar 261 milyon liraya ulaştığını ve bu alımlarda ortalama yüzde 35 tasarruf sağlandığını...",
+      "link": "https://www.yenisafak.com/ekonomi/yerlilesmeyle-yuzde-35-tasarruf-4879689",
+      "tarih": "2026-12-04T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Komşuda petrol keşfi! Necef'te 4 milyar varil rezerv bulundu",
       "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını açıkladı.",
@@ -73,13 +88,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Brent petrol 94,90 dolardan işlem görüyor: ABD'de stoklar arttı",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, önceki kapanışa göre yaklaşık yüzde 0,4 azalarak 94,90 dolara geriledi. Düşüşte ABD'de ham petrol ve petrol ürünleri stoklarının beklentilerin üzerinde artması etkili oldu.",
-      "link": "https://www.yenisafak.com/ekonomi/brent-petrol-9490-dolardan-islem-goruyor-4879304",
-      "tarih": "2026-12-03T06:55:38.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Akaryakıt fiyatlarında yeni tablo: Motorine zam, LPG'ye indirim",
       "ozet": "Motorin ve LPG fiyatlarında yapılan karşılıklı fiyat değişiklikleri pompaya yansıdı. Motorindeki artışın ardından İstanbul, Ankara ve İzmir'de güncel akaryakıt tarifeleri yeniden değişti.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-tablo-motorine-zam-lpg-ye-indirim-2561569",
@@ -101,39 +109,11 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıtta tabela yine değişti: Birine indirim diğerine zam İşte il il güncel benzin motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarına yansırken motorinin litre fiyatına 3,09 TL zam, LPG'ye ise 4,20 TL indirim geldi. Gece yarısından itibaren geçerli olan yeni fiyat tarifesin...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabela-yine-degisti-birine-indirim-digerine-zam-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4879296",
-      "tarih": "2026-12-03T06:37:15.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Akaryakıt fiyatları son durum: 3 Aralık 2026 İstanbul, Ankara ve İzmir’de benzin, motorin ve LPG kaç TL?",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Motorinin litre fiyatına yaklaşık 3 lira 10 kuruş zam yapılırken, LPG'ye ise yaklaşık 4 lira 20 kuruş indirim geldi. Güncel fiyatlar ...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-fiyatlari-son-durum-3-aralik-2026-istanbul-ankara-ve-izmirde-benzin-motorin-ve-lpg-kac-tl-4879289",
-      "tarih": "2026-12-03T06:32:37.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Alman devinden 2027 piyasa rehberi! İşte altın, petrol, borsa ve faiz beklentileri...",
       "ozet": "Deutsche Bank, ons altının 2027'nin son çeyreğinde 5 bin dolara, 2028'in aynı döneminde ise 6 bin 250 dolara ulaşmasını ...",
       "link": "https://www.sozcu.com.tr/alman-devinden-2027-piyasa-rehberi-iste-altin-petrol-borsa-ve-faiz-beklentileri-p386328",
       "tarih": "2026-12-03T06:12:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Venezuela: 16 ülkeden 44 şirketle 85 petrol anlaşması imzaladık",
-      "ozet": "Venezuela Geçici Devlet Başkanı Delcy Rodriguez, Ulusal Meclis'te hükümetin 16 ülkeden 44 şirketle petrol alanında 85 anlaşma imzaladığını, 9 ülkeden 21 şirketle müzakerelerin sürdüğünü bildirdi.",
-      "link": "https://www.yenisafak.com/ekonomi/venezuela-44-sirketle-85-petrol-anlasmasi-imzaladi-4879277",
-      "tarih": "2026-12-03T06:05:31.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları 3 milyon 300 bin varil arttı",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), ülkenin ticari ham petrol stoklarının geçen hafta yaklaşık 3 milyon 300 bin varil artışla 422 milyon 200 bin varil seviyesine çıktığını açıkladı. Piyasa beklentisi stokların yakla...",
-      "link": "https://www.yenisafak.com/ekonomi/abdde-ticari-ham-petrol-stoklari-33-milyon-varil-artti-4879274",
-      "tarih": "2026-12-03T06:01:46.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Petrolde Hürmüz gerginliği",
