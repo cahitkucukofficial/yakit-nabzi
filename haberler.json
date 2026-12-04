@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04T13:46:44.246Z",
+  "guncelleme": "2026-12-04T14:41:52.932Z",
   "kaynaklar": [
     "STAR",
     "YENISAFAK",
@@ -10,7 +10,6 @@
     "HABERTURK",
     "SOZCU",
     "CUMHURIYET",
-    "AA",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -104,13 +103,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-2027-petrol-ve-lpg-piyasasi-gelir-payi-bedellerini-belirledi/4147359",
-      "tarih": "2026-12-04T06:15:34.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "EPDK 2027 gelir payı bedellerini belirledi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu, 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Kurumun ilanı Resmi Gazete'de yayımlandı.",
       "link": "https://www.yenisafak.com/ekonomi/epdk-2027-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-4879734",
@@ -172,13 +164,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-zam-lpg-ye-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-3-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561559",
       "tarih": "2026-12-03T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine zam, LPG'ye indirim",
-      "ozet": "Motorinin litre fiyatına yaklaşık 3 lira 10 kuruş zam yapılırken, LPG'ye ise yaklaşık 4 lira 20 kuruş indirim geldi. Güncel fiyatlar pompaya bugün itibarıyla yansıdı",
-      "link": "https://www.haberturk.com/ekonomi/motorine-zam-lpg-ye-indirim-3931968",
-      "tarih": "2026-12-03T04:43:43.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
