@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2026-12-04T08:15:29.536Z",
+  "guncelleme": "2026-12-04T09:10:32.568Z",
   "kaynaklar": [
+    "TRTHABER",
+    "BIRGUN",
     "HABERTURK",
     "HABER7",
     "SOZCU",
-    "TRTHABER",
     "CUMHURIYET",
     "DUNYA",
     "AA",
     "STAR",
     "YENISAFAK",
-    "BIRGUN",
     "SABAH",
-    "EKONOMIM",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -28,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda deniz mayına çarpan 3 petrol tankeri patladı",
+      "ozet": "İran Devrim Muhafızları: Hürmüz Boğazı'nda deniz mayına çarpan 3 petrol tankeri patladı",
+      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-deniz-mayina-carpan-3-petrol-tankeri-patladi-965440.html",
+      "tarih": "2026-12-04T09:06:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "4 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "Araç sahiplerinin yakından takip ettiği 4 Aralık 2026 güncel akaryakıt fiyatları belli oldu. Benzin, motorin ve LPG litre fiyatlarını araştıran vatandaşlar, İstanbul, Ankara ve İzmir'deki pompa fiyatlarını merak ediyo...",
+      "link": "https://www.birgun.net/haber/4-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750071",
+      "tarih": "2026-12-04T07:51:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Petrol fiyatları 90 doların üzerinde",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
@@ -79,13 +92,6 @@
     },
     {
       "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında uygulanacak gelir payı bedellerini açıkladı. Benzin ve motorinin de aralarında bulunduğu akaryakıt türleri için metreküp başına 58,39 lira olarak belirlenen bedel,...",
-      "link": "https://www.dunya.com/enerji/epdk-2027-petrol-ve-lpg-piyasasi-gelir-payi-bedellerini-belirledi-haberi-849860",
-      "tarih": "2026-12-04T06:18:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/epdk-2027-petrol-ve-lpg-piyasasi-gelir-payi-bedellerini-belirledi/4147359",
       "tarih": "2026-12-04T06:15:34.000Z",
@@ -118,13 +124,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-gelir-payi-bedellerini-belirledi-benzin-motorin-ve-lpgde-yeni-tarife-7715123",
       "tarih": "2026-12-04T06:07:28.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "EPDK, 2027 yılı petrol ve LPG gelir payı bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Kurumun konuya ilişkin ilanı Resmi Gazete'de yayımlandı.",
-      "link": "https://www.ekonomim.com/ekonomi/epdk-2027-yili-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-haberi-935312",
-      "tarih": "2026-12-04T06:06:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
@@ -174,13 +173,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-tablo-motorine-zam-lpg-ye-indirim-2561569",
       "tarih": "2026-12-03T06:51:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 94,90 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 94,90 dolardan işlem görüyor.",
-      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-94-90-dolardan-islem-goruyor-p386344",
-      "tarih": "2026-12-03T06:40:00.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Mazota zam LPG'ye indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 3 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
