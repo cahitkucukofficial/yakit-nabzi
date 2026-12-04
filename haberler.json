@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-04T05:30:02.486Z",
+  "guncelleme": "2026-12-04T06:25:10.219Z",
   "kaynaklar": [
+    "HABER7",
+    "DUNYA",
+    "AA",
+    "STAR",
+    "YENISAFAK",
+    "SABAH",
     "EKONOMIM",
     "AKSAM",
-    "DUNYA",
-    "ENSONHABER",
-    "YENISAFAK",
-    "HABER7",
     "BLOOMBERGHT",
-    "SABAH",
-    "AA",
+    "ENSONHABER",
     "CUMHURIYET",
     "SOZCU",
     "HABERTURK"
@@ -28,6 +29,69 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıt ve LPG'de 2027 tarifesi belli oldu! EPDK yeni bedelleri açıkladı",
+      "ozet": "EPDK, 2027 yılında petrol ve LPG piyasalarında uygulanacak gelir payı bedellerini belirledi. Resmi Gazete’de yayımlanan ilana göre benzin ve motorinde metreküp başına 58,39 lira, LPG’de ton başına 130,50 lira uygulana...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682109-akaryakit-ve-lpgde-2027-tarifesi-belli-oldu-epdk-yeni-bedelleri-acikladi",
+      "tarih": "2026-12-04T06:21:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında uygulanacak gelir payı bedellerini açıkladı. Benzin ve motorinin de aralarında bulunduğu akaryakıt türleri için metreküp başına 58,39 lira olarak belirlenen bedel,...",
+      "link": "https://www.dunya.com/enerji/epdk-2027-petrol-ve-lpg-piyasasi-gelir-payi-bedellerini-belirledi-haberi-849860",
+      "tarih": "2026-12-04T06:18:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "EPDK, 2027 petrol ve LPG piyasası gelir payı bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-2027-petrol-ve-lpg-piyasasi-gelir-payi-bedellerini-belirledi/4147359",
+      "tarih": "2026-12-04T06:15:34.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Akaryakıt ve LPG'de 2027 tarifesi belli oldu! EPDK 2027 tarifesini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027 yılında petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Buna göre benzin, motorin, gazyağı, havacılık yakıtları ...",
+      "link": "https://www.star.com.tr/ekonomi/akaryakit-ve-lpgde-2027-tarifesi-belli-oldu-epdk-2027-tarifesini-belirledi-haber-2057570/",
+      "tarih": "2026-12-04T06:12:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "EPDK 2027 gelir payı bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu, 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Kurumun ilanı Resmi Gazete'de yayımlandı.",
+      "link": "https://www.yenisafak.com/ekonomi/epdk-2027-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-4879734",
+      "tarih": "2026-12-04T06:11:41.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "EPDK 2027 gelir payı bedellerini belirledi! Benzin, motorin ve LPG'de yeni tarife",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-gelir-payi-bedellerini-belirledi-benzin-motorin-ve-lpgde-yeni-tarife-7715123",
+      "tarih": "2026-12-04T06:07:28.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "EPDK, 2027 yılı petrol ve LPG gelir payı bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Kurumun konuya ilişkin ilanı Resmi Gazete'de yayımlandı.",
+      "link": "https://www.ekonomim.com/ekonomi/epdk-2027-yili-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-haberi-935312",
+      "tarih": "2026-12-04T06:06:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK duyurdu: Akaryakıt ve LPG'de yeni tarife belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi.",
+      "link": "https://www.aksam.com.tr/ekonomi/epdk-duyurdu-akaryakit-ve-lpgde-yeni-tarife-belli-oldu/haber-1719565",
+      "tarih": "2026-12-04T06:04:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
+      "ozet": "Petrol, ABD-İran gerilimine rağmen arz fazlası endişeleriyle gerilerken, azalan likidite fiyat dalgalanmalarını artırıyor.",
+      "link": "https://www.bloomberght.com/petrol-arz-fazlasi-endiseleriyle-dususunu-surdurdu-3796521",
+      "tarih": "2026-12-04T05:25:04.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Petrol fiyatlarında düşüş ikinci güne taşındı: Hürmüz'deki savaş riski piyasaları tedirgin ediyor",
       "ozet": "Petrol fiyatlarında düşüş eğilimi ikinci işlem gününde de devam etti. ABD'de ham petrol ve yakıt stoklarının artması, küresel arz endişelerini hafifleterek fiyatlar üzerinde baskı oluşturdu. Ancak Orta Doğu'da tırmana...",
       "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-dusus-ikinci-gune-tasindi-hurmuzdeki-savas-riski-piyasalari-tedirgin-ediyor-haberi-935302",
@@ -40,13 +104,6 @@
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-4-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935291",
       "tarih": "2026-12-04T04:41:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "2040'ta enerjide %92 yerlilik hedefi",
-      "ozet": "Enerji Bakanı Alparslan Bayraktar, Milli Enerji 2040 programıyla Türkiye'nin enerjide dışa bağımlılığını sona erdirmeyi hedeflediklerini açıkladı. Bayraktar 2040'a kadar petrol ve doğalgaz dahil enerjide yüzde 92 yerl...",
-      "link": "https://www.aksam.com.tr/ekonomi/2040ta-enerjide-92-yerlilik-hedefi/haber-1719542",
-      "tarih": "2026-12-04T04:38:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (4 Aralık 2026)",
@@ -112,13 +169,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Bakan Bayraktar açıkladı: Enerjide dışa bağımlılığı azaltacak hamle! TPAO'nun yerli alımları 1,2 milyar lirayı buldu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri Anonim Ortaklığının (TPAO) geçen yıl 23 proje için yerlileştirme kapsamında yaptığı alımların 1 milyar 261 milyon liraya ulaştığını...Devamı içi...",
-      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-enerjide-disa-bagimliligi-azaltacak-hamle-tpaonun-yerli-alimlari-12-milyar-lirayi-buldu-7714509",
-      "tarih": "2026-12-03T09:30:03.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Bakan Bayraktar, TPAO'nun yerlileştirme kapsamındaki alımlarında yüzde 35 tasarruf sağlandığını bildirdi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Bayraktar, \"Türkiye Petrolleri'nin yerlileştirme kapsamındaki alımları 2020'de sadece 87 milyon liraydı. 2025'te 23 proje için bu tutar 1 milyar 261 milyon liraya ulaştı.\" dedi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-tpaonun-yerlilestirme-kapsamindaki-alimlarinda-yuzde-35-tasarruf-saglandigini-bildirdi/4146431",
@@ -161,25 +211,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Motorine 3,10 lira fiyat artışı, LPG’ye 4,20 lira indirim",
-      "ozet": "Gece yarısından itibaren motorine 3 lira 10 kuruş fiyat artışı LPG’ye 4 lira 20 kuruş indirim yapıldı. Fiyat artışı ile ...",
-      "link": "https://www.sozcu.com.tr/motorine-310-lira-zam-lpgye-420-lira-indirim-p386279",
-      "tarih": "2026-12-03T04:45:21.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Motorine zam, LPG'ye indirim",
       "ozet": "Motorinin litre fiyatına yaklaşık 3 lira 10 kuruş zam yapılırken, LPG'ye ise yaklaşık 4 lira 20 kuruş indirim geldi. Güncel fiyatlar pompaya bugün itibarıyla yansıdı",
       "link": "https://www.haberturk.com/ekonomi/motorine-zam-lpg-ye-indirim-3931968",
       "tarih": "2026-12-03T04:43:43.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Brent petrol 95 doları aştı",
-      "ozet": "Hürmüz Boğazı çevresinde ticari gemilere yönelik saldırıların arz endişelerini artırmasıyla petrol fiyatları yükselişini...",
-      "link": "https://www.sozcu.com.tr/brent-95-dolari-asti-abd-stoklari-yukselisi-frenledi-p386288",
-      "tarih": "2026-12-03T03:36:02.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
