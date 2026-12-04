@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-03T23:59:08.867Z",
+  "guncelleme": "2026-12-04T00:54:36.103Z",
   "kaynaklar": [
+    "HABER7",
     "BLOOMBERGHT",
     "YENISAFAK",
     "SABAH",
@@ -22,6 +23,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Komşuda petrol keşfi! Necef'te 4 milyar varil rezerv bulundu",
+      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayyır, ülkenin güneyindeki Necef kentinde 3 ila 4 milyar varil arasında petrol rezervine sahip olduğu tahmin edilen yeni bir keşif yapıldığını açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3682070-komsuda-petrol-kesfi-necefte-4-milyar-varil-rezerv-bulundu",
+      "tarih": "2026-12-04T00:02:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Bayraktar: Kalıcı mıknatıs üretimi için dörtlü konsorsiyum planlıyoruz",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2040'ta Türkiye'yi enerjide bağımsız hale getirmeyi hedeflediklerini açıkladı. Bayraktar, yenilenebilir enerjiden petrol ve doğalgaz üretimine uzanan dönüşüm için ...",
