@@ -1,7 +1,9 @@
 {
-  "guncelleme": "2026-12-04T20:12:38.907Z",
+  "guncelleme": "2026-12-04T21:11:46.930Z",
   "kaynaklar": [
     "ENSONHABER",
+    "AKSAM",
+    "TRTHABER",
     "EKONOMIM",
     "STAR",
     "YENISAFAK",
@@ -24,6 +26,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Kahramanmaraş'ta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi",
+      "ozet": "Kahramanmaraş’ta 57 yaşındaki bir kişi, eşi ve 29 ile 18 yaşlarındaki iki oğlunun üzerine benzin dökerek ateşe verdi. Yaralanan anne ve iki oğlu hastaneye kaldırılırken, şüpheli baba gözaltına alındı.",
+      "link": "https://www.ensonhaber.com/kahramanmarasta-bir-sahis-tartistigi-esini-ve-iki-oglunu-benzin-dokup-atese-verdi-h1588298",
+      "tarih": "2026-12-04T20:18:06.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda bir petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-bir-petrol-tankerinde-patlama-meydana-geldi/haber-1719750",
+      "tarih": "2026-12-04T20:13:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
+      "tarih": "2026-12-04T20:13:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Rusya'nın enerji gelirleri kasımda yüzde 45 arttı",
       "ozet": "Rusya'nın petrol ve doğal gazdan elde ettiği bütçe gelirleri, kasımda geçen yılın aynı dönemine göre yüzde 45 artarak 769 milyar rubleye (yaklaşık 9,2 milyar dolar) yükseldi.",
