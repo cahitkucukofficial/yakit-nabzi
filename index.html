@@ -135,7 +135,7 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
           .content-scroll{ padding-left:max(16px, calc((100% - 720px) / 2)) !important; padding-right:max(16px, calc((100% - 720px) / 2)) !important; }
           .nav-bar{ padding-left:max(16px, calc((100% - 720px) / 2)) !important; padding-right:max(16px, calc((100% - 720px) / 2)) !important; }
         }
-        .nav-bar{ padding:10px 16px 6px; background:var(--sayfa); flex-shrink:0; position:relative; z-index:2; }
+        .nav-bar{ padding:calc(10px + env(safe-area-inset-top, 0px)) 16px 6px; background:var(--sayfa); flex-shrink:0; position:relative; z-index:2; }
         .nav-bar-row{ display:flex; align-items:center; min-height:22px; }
         .nav-back{ display:inline-flex; align-items:center; gap:3px; background:var(--panel); border:1px solid var(--kenar); color:var(--aksan); font-size:15px; font-weight:600; padding:6px 14px 6px 8px; border-radius:var(--radius-ctrl,8px); cursor:pointer; font-family:var(--font-body); box-shadow:0 1px 3px rgba(0,0,0,0.08); transition:transform .15s ease, background .15s ease; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
         .nav-back:active{ transform:scale(.94); background:var(--panel-3); }
