@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-04T15:11:49.787Z",
+  "guncelleme": "2026-12-04T15:37:04.540Z",
   "kaynaklar": [
+    "ENSONHABER",
     "EKONOMIM",
     "STAR",
     "YENISAFAK",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Borsa İstanbul günü yükselişle tamamladı",
+      "ozet": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,31 değer kazanarak 10.922,46 puandan kapattı. Bankacılık endeksi yüzde 2,07 gerilerken, sektör endeksleri arasında en fazla kazandıran kimya, petrol ve plastik oldu.",
+      "link": "https://www.ensonhaber.com/borsa-istanbul-gunu-yukselisle-tamamladi-32990-h1588262",
+      "tarih": "2026-12-04T15:26:06.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Irak'ın güneyinde milyarlarca varillik petrol rezervi keşfedildi",
       "ozet": "Irak'ın güneyindeki Necef kentinde gerçekleştirilen petrol arama çalışmaları sonucunda 3 ila 4 milyar varil arasında petrol rezervi bulunduğu tahmin edildi. Irak Petrol Bakanı Basim Muhammed Hudayyır, dört keşif ve de...",
