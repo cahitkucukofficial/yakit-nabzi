@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-04T04:39:52.440Z",
+  "guncelleme": "2026-12-04T05:30:02.486Z",
   "kaynaklar": [
+    "EKONOMIM",
     "AKSAM",
     "DUNYA",
     "ENSONHABER",
@@ -26,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol fiyatlarında düşüş ikinci güne taşındı: Hürmüz'deki savaş riski piyasaları tedirgin ediyor",
+      "ozet": "Petrol fiyatlarında düşüş eğilimi ikinci işlem gününde de devam etti. ABD'de ham petrol ve yakıt stoklarının artması, küresel arz endişelerini hafifleterek fiyatlar üzerinde baskı oluşturdu. Ancak Orta Doğu'da tırmana...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-dusus-ikinci-gune-tasindi-hurmuzdeki-savas-riski-piyasalari-tedirgin-ediyor-haberi-935302",
+      "tarih": "2026-12-04T05:21:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 4 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-4-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935291",
+      "tarih": "2026-12-04T04:41:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "2040'ta enerjide %92 yerlilik hedefi",
       "ozet": "Enerji Bakanı Alparslan Bayraktar, Milli Enerji 2040 programıyla Türkiye'nin enerjide dışa bağımlılığını sona erdirmeyi hedeflediklerini açıkladı. Bayraktar 2040'a kadar petrol ve doğalgaz dahil enerjide yüzde 92 yerl...",
@@ -144,13 +159,6 @@
       "link": "https://www.sozcu.com.tr/alman-devinden-2027-piyasa-rehberi-iste-altin-petrol-borsa-ve-faiz-beklentileri-p386328",
       "tarih": "2026-12-03T06:12:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrolde Hürmüz gerginliği",
-      "ozet": "Petrol fiyatları, ABD ile İran arasında Hürmüz Boğazı üzerindeki çatışmaların tırmanacağına dair endişelerle birlikte iki günlük yükselişini korudu.",
-      "link": "https://www.bloomberght.com/petrolde-hurmuz-gerginligi-3796362",
-      "tarih": "2026-12-03T05:49:18.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Motorine 3,10 lira fiyat artışı, LPG’ye 4,20 lira indirim",
