@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-05T14:39:17.143Z",
+  "guncelleme": "2026-12-05T15:34:22.964Z",
   "kaynaklar": [
+    "AKSAM",
     "HABER7",
     "EKONOMIM",
     "BIRGUN",
@@ -51,6 +52,13 @@
   },
   "haberler": [
     {
+      "baslik": "Husilerden Suudi Arabistan'a füze ve İHA tehdidi! Riyad'daki iki kritik nokta hedefte",
+      "ozet": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın başkenti Riyad'da öne çıkan iş merkezlerinden Faysaliye kulesini ve petrol şirketi Aramco'nun merkez binasını balistik füzeler ve insansız hava araçlarıyla (İHA) he...",
+      "link": "https://www.aksam.com.tr/dunya/husilerden-suudi-arabistana-fuze-ve-iha-tehdidi-riyaddaki-iki-kritik-nokta-hedefte/haber-1719931",
+      "tarih": "2026-12-05T15:34:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
       "ozet": "Akaryakıt fiyatlarında yapılan yeni düzenleme kapsamında motorinin litre fiyatına 5,72 TL indirim yapılacak. İndirimin 8 Aralık 2026 Salı gününden itibaren pompaya yansıması beklenirken, 7 Aralık’ta benzinde değişikli...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
@@ -84,13 +92,6 @@
       "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
       "tarih": "2026-12-05T11:05:52.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Suudi Arabistan Asya için petrol fiyatlarını üçüncü kez indirdi",
-      "ozet": "Suudi Arabistan, Asya için ocak ayı petrol fiyatlarını üst üste üçüncü kez düşürdü. Karar, rafineri marjlarındaki zayıflama ve pazar payı mücadelesinin etkisiyle geldi. Devlet petrol şirketi Saudi Aramco, Asya'ya satı...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/suudi-arabistan-asya-icin-petrol-fiyatlarini-ucuncu-kez-indirdi-haberi-935583",
-      "tarih": "2026-12-05T10:29:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
@@ -251,13 +252,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 28 Kasım 2028 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-28-kasim-2028-cumartesirtesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560100",
       "tarih": "2026-11-28T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar 1 Aralık'ta değişecek",
-      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından bu kez vergi artışıyla yeni zam dönemi başlıyor. 1 Aralık'ta pompaya yansıması beklenen ÖTV düzenlemesi, benzin ve motorin fiyatlarını yeniden yükseltecek.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-1-aralik-ta-degisecek-2559899",
-      "tarih": "2026-11-27T10:03:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
