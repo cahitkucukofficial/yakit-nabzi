@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T11:53:54.412Z",
+  "guncelleme": "2026-12-05T12:49:01.397Z",
   "kaynaklar": [
     "BIRGUN",
     "EKONOMIM",
@@ -7,8 +7,6 @@
     "YENISAFAK",
     "CUMHURIYET",
     "AA",
-    "DUNYA",
-    "HABER7",
     "HABERTURK"
   ],
   "beklenti": {
@@ -41,15 +39,7 @@
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "dusus",
-      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
-      "kaynak": "HABER7",
-      "tarih": "2026-12-05T06:30:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
       "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
@@ -134,20 +124,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-buyuk-indirim-mujdesi-depolari-doldurmadan-once-dikkat-tarih-netlesti-4880063",
       "tarih": "2026-12-05T07:02:49.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fonları yön değiştirdi: Dört ayın en güçlü alımı",
-      "ozet": "Orta Doğu'da yeniden tırmanan gerilim, büyük yatırımcıların petrol piyasasındaki pozisyonlarını değiştirdi. Brent petrolde fonların net alım pozisyonları bir haftada yaklaşık yüzde 35 artarken arz fazlası endişeleri i...",
-      "link": "https://www.dunya.com/ekonomi/petrol-fonlari-yon-degistirdi-dort-ayin-en-guclu-alimi-haberi-849959",
-      "tarih": "2026-12-05T06:38:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
-      "ozet": "Akaryakıt fiyatlarında yapılan yeni düzenleme kapsamında motorinin litre fiyatına 5,72 TL indirim yapılacak. İndirimin 8 Aralık 2026 Salı gününden itibaren pompaya yansıması beklenirken, 7 Aralık’ta benzinde değişikli...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
-      "tarih": "2026-12-05T06:30:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Trump'tan güç gösterisi: İran'a tehdit, Venezuela'yı 'biz yönetiyoruz' çıkışı",
