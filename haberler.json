@@ -1,12 +1,14 @@
 {
-  "guncelleme": "2026-12-05T13:44:11.021Z",
+  "guncelleme": "2026-12-05T14:39:17.143Z",
   "kaynaklar": [
+    "HABER7",
     "EKONOMIM",
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
     "CUMHURIYET",
-    "AA"
+    "AA",
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -38,8 +40,23 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-05T14:16:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
+      "ozet": "Akaryakıt fiyatlarında yapılan yeni düzenleme kapsamında motorinin litre fiyatına 5,72 TL indirim yapılacak. İndirimin 8 Aralık 2026 Salı gününden itibaren pompaya yansıması beklenirken, 7 Aralık’ta benzinde değişikli...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
+      "tarih": "2026-12-05T14:16:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "700.000 TL’ye alınabilecek baş ağrıtmayan 7 otomobil; Sahibi noterden başka benzinliğe uğruyor!",
       "ozet": "Türkiye’nin yollarını aşındıran ve kadranları 500 – 600 bin kilometre seviyelerini rahatlıkla aşan bu 7 otomobili 700.000 TL bütçeyle bulmak mümkün.",
@@ -151,6 +168,13 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol fiyatları 90 doların üzerinde",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
+      "tarih": "2026-12-04T06:59:22.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
