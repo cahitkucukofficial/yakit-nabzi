@@ -1,8 +1,19 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { Preferences } from "@capacitor/preferences";
+import { Capacitor } from "@capacitor/core";
+import hudhudKus from "./assets/hudhud-kus.webp";
 const { useState, useEffect, useMemo, useCallback, useRef } = React;
 
 /* ---------- dil (TR / EN) ----------
    Cihaz dili Türkçe ise Türkçe, değilse İngilizce. Veri/haber kaynakları Türkçe kalır.
    t("türkçe", "english") — yazım yerinde iki dilli metin. */
+if (typeof window !== "undefined") {
+  try {
+    const dilTercih = window.localStorage.getItem("yakitNabzi:dilTercih");
+    if (dilTercih === "tr" || dilTercih === "en") window.__YN_LANG__ = dilTercih;
+  } catch (e) {}
+}
 const LANG_EN = (() => {
   try {
     if (typeof window !== "undefined" && window.__YN_LANG__) return window.__YN_LANG__ !== "tr";
@@ -10,6 +21,16 @@ const LANG_EN = (() => {
     return !/^tr\b/i.test(l);
   } catch (e) { return false; }
 })();
+function dilTercihiOku() {
+  try { return window.localStorage.getItem("yakitNabzi:dilTercih") || "sistem"; } catch (e) { return "sistem"; }
+}
+function dilTercihiAyarla(id) {
+  try {
+    if (id === "sistem") window.localStorage.removeItem("yakitNabzi:dilTercih");
+    else window.localStorage.setItem("yakitNabzi:dilTercih", id);
+  } catch (e) {}
+  if (typeof window !== "undefined") window.location.reload();
+}
 const LOC = LANG_EN ? "en-US" : "tr-TR";
 const t = (tr, en) => (LANG_EN ? en : tr);
 // Arama: Türkçe modda eskisi gibi; İngilizce modda ı/ç/ğ/ö/ş/ü harfleri ASCII karşılığıyla eşleşir
@@ -33,46 +54,37 @@ const aramaNorm = (s) => {
    Capacitor Preferences ile değiştirmek yeterli, çağrı yapan kodun
    hiçbirine dokunmanıza gerek yok. */
 if (typeof window !== "undefined" && !window.storage) {
-  const NS = "yakitNabzi:"; // localStorage anahtar çakışmalarını önlemek için
+  // Mobilde (iOS/Android) Capacitor Preferences: iOS WebView localStorage'ı bellek
+  // baskısında silebildiği için kalıcı yerel depo kullanılır. Webde localStorage.
+  const NS = "yakitNabzi:";
+  const native = Capacitor.isNativePlatform();
+  const k = (key, shared) => NS + (shared ? "shared:" : "") + key;
   window.storage = {
     async get(key, shared = false) {
-      try {
-        const raw = window.localStorage.getItem(NS + (shared ? "shared:" : "") + key);
-        if (raw === null) return null;
-        return { key, value: raw, shared: !!shared };
-      } catch (e) {
-        throw new Error("storage.get başarısız: " + e.message);
+      if (native) {
+        const { value } = await Preferences.get({ key: k(key, shared) });
+        return value === null ? null : { key, value, shared: !!shared };
       }
+      const raw = window.localStorage.getItem(k(key, shared));
+      return raw === null ? null : { key, value: raw, shared: !!shared };
     },
     async set(key, value, shared = false) {
-      try {
-        window.localStorage.setItem(NS + (shared ? "shared:" : "") + key, value);
-        return { key, value, shared: !!shared };
-      } catch (e) {
-        // Örn. localStorage kotası dolduğunda (QuotaExceededError) buraya düşer
-        throw new Error("storage.set başarısız: " + e.message);
-      }
+      if (native) await Preferences.set({ key: k(key, shared), value });
+      else window.localStorage.setItem(k(key, shared), value);
+      return { key, value, shared: !!shared };
     },
     async delete(key, shared = false) {
-      try {
-        window.localStorage.removeItem(NS + (shared ? "shared:" : "") + key);
-        return { key, deleted: true, shared: !!shared };
-      } catch (e) {
-        throw new Error("storage.delete başarısız: " + e.message);
-      }
+      if (native) await Preferences.remove({ key: k(key, shared) });
+      else window.localStorage.removeItem(k(key, shared));
+      return { key, deleted: true, shared: !!shared };
     },
     async list(prefix = "", shared = false) {
-      try {
-        const base = NS + (shared ? "shared:" : "");
-        const keys = [];
-        for (let i = 0; i < window.localStorage.length; i++) {
-          const k = window.localStorage.key(i);
-          if (k && k.startsWith(base + prefix)) keys.push(k.slice(base.length));
-        }
-        return { keys, prefix, shared: !!shared };
-      } catch (e) {
-        throw new Error("storage.list başarısız: " + e.message);
-      }
+      const base = k("", shared);
+      let all = [];
+      if (native) all = (await Preferences.keys()).keys;
+      else for (let i = 0; i < window.localStorage.length; i++) all.push(window.localStorage.key(i));
+      const keys = all.filter((x) => x && x.startsWith(base + prefix)).map((x) => x.slice(base.length));
+      return { keys, prefix, shared: !!shared };
     },
   };
 }
@@ -212,9 +224,10 @@ const ILLER = Object.keys(ILCE_MAP);
    "history" alanı opsiyoneldir; verilmezse sadece dün/bugün ile 2 noktalı
    bir çizgi gösterilir. */
 // Veriyi indirir; başarılıysa cihaza kaydeder, internet yoksa son kaydedileni döndürür
-async function veriGetir(url, anahtar) {
+async function veriGetir(url, anahtar, taze) {
   try {
-    const res = await fetch(url, { cache: "no-store" });
+    // taze: elle yenilemede CDN önbelleğini de atlamak için benzersiz sorgu eklenir
+    const res = await fetch(taze ? url + "?_=" + Date.now() : url, { cache: "no-store" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const data = await res.json();
     try { window.localStorage.setItem("yakitNabzi:onbellek:" + anahtar, JSON.stringify(data)); } catch (e) { /* kota doluysa önbelleksiz devam */ }
@@ -238,6 +251,27 @@ const HABERLER_OZELLIGI = true;
 const BEKLENTI_OZELLIGI = true; // "Sonraki Değişim": yalnızca olgusal tahmin + kaynak bağlantısı
 
 const FIYAT_JSON_URL = "https://cahitkucukofficial.github.io/yakit-nabzi/fiyatlar.json";
+// Brent petrol + dolar kuru bağlamı (Değişim sekmesi, "Sonraki Değişim" altı). EPDK/haber
+// işinden tamamen bağımsız, ayrı bir statik JSON (bkz. scripts/fetch-piyasa.js); yoksa/okunamazsa
+// panel sessizce gizlenir, başka hiçbir şeyi etkilemez.
+const PIYASA_JSON_URL = "https://cahitkucukofficial.github.io/yakit-nabzi/piyasa.json";
+// Onceki kapanisa gore artis/azalis yonu — "yukari" (zam rengi) / "asagi" (indirim rengi) / null (degisim yok ya da veri eksik)
+function trendYonu(simdi, onceki) {
+  if (typeof simdi !== "number" || typeof onceki !== "number" || onceki === 0) return null;
+  const fark = (simdi - onceki) / onceki;
+  if (Math.abs(fark) < 0.0005) return null; // binde 0,5'in altı "değişim yok" sayılır
+  return fark > 0 ? "yukari" : "asagi";
+}
+// 7 gün önceki değere göre yüzde değişim ("+%3,2" / "-%1,8" gösterimi için); veri yoksa null
+function yuzdeDegisim(simdi, yediGunOnce) {
+  if (typeof simdi !== "number" || typeof yediGunOnce !== "number" || yediGunOnce === 0) return null;
+  return ((simdi - yediGunOnce) / yediGunOnce) * 100;
+}
+function fmtYuzde(y) {
+  if (y == null) return null;
+  const isaret = y > 0 ? "+" : y < 0 ? "−" : "";
+  return isaret + Math.abs(y).toLocaleString("tr-TR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + "%";
+}
 // Play Store'un istediği barındırılan (hosted) gizlilik politikası sayfası — tek doğru
 // kaynak burası; uygulama içinde ayrıca bir gizlilik metni TUTULMUYOR ki iki metin
 // birbirinden sapıp Play Store incelemesinde tutarsızlık sorunu çıkarmasın.
@@ -260,8 +294,8 @@ function normalizeFuel(f) {
   };
 }
 
-async function fetchFiyatlar() {
-  const { data, cevrimdisi } = await veriGetir(FIYAT_JSON_URL, "fiyatlar");
+async function fetchFiyatlar(taze) {
+  const { data, cevrimdisi } = await veriGetir(FIYAT_JSON_URL, "fiyatlar", taze);
   return {
     cevrimdisi,
     guncelleme: data.guncelleme || null,
@@ -305,7 +339,13 @@ const HABER_JSON_URL = "https://cahitkucukofficial.github.io/yakit-nabzi/haberle
 function beklentiKaynakFiltre(b, kapali) {
   if (!b || !kapali.length) return b;
   const sonuc = { ...b };
+  if (b.gundem) {
+    const g = {};
+    for (const k of Object.keys(b.gundem)) { const v = b.gundem[k]; if (v && !kapali.includes(v.kaynak)) g[k] = v; }
+    sonuc.gundem = g;
+  }
   for (const urun of Object.keys(b)) {
+    if (urun === "gundem") continue;
     const v = b[urun];
     if (!v || !v.expected || !Array.isArray(v.kaynaklar)) continue;
     const kalan = v.kaynaklar.filter((k) => !kapali.includes(k.kaynak));
@@ -317,8 +357,8 @@ function beklentiKaynakFiltre(b, kapali) {
   return sonuc;
 }
 
-async function fetchHaberler() {
-  const { data } = await veriGetir(HABER_JSON_URL, "haberler");
+async function fetchHaberler(taze) {
+  const { data } = await veriGetir(HABER_JSON_URL, "haberler", taze);
   const haberler = (!HABERLER_OZELLIGI ? [] : (data.haberler || [])).filter((h) => !YASAKLI_KAYNAKLAR.includes(h.kaynak)).map((h, i) => ({
     id: h.link || String(i),
     baslik: h.baslik,
@@ -330,7 +370,9 @@ async function fetchHaberler() {
   const kaynaklar = data.kaynaklar && data.kaynaklar.length
     ? data.kaynaklar.filter((k) => !YASAKLI_KAYNAKLAR.includes(k))
     : Array.from(new Set(haberler.map((h) => h.kaynak).filter(Boolean)));
-  return { guncelleme: data.guncelleme || null, haberler, kaynaklar, beklenti: data.beklenti || null };
+  // "gundem": tutar/tarih çıkarılamasa bile haberlerde zam/indirim gündemde olan ürünler (beklenti içine gömülür; kart bunu okur)
+  const beklentiTam = data.beklenti || data.gundem ? { ...(data.beklenti || {}), gundem: data.gundem || null } : null;
+  return { guncelleme: data.guncelleme || null, haberler, kaynaklar, beklenti: beklentiTam };
 }
 
 /* "Ulusal Nabız" widget'ı — artık ayrı bir fetch yok, fetchFiyatlar()'ın
@@ -350,77 +392,206 @@ const THEMES = {
     name: "iOS Native",
     swatch: ["#1C1C1E", "#FF9500", "#0A84FF"],
     vars: {
-      "--sayfa": "#E4E4E7", "--panel": "#EFEFF1", "--panel-2": "#E3E3E6", "--panel-3": "#D7D7DB",
-      "--kenar": "#D3D3D7", "--aksan": "#1C1C1E",
+      "--sayfa": "#EEEEF3", "--dis": "#EEEEF3", "--panel": "#FFFFFF", "--panel-2": "color-mix(in srgb, var(--aksan) 5%, #F2F2F7)", "--panel-3": "color-mix(in srgb, var(--aksan) 9%, #E5E5EA)",
+      "--kenar": "color-mix(in srgb, var(--aksan) 8%, #E1E1E6)", "--aksan": "#1C1C1E",
       "--motorin": "#1C1C1E", "--benzin": "#FF9500", "--lpg": "#0A84FF", "--zam": "#FF3B30", "--indirim": "#34C759",
       "--bilgi": "#5E5CE6", "--notr": "#8E8E93", "--metin": "#1C1C1E", "--metin-soluk": "#8A8A8E", "--metin-silik": "#B0B0B5",
       "--vurgu-panel": "#1C1C1E", "--vurgu-panel-alt": "#33383D", "--vurgu-panel-metin": "#F2F2F7", "--vurgu-panel-metin-soluk": "#9AA0A6",
       "--font-display": "'Space Grotesk',sans-serif", "--font-body": "'Manrope',sans-serif",
       "--font-mono": "'JetBrains Mono',monospace", "--font-poster": "'Anton',sans-serif",
-      "--radius-card": "14px", "--card-border": "none", "--tabbar-bg": "rgba(249,249,249,0.94)",
+      "--radius-card": "10px", "--radius-ctrl": "8px", "--card-border": "none", "--tabbar-bg": "rgba(250,250,252,0.92)",
+    },
+    dark: {
+      "--sayfa": "#000000", "--panel": "#1C1C1E", "--panel-2": "color-mix(in srgb, var(--aksan) 6%, #2C2C2E)", "--panel-3": "color-mix(in srgb, var(--aksan) 8%, #3A3A3C)",
+      "--kenar": "#38383A", "--motorin": "#F2F2F7", "--benzin": "#FF9F0A", "--lpg": "#0A84FF", "--zam": "#FF453A", "--indirim": "#30D158",
+      "--bilgi": "#7D7AFF", "--notr": "#8E8E93", "--metin": "#F2F2F7", "--metin-soluk": "#98989F", "--metin-silik": "#636366",
+      "--vurgu-panel": "#2C2C2E", "--vurgu-panel-alt": "#3A3A3C", "--vurgu-panel-metin": "#F2F2F7", "--vurgu-panel-metin-soluk": "#9A9AA0",
+      "--tabbar-bg": "rgba(22,22,24,0.92)", "--dis": "#000000",
+    },
+  },
+  win2000: {
+    name: t("Windows 2000", "Windows 2000"),
+    swatch: ["#0A246A", "#D4D0C8", "#3A6EA5"],
+    vars: {
+      "--sayfa": "#9DBDE0", "--dis": "#9DBDE0", "--panel": "#D4D0C8", "--panel-2": "#C3BFB6", "--panel-3": "#B4B0A7",
+      "--kenar": "#808080", "--aksan": "#0A246A",
+      "--motorin": "#0A246A", "--benzin": "#A64F00", "--lpg": "#007070", "--zam": "#CC0000", "--indirim": "#007000",
+      "--bilgi": "#0A246A", "--notr": "#6E6E6E", "--metin": "#000000", "--metin-soluk": "#3E3E3E", "--metin-silik": "#808080",
+      "--vurgu-panel": "#0A246A", "--vurgu-panel-alt": "#1B5CC4", "--vurgu-panel-metin": "#FFFFFF", "--vurgu-panel-metin-soluk": "#D4D0C8",
+      "--font-display": "Tahoma,Verdana,'Segoe UI',sans-serif", "--font-body": "Tahoma,Verdana,'Segoe UI',sans-serif",
+      "--font-mono": "'Courier New',monospace", "--font-poster": "Tahoma,Verdana,sans-serif",
+      "--radius-card": "6px", "--radius-ctrl": "5px", "--card-border": "1px solid #8C887F", "--tabbar-bg": "#D4D0C8",
+    },
+    dark: {
+      "--sayfa": "#0B2238", "--panel": "#3B3B3B", "--panel-2": "#303030", "--panel-3": "#262626",
+      "--kenar": "#5A5A5A", "--motorin": "#9CC4FF", "--benzin": "#FFB347", "--lpg": "#4FD1C5", "--zam": "#FF6B6B", "--indirim": "#5BD18A",
+      "--bilgi": "#9CC4FF", "--notr": "#A0A0A0", "--metin": "#F0F0F0", "--metin-soluk": "#B8B8B8", "--metin-silik": "#7A7A7A",
+      "--vurgu-panel": "#0A246A", "--vurgu-panel-alt": "#1B5CC4", "--vurgu-panel-metin": "#FFFFFF", "--vurgu-panel-metin-soluk": "#C8C8C8",
+      "--card-border": "1px solid #6A6A6A", "--tabbar-bg": "#3B3B3B", "--dis": "#06131F",
     },
   },
   defter: {
     name: t("Defter / Ajanda", "Notebook / Planner"),
     swatch: ["#3A3226", "#B5673A", "#E3DAC6"],
     vars: {
-      "--sayfa": "#F4EFE4", "--panel": "#FDFBF6", "--panel-2": "#EDE6D6", "--panel-3": "#E3DAC6",
+      "--sayfa": "#F4EFE4", "--dis": "#F4EFE4", "--panel": "#FDFBF6", "--panel-2": "#EDE6D6", "--panel-3": "#E3DAC6",
       "--kenar": "#E3DAC6", "--aksan": "#B5673A",
       "--motorin": "#3A3226", "--benzin": "#B5673A", "--lpg": "#5B7A8C", "--zam": "#A3271C", "--indirim": "#4C8C6B",
       "--bilgi": "#8B7CF6", "--notr": "#9A8F78", "--metin": "#2E2A22", "--metin-soluk": "#8A7F68", "--metin-silik": "#B7AC94",
       "--vurgu-panel": "#3A3226", "--vurgu-panel-alt": "#4F4436", "--vurgu-panel-metin": "#FDF6E8", "--vurgu-panel-metin-soluk": "#C9BBA0",
       "--font-display": "'DM Serif Display',serif", "--font-body": "'Manrope',sans-serif",
       "--font-mono": "'JetBrains Mono',monospace", "--font-poster": "'DM Serif Display',serif",
-      "--radius-card": "18px", "--card-border": "1px solid #E3DAC6", "--tabbar-bg": "rgba(244,239,228,0.94)",
-      "--bg-pattern": "radial-gradient(#E3DAC6 1px, transparent 1px)", "--bg-pattern-size": "15px 15px",
+      "--radius-card": "10px", "--radius-ctrl": "8px", "--card-border": "1px solid #E3DAC6", "--tabbar-bg": "rgba(244,239,228,0.94)",
+    },
+    dark: {
+      "--sayfa": "#1F1B15", "--panel": "#2A251D", "--panel-2": "#342E24", "--panel-3": "#40382B",
+      "--kenar": "#4A4232", "--motorin": "#E8DCC2", "--benzin": "#DE905C", "--lpg": "#80A4B7", "--zam": "#E5604F", "--indirim": "#6FB48D",
+      "--bilgi": "#A59AF8", "--notr": "#A89C82", "--metin": "#F1E9D8", "--metin-soluk": "#A89C82", "--metin-silik": "#6F664F",
+      "--vurgu-panel": "#40382B", "--vurgu-panel-alt": "#51473A", "--vurgu-panel-metin": "#FDF6E8", "--vurgu-panel-metin-soluk": "#C9BBA0",
+      "--card-border": "1px solid #4A4232", "--tabbar-bg": "rgba(31,27,21,0.94)",
+      "--dis": "#16130E",
     },
   },
   retro: {
     name: t("Pompa Retro", "Pump Retro"),
     swatch: ["#3D2A17", "#E08B22", "#2E6E6E"],
     vars: {
-      "--sayfa": "#F2E4C8", "--panel": "#FFF7E6", "--panel-2": "#EAD9B0", "--panel-3": "#DEC98F",
-      "--kenar": "#C9AE7C", "--aksan": "#B5432A",
+      "--sayfa": "#F4E9D2", "--dis": "#F4E9D2", "--panel": "#FFFAEE", "--panel-2": "#F3E5C4", "--panel-3": "#EAD7A8",
+      "--kenar": "#DCC799", "--aksan": "#B5432A",
       "--motorin": "#3D2A17", "--benzin": "#E08B22", "--lpg": "#2E6E6E", "--zam": "#B5432A", "--indirim": "#2E7D52",
       "--bilgi": "#8B5E3C", "--notr": "#8a6640", "--metin": "#3D2A17", "--metin-soluk": "#8a6640", "--metin-silik": "#B79A6E",
       "--vurgu-panel": "#5A3212", "--vurgu-panel-alt": "#6E4420", "--vurgu-panel-metin": "#FFF3DD", "--vurgu-panel-metin-soluk": "#D9B98A",
       "--font-display": "'Fraunces',serif", "--font-body": "'Manrope',sans-serif",
       "--font-mono": "'JetBrains Mono',monospace", "--font-poster": "'Fraunces',serif",
-      "--radius-card": "22px", "--card-border": "3px solid #5A3212", "--tabbar-bg": "rgba(242,228,200,0.94)",
+      "--radius-card": "12px", "--radius-ctrl": "8px", "--card-border": "1px solid color-mix(in srgb, color-mix(in srgb, var(--aksan) 35%, #6B4220) 45%, transparent)", "--tabbar-bg": "rgba(244,233,210,0.94)",
+    },
+    dark: {
+      "--sayfa": "#2A1E12", "--panel": "#3A2A19", "--panel-2": "#46341F", "--panel-3": "#56402A",
+      "--kenar": "#6A5133", "--motorin": "#F3DFB8", "--benzin": "#F0A23A", "--lpg": "#4FA8A8", "--zam": "#EA6B4C", "--indirim": "#5BB585",
+      "--bilgi": "#C9A074", "--notr": "#B39469", "--metin": "#F7E8CB", "--metin-soluk": "#C2A77D", "--metin-silik": "#8A7350",
+      "--vurgu-panel": "#6E4420", "--vurgu-panel-alt": "#80522B", "--vurgu-panel-metin": "#FFF3DD", "--vurgu-panel-metin-soluk": "#E0C294",
+      "--card-border": "1px solid color-mix(in srgb, color-mix(in srgb, var(--aksan) 40%, #8A6335) 45%, transparent)", "--tabbar-bg": "rgba(42,30,18,0.94)", "--dis": "#1D140A",
     },
   },
   pastel: {
     name: t("Sade Pastel / Cam", "Soft Pastel / Glass"),
     swatch: ["#6B6390", "#E8956B", "#6BA9C9"],
     vars: {
-      "--sayfa": "#F1E9F2", "--panel": "rgba(255,255,255,0.6)", "--panel-2": "rgba(255,255,255,0.4)", "--panel-3": "rgba(255,255,255,0.75)",
-      "--kenar": "rgba(255,255,255,0.7)", "--aksan": "#8F7FBF",
+      "--sayfa": "color-mix(in srgb, var(--aksan) 9%, #F8F4FB)", "--dis": "#F3EEFB", "--panel": "rgba(255,255,255,0.66)", "--panel-2": "color-mix(in srgb, var(--aksan) 7%, rgba(255,255,255,0.5))", "--panel-3": "rgba(255,255,255,0.82)",
+      "--kenar": "color-mix(in srgb, var(--aksan) 14%, rgba(255,255,255,0.7))", "--aksan": "#8F7FBF",
       "--motorin": "#6B6390", "--benzin": "#E8956B", "--lpg": "#6BA9C9", "--zam": "#E8748A", "--indirim": "#7BC4A4",
       "--bilgi": "#8F7FBF", "--notr": "#A79CC0", "--metin": "#3A3550", "--metin-soluk": "#8B84A6", "--metin-silik": "#C3BEDA",
       "--vurgu-panel": "#4A4266", "--vurgu-panel-alt": "#5C5480", "--vurgu-panel-metin": "#F3EEFB", "--vurgu-panel-metin-soluk": "#B7AED6",
       "--font-display": "'Sora',sans-serif", "--font-body": "'Manrope',sans-serif",
       "--font-mono": "'JetBrains Mono',monospace", "--font-poster": "'Sora',sans-serif",
-      "--radius-card": "22px", "--card-border": "1px solid rgba(255,255,255,0.7)", "--tabbar-bg": "rgba(255,255,255,0.55)",
+      "--radius-card": "12px", "--radius-ctrl": "10px", "--card-border": "1px solid rgba(255,255,255,0.7)", "--tabbar-bg": "rgba(255,255,255,0.55)",
+    },
+    dark: {
+      "--sayfa": "color-mix(in srgb, var(--aksan) 14%, #181626)", "--panel": "rgba(255,255,255,0.08)", "--panel-2": "rgba(255,255,255,0.05)", "--panel-3": "rgba(255,255,255,0.13)",
+      "--kenar": "rgba(255,255,255,0.13)", "--motorin": "#CFC8F2", "--benzin": "#F2A783", "--lpg": "#7FBAD9", "--zam": "#F28DA3", "--indirim": "#8AD4B2",
+      "--bilgi": "#AEA1DE", "--notr": "#8E86AD", "--metin": "#ECE8FA", "--metin-soluk": "#A29BC2", "--metin-silik": "#6B6590",
+      "--vurgu-panel": "#3A3459", "--vurgu-panel-alt": "#4A4370", "--vurgu-panel-metin": "#F3EEFB", "--vurgu-panel-metin-soluk": "#B7AED6",
+      "--card-border": "1px solid rgba(255,255,255,0.13)", "--tabbar-bg": "rgba(36,32,58,0.62)", "--dis": "#110F1C",
     },
   },
   saha: {
     name: t("Saha / Parke", "Pitch / Parquet"),
     swatch: ["#0F1D3D", "#7E8C76", "#F2C230"],
     vars: {
-      "--sayfa": "#DCD3B8", "--panel": "#F3ECD9", "--panel-2": "#DACD9F", "--panel-3": "#CBBB8C",
+      "--sayfa": "#DCD3B8", "--dis": "#DCD3B8", "--panel": "#F3ECD9", "--panel-2": "#DACD9F", "--panel-3": "#CBBB8C",
       "--kenar": "#BBAA78", "--aksan": "#F2C230",
       "--motorin": "#0F1D3D", "--benzin": "#C08A34", "--lpg": "#5C7A67", "--zam": "#8C3B2E", "--indirim": "#2F7A4F",
       "--bilgi": "#3E5C76", "--notr": "#8F8570", "--metin": "#0F1D3D", "--metin-soluk": "#5B5340", "--metin-silik": "#B7AC94",
       "--vurgu-panel": "#0F1D3D", "--vurgu-panel-alt": "#1C2F55", "--vurgu-panel-metin": "#F8F1DD", "--vurgu-panel-metin-soluk": "#B9C2D9",
       "--font-display": "'Fraunces',serif", "--font-body": "'Manrope',sans-serif",
       "--font-mono": "'JetBrains Mono',monospace", "--font-poster": "'Oswald',sans-serif",
-      "--radius-card": "10px", "--card-border": "1px solid rgba(15,29,61,0.16)", "--tabbar-bg": "rgba(220,211,184,0.94)",
+      "--radius-card": "8px", "--radius-ctrl": "6px", "--card-border": "1px solid rgba(15,29,61,0.16)", "--tabbar-bg": "rgba(220,211,184,0.94)",
       "--bg-pattern": "linear-gradient(135deg, rgba(126,140,118,0.30) 0%, rgba(126,140,118,0.30) 50%, rgba(196,178,138,0.30) 50%, rgba(196,178,138,0.30) 100%)",
       "--bg-pattern-size": "auto",
     },
+    dark: {
+      "--sayfa": "#101827", "--panel": "#18233A", "--panel-2": "#1F2D4A", "--panel-3": "#293B5E",
+      "--kenar": "#34476B", "--motorin": "#DCE4F5", "--benzin": "#E0A64A", "--lpg": "#7DA38C", "--zam": "#E8745F", "--indirim": "#4FB57F",
+      "--bilgi": "#86A9C9", "--notr": "#8B93A8", "--metin": "#EEF1F8", "--metin-soluk": "#9AA5BF", "--metin-silik": "#5E6A87",
+      "--vurgu-panel": "#0B1430", "--vurgu-panel-alt": "#16264A", "--vurgu-panel-metin": "#F8F1DD", "--vurgu-panel-metin-soluk": "#B9C2D9",
+      "--card-border": "1px solid rgba(255,255,255,0.10)", "--tabbar-bg": "rgba(16,24,39,0.94)",
+      "--bg-pattern": "linear-gradient(135deg, rgba(60,80,110,0.16) 0%, rgba(60,80,110,0.16) 50%, rgba(30,45,75,0.16) 50%, rgba(30,45,75,0.16) 100%)", "--dis": "#0A101C",
+    },
   },
 };
-const THEME_ORDER = ["ios", "defter", "retro", "pastel", "saha"];
+const THEME_ORDER = ["win2000", "ios", "defter", "retro", "pastel", "saha"];
+
+/* ---------- renk uyumu paletleri (demo) ----------
+   Her palet; bir ana temanın (defter / retro / pastel) yazı tipi, köşe ve doku ayarlarını
+   korur, yalnızca renkleri değiştirir. [ad, zemin, kart, başlık, yazı, vurgu, motorin, benzin, lpg] */
+const PALETLER = {
+  pastel: [
+    ["Lavanta Sisi", "#EEEAF6", "#F8F6FC", "#4B3F8F", "#2B2740", "#5B4FC4", "#2F3A6B", "#D9903A", "#3E8F86"],
+    ["Nane Buzu", "#E8F3EE", "#F5FBF8", "#1F6B58", "#1E3A33", "#2E8B72", "#24475A", "#CC8A3C", "#3F7F6A"],
+    ["Gök Mavisi", "#E8F0F8", "#F6FAFD", "#245A8F", "#1D3347", "#3478B5", "#1F3B66", "#D8923B", "#2F8C8C"],
+    ["Şeftali Cam", "#FBEEE8", "#FFF8F5", "#B3533A", "#43302A", "#D0694A", "#3B3F63", "#D68A2E", "#4E8E7A"],
+    ["Pembe Sis", "#F8EAF0", "#FDF6F9", "#A33F6B", "#432837", "#C2557F", "#3A3A66", "#D4903A", "#4A8A80"],
+    ["Limon Kreması", "#F6F3DF", "#FDFBF0", "#7A6A12", "#3A3618", "#A08F1E", "#2F4A5E", "#C77F22", "#4F8A5B"],
+    ["Sis Grisi", "#EDEEF1", "#F8F9FB", "#3F4A66", "#262B38", "#55638A", "#2B3550", "#C98B3E", "#3F8A7E"],
+    ["Okyanus Camı", "#E3F2F3", "#F3FAFA", "#16707A", "#173B40", "#2490A0", "#1F3F66", "#D08C3A", "#2E8F78"],
+    ["Orkide", "#F1E9F5", "#FAF5FC", "#7B3F94", "#37283F", "#9553B0", "#33336B", "#D1893C", "#3F8C85"],
+    ["Adaçayı", "#EAF0E6", "#F7FAF4", "#4A6B2F", "#2A3524", "#648C42", "#2E4A52", "#C98530", "#3C8A6A"],
+    ["Zeytin Dalı", "#EFEFDC", "#FAFAEE", "#5A5F1E", "#2F3118", "#76802A", "#2C4A4F", "#C27E1E", "#3A8466"],
+    ["Çam Sisi", "#E6ECE9", "#F4F8F6", "#2C4F44", "#1F2E29", "#3D7A66", "#26435A", "#C9852A", "#2F8A74"],
+  ],
+  retro: [
+    ["Pompa Klasik", "#F5E8CC", "#FDF6E3", "#7A2E1F", "#3B2A1C", "#C0542A", "#25455C", "#D98E1F", "#2F7A5E"],
+    ["Benzin Turuncusu", "#F7E6D0", "#FFF7EA", "#B34712", "#40281A", "#E2661E", "#1F3F5A", "#E0921C", "#2E7C6A"],
+    ["Garaj Yeşili", "#E6E8CF", "#F8F8E8", "#2F5D3A", "#2B3322", "#3F7A4B", "#28405A", "#D69220", "#2F7F6F"],
+    ["Neon Akşam", "#F3E3D6", "#FFF6EE", "#B8315A", "#3E2430", "#D9436D", "#2A3560", "#E5A020", "#2C8C86"],
+    ["Deniz Feneri", "#E3EAE4", "#F6FAF5", "#1E4F6B", "#1F333E", "#2C6E91", "#1B3552", "#DD9A25", "#2D8472"],
+    ["Tuğla Atölye", "#EBD9CB", "#F9EFE5", "#8F3A22", "#3C281E", "#B24B2B", "#2B3B52", "#D18C27", "#3F7B60"],
+    ["Turkuaz Tabela", "#DDEDE8", "#F2FAF7", "#136B62", "#1B3A36", "#1C8C80", "#223B5E", "#DE9322", "#2F8A73"],
+    ["Sarı Şerit", "#F6EBB8", "#FFF9DA", "#6B5200", "#3A3112", "#C8970A", "#2A3A55", "#C8760F", "#3C7B54"],
+    ["Mor Gece Pompası", "#E8E0EC", "#F8F3FA", "#5A2F78", "#2F2438", "#7B43A0", "#2A2F66", "#DC8F22", "#2E8479"],
+    ["Kırmızı Depo", "#F2DDD6", "#FDF1EC", "#A12A24", "#412522", "#C93A2E", "#26364F", "#D88C22", "#3A7C5C"],
+  ],
+};
+const PALET_ONEK = { pastel: "Pastel", defter: "Defter", retro: "Retro" };
+(function paletleriEkle() {
+  for (const taban of ["retro", "pastel"]) {
+    const T0 = THEMES[taban];
+    PALETLER[taban].forEach((pl, i) => {
+      const [ad, bg, kart, baslik, yazi, vurgu, mot, ben, lpg] = pl;
+      const key = taban + "_" + (i + 1);
+      const mix = (a, pa, b) => `color-mix(in srgb, ${a} ${pa}%, ${b})`;
+      const cam = taban === "pastel";
+      const vars = {
+        ...T0.vars,
+        "--sayfa": bg, "--dis": bg, "--panel": cam ? mix(kart, 72, "transparent") : kart,
+        "--panel-2": mix(kart, 50, bg), "--panel-3": mix(bg, 86, baslik),
+        "--kenar": mix(bg, 82, baslik), "--aksan": vurgu,
+        "--motorin": mot, "--benzin": mix(ben, 76, "#000000"), "--lpg": lpg, "--bilgi": vurgu,
+        "--zam": "#B8302F", "--indirim": "#1F7A4A",
+        "--notr": mix(yazi, 45, bg), "--metin": yazi, "--metin-soluk": mix(yazi, 84, bg), "--metin-silik": mix(yazi, 46, bg),
+        "--vurgu-panel": mix(baslik, 72, "#000000"), "--vurgu-panel-alt": baslik,
+        "--vurgu-panel-metin": mix(kart, 100, "#fff"), "--vurgu-panel-metin-soluk": mix(kart, 80, baslik),
+        "--tabbar-bg": mix(bg, 92, "transparent"),
+      };
+      if (taban === "defter") { vars["--card-border"] = "1px solid " + mix(bg, 80, baslik); vars["--bg-pattern"] = `radial-gradient(${mix(bg, 84, baslik)} 1px, transparent 1px)`; }
+      if (taban === "pastel") vars["--card-border"] = "1px solid " + mix("#ffffff", 70, bg);
+      const dk = {
+        ...T0.dark,
+        "--sayfa": mix(bg, 12, "#121212"), "--dis": mix(bg, 8, "#0a0a0a"),
+        "--kenar": mix(bg, 16, "#2a2a2a"),
+        "--motorin": mix(mot, 22, "#ffffff"), "--benzin": mix(ben, 80, "#ffffff"), "--lpg": mix(lpg, 76, "#ffffff"),
+        "--metin": mix(bg, 88, "#ffffff"), "--metin-soluk": mix(bg, 55, "#a0a0a0"), "--metin-silik": mix(bg, 30, "#707070"),
+        "--vurgu-panel": mix(baslik, 40, "#1a1a1a"), "--vurgu-panel-alt": mix(baslik, 55, "#1a1a1a"),
+        "--vurgu-panel-metin": "#F7F4EE", "--vurgu-panel-metin-soluk": mix(bg, 60, "#9a9a9a"),
+        "--tabbar-bg": mix(bg, 10, "rgba(18,18,18,0.94)"),
+      };
+      if (!cam) { dk["--panel"] = mix(bg, 16, "#1f1f1f"); dk["--panel-2"] = mix(bg, 20, "#262626"); dk["--panel-3"] = mix(bg, 24, "#2f2f2f"); }
+      if (taban === "defter") { dk["--card-border"] = "1px solid " + mix(bg, 16, "#2a2a2a"); dk["--bg-pattern"] = `radial-gradient(${mix(bg, 14, "#262626")} 1px, transparent 1px)`; }
+      THEMES[key] = { name: `${PALET_ONEK[taban]} · ${ad}`, swatch: [baslik, ben, lpg], vars, dark: dk };
+      THEME_ORDER.push(key);
+    });
+  }
+})();
 
 /* "Ajanda" teması için seçilebilir vurgu rengi — gerçek Defter uygulamasının
    Stil menüsündeki 5 seçeneğe birebir karşılık gelir. */
@@ -430,8 +601,12 @@ const ACCENTS = {
   turkuaz: { name: t("Turkuaz", "Turquoise"), hex: "#2E7C7C" },
   gul: { name: t("Gül", "Rose"), hex: "#9C4A57" },
   adacayi: { name: t("Adaçayı", "Sage"), hex: "#4C8C6B" },
+  mercan: { name: t("Mercan", "Coral"), hex: "#E8643C" },
+  civit: { name: t("Çivit", "Indigo"), hex: "#1A1A9C" },
+  mavi: { name: t("Mavi", "Blue"), hex: "#3B7DE0" },
+  mor: { name: t("Mor", "Purple"), hex: "#7E5FA8" },
 };
-const ACCENT_ORDER = ["terrakota", "altin", "turkuaz", "gul", "adacayi"];
+const ACCENT_ORDER = ["terrakota", "altin", "turkuaz", "gul", "adacayi", "mercan", "civit", "mavi", "mor"];
 
 // Serbest palet: 8 renk ailesi × 5 ton + 8 gri = 48 hücre (vurgu rengi olarak okunaklı tonlar)
 function hslHex(h, s, l) {
@@ -538,6 +713,11 @@ const Icon = {
       <path d="M20 20l-4.3-4.3" />
     </svg>
   ),
+  refresh: (p) => (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M20 11a8 8 0 1 0-2.3 5.7" /><path d="M20 4v7h-7" />
+    </svg>
+  ),
   check: (p) => (
     <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" {...p}>
       <path d="M5 12l5 5 9-10" />
@@ -581,15 +761,87 @@ const Icon = {
       <path d="M7 8h6M7 11.5h6M7 15h4" />
     </svg>
   ),
+  globe: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <circle cx="12" cy="12" r="9" />
+      <ellipse cx="12" cy="12" rx="4" ry="9" />
+      <path d="M3 12h18" />
+    </svg>
+  ),
+  textStyle: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M4.5 17L8.2 7h0.3L12 17" />
+      <path d="M5.7 13.5h5.8" />
+      <circle cx="16.7" cy="14.3" r="2.4" />
+      <path d="M19.1 11.8v5.2" />
+    </svg>
+  ),
+  database: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <ellipse cx="12" cy="6" rx="7" ry="2.6" />
+      <path d="M5 6v12c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6" />
+      <path d="M5 12c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6" />
+    </svg>
+  ),
+  license: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M6 3.5h9l3 3V19a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 6 19V3.5Z" />
+      <path d="M15 3.5V7h3" />
+      <circle cx="10.5" cy="13" r="2.4" />
+      <path d="M9 15.2L8 20l2.5-1.3L13 20l-1-4.8" />
+    </svg>
+  ),
+  ledger: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M12 6.5c-1.8-1.3-4.3-1.8-7-1.8v13.8c2.7 0 5.2.5 7 1.8" />
+      <path d="M12 6.5c1.8-1.3 4.3-1.8 7-1.8v13.8c-2.7 0-5.2.5-7 1.8V6.5Z" />
+      <path d="M7.5 8.7h2.3M7.5 11.7h2.3M14.2 8.7h2.3M14.2 11.7h2.3" />
+    </svg>
+  ),
+  calculator: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <rect x="5" y="3.5" width="14" height="17" rx="2" />
+      <path d="M7.5 7h9" />
+      <circle cx="8" cy="12" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="12" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="16" cy="12" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="8" cy="15.6" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="15.6" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="16" cy="15.6" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="8" cy="19.2" r="0.9" fill="currentColor" stroke="none" />
+      <circle cx="12" cy="19.2" r="0.9" fill="currentColor" stroke="none" />
+    </svg>
+  ),
+  tree: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M12 21v-6" />
+      <path d="M12 15l-4-4h2.5L7 6h2.8L12 3l2.2 3H17l-3.5 5H16z" />
+    </svg>
+  ),
+  walletFlow: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <rect x="3.5" y="6" width="17" height="13" rx="2" />
+      <path d="M3.5 9.5h17" />
+      <path d="M8 14.2v-3M6.5 12.7h3" />
+      <path d="M15 14.2h3M16.5 14.2l1.2-1.2M16.5 14.2l1.2 1.2" />
+    </svg>
+  ),
+  speech: (p) => (
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" {...p}>
+      <path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z" />
+      <path d="M8 9.5h8M8 12.5h5" />
+    </svg>
+  ),
 };
 
 /* ---------- ortak parçalar ---------- */
 function DeltaTag({ delta }) {
   const veriYok = delta === null || delta === undefined || Number.isNaN(delta);
   const flat = !veriYok && Math.abs(delta) < 0.02;
-  const up = !veriYok && delta > 0;
-  const cls = veriYok ? "delta flat" : flat ? "delta flat" : up ? "delta up" : "delta down";
-  const arrow = veriYok ? "•" : flat ? "•" : up ? "▲" : "▼";
+  if (veriYok || flat) return null;
+  const up = delta > 0;
+  const cls = up ? "delta up" : "delta down";
+  const arrow = up ? "▲" : "▼";
   return <span className={cls}>{arrow} {fmtDelta(delta)}</span>;
 }
 
@@ -656,6 +908,9 @@ function NextChangeCard({ fuelKey, beklenti, gerceklesti }) {
   const [kaynakAcik, setKaynakAcik] = useState(false); // "3 kaynak" düğmesi: kaynak adlarını aç/kapat
   const meta = FUEL_META[fuelKey];
   const nc = aktifBeklenti(beklenti?.[fuelKey], gerceklesti);
+  // Tutar/tarih yok ama haberlerde bu ürün için zam/indirim gündemde (yalnızca kesin beklenti yoksa ve fiyatlara yansımadıysa gösterilir)
+  const gd = !nc.expected && !gerceklesti && beklenti?.gundem?.[fuelKey] && !YASAKLI_KAYNAKLAR.includes(beklenti.gundem[fuelKey].kaynak) ? beklenti.gundem[fuelKey] : null;
+  const gdKelime = gd ? (gd.yon === "dusus" ? t("İndirim gündemde", "Price cut in the news") : gd.yon === "artis" ? t("Zam gündemde", "Price increase in the news") : t("İndirim / zam gündemde", "Price change in the news")) : null;
   // Doğrulayan kaynaklar (eski veride yalnızca ana kaynak olabilir)
   const kaynakListesi = (nc.kaynaklar && nc.kaynaklar.length ? nc.kaynaklar : (nc.kaynakLink ? [{ kaynak: nc.kaynak, kaynakLink: nc.kaynakLink }] : []))
     .filter((k) => !YASAKLI_KAYNAKLAR.includes(k.kaynak));
@@ -709,6 +964,19 @@ function NextChangeCard({ fuelKey, beklenti, gerceklesti }) {
             </a>
           )}
         </>
+      ) : gd ? (
+        <>
+          <div className="next-change-status">
+            <Icon.info className="nc-info" />
+            <span className="nc-gundem-baslik">{gdKelime}</span>
+          </div>
+          <div className="nc-gundem-alt">{t("Tutar ve tarih henüz netleşmedi.", "Amount and date not confirmed yet.")}</div>
+          {gd.link && (
+            <a className="next-change-kaynak" href={gd.link} target="_blank" rel="noopener noreferrer">
+              {t("Kaynak:", "Source:")} {KAYNAK_ADLARI[gd.kaynak] || gd.kaynak || t("haber", "news")} <span className="nc-git">{t("Habere git", "Read article")} <Icon.chevronRight className="chev" /></span>
+            </a>
+          )}
+        </>
       ) : (
         <div className="next-change-status">
           <Icon.info className="nc-info" />
@@ -719,19 +987,84 @@ function NextChangeCard({ fuelKey, beklenti, gerceklesti }) {
   );
 }
 
-function NextChangeSection({ beklenti, gerceklesti }) {
+// Brent ve dolar kurunun yönüne göre otomatik tek cümlelik yorum
+function piyasaYorumu(brentYon, usdTryYon) {
+  if (brentYon === "yukari" && usdTryYon === "yukari") {
+    return t(
+      "Brent ve dolar birlikte yükseliyor — motorin/benzine zam ihtimali artıyor.",
+      "Brent and the dollar are rising together — a diesel/gasoline price hike becomes more likely."
+    );
+  }
+  if (brentYon === "asagi" && usdTryYon === "asagi") {
+    return t(
+      "Brent ve dolar birlikte geriliyor — indirim ihtimali artıyor.",
+      "Brent and the dollar are both easing — a price cut becomes more likely."
+    );
+  }
+  if (brentYon && usdTryYon && brentYon !== usdTryYon) {
+    return t(
+      "Brent ve dolar ters yönde hareket ediyor — net bir zam/indirim işareti yok.",
+      "Brent and the dollar are moving in opposite directions — no clear signal either way."
+    );
+  }
+  return t(
+    "Akaryakıt fiyatları Brent petrol varil fiyatı ve dolar kuruna bağlıdır — ikisi de yükselirse motorin/benzine zam ihtimali artar.",
+    "Fuel prices track the Brent crude price and the dollar exchange rate — when both rise, a diesel/gasoline price hike becomes more likely."
+  );
+}
+
+function PiyasaOk({ yon }) {
+  if (!yon) return null;
+  const yukari = yon === "yukari";
+  return (
+    <span className={"piyasa-ok" + (yukari ? " zam" : " indirim")} aria-hidden="true">
+      {yukari ? "▲" : "▼"}
+    </span>
+  );
+}
+
+function NextChangeSection({ beklenti, gerceklesti, piyasa }) {
+  const [piyasaAcik, setPiyasaAcik] = useState(false);
   const herhangiBeklentiVar = beklenti && FUEL_ORDER.some((k) => aktifBeklenti(beklenti[k], gerceklesti && gerceklesti[k]).expected);
   return (
     <div className="ios-section">
       <div className="ios-section-header">{t("Sonraki Değişim", "Next Change")}</div>
+      {piyasa ? (
+        <button className="piyasa-bagalam" onClick={() => setPiyasaAcik((v) => !v)} aria-expanded={piyasaAcik}>
+          <Icon.trend className="piyasa-ikon" />
+          <span>
+            {t("Brent", "Brent")} ${piyasa.brent}<PiyasaOk yon={piyasa.brentYon} /> · $/₺ {piyasa.usdTry}<PiyasaOk yon={piyasa.usdTryYon} />
+          </span>
+          <Icon.chevronDown className={"piyasa-chevron" + (piyasaAcik ? " acik" : "")} />
+        </button>
+      ) : null}
+      {piyasa && piyasaAcik ? (
+        <div className="piyasa-detay">
+          <div>{piyasaYorumu(piyasa.brentYon, piyasa.usdTryYon)}</div>
+          {(piyasa.brent7Yuzde != null || piyasa.usdTry7Yuzde != null) ? (
+            <div className="piyasa-haftalik">
+              {t("Son 7 günde:", "Over the last 7 days:")}{" "}
+              {piyasa.brent7Yuzde != null && (
+                <span className={piyasa.brent7Yuzde > 0 ? "zam" : piyasa.brent7Yuzde < 0 ? "indirim" : ""}>
+                  {t("Brent ", "Brent ")}{fmtYuzde(piyasa.brent7Yuzde)}
+                </span>
+              )}
+              {piyasa.brent7Yuzde != null && piyasa.usdTry7Yuzde != null ? " · " : ""}
+              {piyasa.usdTry7Yuzde != null && (
+                <span className={piyasa.usdTry7Yuzde > 0 ? "zam" : piyasa.usdTry7Yuzde < 0 ? "indirim" : ""}>
+                  {t("Dolar ", "Dollar ")}{fmtYuzde(piyasa.usdTry7Yuzde)}
+                </span>
+              )}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
       <div className="next-change-list">
         {FUEL_ORDER.map((k) => <NextChangeCard key={k} fuelKey={k} beklenti={beklenti} gerceklesti={gerceklesti && gerceklesti[k]} />)}
       </div>
       {herhangiBeklentiVar ? (
         <Uyari baslik={t("Bu bir tahmindir", "This is an estimate")}>{t("Haber kaynaklarından derlenir, EPDK'nin resmi teyidi değildir. Kesin fiyat için istasyon tabelasına bakın.", "Compiled from news sources; not officially confirmed by EPDK (Turkey's energy regulator). Check the station sign for the exact price.")}</Uyari>
-      ) : (
-        <div className="ios-section-footer">{t("Fiyatlar günde bir kez, gece yarısından sonra yürürlüğe girer.", "Prices take effect once a day, after midnight.")}</div>
-      )}
+      ) : null}
     </div>
   );
 }
@@ -774,8 +1107,8 @@ function PulseWidget({ mode, onToggle, nat }) {
           const meta = FUEL_META[key];
           return (
             <div className="pulse-cell" key={key}>
-              <div className="pulse-fuel" style={{ color: meta.color }}>{meta.label}</div>
-              <div className="pulse-price" style={{ color: meta.color }}>
+              <div className="pulse-fuel">{meta.label}</div>
+              <div className="pulse-price">
                 <FlipNumber text={typeof nat[key] === "number" ? nat[key].toFixed(2) : "—"} />
                 <span className="pulse-cur">₺</span>
               </div>
@@ -901,6 +1234,7 @@ function CityPicker({ open, current, onClose, onSelect }) {
           ))}
           {sorted.length === 0 && <div className="empty">{t("Eşleşen şehir yok.", "No matching city.")}</div>}
         </div>
+        <SheetTamam onClose={onClose} />
       </div>
     </div>
   );
@@ -915,8 +1249,8 @@ function DistrictCard({ d, favorites, toggleFav, onOpen, showIl }) {
           <span>
             {d.ilce}{showIl && <span className="dim"> · {d.il}</span>}
             {d.kaynak === "il_medyani_tahmini" && (
-              <span className="tahmini-badge" title={t("EPDK ilçe bazlı veri yayınlamıyor. Bu değer, ildeki EPDK medyan fiyatına dayanan tahminidir.", "EPDK does not publish district-level data. This value is an estimate based on the province's median EPDK price.")}>
-                {t("Tahmini", "Estimated")}
+              <span className="tahmini-badge" title={t("EPDK ilçe bazlı veri yayınlamıyor. Bu değer, ildeki EPDK medyan fiyatına dayanan yaklaşık bir değerdir.", "EPDK does not publish district-level data. This value is an estimate based on the province's median EPDK price.")}>
+                {t("Yaklaşık", "Approx.")}
               </span>
             )}
           </span>
@@ -950,7 +1284,7 @@ function SehirlerView({ allDistricts, selectedIl, setPickerOpen, favorites, togg
   const districts = (q
     ? allDistricts.filter((d) => aramaNorm(d.ilce).includes(q))
     : allDistricts.filter((d) => d.il === selectedIl)
-  ).slice().sort((a, b) => a.ilce.localeCompare(b.ilce, "tr"));
+  ).slice().sort((a, b) => { const am = /^merkez$/i.test(a.ilce) ? 0 : 1, bm = /^merkez$/i.test(b.ilce) ? 0 : 1; return am - bm || a.ilce.localeCompare(b.ilce, "tr"); }); // Merkez ilçe her zaman listenin başında
 
   return (
     <>
@@ -970,9 +1304,6 @@ function SehirlerView({ allDistricts, selectedIl, setPickerOpen, favorites, togg
         </div>
       )}
       {districts.length === 0 && <div className="empty">{t("Eşleşen ilçe yok.", "No matching district.")}</div>}
-      {districts.some((d) => d.kaynak === "il_medyani_tahmini") && (
-        <Uyari baslik={t("İlçe fiyatları tahminidir", "District prices are estimates")} className="ilce-uyari">{t("EPDK ilçe bazında veri yayınlamaz; ilçe fiyatı, ilin medyan fiyatına ilçe adından türetilen ±0,01 TL'lik küçük bir sapma eklenerek hesaplanır. Gerçek ilçe farkı değildir.", "EPDK does not publish district-level data; a district price is the province's median price plus a tiny (±0.01 TL) offset derived from the district name. It is not a real district difference.")}</Uyari>
-      )}
       {districts.map((d) => (
         <DistrictCard key={d.id} d={d} favorites={favorites} toggleFav={toggleFav} onOpen={onOpenDistrict} showIl={!!q} />
       ))}
@@ -1026,12 +1357,13 @@ function DistrictSheet({ open, d, favorites, toggleFav, onClose }) {
             </IosSection>
 
             {shown.kaynak === "il_medyani_tahmini" && (
-              <Uyari baslik={t("Bu ilçe fiyatı tahminidir", "This district price is an estimate")} className="ilce-uyari">{t("İlin medyan fiyatına ±0,01 TL'lik küçük bir sapma eklenerek hesaplanmıştır. Kesin fiyat için istasyona bakın.", "Calculated as the province's median price plus a tiny (±0.01 TL) offset. Check the station for the exact price.")}</Uyari>
+              <Uyari baslik={t("Bu ilçe fiyatı yaklaşıktır", "This district price is approximate")} className="ilce-uyari">{t("İlin medyan fiyatına ±0,01 TL'lik küçük bir sapma eklenerek hesaplanmıştır. Kesin fiyat için istasyona bakın.", "Calculated as the province's median price plus a tiny (±0.01 TL) offset. Check the station for the exact price.")}</Uyari>
             )}
 
             </div>
           </>
         )}
+        {shown && <SheetTamam onClose={onClose} />}
       </div>
     </div>
   );
@@ -1053,7 +1385,7 @@ function LeaderRow({ d, fuelKey, onOpen }) {
   );
 }
 
-function DegisimView({ districts, totemMode, setTotemMode, fuelFilter, setFuelFilter, favorites, districtsMap, toggleFav, onOpenDistrict, ulusalBugun, beklenti }) {
+function DegisimView({ districts, totemMode, setTotemMode, fuelFilter, setFuelFilter, favorites, districtsMap, toggleFav, onOpenDistrict, ulusalBugun, beklenti, piyasa }) {
   // Beklenen zam/indirim fiyatlara yansıdıysa beklenti notu kalkar (söylenen tarih ne olursa olsun)
   const gerceklesti = useMemo(() => {
     const sonuc = {};
@@ -1088,7 +1420,7 @@ function DegisimView({ districts, totemMode, setTotemMode, fuelFilter, setFuelFi
 
   return (
     <>
-      <NextChangeSection beklenti={beklenti} gerceklesti={gerceklesti} />
+      <NextChangeSection beklenti={beklenti} gerceklesti={gerceklesti} piyasa={piyasa} />
       <PulseWidget mode={totemMode} nat={nat[totemMode]} onToggle={() => setTotemMode((m) => (m === "today" ? "yesterday" : "today"))} />
       <Segmented options={FUEL_ORDER.map((k) => ({ value: k, label: FUEL_META[k].label }))} value={fuelFilter} onChange={setFuelFilter} />
 
@@ -1134,6 +1466,108 @@ function SheetKapat({ onClose }) {
     <button className="sheet-kapat" onClick={onClose} aria-label={t("Kapat", "Close")}>
       <Icon.close width="14" height="14" strokeWidth="2.6" />
     </button>
+  );
+}
+
+// Sağ altta, başparmağın erişeceği yerde tikle kapatma düğmesi
+function SheetTamam({ onClose }) {
+  return (
+    <button className="sheet-tamam" onClick={onClose} aria-label={t("Tamam", "Done")}>
+      <Icon.check className="sheet-tamam-ikon" />
+    </button>
+  );
+}
+
+const hexRgb = (hex) => { const n = parseInt(String(hex).replace("#", ""), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; };
+const rgbHex = (r, g, b) => "#" + [r, g, b].map((v) => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0")).join("").toUpperCase();
+const rgbHsl = (r, g, b) => {
+  r /= 255; g /= 255; b /= 255;
+  const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+  let h = 0, s = 0;
+  if (d) {
+    s = d / (1 - Math.abs(2 * l - 1));
+    h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    h = (h * 60 + 360) % 360;
+  }
+  return [h, s * 100, l * 100];
+};
+
+// Serbest renk paneli: Izgara / Tayf / Sürgüler
+function RenklerPaneli({ open, hex, onClose, onPick }) {
+  const [sekme, setSekme] = useState("surguler");
+  const [metin, setMetin] = useState(hex.replace("#", "").toUpperCase());
+  const [r, g, b] = hexRgb(hex);
+  const [h, sa, l] = rgbHsl(r, g, b);
+  const [hsl, setHsl] = useState([h, sa, l]);
+  useEffect(() => { setMetin(hex.replace("#", "").toUpperCase()); }, [hex]);
+  useEffect(() => { if (open) setHsl(rgbHsl(...hexRgb(hex))); }, [open]);
+  const rgbDegis = (i, v) => { const c = [r, g, b]; c[i] = +v; onPick(rgbHex(...c)); };
+  const hslDegis = (i, v) => { const c = [...hsl]; c[i] = +v; setHsl(c); onPick(hslHex(c[0], c[1], c[2])); };
+  const kanal = (ad, i, v, a0, a1) => (
+    <div className="rp-satir" key={ad}>
+      <div className="rp-etiket">{ad}</div>
+      <div className="rp-sira">
+        <input className="rs" type="range" min="0" max="255" value={v} onChange={(e) => rgbDegis(i, e.target.value)}
+          style={{ background: `linear-gradient(90deg,${a0},${a1})` }} />
+        <div className="rp-sayi">{v}</div>
+      </div>
+    </div>
+  );
+  const c0 = (i, v) => { const c = [r, g, b]; c[i] = v; return `rgb(${c[0]},${c[1]},${c[2]})`; };
+  return (
+    <div className={"sheet-overlay" + (open ? " open" : "")} onClick={onClose}>
+      <div className="sheet" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-grabber" />
+        <div className="sheet-header">{t("Renkler", "Colors")}<SheetKapat onClose={onClose} /></div>
+        <div className="sheet-list">
+          <div className="rp-sekmeler">
+            {[["izgara", t("Izgara", "Grid")], ["tayf", t("Tayf", "Spectrum")], ["surguler", t("Sürgüler", "Sliders")]].map(([k, ad]) => (
+              <button key={k} className={sekme === k ? "on" : ""} onClick={() => setSekme(k)}>{ad}</button>
+            ))}
+          </div>
+          {sekme === "izgara" && (
+            <div className="palet-grid" style={{ marginTop: 14 }}>
+              {SERBEST_PALET.map((x) => (
+                <button key={x} className={"palet-hucre" + (x.toLowerCase() === hex.toLowerCase() ? " secili" : "")} style={{ background: x }} onClick={() => onPick(x)} aria-label={x}>
+                  {x.toLowerCase() === hex.toLowerCase() && <Icon.check className="palet-tik" />}
+                </button>
+              ))}
+            </div>
+          )}
+          {sekme === "tayf" && (
+            <>
+              <div className="rp-satir"><div className="rp-etiket">{t("TON", "HUE")}</div>
+                <div className="rp-sira"><input className="rs" type="range" min="0" max="360" value={Math.round(hsl[0])} onChange={(e) => hslDegis(0, e.target.value)}
+                  style={{ background: "linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)" }} /><div className="rp-sayi">{Math.round(hsl[0])}</div></div></div>
+              <div className="rp-satir"><div className="rp-etiket">{t("CANLILIK", "SATURATION")}</div>
+                <div className="rp-sira"><input className="rs" type="range" min="0" max="100" value={Math.round(hsl[1])} onChange={(e) => hslDegis(1, e.target.value)}
+                  style={{ background: `linear-gradient(90deg,${hslHex(hsl[0], 0, hsl[2])},${hslHex(hsl[0], 100, hsl[2])})` }} /><div className="rp-sayi">{Math.round(hsl[1])}</div></div></div>
+              <div className="rp-satir"><div className="rp-etiket">{t("AÇIKLIK", "LIGHTNESS")}</div>
+                <div className="rp-sira"><input className="rs" type="range" min="10" max="90" value={Math.round(hsl[2])} onChange={(e) => hslDegis(2, e.target.value)}
+                  style={{ background: `linear-gradient(90deg,${hslHex(hsl[0], hsl[1], 10)},${hslHex(hsl[0], hsl[1], 50)},${hslHex(hsl[0], hsl[1], 90)})` }} /><div className="rp-sayi">{Math.round(hsl[2])}</div></div></div>
+            </>
+          )}
+          {sekme === "surguler" && (
+            <>
+              {kanal(t("KIRMIZI", "RED"), 0, r, c0(0, 0), c0(0, 255))}
+              {kanal(t("YEŞİL", "GREEN"), 1, g, c0(1, 0), c0(1, 255))}
+              {kanal(t("MAVİ", "BLUE"), 2, b, c0(2, 0), c0(2, 255))}
+            </>
+          )}
+          <div className="rp-alt">
+            <span className="rp-onizleme" style={{ background: hex }} />
+            <span className="rp-hex-et">{t("Onaltılık Renk Kodu", "Hex Color Code")}</span>
+            <input className="rp-hex" value={metin} maxLength={6} autoCapitalize="characters" spellCheck={false}
+              onChange={(e) => {
+                const v = e.target.value.replace(/[^0-9a-f]/gi, "").toUpperCase().slice(0, 6);
+                setMetin(v);
+                if (v.length === 6) onPick("#" + v);
+              }} />
+          </div>
+        </div>
+        <SheetTamam onClose={onClose} />
+      </div>
+    </div>
   );
 }
 
@@ -1214,7 +1648,7 @@ function KaynakContent() {
           {t("Benzin, motorin ve LPG (Otogaz) il fiyatları, EPDK'nin resmi Bayi Satış Fiyatı Bildirim Sistemi'nden (bildirim.epdk.gov.tr) çekilir; o ildeki tüm firmaların bildirdiği fiyatların medyanı kullanılır.", "Province-level gasoline, diesel and LPG (autogas) prices are taken from EPDK's official Dealer Sales Price Notification System (bildirim.epdk.gov.tr); the median of the prices reported by all companies in that province is used.")}
         </div>
         <div className="ios-row text-row">
-          {t("EPDK ilçe bazında ayrı bir bildirim yayınlamıyor. Bu yüzden ilçe fiyatları, ilin medyan fiyatına ilçe adından türetilen çok küçük (±0,01 TL), sabit ve rastgele olmayan bir sapma eklenerek hesaplanır. Bu gerçek bir ilçe farkı değildir — kartlarda \"Tahmini\" etiketiyle açıkça belirtilir.", "EPDK does not publish a separate notification for each district. So district prices are calculated as the province's median price plus a very small (±0.01 TL), fixed, non-random offset derived from the district name. This is not a real district difference — cards clearly mark it with an \"Estimated\" label.")}
+          {t("EPDK ilçe bazında ayrı bir bildirim yayınlamıyor. Bu yüzden ilçe fiyatları, ilin medyan fiyatına ilçe adından türetilen çok küçük (±0,01 TL), sabit ve rastgele olmayan bir sapma eklenerek hesaplanır. Bu gerçek bir ilçe farkı değildir — kartlarda \"Yaklaşık\" etiketiyle açıkça belirtilir.", "EPDK does not publish a separate notification for each district. So district prices are calculated as the province's median price plus a very small (±0.01 TL), fixed, non-random offset derived from the district name. This is not a real district difference — cards clearly mark it with an \"Estimated\" label.")}
         </div>
       </IosSection>
       <IosSection header={t("Veri Sürekliliği", "Data Continuity")}>
@@ -1232,7 +1666,7 @@ function KaynakContent() {
       </IosSection>
       <IosSection header={t("Neden Gerçek İlçe Verisi Yok", "Why There Is No Real District Data")}>
         <div className="ios-row text-row">
-          {t("Türkiye'de hiçbir kaynak (EPDK dahil) ilçe bazında farklı pompa fiyatı yayınlamıyor; dağıtıcı şirketler de kendi sitelerinde il/ilçe bazlı bir fiyat sorgulama sayfası sunmuyor. Gerçekten farklılaşmış ilçe/istasyon verisi ancak kullanıcıların gördükleri fiyatı uygulamaya girmesiyle (topluluk kaynaklı) zamanla oluşabilir — bu, ileride değerlendirilecek ayrı bir özellik.", "No source in Turkey (including EPDK) publishes different pump prices by district, and distributor companies don't offer a province/district price lookup on their own sites either. Truly differentiated district/station data could only build up over time if users entered the prices they see (community-sourced) — a separate feature to be considered in the future.")}
+          {t("Türkiye'de hiçbir kaynak (EPDK dahil) ilçe bazında farklı pompa fiyatı yayınlamıyor; dağıtıcı şirketler de kendi sitelerinde il/ilçe bazlı fiyat sorgulaması sunmuyor.", "No source in Turkey (including EPDK) publishes different pump prices by district, and distributors don't offer a province/district price lookup on their own sites either.")}
         </div>
       </IosSection>
     </>
@@ -1240,7 +1674,79 @@ function KaynakContent() {
 }
 
 /* ---------- tema seçici (açılır sayfa) ---------- */
-function ThemePicker({ open, current, onClose, onSelect, accent, onSelectAccent, ozelRenk, onSelectOzel }) {
+const HAREKET_ACIKLAMA = {
+  yok: ["Simgeler hareketsiz kalır.", "Icons stay still."],
+  zip: ["Dokunulan simge yukarı zıplar ve yerine oturur.", "The tapped icon bounces up and settles back."],
+  sal: ["Dokunulan simge sağa sola sallanır.", "The tapped icon wiggles side to side."],
+  nab: ["Aktif sekmenin simgesi sürekli nabız gibi atar.", "The active tab icon keeps pulsing like a heartbeat."],
+  yay: ["Simge yaylanır, etrafında ince bir halka yayılır.", "The icon springs and a thin ring ripples out."],
+};
+const MENU_ACIKLAMA = {
+  klasik: ["Üstte ince bir çizgi kayar, seçili sekme hafif boyanır.", "A thin line slides on top and the selected tab is lightly tinted."],
+  cam: ["Buzlu cam bir kapsül kayar; parmakla sürükleyebilirsin.", "A frosted-glass capsule slides; you can drag it with a finger."],
+  kabarcik: ["Parlak yuvarlak bir daire ikonun arkasında kayar.", "A glossy round bubble slides behind the icon."],
+  hap: ["Dolu renkli bir kapsül kayar; yazı ve simge beyaza döner.", "A solid colored pill slides; text and icon turn white."],
+  cizgi: ["Üstte parlak kalın bir çizgi kayar.", "A bright bold bar slides along the top."],
+};
+// İnce çizgili küçük simgeler (seçenek düğmeleri için)
+function SecenekIkon({ id }) {
+  const P = {
+    "h-yok": <><circle cx="12" cy="12" r="7.5" /><path d="M6.7 17.3l10.6-10.6" /></>,
+    "h-zip": <><path d="M5 18h14" /><path d="M8 14c0-4 2-6 4-9 2 3 4 5 4 9" /></>,
+    "h-sal": <><path d="M12 4v12" /><path d="M7 20c2-2 8-2 10 0" /><path d="M8 7c-2 1-3 3-3 5M16 7c2 1 3 3 3 5" /></>,
+    "h-nab": <path d="M3 12h4l2-6 3 12 2.5-8 1.5 2H21" />,
+    "h-yay": <><circle cx="12" cy="12" r="3" /><circle cx="12" cy="12" r="7.5" /></>,
+    "m-klasik": <><path d="M4 5h16" /><rect x="5" y="9" width="14" height="10" rx="2" /></>,
+    "m-cam": <rect x="4" y="7" width="16" height="10" rx="5" />,
+    "m-kabarcik": <circle cx="12" cy="12" r="7" />,
+    "m-hap": <rect x="3" y="8" width="18" height="8" rx="4" />,
+    "m-cizgi": <><path d="M8 4h8" strokeWidth="2.4" /><path d="M6 12h12M6 17h12" /></>,
+  };
+  return <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">{P[id]}</svg>;
+}
+
+function DilPicker({ open, onClose }) {
+  const [secim, setSecim] = useState(() => dilTercihiOku());
+  return (
+    <div className={"sheet-overlay" + (open ? " open" : "")} onClick={onClose}>
+      <div className="sheet sheet-kucuk" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-grabber" />
+        <div className="sheet-header">{t("Dil", "Language")}<SheetKapat onClose={onClose} /></div>
+        <div className="sheet-list">
+          <div className="mod-satir">
+            {[["sistem", t("Sistem", "System")], ["tr", "Türkçe"], ["en", "English"]].map(([id, ad]) => (
+              <button key={id} className={"mod-btn" + (secim === id ? " secili" : "")} onClick={() => setSecim(id)}>{ad}</button>
+            ))}
+          </div>
+          <div className="ios-section-footer">{t("Sistem seçiliyken uygulama cihazının dilini kullanır (Türkçe cihazda Türkçe, diğerlerinde İngilizce). Değişiklik için uygulama yeniden başlar.", "With System selected, the app follows your device's language (Turkish on a Turkish device, English otherwise). The app restarts to apply a change.")}</div>
+          {secim !== dilTercihiOku() && (
+            <button className="dil-uygula-btn" onClick={() => dilTercihiAyarla(secim)}>{t("Uygula ve Yeniden Başlat", "Apply and Restart")}</button>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+function YaziStiliPicker({ open, current, onClose, onSelect }) {
+  return (
+    <div className={"sheet-overlay" + (open ? " open" : "")} onClick={onClose}>
+      <div className="sheet sheet-kucuk" onClick={(e) => e.stopPropagation()}>
+        <div className="sheet-grabber" />
+        <div className="sheet-header">{t("Yazı Stili", "Text Style")}<SheetKapat onClose={onClose} /></div>
+        <div className="sheet-list">
+          <div className="mod-satir">
+            {[["klasik", t("Klasik", "Classic")], ["site", t("Site", "Site")]].map(([id, ad]) => (
+              <button key={id} className={"mod-btn" + (current === id ? " secili" : "")} onClick={() => onSelect(id)}>{ad}</button>
+            ))}
+          </div>
+          <div className="ios-section-footer">{t("\"Site\" stili şurada kullanılır: ekran başlıkları (Şehirler, Değişim, Haberler, Hakkında), \"Yakıt Nabzı\" uygulama adı ve haber başlıkları.", "\"Site\" style is used in: screen titles (Şehirler, Değişim, Haberler, Hakkında), the \"Yakıt Nabzı\" app name and news headlines.")}</div>
+        </div>
+      </div>
+    </div>
+  );
+}
+function ThemePicker({ open, current, onClose, onSelect, accent, onSelectAccent, ozelRenk, onSelectOzel, hareket, menuStil, onAnim, mod, onMod }) {
+  const [onizle, setOnizle] = useState(0); // seçenek düğmesinde animasyonu yeniden oynatır
   const [paletAcik, setPaletAcik] = useState(false); // serbest palet varsayılan kapalı, V ile açılır
   const listeRef = useRef(null);
   const paletiDegistir = () => {
@@ -1249,67 +1755,70 @@ function ThemePicker({ open, current, onClose, onSelect, accent, onSelectAccent,
     if (yeni) setTimeout(() => { if (listeRef.current) listeRef.current.scrollTo({ top: listeRef.current.scrollHeight, behavior: "smooth" }); }, 60);
   };
   return (
+    <>
     <div className={"sheet-overlay" + (open ? " open" : "")} onClick={onClose}>
       <div className="sheet" onClick={(e) => e.stopPropagation()}>
         <div className="sheet-grabber" />
         <div className="sheet-header">{t("Görünüm", "Appearance")}<SheetKapat onClose={onClose} /></div>
         <div className="sheet-list" ref={listeRef}>
+          <div className="mod-satir">
+            {[["acik", t("Açık", "Light")], ["koyu", t("Koyu", "Dark")], ["sistem", t("Sistem", "System")]].map(([id, ad]) => (
+              <button key={id} className={"mod-btn" + (mod === id ? " secili" : "")} onClick={() => onMod(id)}>{ad}</button>
+            ))}
+          </div>
           <div className="ios-card">
-            {THEME_ORDER.map((key) => {
-              const t = THEMES[key];
-              return (
-                <button key={key} className="ios-row theme-row" onClick={() => onSelect(key)}>
-                  <span className="theme-row-left">
-                    <span className="theme-swatch">
-                      {t.swatch.map((c, i) => <span key={i} style={{ background: c }} />)}
-                    </span>
-                    <span className="ios-row-title">{t.name}</span>
-                  </span>
-                  {key === current && <Icon.check className="check-icon" />}
-                </button>
-              );
-            })}
+            <TemaGrup theme={current} onSelect={onSelect} />
           </div>
 
           <div className="ios-section-header sticky">{t("Vurgu Rengi", "Accent Color")}</div>
-          <div className="ios-card">
+          <div className="renk-grid">
             {ACCENT_ORDER.map((key) => {
               const a = ACCENTS[key];
+              const secili = key === accent;
               return (
-                <button key={key} className="ios-row theme-row" onClick={() => onSelectAccent(key)}>
-                  <span className="theme-row-left">
-                    <span className="accent-dot" style={{ background: a.hex }} />
-                    <span className="ios-row-title">{a.name}</span>
-                  </span>
-                  {key === accent && <Icon.check className="check-icon" />}
+                <button key={key} className={"renk-kart" + (secili ? " secili" : "")} onClick={() => onSelectAccent(key)}>
+                  <span className="renk-nokta" style={{ background: a.hex }} />
+                  <span className="renk-ad">{a.name}</span>
+                  {secili && <span className="renk-tik"><Icon.check /></span>}
                 </button>
               );
             })}
+            <button className={"renk-kart" + (accent === "ozel" ? " secili" : "")} onClick={() => setPaletAcik(true)}>
+              <span className="renk-nokta" style={{ background: accent === "ozel" && ozelRenk ? ozelRenk : "conic-gradient(#e63946,#f4a261,#e9c46a,#2a9d8f,#3b7de0,#7e5fa8,#e63946)" }} />
+              <span className="renk-ad">{t("Serbest Palet", "Custom Palette")}</span>
+              {accent === "ozel" && <span className="renk-tik"><Icon.check /></span>}
+            </button>
           </div>
+          <div className="ios-section-header sticky">{t("Sekme Hareketi", "Tab Motion")}</div>
+          <div className="secenek-not">{t("Alt sekmeye dokununca simgenin canlı hareketi.", "The live motion of the icon when you tap a bottom tab.")}</div>
+          <div className="chip-satir">
+            {HAREKETLER.map(([id, tr, en]) => (
+              <button key={id || "yok"} className={"secenek-chip" + (id === hareket ? " secili" : "")} onClick={() => { onAnim(id, menuStil); setOnizle((n) => n + 1); }}>
+                <span key={id === hareket ? "p" + onizle : "s"} className={"ca ca-" + (id || "yok") + (id === hareket ? " go on" : "")}><SecenekIkon id={"h-" + (id || "yok")} /></span>
+                <span>{t(tr, en)}</span>
+              </button>
+            ))}
+          </div>
+          <div className="secenek-aciklama">{t(HAREKET_ACIKLAMA[hareket || "yok"][0], HAREKET_ACIKLAMA[hareket || "yok"][1])}</div>
 
-          <button className="ios-section-header sticky palet-baslik" onClick={paletiDegistir} aria-expanded={paletAcik}>
-            <span>{t("Serbest Palet", "Custom Palette")}</span>
-            <span className="palet-baslik-sag">
-              {!paletAcik && accent === "ozel" && ozelRenk && <span className="accent-dot palet-mini" style={{ background: ozelRenk }} />}
-              <Icon.chevronDown className={"palet-ok" + (paletAcik ? " acik" : "")} />
-            </span>
-          </button>
-          {paletAcik && <div className="ios-card palet-kart">
-            <div className="palet-grid">
-              {SERBEST_PALET.map((hex) => {
-                const secili = accent === "ozel" && ozelRenk === hex;
-                return (
-                  <button key={hex} className={"palet-hucre" + (secili ? " secili" : "")} style={{ background: hex }} onClick={() => onSelectOzel(hex)} aria-label={hex}>
-                    {secili && <Icon.check className="palet-tik" />}
-                  </button>
-                );
-              })}
-            </div>
-          </div>}
+          <div className="ios-section-header sticky">{t("Menü Stili", "Menu Style")}</div>
+          <div className="secenek-not">{t("Alt menüde seçili sekmeyi gösteren göstergenin biçimi ve kayışı.", "The shape and slide of the indicator that marks the selected tab.")}</div>
+          <div className="chip-satir">
+            {MENU_STILLERI.map(([id, tr, en]) => (
+              <button key={id} className={"secenek-chip" + (id === menuStil ? " secili" : "")} onClick={() => onAnim(hareket, id)}>
+                <span className="ca"><SecenekIkon id={"m-" + id} /></span>
+                <span>{t(tr, en)}</span>
+              </button>
+            ))}
+          </div>
+          <div className="secenek-aciklama">{t(MENU_ACIKLAMA[menuStil][0], MENU_ACIKLAMA[menuStil][1])}</div>
           <div className="ios-section-footer">{t("Seçtiğin görünüm bu cihazda kaydedilir.", "Your appearance choice is saved on this device.")}</div>
         </div>
+        <SheetTamam onClose={onClose} />
       </div>
     </div>
+    <RenklerPaneli open={open && paletAcik} hex={accentHex(accent, ozelRenk)} onClose={() => setPaletAcik(false)} onPick={onSelectOzel} />
+    </>
   );
 }
 
@@ -1339,14 +1848,53 @@ function LisansContent() {
   );
 }
 
-function HakkindaView({ onOpenSub, onDownload, onRate, onFeedback, onShare, showToast, theme, onOpenTheme }) {
+const TEMA_AILELERI = [
+  ["klasik", "Klasik", ["ios", "win2000", "defter", "saha", "retro", "retro_1"]],
+  ["sicak", "Sıcak", ["retro_2", "retro_4", "retro_6", "retro_8", "retro_10", "pastel_4"]],
+  ["serin", "Serin", ["retro_5", "retro_7", "retro_9", "pastel_1", "pastel_3", "pastel_8"]],
+  ["doga", "Doğa", ["retro_3", "pastel_2", "pastel_6", "pastel_10", "pastel_11", "pastel_12"]],
+];
+function TemaGrup({ theme, onSelect }) {
+  const bul = (k) => TEMA_AILELERI.findIndex((a) => a[2].includes(k));
+  const [aile, setAile] = useState(Math.max(0, bul(theme)));
+  useEffect(() => { const i = bul(theme); if (i >= 0) setAile(i); }, [theme]);
+  const anahtarlar = TEMA_AILELERI[aile][2].filter((k) => THEMES[k]);
   return (
-    <>
+    <div className="tg">
+      <div className="tg-chips">
+        {TEMA_AILELERI.map((a, i) => (
+          <button key={a[0]} className={"tg-chip" + (i === aile ? " on" : "")} onClick={() => setAile(i)}>{a[1]}</button>
+        ))}
+      </div>
+      <div className="tg-grid">
+        {anahtarlar.map((k) => {
+          const T = THEMES[k];
+          const ad = k.indexOf("_") > 0 ? T.name.split(" · ")[1] : T.name;
+          return (
+            <button key={k} className={"tg-tile" + (k === theme ? " sel" : "")} onClick={() => onSelect(k)} style={{ ...T.vars, background: "var(--sayfa)" }} aria-label={T.name}>
+              <span className="tg-kart">
+                <span className="tg-ad2" style={{ color: "var(--metin)", fontFamily: "var(--font-body)" }}>{ad}</span>
+                <span className="tg-noktalar"><i style={{ background: "var(--motorin)" }} /><i style={{ background: "var(--benzin)" }} /><i style={{ background: "var(--lpg)" }} /><b style={{ background: "var(--aksan)" }} /></span>
+              </span>
+              {k === theme && <span className="tg-tik"><Icon.check /></span>}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function HakkindaView({ onOpenSub, onRate, onFeedback, onShare, showToast, theme, onOpenTheme, onOpenDil, yaziStili, onOpenYaziStili }) {
+  return (
+    <div className="hk">
       <div className="app-header-card">
         <div className="app-icon"><Icon.pump /></div>
-        <div className="app-name">{t("Yakıt Nabzı", "Fuel Pulse")}</div>
-        <div className="app-tag">{t("Türkiye geneli akaryakıt fiyat değişim takipçisi", "Fuel price change tracker for all of Turkey")}</div>
-        <div className="app-version">{t("Sürüm", "Version")} 1.0.0</div>
+        <div className="hk-metin">
+          <div className="app-name">{t("Yakıt Nabzı", "Fuel Pulse")}</div>
+          <div className="app-tag">{t("Türkiye geneli akaryakıt fiyat değişim takipçisi", "Fuel price change tracker for all of Turkey")}</div>
+          <div className="app-version">V.{typeof __APP_VERSION__ !== "undefined" ? __APP_VERSION__ : "1.0"}</div>
+        </div>
       </div>
 
       <IosSection header={t("Görünüm", "Appearance")}>
@@ -1357,23 +1905,38 @@ function HakkindaView({ onOpenSub, onDownload, onRate, onFeedback, onShare, show
           trailing={<span className="ios-row-value">{THEMES[theme].name} <Icon.chevronRight className="chev" /></span>}
           onClick={onOpenTheme}
         />
-      </IosSection>
-
-      <IosSection header={t("Topluluk", "Community")}>
-        <SettingsRow icon={<Icon.download />} color="var(--lpg)" label={t("Uygulamayı İndir", "Download the App")} onClick={onDownload} />
-        <SettingsRow icon={<Icon.star filled />} color="var(--benzin)" label={t("Puan Ver", "Rate the App")} onClick={onRate} />
-        <SettingsRow icon={<Icon.send />} color="var(--bilgi)" label={t("Geri Bildirim Gönder", "Send Feedback")} onClick={onFeedback} />
-        <SettingsRow icon={<Icon.share />} color="var(--indirim)" label={t("Paylaş", "Share")} onClick={onShare} />
+        <SettingsRow
+          icon={<Icon.globe />}
+          color="var(--bilgi)"
+          label={t("Dil", "Language")}
+          trailing={<span className="ios-row-value">{{ sistem: t("Sistem", "System"), tr: "Türkçe", en: "English" }[dilTercihiOku()]} <Icon.chevronRight className="chev" /></span>}
+          onClick={onOpenDil}
+        />
+        <SettingsRow
+          icon={<Icon.textStyle />}
+          color="var(--bilgi)"
+          label={t("Yazı Stili", "Text Style")}
+          trailing={<span className="ios-row-value">{{ klasik: t("Klasik", "Classic"), site: t("Site", "Site") }[yaziStili]} <Icon.chevronRight className="chev" /></span>}
+          onClick={onOpenYaziStili}
+        />
       </IosSection>
 
       <IosSection header={t("Ayarlar", "Settings")}>
-        <SettingsRow icon={<Icon.info />} color="var(--bilgi)" label={t("Veri Kaynağı", "Data Source")} onClick={() => onOpenSub("kaynak")} />
+        <SettingsRow icon={<Icon.database />} color="var(--bilgi)" label={t("Veri Kaynağı", "Data Source")} onClick={() => onOpenSub("kaynak")} />
         <SettingsRow icon={<Icon.lock />} color="var(--notr)" label={t("Gizlilik İlkesi", "Privacy Policy")} onClick={() => window.open(GIZLILIK_URL, "_blank", "noopener")} />
-        <SettingsRow icon={<Icon.news />} color="var(--bilgi)" label={t("Açık Kaynak Lisansları", "Open Source Licenses")} onClick={() => onOpenSub("lisans")} />
+        <SettingsRow icon={<Icon.license />} color="var(--bilgi)" label={t("Açık Kaynak Lisansları", "Open Source Licenses")} onClick={() => onOpenSub("lisans")} />
+      </IosSection>
+
+      <IosSection header={t("Uygulamalarımız", "Our Apps")}>
+        <SettingsRow icon={<Icon.ledger />} color="#C74725" label="Kasa Defteri CK" onClick={() => window.open("https://apps.apple.com/app/id6833670975", "_blank", "noopener")} />
+        <SettingsRow icon={<Icon.calculator />} color="#4A6FA5" label="Hesap Makinesi Hudhud" onClick={() => window.open("https://apps.apple.com/app/hudhud-hesap-makinesi/id6836351881", "_blank", "noopener")} />
+        <SettingsRow icon={<Icon.tree />} color="#2E7D6B" label={t("Soyağacım", "Soyağacım")} onClick={() => window.open("https://apps.apple.com/app/id6836665022", "_blank", "noopener")} />
+        <SettingsRow icon={<Icon.speech />} color="#8E4FA6" label="Dilbaz Berra" onClick={() => window.open("https://apps.apple.com/app/id6841350236", "_blank", "noopener")} />
+        <SettingsRow icon={<Icon.walletFlow />} color="#8A6D3B" label="Gelir Gider Hudhud" trailing={<span className="ios-row-value">{t("Yakında", "Coming soon")}</span>} onClick={() => window.open("https://www.hudhudapps.com", "_blank", "noopener")} />
       </IosSection>
 
       <div className="about-footer">
-        {t("Yakıt Nabzı, EPDK veya herhangi bir resmi kurumla bağlantılı değildir.", "Fuel Pulse is not affiliated with EPDK or any official institution.")}
+        {t("EPDK veya resmi bir kurumla bağlantılı değildir.", "Not affiliated with EPDK or any official institution.")}
         <br />
         <a href="https://www.hudhudapps.com" target="_blank" rel="noopener noreferrer">www.hudhudapps.com</a> · <a href="mailto:destek@hudhudapps.com">destek@hudhudapps.com</a>
         <br />
@@ -1381,24 +1944,108 @@ function HakkindaView({ onOpenSub, onDownload, onRate, onFeedback, onShare, show
         <br />
         Hudhud Apps. Ahmet Rauf Küçük
       </div>
-    </>
+    </div>
   );
 }
 
 /* ---------- alt sekme çubuğu ---------- */
-function TabBar({ tab, setTab, haberlerAcik }) {
+const HAREKETLER = [["", "Yok", "None"], ["zip", "Zıplama", "Bounce"], ["sal", "Sallanma", "Wiggle"], ["nab", "Nabız", "Pulse"], ["yay", "Yay-Halka", "Spring Ring"]];
+const MENU_STILLERI = [["klasik", "Klasik", "Classic"], ["cam", "Sıvı cam", "Liquid glass"], ["kabarcik", "Yuvarlak", "Round"], ["hap", "Hap", "Pill"], ["cizgi", "Çizgi", "Line"]];
+const hexToRgba = (hex, a = 1) => {
+  const h = String(hex).replace("#", "");
+  const n = parseInt(h.length === 3 ? h.split("").map((c) => c + c).join("") : h, 16);
+  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
+};
+function TabBar({ tab, setTab, haberlerAcik, hareket, menuStil, accent }) {
   const items = [
     { id: "sehirler", label: t("Şehirler", "Cities"), Icon: Icon.pump },
     { id: "degisim", label: t("Değişim", "Changes"), Icon: Icon.trend },
     { id: "haberler", label: t("Haberler", "News"), Icon: Icon.news },
     { id: "hakkinda", label: t("Hakkında", "About"), Icon: Icon.info },
   ].filter((it) => it.id !== "haberler" || haberlerAcik);
+  const N = items.length;
+  const pct = 100 / N;
+  const activeIndex = Math.max(0, items.findIndex((it) => it.id === tab));
+  const camli = menuStil !== "klasik";
+  const barRef = useRef(null);
+  const [surukX, setSurukX] = useState(null);
+  const [goK, setGoK] = useState({ k: null, n: 0 });
+  const bas = useRef(null);
+  const pillW = (r) => r.width / N - 8;
+  const surukle = (e) => {
+    if (!camli || !bas.current || bas.current.id !== e.pointerId) return;
+    const el = barRef.current; if (!el) return;
+    const r = el.getBoundingClientRect();
+    if (!bas.current.kaydi && Math.abs(e.clientX - bas.current.x) < 6) return;
+    bas.current.kaydi = true;
+    const w = pillW(r);
+    const x = Math.min(Math.max(e.clientX - r.left - w / 2, 4), r.width - 4 - w);
+    setSurukX(x);
+    const idx = Math.min(N - 1, Math.max(0, Math.floor((e.clientX - r.left) / (r.width / N))));
+    if (items[idx].id !== tab) { try { navigator.vibrate && navigator.vibrate(6); } catch (_) {} setTab(items[idx].id); }
+  };
+  const birak = (e) => { if (bas.current && bas.current.id === e.pointerId) { bas.current = null; setSurukX(null); } };
+  const kb = menuStil === "kabarcik", cz = menuStil === "cizgi", hp = menuStil === "hap";
+  const koyu = false;
+  const kbS = 40;
+  const mrk = (m) => surukX != null
+    ? `calc(${surukX}px + ${pct / 2}% - 4px - ${m}px)`
+    : `calc(${activeIndex * pct}% + ${pct / 2}% - ${m}px)`;
+  const pillPos = {
+    position: "absolute", pointerEvents: "none",
+    transition: surukX != null ? "transform .2s cubic-bezier(.34,1.4,.5,1)" : "left .44s cubic-bezier(.34,1.35,.5,1), transform .3s",
+    ...(kb ? { top: 18 - kbS / 2, width: kbS, height: kbS, left: mrk(kbS / 2),
+               transition: "left .44s cubic-bezier(.34,1.35,.5,1), transform .3s",
+               transform: surukX != null ? "scale(1.14)" : "none" }
+     : cz ? { top: 0, width: 30, height: 3, left: mrk(15), transform: surukX != null ? "scaleX(1.5)" : "none" }
+     :      { top: 3, height: 48, width: `calc(${pct}% - 8px)`,
+              left: surukX != null ? surukX : `calc(${activeIndex * pct}% + 4px)`,
+              transform: surukX != null ? "scale(1.1,1.06)" : "none" })
+  };
+  const glow = `0 ${surukX != null ? 8 : 5}px ${surukX != null ? 20 : 14}px ${hexToRgba(accent, 0.45)}`;
+  const pillVis =
+    kb ? { display: "block", width: "100%", height: "100%", borderRadius: "50%",
+      background: `radial-gradient(circle at 30% 22%,rgba(255,255,255,${koyu ? 0.35 : 0.8}),rgba(255,255,255,0) 58%),${hexToRgba(accent, koyu ? 0.3 : 0.2)}`,
+      border: `1.5px solid ${hexToRgba(accent, 0.6)}`, boxSizing: "border-box",
+      boxShadow: `inset 0 1px 0 rgba(255,255,255,${koyu ? 0.45 : 0.95}),inset 0 -2px 4px ${hexToRgba(accent, 0.25)},0 ${surukX != null ? 8 : 4}px ${surukX != null ? 18 : 10}px ${hexToRgba(accent, 0.4)}`,
+      backdropFilter: "blur(5px) saturate(1.7)", WebkitBackdropFilter: "blur(5px) saturate(1.7)",
+      transition: "background .35s, border-color .35s, box-shadow .35s" }
+    : cz ? { display: "block", width: "100%", height: "100%", borderRadius: "0 0 4px 4px",
+      background: accent, boxShadow: `0 3px 10px ${hexToRgba(accent, 0.55)}` }
+    : hp ? { display: "block", width: "100%", height: "100%", borderRadius: 14,
+      background: `linear-gradient(180deg,rgba(255,255,255,.36),rgba(255,255,255,0) 54%),${accent}`,
+      boxShadow: `inset 0 1px 0 rgba(255,255,255,.7),${glow}` }
+    : { display: "block", width: "100%", height: "100%", borderRadius: 14,
+      background: `linear-gradient(180deg,rgba(255,255,255,${koyu ? 0.22 : 0.75}),rgba(255,255,255,${koyu ? 0.04 : 0.15})),${hexToRgba(accent, koyu ? 0.26 : 0.15)}`,
+      boxShadow: `inset 0 1px 0 rgba(255,255,255,${koyu ? 0.4 : 0.95}),inset 0 -1px 0 rgba(255,255,255,${koyu ? 0.1 : 0.45}),0 ${surukX != null ? 8 : 5}px ${surukX != null ? 18 : 12}px rgba(0,0,0,${koyu ? 0.35 : 0.13})`,
+      backdropFilter: "blur(6px) saturate(1.6)", WebkitBackdropFilter: "blur(6px) saturate(1.6)" };
   return (
-    <div className="tab-bar">
+    <div className="tab-bar" ref={barRef} style={{ touchAction: camli ? "none" : undefined }}
+         onPointerMove={surukle} onPointerUp={birak} onPointerCancel={birak}>
+      {camli
+        ? <span aria-hidden="true" style={pillPos}>
+            <span key={tab} className={kb ? "" : "hh-pil"} style={pillVis} />
+          </span>
+        : <div style={{ position: "absolute", top: 0, height: 2, borderRadius: 9999,
+                        left: `${activeIndex * pct}%`, width: `${pct}%`, background: accent,
+                        transition: "all .3s ease-out" }} />}
       {items.map((it) => (
-        <button key={it.id} className={"tab-btn" + (tab === it.id ? " active" : "")} onClick={() => setTab(it.id)}>
-          <it.Icon />
-          <span>{it.label}</span>
+        <button key={it.id} className={"tab-btn" + (tab === it.id ? " active" : "")}
+          onPointerDown={(e) => {
+            if (camli) bas.current = { id: e.pointerId, x: e.clientX, kaydi: false };
+            setGoK((g) => ({ k: it.id, n: g.n + 1 }));
+            setTab(it.id); // animasyon için span yeniden oluştuğundan sekme dokunma anında değişir
+          }}
+          onClick={(e) => { if (e.detail === 0) setTab(it.id); }} /* klavye/erişilebilirlik */
+          style={{ margin: "0 4px", position: "relative", zIndex: 1,
+                   color: tab === it.id ? (hp && camli ? "#fff" : accent) : undefined,
+                   touchAction: camli ? "none" : "manipulation" }}>
+          <span
+            key={hareket && goK.k === it.id ? "g" + goK.n : "s"}
+            className={"hh-ic" + (hareket ? " hh-" + hareket : "") + (hareket && goK.k === it.id ? " hh-go" : "") + (tab === it.id ? " hh-on" : "")}>
+            <span className="hh-g"><it.Icon /></span>
+            <span>{it.label}</span>
+          </span>
         </button>
       ))}
       <div className="home-indicator" />
@@ -1415,6 +2062,16 @@ const SUB_TITLES = { kaynak: t("Veri Kaynağı", "Data Source"), lisans: t("Aç�
 
 /* ---------- ana uygulama ---------- */
 function App() {
+  // index.html'deki <head> script'i window.Capacitor'ı sayfa ilk yuklenirken (React
+  // paketi daha calismadan) kontrol ediyor; Capacitor bridge o an henuz hazir
+  // olmayabiliyor ve html.native sinifi hic eklenmeyebiliyor (status bar/ust kenar
+  // rengi uyusmazligi buradan geliyordu). Burada, modul zaten import edilmis olan
+  // ve guvenilir calisan Capacitor.isNativePlatform() ile ayni sinifi garantiye aliyoruz.
+  useEffect(() => {
+    try {
+      if (Capacitor.isNativePlatform()) document.documentElement.classList.add("native");
+    } catch (e) {}
+  }, []);
   const [tab, setTab] = useState("sehirler");
   const [selectedIl, setSelectedIl] = useState("Ankara");
   const [pickerOpen, setPickerOpen] = useState(false);
@@ -1424,9 +2081,24 @@ function App() {
   const [fuelFilter, setFuelFilter] = useState("motorin");
   const [aboutSub, setAboutSub] = useState(null);
   const [theme, setTheme] = useState("saha");
+  const [mod, setMod] = useState("sistem"); // acik | koyu | sistem
+  const [sistemKoyu, setSistemKoyu] = useState(() => { try { return !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches); } catch (e) { return false; } });
+  useEffect(() => {
+    let mq; try { mq = window.matchMedia("(prefers-color-scheme: dark)"); } catch (e) { return; }
+    if (!mq) return;
+    const f = (e) => setSistemKoyu(!!e.matches);
+    if (mq.addEventListener) mq.addEventListener("change", f); else if (mq.addListener) mq.addListener(f);
+    return () => { if (mq.removeEventListener) mq.removeEventListener("change", f); else if (mq.removeListener) mq.removeListener(f); };
+  }, []);
+  const koyu = mod === "koyu" || (mod === "sistem" && sistemKoyu);
   const [accent, setAccent] = useState("terrakota");
+  const [hareket, setHareket] = useState("yay"); // alt sekme ikon hareketi
+  const [menuStil, setMenuStil] = useState("cam"); // alt menü kayan gösterge stili
   const [ozelRenk, setOzelRenk] = useState(null); // serbest paletten seçilen vurgu rengi (accent === "ozel")
   const [themePickerOpen, setThemePickerOpen] = useState(false);
+  const [dilPickerOpen, setDilPickerOpen] = useState(false);
+  const [yaziStili, setYaziStili] = useState("klasik"); // klasik | site
+  const [yaziStiliPickerOpen, setYaziStiliPickerOpen] = useState(false);
   const [ready, setReady] = useState(false);
   const [toast, setToast] = useState("");
   const toastTimer = useRef(null);
@@ -1439,12 +2111,13 @@ function App() {
   const [cevrimdisi, setCevrimdisi] = useState(false); // internet yok → son kaydedilen veri gösteriliyor
   const [ayarlar, setAyarlar] = useState(VARSAYILAN_AYARLAR);
   const [ulusalBugun, setUlusalBugun] = useState(null); // fiyatlar.json'daki "ulusal" alanından — yoksa il/ilçe ortalamasına düşülür
+  const [piyasa, setPiyasa] = useState(null); // piyasa.json'dan Brent + dolar; yoksa panel gösterilmez
   const districtsMap = useMemo(() => Object.fromEntries(districts.map((d) => [d.id, d])), [districts]);
 
   const loadFiyatlar = useCallback(async () => {
     setFiyatDurum("yukleniyor");
     try {
-      const { districts: list, guncelleme, ulusal, cevrimdisi: cd } = await fetchFiyatlar();
+      const { districts: list, guncelleme, ulusal, cevrimdisi: cd } = await fetchFiyatlar(true);
       setCevrimdisi(cd);
       setDistricts(list);
       setFiyatGuncelleme(guncelleme);
@@ -1462,10 +2135,80 @@ function App() {
   useEffect(() => {
     veriGetir(AYAR_JSON_URL, "ayarlar").then(({ data }) => setAyarlar({ ...VARSAYILAN_AYARLAR, ...data })).catch(() => {});
   }, []);
+  // piyasa.json yoksa/okunamazsa panel hiç gösterilmez (sessizce) — başka bir şeyi bozmaz
+  useEffect(() => {
+    veriGetir(PIYASA_JSON_URL, "piyasa").then(({ data }) => {
+      if (data && data.brent && data.usdTry) {
+        setPiyasa({
+          brent: data.brent,
+          usdTry: data.usdTry,
+          brentYon: trendYonu(data.brentSayi, data.brentOncekiSayi),
+          usdTryYon: trendYonu(data.usdTrySayi, data.usdTryOncekiSayi),
+          brent7Yuzde: yuzdeDegisim(data.brentSayi, data.brent7GunSayi),
+          usdTry7Yuzde: yuzdeDegisim(data.usdTrySayi, data.usdTry7GunSayi),
+        });
+      }
+    }).catch(() => {});
+  }, []);
   const haberlerAcik = HABERLER_OZELLIGI && ayarlar.haberlerAcik !== false;
   const beklentiAcik = BEKLENTI_OZELLIGI && ayarlar.beklentiAcik !== false;
   const kapaliKaynaklar = Array.isArray(ayarlar.kapaliKaynaklar) ? ayarlar.kapaliKaynaklar : [];
   useEffect(() => { if (!haberlerAcik && tab === "haberler") setTab("sehirler"); }, [haberlerAcik, tab]);
+  useEffect(() => {
+    (async () => {
+      try {
+        const r = await window.storage.get("sekmeAnim", false);
+        if (r?.value) {
+          const p = JSON.parse(r.value);
+          if (HAREKETLER.some((x) => x[0] === p.hareket)) setHareket(p.hareket);
+          if (MENU_STILLERI.some((x) => x[0] === p.menuStil)) setMenuStil(p.menuStil);
+          if (["acik", "koyu", "sistem"].includes(p.mod)) setMod(p.mod);
+        }
+      } catch (e) {}
+    })();
+  }, []);
+  // iPhone tarzı: panel tutamacından / başlığından aşağı sürükleyince kapanır
+  useEffect(() => {
+    let st = null;
+    const down = (e) => {
+      const el = e.target.closest && e.target.closest(".sheet-grabber, .sheet-header");
+      if (!el || (e.target.closest && e.target.closest("button"))) return;
+      const sheet = el.closest(".sheet"); const ov = el.closest(".sheet-overlay");
+      if (!sheet || !ov || !ov.classList.contains("open")) return;
+      st = { sheet, ov, y: e.clientY, t: performance.now(), dy: 0, id: e.pointerId };
+      sheet.style.transition = "none";
+    };
+    const move = (e) => {
+      if (!st || e.pointerId !== st.id) return;
+      st.dy = Math.max(0, e.clientY - st.y);
+      st.sheet.style.transform = "translate3d(0," + st.dy + "px,0)";
+      st.ov.style.background = "rgba(0,0,0," + (0.4 * Math.max(0, 1 - st.dy / 500)).toFixed(3) + ")";
+    };
+    const up = (e) => {
+      if (!st || e.pointerId !== st.id) return;
+      const { sheet, ov, dy, t } = st; st = null;
+      const v = dy / Math.max(1, performance.now() - t); // px/ms
+      sheet.style.transition = "";
+      const temizle = () => { sheet.style.transform = ""; ov.style.background = ""; };
+      if (dy > 110 || (dy > 30 && v > 0.6)) { ov.click(); requestAnimationFrame(() => requestAnimationFrame(temizle)); }
+      else temizle();
+    };
+    document.addEventListener("pointerdown", down);
+    document.addEventListener("pointermove", move);
+    document.addEventListener("pointerup", up);
+    document.addEventListener("pointercancel", up);
+    return () => { document.removeEventListener("pointerdown", down); document.removeEventListener("pointermove", move); document.removeEventListener("pointerup", up); document.removeEventListener("pointercancel", up); };
+  }, []);
+  const modRef = useRef("sistem");
+  useEffect(() => { modRef.current = mod; }, [mod]);
+  const sekmeAnimKaydet = useCallback((h, m) => {
+    setHareket(h); setMenuStil(m);
+    try { window.storage.set("sekmeAnim", JSON.stringify({ hareket: h, menuStil: m, mod: modRef.current }), false); } catch (e) {}
+  }, []);
+  const modDegistir = useCallback((yeni) => {
+    setMod(yeni); modRef.current = yeni;
+    try { window.storage.set("sekmeAnim", JSON.stringify({ hareket, menuStil, mod: yeni }), false); } catch (e) {}
+  }, [hareket, menuStil]);
 
   const [haberler, setHaberler] = useState([]);
   const [haberDurum, setHaberDurum] = useState("yukleniyor"); // yukleniyor | hazir | hata
@@ -1476,7 +2219,7 @@ function App() {
   const loadHaberler = useCallback(async () => {
     setHaberDurum("yukleniyor");
     try {
-      const { haberler: list, guncelleme, kaynaklar, beklenti: b } = await fetchHaberler();
+      const { haberler: list, guncelleme, kaynaklar, beklenti: b } = await fetchHaberler(true);
       setHaberler(list);
       setHaberGuncelleme(guncelleme);
       setHaberKaynaklar(kaynaklar);
@@ -1496,6 +2239,53 @@ function App() {
     toastTimer.current = setTimeout(() => setToast(""), 2200);
   }, []);
 
+  // Elle yenile: fiyat + haber dosyasını GitHub'dan hemen çeker (ekranı spinner'a çevirmeden)
+  const [yenileniyor, setYenileniyor] = useState(false);
+  const yenile = useCallback(async () => {
+    if (yenileniyor) return;
+    setYenileniyor(true);
+    try {
+      const [f, h] = await Promise.all([fetchFiyatlar(true), fetchHaberler(true)]);
+      sonCekim.current = Date.now();
+      setCevrimdisi(f.cevrimdisi);
+      setDistricts(f.districts);
+      setFiyatGuncelleme(f.guncelleme);
+      if (f.ulusal) setUlusalBugun(f.ulusal);
+      setFiyatDurum("hazir");
+      setHaberler(h.haberler);
+      setHaberGuncelleme(h.guncelleme);
+      setHaberKaynaklar(h.kaynaklar);
+      setBeklenti(h.beklenti);
+      setHaberDurum("hazir");
+      showToast(f.cevrimdisi ? t("İnternet yok, kayıtlı veri gösteriliyor", "No internet — showing saved data") : t("Güncellendi", "Updated"));
+    } catch (e) {
+      console.error(e);
+      showToast(t("Yenilenemedi, tekrar dene", "Couldn't refresh, try again"));
+    }
+    setYenileniyor(false);
+  }, [yenileniyor, showToast]);
+
+  // Uygulama arka plandan öne gelince (iPhone'da uygulama kapanmadan açılır) veriyi sessizce tazele
+  const sonCekim = useRef(Date.now());
+  const sessizYenile = useCallback(async () => {
+    try {
+      const [f, h] = await Promise.all([fetchFiyatlar(true), fetchHaberler(true)]);
+      sonCekim.current = Date.now();
+      setCevrimdisi(f.cevrimdisi); setDistricts(f.districts); setFiyatGuncelleme(f.guncelleme);
+      if (f.ulusal) setUlusalBugun(f.ulusal);
+      setFiyatDurum("hazir");
+      setHaberler(h.haberler); setHaberGuncelleme(h.guncelleme); setHaberKaynaklar(h.kaynaklar); setBeklenti(h.beklenti);
+      setHaberDurum("hazir");
+    } catch (e) { /* sessiz: eldeki veri kalır */ }
+  }, []);
+  useEffect(() => {
+    const f = () => { if (document.visibilityState === "visible" && Date.now() - sonCekim.current > 60000) sessizYenile(); };
+    document.addEventListener("visibilitychange", f);
+    window.addEventListener("focus", f);
+    const iv = setInterval(f, 5 * 60000);
+    return () => { document.removeEventListener("visibilitychange", f); window.removeEventListener("focus", f); clearInterval(iv); };
+  }, [sessizYenile]);
+
   useEffect(() => {
     (async () => {
       try {
@@ -1512,6 +2302,7 @@ function App() {
           if (p.theme && THEMES[p.theme]) setTheme(p.theme);
           if (p.accent === "ozel" && HEX_GECERLI.test(p.ozelRenk || "")) { setAccent("ozel"); setOzelRenk(p.ozelRenk); }
           else if (p.accent && ACCENTS[p.accent]) setAccent(p.accent);
+          if (p.yaziStili === "site" || p.yaziStili === "klasik") setYaziStili(p.yaziStili);
           loadedFromPrefs = true;
         }
       } catch (e) {}
@@ -1554,17 +2345,21 @@ function App() {
   }, []);
   const changeTheme = useCallback((key) => {
     setTheme(key);
-    persistPrefs({ theme: key, accent, ozelRenk });
-  }, [persistPrefs, accent, ozelRenk]);
+    persistPrefs({ theme: key, accent, ozelRenk, yaziStili });
+  }, [persistPrefs, accent, ozelRenk, yaziStili]);
   const changeAccent = useCallback((key) => {
     setAccent(key);
-    persistPrefs({ theme, accent: key, ozelRenk });
-  }, [persistPrefs, theme, ozelRenk]);
+    persistPrefs({ theme, accent: key, ozelRenk, yaziStili });
+  }, [persistPrefs, theme, ozelRenk, yaziStili]);
   const changeOzelRenk = useCallback((hex) => {
     setOzelRenk(hex);
     setAccent("ozel");
-    persistPrefs({ theme, accent: "ozel", ozelRenk: hex });
-  }, [persistPrefs, theme]);
+    persistPrefs({ theme, accent: "ozel", ozelRenk: hex, yaziStili });
+  }, [persistPrefs, theme, yaziStili]);
+  const changeYaziStili = useCallback((key) => {
+    setYaziStili(key);
+    persistPrefs({ theme, accent, ozelRenk, yaziStili: key });
+  }, [persistPrefs, theme, accent, ozelRenk]);
 
   const toggleFav = useCallback((id) => {
     setFavorites((prev) => {
@@ -1583,13 +2378,6 @@ function App() {
     const url = ios ? STORE_URL_IOS : STORE_URL_ANDROID;
     if (url) window.open(ios ? url + "?action=write-review" : url, "_blank", "noopener");
     else showToast(t("Mağaza sayfası yayınlanınca burada açılacak.", "The store page will open here once the app is published."));
-  };
-
-  // Uygulamayı İndir: mağaza sayfası; adres yoksa Hudhud Apps sitesi
-  const handleDownload = () => {
-    const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-    const url = (ios ? STORE_URL_IOS : STORE_URL_ANDROID) || "https://www.hudhudapps.com";
-    window.open(url, "_blank", "noopener");
   };
 
   // Geri bildirim: üçüncü taraf form yok, doğrudan destek e-postasına
@@ -1637,7 +2425,7 @@ function App() {
     } else {
       body = (
         <>
-        <VeriDurumu guncelleme={fiyatGuncelleme} cevrimdisi={cevrimdisi} />
+        {haberGuncelleme && !isNaN(new Date(haberGuncelleme)) && <div className="veri-durum">{t("Haberler son güncelleme:", "News last updated:")} {fmtHaberTarih(haberGuncelleme)}</div>}
         <DegisimView
           districts={districts}
           totemMode={totemMode} setTotemMode={setTotemMode}
@@ -1646,6 +2434,7 @@ function App() {
           onOpenDistrict={openDistrict}
           ulusalBugun={ulusalBugun}
           beklenti={beklentiAcik ? beklentiKaynakFiltre(beklenti, kapaliKaynaklar) : null}
+          piyasa={piyasa}
         />
         </>
       );
@@ -1672,7 +2461,7 @@ function App() {
     body = aboutSub ? (
       <div className="push-in">{aboutSub === "lisans" ? <LisansContent /> : <KaynakContent />}</div>
     ) : (
-      <HakkindaView onOpenSub={setAboutSub} onDownload={handleDownload} onRate={handleRate} onFeedback={handleFeedback} onShare={handleShare} showToast={showToast} theme={theme} onOpenTheme={() => setThemePickerOpen(true)} />
+      <HakkindaView onOpenSub={setAboutSub} onRate={handleRate} onFeedback={handleFeedback} onShare={handleShare} showToast={showToast} theme={theme} onOpenTheme={() => setThemePickerOpen(true)} onOpenDil={() => setDilPickerOpen(true)} yaziStili={yaziStili} onOpenYaziStili={() => setYaziStiliPickerOpen(true)} />
     );
   }
 
@@ -1680,10 +2469,26 @@ function App() {
   const backLabel = t("Hakkında", "About");
   const backAction = () => setAboutSub(null);
   const titleText = tab === "hakkinda" && aboutSub ? SUB_TITLES[aboutSub] : TAB_TITLES[tab];
-  const themeVars = { ...THEMES[theme].vars, "--aksan": accentHex(accent, ozelRenk) };
+  const aksanHam = accentHex(accent, ozelRenk);
+  const aksanParlak = (() => { const h = aksanHam.replace("#", ""); const n = h.length === 3 ? h.split("").map((c) => c + c).join("") : h; const r = parseInt(n.slice(0, 2), 16), g = parseInt(n.slice(2, 4), 16), b = parseInt(n.slice(4, 6), 16); return (0.299 * r + 0.587 * g + 0.114 * b) / 255; })();
+  const aksanEff = koyu && aksanParlak < 0.35 ? "#F2F2F7" : aksanHam; // koyuda çok koyu vurgu görünmez olur
+  const aksanYazi = (() => { const h = String(aksanEff).replace("#", ""); const n = h.length === 3 ? h.split("").map((c) => c + c).join("") : h; const lin = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }; const L = 0.2126 * lin(parseInt(n.slice(0, 2), 16)) + 0.7152 * lin(parseInt(n.slice(2, 4), 16)) + 0.0722 * lin(parseInt(n.slice(4, 6), 16)); return L > 0.4 ? "#14161C" : "#fff"; })(); // vurgu zemini üstündeki yazı/ikon: açık zeminde koyu, koyuda beyaz
+  const themeVars = { ...THEMES[theme].vars, ...(koyu ? THEMES[theme].dark : {}), "--aksan": aksanEff, "--aksan-yazi": aksanYazi, "--ikon-a": THEMES[theme].vars["--motorin"], "--ikon-b": THEMES[theme].vars["--lpg"], "--ikon-c": THEMES[theme].vars["--benzin"] }; // uygulama simgesi koyu modda da aynı renklerde kalır
+  useEffect(() => {
+    try {
+      const bg = koyu ? (THEMES[theme].dark["--dis"] || "#000") : (THEMES[theme].vars["--dis"] || "#DCD3B8");
+      document.documentElement.style.background = bg; document.body.style.background = bg;
+      document.documentElement.style.colorScheme = koyu ? "dark" : "light";
+      // iOS'ta durum çubuğunun altındaki şerit, webview'in kendi CSS'inin kapsamadığı
+      // native katmandan geliyor; o yüzden rengi orada da tema değişince güncelliyoruz.
+      if (Capacitor.isNativePlatform() && /^#?[0-9a-fA-F]{6}$/.test(bg)) {
+        Capacitor.Plugins?.ThemeBridge?.setBackgroundColor?.({ color: bg }).catch(() => {});
+      }
+    } catch (e) {}
+  }, [koyu, theme]);
 
   return (
-    <div className="app-root" style={themeVars} data-theme={theme}>
+    <div className="app-root" style={themeVars} data-theme={theme} data-mod={koyu ? "koyu" : "acik"} data-yazi-stili={yaziStili}>
       <style>{`
         /* Yazı tipleri pakete GÖMÜLÜ (SIL OFL 1.1; Google'a istek yok): Manrope, Space Grotesk, JetBrains Mono, Sora, Oswald, Fraunces, Anton, DM Serif Display */
 @font-face{font-family:'Manrope';font-style:normal;font-display:swap;font-weight:200 800;src:url(data:font/woff2;base64,d09GMgABAAAAAAmoABIAAAAAErgAAAlDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG4FYHIECP0hWQVJRBmA/U1RBVIECAFQvahEICooMiSAwiWABNgIkAyQLFAAEIAWGZgcgDAcb/RCjomZNVuko/iKBw6vMTxEW0DqxGcTIJJ69MtbvX4aG65iEBpiwvk7C8Quxgn9I7+nPnZnEK6Ek+Xa7dQXx252SLFFUv/IP/LnemLRgjz9wc0uaUF758oHaWR2lfcTB7XeKA01D5hii7fAU6wrQ/2Kt1VtEpLNI4wmVbiFTyt/dq6T7Q1zftJNpYiGJeMOTTickC51QSe1DjIQcecpUxLN9vMSQlnXI3n0UBMS0lATXJzNfAKRra1AB6aubNECCB3hLDFosbtCAMXDJOIxY8K0MM6QDVujl8KAcrKu78BH2jVWG0DDWgtR0IWDBSosMxl3+ISS+HoE+AtrYDGXne2G9bKYXTr55g4HCLNHWqsCykpNSA13B4ONz0SHi2ZLbKSlB1n38sJBCdFUYNT2aZIgQJ8AS+12IngFpPoMlei2fJsS5xXAKD7zKbjM4NFiI+VzHjqAgR7jhwUYPMwdG5VH/U2PB/zUIx2AnACAA191bAurDo7k8LFRmBNSGXS+VNWEAylJTgAQIlhIYAImfgYk2ag22wcjqoDWBoMTpzzzRMxOsfWF0YOsXgdEqqgxn5yp4egBiQgxG9RSlSq9PUVBd9KtY8b8reD4Mhhg6cm4U8FkoX0NlSeyrHE4B8hJXColNViiTsTWgSLb/QSiWAx/tlMiDqlKpfJ+VKqNA7QeqLEL/o8oBEAFQEVAJ6BrM1esDyE0jdd2rWsLyAc5VSUy7WVcvX75K67Q1ybnNu4tCyY482XO/ZLJsA1v7SKXHr8tlX44dUxTx7uzBmOyh6PCPlarM0ZN48GKzzNBtTtpW7v6x6fhfBKI/wrYv+o1PBL/kyCbtLopx4/NSfH+SS9FdZxUqlUbLkz15rk2VvTPk+cCZH+QYhazvSo2/fLtmrITzgI1kcE7CaH1s4iX+jqy2mJhEOaUUuzzEg2zcwQSRnZg7OwFSG3vjFtq4qGRjK+u5lbsmB/cuszlpu5jf73afKB9LPMjGZLs9iQLTCJrOpmHr/GgSCkVCY1GKiig0YXaNLBpZIqXgM5Gln9VLT3JsV96bzPE4ePOCzWjyHK537NDrJfo939Z0hGKOVNyu6NfYVfc8nSYjbOgV3Ag1s/y8K8x8Ixi/O6jT6YiSKUA4I8D/o0LyU+9D61xz7PzCTfxi+SGeeecFyfP90pmMbGmt46FpryrmbHBu4VsFTP+/bkf3PrZ0SnVOfDWPXOwbLFUyHeoYWXyf2mRNi/5q1fiJD6WT9tt0860sFrQuOlDYUq9nVvbzhGWSwaTDwcUl6hAFO7OvtjxjZr98VxJk/Es2NVSHUXU6XT6f8ijdwv2/30+TUsin800aJexlLQwdJ4sqyYmO1xwtE01dpmLcWEIyfjXsXzSutMyqT7F2H2/Cw7mXZimxyxbLMWcOTZ19YZocVpyVYU8ensTv0fcU3Bs/UXhH39E9Zk0398648exE1/TA9zP7qwYe3vV5jttQgZVL7YnWKdPXd6lSY3NnUaYFzg3Ws9JrsoXi/m05La0HWU0TjEsLrGzrRvumDGH09WWxydmTU3s8lwZt52dr+dPvroKz59E7/B/Hl0XcIrcx8V4ZodZMJfJq6UvaZn2tqeRMbPCc47PimC7XoqtrBsOrBr27oz5FvpI3f1tBy7cLAynipIIxEzCPTTi2lA69AmNGACo1Mn38y2kmM9bX5vfvri4R2Sc10a0PF0jxUTBgFtPchcekOFE6LOcYJzjF6vKiuFvjxy0hk1VKFW2CuIOqZPXtm3kXFqtClz1dBYsVb/5tjMnX1x/ArgIWa77pi2rIVCogVLThqxC+FYGNrEcfl75cvz4kJNk3zJk4YIuwKvOcDOyEbQ/Q72DAfvZL96hPsvk1ALulUS6hw0DYpihKhxXzspFMmMAy9KwoDzPeIXFu1iQE7nGVqVUFznePQeb3PhnUKIEwgXTCSHZRlaKNDuPc7p23PAWZMMghbsHyOxi2uuySpjQYYkq2qW0uoAKdFSXSnz+AH1cBJ0YiPB0dSA6ZlLAwmz9jcLaJPFU6DKCHZxsIM7zeb58/e96CqQy0Q9stOPMei/6Hdf/c2ZWO6vAICHX9rhv/g6npJUJODjXOnYieAWLf8gTOxW25Ajy+F0wAb/N4nv4eZiMHD+4//eCBRPLg5Mhc6AIO9HbjKPb//jGgFzmdRJgeFobA5kPP9rQxfm5+YQx4wJFKlXGP1q5ZtWp0tIo2LS/hRHi4edn02dlHpVDoCKWjRmT7vRgd+DKYp0uH9ZzIJ1tl1FB1yy2Dsyr3F5IGY1gP1yPZEzranRUrxtDR9vXPWXbkXR8ebcDbnYT//wz/DcBgUZbV1QUark5A0JoVNnLBENFCh0W7vMCSRarXtTczbupq/ucFpX//5llEen6mLtzNKEqvUXZWFkU8H4F0C449+UVwJwir+IRExibRUV0H3kYoMmBv2Xs105gSyHPSYfIoQEouN1N/g8GDXtKAwIz8/hK2w9+bh3Zu3Hb80pOffXjMf79uLEVQEQX1bbjzmRQUFB0VHGRv6L9zYFLrcu/evbOOTeiKNOTBuOO0sbk/LGYO+NehPGfAVKaG3Qmvzu6/+NvdnQFnOOOa0XPHXozB5OaOwXbeDdA5U+rLgD2c4CyjbGNeXO7x/MKFx9cvfUA9OtocBws6Ku/hWcU7+gED4EpE7r9Z7yqtyN+NbfArAI8/XDUAAE/rcRcb6gzY6EkoAMAHCwAC/pHV8RgJUTcOGGjnyPuZU14FkDUDJrl5QEbsBY7DE70fBAYgQoQFxRCVpBZ1VWU5HOIigDNAjRj8WIJYLDmGOFK4Yo0XIgEXmacQ8VNAFwGpBgEKkoRoMNUiK5tELRfkvwY9rNWLPsY6iAG2mmMdJsQIF+kxxkPHMMFNTzDFSwYsg5PxuHpZfEwCpKGljjYaSJaTkmniJUaUaMlDsYAHcR1TNY2QCqBYKYcBhbQ2rI6hWRPWaTVoRGmQHtOkbsOkiGxYKbmsbbMaEWqRUYuUNMhUa0gxv0i1SOp09oPTMxl0QIUp820zPOIh20yl2DZOhHhRm76p+LIx5Qz1qGUfDkLKxVxyWhpeW9M1oFAAhkSjh3VMYiKurpkavwJ1T4SWimgg1BHw+o0IVfVO6zkr+iWjLejd6LWkV2TUxpBlLQ4q6P8FdNT+46CDd9xE) format('woff2');unicode-range:U+011E,U+011F,U+0130,U+0131,U+015E,U+015F,U+20BA;}
@@ -1710,8 +2515,8 @@ function App() {
           --bilgi:#3E5C76; --notr:#8F8570; --metin:#0F1D3D; --metin-soluk:#5B5340; --metin-silik:#B7AC94;
           --vurgu-panel:#0F1D3D; --vurgu-panel-alt:#1C2F55; --vurgu-panel-metin:#F8F1DD; --vurgu-panel-metin-soluk:#B9C2D9;
           --font-display:'Fraunces',serif; --font-body:'Manrope',sans-serif; --font-mono:'JetBrains Mono',monospace; --font-poster:'Oswald',sans-serif;
-          --radius-card:10px; --card-border:1px solid rgba(15,29,61,0.16); --tabbar-bg:rgba(220,211,184,0.94);
-          display:flex; justify-content:center; background:#D3D3D6; transition:background .2s ease;
+          --radius-card:8px; --radius-ctrl:6px; --card-border:1px solid rgba(15,29,61,0.16); --tabbar-bg:rgba(220,211,184,0.94);
+          display:flex; justify-content:center; background:var(--dis, #D3D3D6); transition:background .2s ease;
           padding:6px 0; font-family:var(--font-body); -webkit-font-smoothing:antialiased;
           min-height:100vh; min-height:100dvh; box-sizing:border-box;
         }
@@ -1719,10 +2524,33 @@ function App() {
         .phone{ width:390px; max-width:100%; background:var(--sayfa); background-image:var(--bg-pattern, none); background-size:var(--bg-pattern-size, auto); border-radius:16px; overflow:hidden; box-shadow:0 24px 60px rgba(20,23,26,0.28); display:flex; flex-direction:column; height:calc(100vh - 12px); height:calc(100dvh - 12px); max-height:800px; border:1px solid #c8c9ce; position:relative; transition:background .28s ease; }
 
         @media (max-width:500px){ .phone{ max-height:none; } }
+        @media (min-width:700px){
+          .app-root{ padding:0; }
+          .phone{ width:100%; max-width:none; max-height:none; height:100vh; height:100dvh; border-radius:0; border:none; box-shadow:none; }
+          .content-scroll{ padding-left:max(16px, calc((100% - 720px) / 2)) !important; padding-right:max(16px, calc((100% - 720px) / 2)) !important; }
+          .nav-bar{ padding-left:max(16px, calc((100% - 720px) / 2)) !important; padding-right:max(16px, calc((100% - 720px) / 2)) !important; }
+        }
         .nav-bar{ padding:10px 16px 6px; background:var(--sayfa); flex-shrink:0; position:relative; z-index:2; }
         .nav-bar-row{ display:flex; align-items:center; min-height:22px; }
-        .nav-back{ display:flex; align-items:center; gap:2px; background:none; border:none; color:var(--aksan); font-size:16px; font-weight:600; padding:0; cursor:pointer; font-family:var(--font-body); }
+        .nav-back{ display:inline-flex; align-items:center; gap:3px; background:var(--panel); border:1px solid var(--kenar); color:var(--aksan); font-size:15px; font-weight:600; padding:6px 14px 6px 8px; border-radius:var(--radius-ctrl,8px); cursor:pointer; font-family:var(--font-body); box-shadow:0 1px 3px rgba(0,0,0,0.08); transition:transform .15s ease, background .15s ease; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
+        .nav-back:active{ transform:scale(.94); background:var(--panel-3); }
+        .nav-back svg{ width:18px; height:18px; }
+        .title-row{ display:flex; align-items:center; justify-content:space-between; gap:10px; overflow:hidden; }
+        .title-row .large-title{ margin:2px 0 8px; flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+        .yenile-btn{ width:40px; height:40px; border-radius:50%; background:var(--panel); border:1px solid var(--kenar); color:var(--aksan); display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0; flex-shrink:0; margin-bottom:6px; -webkit-tap-highlight-color:transparent; transition:transform .12s ease; }
+        .yenile-btn:active{ transform:scale(.92); }
+        .yenile-btn.donuyor svg{ animation:fiyat-spin .8s linear infinite; }
         .large-title{ font-size:29px; font-weight:800; letter-spacing:-0.4px; color:var(--aksan); font-family:var(--font-poster); margin:2px 0 8px; }
+        [data-yazi-stili="site"] .large-title{ font-family:'Manrope',sans-serif; font-weight:800; letter-spacing:-0.02em; }
+        [data-yazi-stili="site"] .app-name{ font-family:'Manrope',sans-serif; font-weight:800; letter-spacing:-0.02em; }
+        [data-yazi-stili="site"] .ios-section-header{ font-family:'Manrope',sans-serif; letter-spacing:.03em; }
+        [data-yazi-stili="site"] .haber-baslik{ font-family:'Manrope',sans-serif; font-weight:800; letter-spacing:-0.01em; font-size:16px; }
+        [data-yazi-stili="site"] .app-tag,
+        [data-yazi-stili="site"] .haber-ozet,
+        [data-yazi-stili="site"] .ios-row,
+        [data-yazi-stili="site"] .text-row,
+        [data-yazi-stili="site"] .ios-section-footer,
+        [data-yazi-stili="site"] .empty{ font-family:'Manrope',sans-serif; letter-spacing:-0.01em; }
 
         .content-scroll{ flex:1; overflow-y:auto; padding:0 16px 16px; }
         .content-scroll::-webkit-scrollbar{ width:0; }
@@ -1730,10 +2558,10 @@ function App() {
         .pulse-widget{ background:var(--vurgu-panel); border-radius:var(--radius-card); padding:14px 16px 12px; margin:6px 0 14px; cursor:pointer; user-select:none; box-shadow:0 8px 20px rgba(28,28,30,0.25); transition:background .2s ease, border-radius .2s ease; }
         .pulse-top{ display:flex; justify-content:space-between; align-items:center; }
         .pulse-title{ font-size:11px; font-weight:700; color:var(--vurgu-panel-metin-soluk); text-transform:uppercase; letter-spacing:.06em; font-family:var(--font-body); }
-        .pulse-mode{ font-size:11px; font-weight:700; color:var(--vurgu-panel-metin); background:var(--vurgu-panel-alt); padding:3px 9px; border-radius:20px; }
+        .pulse-mode{ font-size:11px; font-weight:700; color:var(--vurgu-panel-metin); background:var(--vurgu-panel-alt); padding:3px 9px; border-radius:var(--radius-ctrl,8px); }
         .pulse-row{ display:flex; justify-content:space-between; margin-top:10px; }
-        .pulse-fuel{ font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.03em; font-family:var(--font-body); }
-        .pulse-price{ font-size:19px; font-weight:700; font-variant-numeric:tabular-nums; margin-top:3px; display:flex; align-items:baseline; gap:2px; font-family:var(--font-mono); }
+        .pulse-fuel{ font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.03em; font-family:var(--font-body); color:var(--vurgu-panel-metin-soluk); }
+        .pulse-price{ font-size:19px; font-weight:700; font-variant-numeric:tabular-nums; margin-top:3px; display:flex; align-items:baseline; gap:2px; font-family:var(--font-mono); color:var(--vurgu-panel-metin); }
         .pulse-cur{ font-size:11px; opacity:.7; }
         .flipnum{ display:inline-flex; overflow:hidden; }
         .flipdigit{ display:inline-block; animation: flipin .4s cubic-bezier(.2,.8,.2,1); }
@@ -1762,10 +2590,23 @@ function App() {
         .next-change-beklenti-row svg{ flex-shrink:0; }
         .next-change-date-row{ flex-wrap:wrap; row-gap:6px; display:flex; align-items:center; gap:7px; font-size:13.5px; color:var(--metin-soluk); font-family:var(--font-body); }
         .next-change-date-row svg{ flex-shrink:0; color:var(--metin-silik); }
+        .nc-gundem-baslik{ font-weight:700; color:var(--metin); }
+        .nc-gundem-alt{ margin-top:5px; font-size:12.5px; color:var(--metin-soluk); font-family:var(--font-body); }
         .next-change-status{ display:flex; align-items:center; gap:6px; font-size:13.5px; color:var(--metin-soluk); font-family:var(--font-body); }
         .nc-uyari.ilce-uyari{ margin:4px 0 14px; }
         .lisans-metin{ white-space:pre-wrap; margin:0; padding:12px 16px; font-family:var(--font-mono); font-size:10.5px; line-height:1.45; color:var(--metin-soluk); border-top:0.5px solid var(--kenar); }
-        .veri-durum{ font-size:12px; color:var(--metin-soluk); padding:8px 4px; font-family:var(--font-body); }
+        .veri-durum{ font-size:13px; font-weight:700; color:var(--aksan); text-align:center; padding:10px 14px; margin:0 0 6px; font-family:var(--font-body); background:color-mix(in srgb, var(--aksan) 12%, transparent); border-radius:var(--radius-ctrl,8px); }
+        .piyasa-bagalam{ display:flex; align-items:center; justify-content:center; gap:6px; font-size:12.5px; font-weight:600; color:var(--notr); font-family:var(--font-mono); padding:4px 0 10px; width:100%; background:none; border:none; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+        .piyasa-ikon{ width:13px; height:13px; opacity:0.75; flex-shrink:0; }
+        .piyasa-chevron{ width:10px; height:10px; opacity:0.55; transition:transform 0.2s; flex-shrink:0; }
+        .piyasa-chevron.acik{ transform:rotate(180deg); }
+        .piyasa-ok{ font-size:9px; margin:0 2px 0 1px; vertical-align:1px; }
+        .piyasa-ok.zam{ color:var(--zam); }
+        .piyasa-ok.indirim{ color:var(--indirim); }
+        .piyasa-detay{ font-size:12.5px; line-height:1.45; color:var(--notr); font-family:var(--font-body); text-align:center; padding:0 18px 12px; }
+        .piyasa-haftalik{ margin-top:6px; font-size:12px; font-family:var(--font-mono); color:var(--notr); }
+        .piyasa-haftalik .zam{ color:var(--zam); font-weight:700; }
+        .piyasa-haftalik .indirim{ color:var(--indirim); font-weight:700; }
         .nc-uyari.veri-eski{ margin:8px 0 12px; }
         .nc-uyari{ display:block; margin-top:12px; padding:10px 12px; background:var(--panel-2); border:var(--card-border); border-radius:var(--radius-card); font-size:12.5px; line-height:1.45; color:var(--metin); font-family:var(--font-body); }
         .uyari-baslik{ display:flex; align-items:center; gap:8px; width:100%; background:none; border:none; padding:0; margin:0; font:inherit; font-weight:700; color:inherit; text-align:left; cursor:pointer; }
@@ -1773,9 +2614,9 @@ function App() {
         .uyari-ok{ width:16px; height:16px; flex-shrink:0; transition:transform .2s ease; }
         .nc-uyari.acik .uyari-ok{ transform:rotate(180deg); }
         .uyari-metin{ padding:8px 0 0 24px; }
-        .nc-teyitsiz{ white-space:nowrap; display:inline-block; margin-left:6px; padding:1px 7px; border-radius:999px; border:1px solid var(--zam); color:var(--zam); font-size:11px; font-weight:700; vertical-align:middle; }
+        .nc-teyitsiz{ white-space:nowrap; display:inline-block; margin-left:6px; padding:1px 7px; border-radius:var(--radius-ctrl,8px); border:1px solid var(--zam); color:var(--zam); font-size:11px; font-weight:700; vertical-align:middle; }
         .nc-kaynak-tarih{ font-weight:400; color:var(--metin-soluk); }
-        .nc-kaynak-dugme{ white-space:nowrap; display:inline-flex; align-items:center; gap:4px; margin-left:6px; padding:3px 9px; border-radius:999px; background:var(--panel-2); border:var(--card-border); color:var(--metin); font-family:var(--font-body); font-size:12.5px; font-weight:700; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+        .nc-kaynak-dugme{ white-space:nowrap; display:inline-flex; align-items:center; gap:4px; margin-left:6px; padding:3px 9px; border-radius:var(--radius-ctrl,8px); background:var(--panel-2); border:var(--card-border); color:var(--metin); font-family:var(--font-body); font-size:12.5px; font-weight:700; cursor:pointer; -webkit-tap-highlight-color:transparent; }
         .nc-kaynak-dugme:active{ transform:scale(.95); }
         .nc-kaynak-ok{ width:12px; height:12px; transition:transform .2s ease; }
         .nc-kaynak-dugme.acik .nc-kaynak-ok{ transform:rotate(180deg); }
@@ -1789,9 +2630,17 @@ function App() {
         .next-change-kaynak .chev{ width:14px; height:14px; }
         .nc-info{ width:16px; height:16px; flex-shrink:0; color:inherit; }
 
-        .segmented{ display:flex; background:var(--panel-2); border-radius:9px; padding:2px; margin-bottom:16px; }
+        .segmented{ display:flex; background:var(--panel-2); border-radius:var(--radius-ctrl,8px); padding:2px; margin-bottom:16px; }
         .seg-btn{ flex:1; background:none; border:none; padding:6px 0; font-size:13px; font-weight:700; color:var(--metin); border-radius:7px; cursor:pointer; font-family:var(--font-body); }
-        .seg-btn.active{ background:#fff; box-shadow:0 1px 3px rgba(0,0,0,0.15); }
+        .seg-btn.active{ background:var(--seg-aktif, #fff); box-shadow:0 1px 3px rgba(0,0,0,0.15); }
+        .app-root[data-mod="koyu"]{ --seg-aktif:#636366; color-scheme:dark; }
+        .app-root[data-mod="koyu"] .ios-switch .knob{ background:#F2F2F7; }
+        .mod-satir{ display:flex; gap:4px; padding:3px; margin:2px 0 12px; border-radius:var(--radius-ctrl,8px); background:var(--panel-3); }
+        .sheet-kucuk{ max-height:none; }
+        .dil-uygula-btn{ width:100%; margin-top:14px; padding:13px; border:none; border-radius:var(--radius-ctrl,8px); background:var(--aksan); color:#fff; font-family:var(--font-body); font-size:15px; font-weight:700; cursor:pointer; }
+        .mod-btn{ flex:1; border:none; background:transparent; color:var(--metin); font-family:var(--font-body); font-size:14px; font-weight:600; padding:8px 0; border-radius:var(--radius-ctrl,8px); cursor:pointer; }
+        .mod-btn.secili{ background:color-mix(in srgb, var(--aksan) 22%, transparent); color:var(--aksan); -webkit-backdrop-filter:blur(8px) saturate(140%); backdrop-filter:blur(8px) saturate(140%); box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--aksan) 55%, transparent), 0 1px 4px rgba(0,0,0,0.10); font-weight:700; }
+        .app-root[data-mod="koyu"] .mod-btn.secili{ background:var(--aksan); color:#111; }
 
         .ios-switch{ width:48px; height:29px; border-radius:15px; background:var(--panel-3); border:none; position:relative; cursor:pointer; padding:0; flex-shrink:0; transition:background .2s; }
         .ios-switch.on{ background:var(--indirim); }
@@ -1806,17 +2655,18 @@ function App() {
         .ios-section-header{ font-size:13px; font-weight:700; color:var(--aksan); text-transform:uppercase; letter-spacing:.03em; padding:0 4px 6px; font-family:var(--font-poster); }
         .ios-section-header.sticky{ padding-top:10px; }
         .ios-section-footer{ font-size:12.5px; color:var(--metin-soluk); padding:8px 4px 0; line-height:1.5; font-family:var(--font-body); }
+        .sehir-not{ font-size:12.5px; font-weight:600; color:var(--aksan); text-align:center; padding:8px 14px; margin:2px 0 12px; line-height:1.4; font-family:var(--font-body); background:color-mix(in srgb, var(--aksan) 9%, transparent); border-radius:var(--radius-ctrl,8px); white-space:nowrap; overflow-x:auto; }
         .ios-card{ background:var(--panel); border-radius:var(--radius-card); border:var(--card-border); overflow:hidden; }
-        .ios-row{ width:100%; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; gap:10px; background:none; border:none; padding:12px 14px; text-align:left; cursor:pointer; font-family:var(--font-body); font-size:15px; color:var(--metin); position:relative; }
+        .ios-row{ width:100%; box-sizing:border-box; display:flex; align-items:center; justify-content:space-between; gap:10px; background:none; border:none; padding:12px 14px; text-align:left; cursor:pointer; font-family:var(--font-body); font-size:15px; color:var(--metin); position:relative; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; }
         .ios-row:not(:last-child)::after{ content:""; position:absolute; left:14px; right:0; bottom:0; height:1px; background:var(--kenar); }
         .ios-row:active{ background:var(--panel-2); }
         .ios-row-title{ font-size:15px; font-weight:600; color:var(--metin); }
         .ios-row-value{ display:flex; align-items:center; gap:5px; font-size:15px; color:var(--metin-soluk); }
         .text-row{ font-size:13.5px; line-height:1.55; color:var(--metin-soluk); cursor:default; display:block; }
 
-        .three-col{ display:flex; padding:16px 14px; align-items:flex-start; }
+        .three-col{ display:flex; padding:10px 14px; align-items:flex-start; }
         .fuel-col{ flex:1; text-align:center; }
-        .fuel-col-label{ font-size:13px; font-weight:600; font-family:var(--font-body); opacity:.55; }
+        .fuel-col-label{ font-size:13px; font-weight:600; font-family:var(--font-body); opacity:.88; }
         .fuel-col-price{ font-size:19px; font-weight:800; margin-top:6px; font-variant-numeric:tabular-nums; font-family:var(--font-mono); }
 
         .delta{ display:inline-block; font-size:10px; font-weight:700; margin-top:4px; font-family:var(--font-mono); }
@@ -1847,13 +2697,13 @@ function App() {
         .leader-price{ font-size:14px; font-weight:700; font-variant-numeric:tabular-nums; display:block; color:var(--metin); font-family:var(--font-mono); }
 
         .ios-btn-wrap{ margin:4px 0 22px; }
-        .ios-btn{ width:100%; background:var(--aksan); color:#fff; border:none; border-radius:14px; padding:14px; font-size:16px; font-weight:700; font-family:var(--font-body); cursor:pointer; }
+        .ios-btn{ width:100%; background:var(--aksan); color:var(--aksan-yazi,#fff); border:none; border-radius:var(--radius-ctrl,8px); padding:14px; font-size:16px; font-weight:700; font-family:var(--font-body); cursor:pointer; }
         .ios-btn:active{ background:#000; }
 
         .takip-row{ flex-direction:column; align-items:flex-start; gap:6px; }
         .takip-prices{ display:flex; gap:12px; font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; font-family:var(--font-mono); }
         .dim{ color:var(--metin-soluk); font-weight:400; }
-        .tahmini-badge{ display:inline-block; margin-left:6px; font-size:9.5px; font-weight:700; letter-spacing:.03em; text-transform:none; color:var(--metin-soluk); background:var(--panel-2); border:1px solid var(--kenar); border-radius:6px; padding:1px 5px; vertical-align:middle; cursor:help; }
+        .tahmini-badge{ display:inline-block; margin-left:6px; font-size:9.5px; font-weight:700; letter-spacing:.03em; text-transform:none; color:var(--metin-soluk); background:var(--panel-2); border:1px solid var(--kenar); border-radius:var(--radius-ctrl,8px); padding:1px 5px; vertical-align:middle; cursor:help; }
         .dim.small{ font-size:12px; margin-top:2px; }
 
         .form-line label{ font-size:15px; color:var(--metin); font-weight:500; }
@@ -1865,16 +2715,98 @@ function App() {
         .del-btn{ background:none; border:none; color:var(--zam); font-size:14px; font-weight:600; cursor:pointer; font-family:var(--font-body); padding:2px; }
 
         .app-header-card{ text-align:center; padding:22px 0 6px; }
-        .app-icon{ width:64px; height:64px; border-radius:16px; background:linear-gradient(135deg,var(--motorin) 0%,var(--lpg) 50%,var(--benzin) 100%); color:#fff; display:flex; align-items:center; justify-content:center; margin:0 auto 10px; box-shadow:0 8px 20px rgba(0,0,0,0.28); }
+        .app-icon{ width:64px; height:64px; border-radius:16px; background:linear-gradient(135deg,var(--ikon-a,var(--motorin)) 0%,var(--ikon-b,var(--lpg)) 50%,var(--ikon-c,var(--benzin)) 100%); color:#fff; display:flex; align-items:center; justify-content:center; margin:0 auto 10px; box-shadow:0 8px 20px rgba(0,0,0,0.28); }
         .app-name{ font-size:17px; font-weight:800; color:var(--metin); font-family:var(--font-poster); line-height:1.25; }
         .app-tag{ font-size:12.5px; color:var(--metin-soluk); margin-top:3px; padding:0 24px; line-height:1.4; }
         .app-version{ font-size:11.5px; color:var(--metin-silik); margin-top:6px; font-family:var(--font-mono); }
+        .hk{ display:flex; flex-direction:column; min-height:100%; padding-bottom:14px; }
+        .hk-kus-ust{ height:42px; width:auto; object-fit:contain; margin:0 auto; pointer-events:none; user-select:none; flex-shrink:0; }
+        .hk-surum{ font-size:12px; color:var(--metin-soluk); font-family:inherit; letter-spacing:0; white-space:nowrap; text-align:right; line-height:1.3; }
+        [data-theme="win2000"] .hk-surum{ font-size:10px; letter-spacing:-0.2px; }
+        [data-theme="win2000"] .large-title{ font-size:23px; letter-spacing:-0.2px; }
+        [data-theme="win2000"] .tab-btn{ font-size:9px; }
+        /* Win2000'in yazı tipi (Tahoma/Verdana) iOS'ta yok, sistem fontuna düşüyor;
+           o sistem fontu aynı sayısal kalınlıkta diğer temaların webfontlarından
+           daha kalın göründüğü için burada metinleri normale çekiyoruz. */
+        [data-theme="win2000"] .large-title,
+        [data-theme="win2000"] .ios-section-header,
+        [data-theme="win2000"] .app-name,
+        [data-theme="win2000"] .district-header,
+        [data-theme="win2000"] .detail-title,
+        [data-theme="win2000"] .fuel-col-price,
+        [data-theme="win2000"] .ios-btn,
+        [data-theme="win2000"] .sheet-header,
+        [data-theme="win2000"] .seg-btn,
+        [data-theme="win2000"] .mod-btn.secili,
+        [data-theme="win2000"] .secenek-chip.secili,
+        [data-theme="win2000"] .dil-uygula-btn,
+        [data-theme="win2000"] .veri-durum,
+        [data-theme="win2000"] .haber-baslik,
+        [data-theme="win2000"] .haber-kaynak,
+        [data-theme="win2000"] .haber-devam,
+        [data-theme="win2000"] .next-change-tutar,
+        [data-theme="win2000"] .next-change-beklenti-row,
+        [data-theme="win2000"] .nc-gundem-baslik,
+        [data-theme="win2000"] .nc-kaynak-dugme,
+        [data-theme="win2000"] .nc-kaynak-satir,
+        [data-theme="win2000"] .next-change-kaynak .nc-git,
+        [data-theme="win2000"] .nc-teyitsiz,
+        [data-theme="win2000"] .pulse-title,
+        [data-theme="win2000"] .pulse-mode,
+        [data-theme="win2000"] .pulse-fuel,
+        [data-theme="win2000"] .pulse-price,
+        [data-theme="win2000"] .leader-price,
+        [data-theme="win2000"] .takip-prices,
+        [data-theme="win2000"] .tg-chip,
+        [data-theme="win2000"] .tg-ad2,
+        [data-theme="win2000"] .tahmini-badge,
+        [data-theme="win2000"] .rating-top-title,
+        [data-theme="win2000"] .rating-app-name,
+        [data-theme="win2000"] .uyari-baslik,
+        [data-theme="win2000"] .tab-btn.active
+        { font-weight:500; }
+        [data-theme="win2000"] .ios-row-title,
+        [data-theme="win2000"] .nav-back,
+        [data-theme="win2000"] .fuel-col-label,
+        [data-theme="win2000"] .piyasa-bagalam,
+        [data-theme="win2000"] .rp-sekmeler button,
+        [data-theme="win2000"] .del-btn,
+        [data-theme="win2000"] .mod-btn,
+        [data-theme="win2000"] .secenek-chip,
+        [data-theme="win2000"] .form-line label,
+        [data-theme="win2000"] .tab-btn
+        { font-weight:400; }
+        .hk-kus{ flex:1; position:relative; min-height:70px; }
+        .hk-kus img{ position:absolute; top:4px; bottom:10px; left:0; right:0; margin:auto; height:calc(100% - 14px); width:auto; max-width:72%; max-height:90px; object-fit:contain; pointer-events:none; user-select:none; filter:drop-shadow(0 4px 6px rgba(0,0,0,0.22)); }
+        .hk .app-version{ font-size:10.5px; margin:4px 0 0; font-weight:400; color:var(--metin-soluk); }
+        .hk .app-header-card{ padding-top:4px; }
+        .hk .ios-section{ margin-bottom:7px; }
+        .hk .ios-section:last-of-type{ margin-bottom:0; }
+        .hk .ios-section-header{ font-size:14px; padding:0 4px 4px; line-height:1.2; }
+        .hk .ios-section-header.sticky{ padding-top:4px; }
+        .hk .ios-row{ padding:12px 12px; }
+        .hk .about-footer{ font-size:12px; line-height:1.4; padding:0 12px 2px; color:var(--metin-soluk); }
         .about-footer a{ color:inherit; text-decoration:underline; }
         .about-footer{ text-align:center; font-size:11.5px; color:var(--metin-silik); padding:4px 20px 20px; line-height:1.5; }
 
         .push-in{ animation: pushin .28s ease; }
         @keyframes pushin{ from{ opacity:0; transform:translateX(24px);} to{ opacity:1; transform:translateX(0);} }
 
+        .tg{ padding:12px 0 14px; }
+        .tg-chips{ display:flex; gap:6px; overflow-x:auto; padding:0 14px 12px; scrollbar-width:none; -webkit-overflow-scrolling:touch; }
+        .tg-chips::-webkit-scrollbar{ display:none; }
+        .tg-chip{ flex:1 1 0; min-width:0; text-align:center; font-family:var(--font-body); font-size:14px; font-weight:700; padding:11px 4px; border-radius:var(--radius-ctrl,8px); border:none; background:var(--panel-2); color:var(--metin-soluk); cursor:pointer; white-space:nowrap; }
+        .tg-chip.on{ background:var(--aksan); color:var(--aksan-yazi,#fff); }
+        .tg-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; padding:0 14px; }
+        .tg-tile{ position:relative; text-align:left; padding:9px; border-radius:var(--radius-ctrl,8px); border:1px solid rgba(0,0,0,0.10); cursor:pointer; -webkit-tap-highlight-color:transparent; }
+        .tg-tile.sel{ box-shadow:0 0 0 2px var(--aksan); }
+        .tg-kart{ display:flex; flex-direction:column; gap:8px; padding:9px 10px; border-radius:calc(var(--radius-ctrl,8px) - 2px); background:var(--panel); }
+        .tg-ad2{ font-size:12.5px; font-weight:700; line-height:1.2; }
+        .tg-noktalar{ display:flex; align-items:center; gap:5px; }
+        .tg-noktalar i{ width:12px; height:12px; border-radius:50%; display:block; }
+        .tg-noktalar b{ margin-left:auto; width:22px; height:8px; border-radius:4px; display:block; }
+        .tg-tik{ position:absolute; top:-6px; right:-6px; width:20px; height:20px; border-radius:50%; background:var(--aksan); color:var(--aksan-yazi,#fff); display:flex; align-items:center; justify-content:center; }
+        .tg-tik svg{ width:12px; height:12px; }
         .tab-bar{ background:var(--tabbar-bg); backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px); border-top:0.5px solid var(--kenar); display:flex; flex-shrink:0; padding-top:6px; position:relative; }
         .tab-btn{ flex:1; background:none; border:none; display:flex; flex-direction:column; align-items:center; gap:2px; color:var(--metin-soluk); font-size:10px; font-weight:500; padding-bottom:18px; cursor:pointer; font-family:var(--font-body); transition:color .22s ease, transform .12s ease; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
         .tab-btn:active{ transform:scale(0.88); opacity:0.75; }
@@ -1883,15 +2815,31 @@ function App() {
         .tab-btn.active svg{ transform:scale(1.1); }
         .tab-btn span{ transition:transform .22s cubic-bezier(.34,1.56,.64,1); }
         .tab-btn.active span{ transform:scale(1.03); }
+        @keyframes hhZip{0%{transform:translateY(0) scale(1)}30%{transform:translateY(-8px) scale(1.12,.92)}55%{transform:translateY(0) scale(.92,1.1)}75%{transform:translateY(-3px) scale(1.03)}100%{transform:none}}
+        @keyframes hhSal{0%,100%{transform:rotate(0)}20%{transform:rotate(-16deg)}40%{transform:rotate(13deg)}60%{transform:rotate(-8deg)}80%{transform:rotate(4deg)}}
+        @keyframes hhNab{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+        @keyframes hhYay{0%{transform:scale(.7)}45%{transform:scale(1.22)}70%{transform:scale(.95)}100%{transform:scale(1)}}
+        @keyframes hhHal{0%{transform:scale(.6);opacity:.55}100%{transform:scale(1.7);opacity:0}}
+        @keyframes hhPil{0%{transform:scale(1)}40%{transform:scale(1.12,1.06)}100%{transform:scale(1)}}
+        .hh-pil{animation:hhPil .46s cubic-bezier(.34,1.4,.5,1)}
+        .hh-ic{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px}
+        .hh-g{display:flex;align-items:center;justify-content:center;height:24px}
+        .hh-zip.hh-go .hh-g{animation:hhZip .55s cubic-bezier(.3,1.4,.5,1)}
+        .hh-sal.hh-go .hh-g{animation:hhSal .6s ease-in-out;transform-origin:50% 80%}
+        .hh-nab.hh-on .hh-g{animation:hhNab 1.6s ease-in-out infinite}
+        .hh-yay.hh-go .hh-g{animation:hhYay .5s cubic-bezier(.3,1.6,.5,1)}
+        .hh-yay.hh-go::after{content:"";position:absolute;left:50%;top:12px;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;border:2px solid currentColor;opacity:0;animation:hhHal .55s ease-out forwards;pointer-events:none}
+        @media (prefers-reduced-motion:reduce){.hh-g,.hh-ic::after,.hh-pil{animation:none!important}}
         .home-indicator{ position:absolute; bottom:7px; left:50%; transform:translateX(-50%); width:134px; height:5px; background:var(--metin); border-radius:3px; opacity:0.9; pointer-events:none; }
 
-        .sheet-overlay{ position:absolute; inset:0; background:rgba(0,0,0,0); pointer-events:none; transition:background .25s ease; display:flex; align-items:flex-end; z-index:10; }
-        .sheet-overlay.open{ background:rgba(0,0,0,0.36); pointer-events:auto; }
-        .sheet{ width:100%; max-height:82%; background:var(--sayfa); border-radius:20px 20px 0 0; display:flex; flex-direction:column; transform:translateY(100%); transition:transform .3s cubic-bezier(.2,.8,.2,1); }
-        .sheet-overlay.open .sheet{ transform:translateY(0); }
+        .sheet-overlay{ position:absolute; inset:0; background:rgba(0,0,0,0); pointer-events:none; transition:background .32s ease; display:flex; align-items:flex-end; z-index:10; }
+        .sheet-overlay.open{ background:rgba(0,0,0,0.4); pointer-events:auto; transition-duration:.45s; }
+        .sheet{ width:100%; max-height:82%; background:var(--sayfa); border-radius:14px 14px 0 0; display:flex; flex-direction:column; transform:translate3d(0,100%,0); transition:transform .34s cubic-bezier(.4,0,.6,1); will-change:transform; box-shadow:0 -6px 30px rgba(0,0,0,0.18); }
+        .sheet-overlay.open .sheet{ transform:translate3d(0,0,0); transition:transform .5s cubic-bezier(.32,.72,0,1); }
+        .sheet-grabber, .sheet-header{ touch-action:none; }
         .sheet-grabber{ width:36px; height:5px; background:var(--panel-3); border-radius:3px; margin:9px auto 4px; }
         .sheet-header{ position:relative; font-size:17px; font-weight:800; text-align:center; padding:6px 72px 10px; color:var(--aksan); font-family:var(--font-poster); }
-        .ios-search{ display:flex; align-items:center; gap:6px; background:var(--panel-2); border-radius:11px; padding:8px 10px; margin:0 16px 10px; color:var(--metin-soluk); }
+        .ios-search{ display:flex; align-items:center; gap:6px; background:var(--panel-2); border-radius:var(--radius-ctrl,8px); padding:8px 10px; margin:0 16px 10px; color:var(--metin-soluk); }
         .ios-search input{ border:none; background:none; outline:none; font-size:15px; width:100%; color:var(--metin); font-family:var(--font-body); }
         .ios-search.district-search{ margin:0 0 12px; }
         .search-hint{ font-size:12.5px; color:var(--metin-soluk); padding:0 4px 8px; }
@@ -1920,14 +2868,51 @@ function App() {
 
         .rating-sheet{ max-height:92%; padding-bottom:20px; }
         .rating-top{ display:flex; align-items:center; justify-content:space-between; padding:10px 14px 4px; }
-        .sheet-kapat{ display:inline-flex; align-items:center; justify-content:center; width:52px; height:30px; border-radius:999px; background:var(--panel-2); border:1px solid var(--kenar); color:var(--metin); cursor:pointer; padding:0; flex-shrink:0; transition:transform .12s ease, background .12s ease; -webkit-tap-highlight-color:transparent; }
+        .sheet{ position:relative; }
+        .sheet-list{ padding-bottom:88px; }
+        .sheet-tamam{ position:absolute; right:16px; bottom:18px; width:54px; height:54px; border-radius:50%; background:var(--aksan); color:var(--aksan-yazi,#fff); border:none; box-shadow:0 6px 16px rgba(0,0,0,0.28); display:flex; align-items:center; justify-content:center; cursor:pointer; z-index:3; padding:0; -webkit-tap-highlight-color:transparent; transition:transform .12s ease; }
+        .sheet-tamam:active{ transform:scale(.92); }
+        .sheet-tamam-ikon{ width:26px; height:26px; color:var(--aksan-yazi,#fff); stroke-width:3; }
+        .renk-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+        .renk-kart{ display:flex; align-items:center; gap:10px; padding:9px 12px; background:var(--panel); border:var(--card-border); border-radius:10px; cursor:pointer; font-family:var(--font-body); font-size:15px; color:var(--metin); position:relative; text-align:left; -webkit-tap-highlight-color:transparent; }
+        .renk-kart:active{ transform:scale(.97); }
+        .renk-kart.secili{ outline:2px solid var(--aksan); outline-offset:-2px; }
+        .renk-nokta{ width:26px; height:26px; border-radius:50%; flex-shrink:0; border:1px solid rgba(0,0,0,0.1); }
+        .renk-tik{ position:absolute; top:50%; right:8px; margin-top:-9px; width:18px; height:18px; border-radius:50%; background:var(--aksan); display:flex; align-items:center; justify-content:center; }
+        .renk-tik svg{ width:11px; height:11px; color:var(--aksan-yazi,#fff); stroke-width:3.2; }
+        .rp-sekmeler{ display:flex; background:var(--panel-2); border-radius:var(--radius-ctrl,8px); padding:3px; gap:2px; }
+        .rp-sekmeler button{ flex:1; border:none; background:none; padding:9px 0; border-radius:10px; font-size:14px; font-weight:600; color:var(--metin); cursor:pointer; font-family:var(--font-body); }
+        .rp-sekmeler button.on{ background:var(--panel); box-shadow:0 1px 4px rgba(0,0,0,0.14); }
+        .rp-satir{ margin-top:16px; }
+        .rp-etiket{ font-size:12px; font-weight:700; color:var(--metin-soluk); letter-spacing:.04em; margin-bottom:6px; }
+        .rp-sira{ display:flex; align-items:center; gap:12px; }
+        .rs{ -webkit-appearance:none; appearance:none; flex:1; min-width:0; height:28px; border-radius:14px; outline:none; margin:0; border:none; }
+        .rs::-webkit-slider-thumb{ -webkit-appearance:none; width:28px; height:28px; border-radius:50%; background:transparent; border:3px solid #fff; box-shadow:0 1px 5px rgba(0,0,0,0.4); }
+        .rp-sayi{ width:58px; text-align:center; background:var(--panel); border-radius:14px; padding:7px 0; font-size:17px; font-family:var(--font-mono); color:var(--metin); }
+        .rp-alt{ display:flex; align-items:center; gap:10px; margin-top:22px; }
+        .rp-onizleme{ width:46px; height:46px; border-radius:14px; flex-shrink:0; border:1px solid rgba(0,0,0,0.12); }
+        .rp-hex-et{ flex:1; font-size:13px; color:var(--metin-soluk); }
+        .rp-hex{ width:96px; text-align:center; background:var(--panel); border:none; border-radius:14px; padding:9px 0; font-size:16px; font-family:var(--font-mono); color:var(--metin); }
+        .secenek-not{ font-size:13px; color:var(--metin-soluk); padding:0 4px 10px; line-height:1.4; font-family:var(--font-body); }
+        .chip-satir{ display:flex; flex-wrap:wrap; gap:8px; }
+        .secenek-chip{ display:inline-flex; align-items:center; gap:7px; padding:9px 14px 9px 11px; border-radius:var(--radius-ctrl,8px); background:transparent; border:1px solid var(--kenar); color:var(--metin); font-family:var(--font-body); font-size:14px; font-weight:500; cursor:pointer; -webkit-tap-highlight-color:transparent; transition:background .2s ease, color .2s ease, border-color .2s ease, transform .12s ease; }
+        .secenek-chip:active{ transform:scale(.95); }
+        .secenek-chip.secili{ background:var(--aksan); border-color:var(--aksan); color:var(--aksan-yazi,#fff); font-weight:700; box-shadow:0 4px 12px rgba(0,0,0,0.16); }
+        .ca{ position:relative; display:inline-flex; align-items:center; justify-content:center; width:20px; height:20px; }
+        .ca-zip.go svg{ animation:hhZip .55s cubic-bezier(.3,1.4,.5,1); }
+        .ca-sal.go svg{ animation:hhSal .6s ease-in-out; transform-origin:50% 80%; }
+        .ca-nab.on svg{ animation:hhNab 1.6s ease-in-out infinite; }
+        .ca-yay.go svg{ animation:hhYay .5s cubic-bezier(.3,1.6,.5,1); }
+        .ca-yay.go::after{ content:""; position:absolute; left:50%; top:50%; width:20px; height:20px; margin:-10px 0 0 -10px; border-radius:50%; border:1.5px solid currentColor; opacity:0; animation:hhHal .55s ease-out forwards; pointer-events:none; }
+        .secenek-aciklama{ margin:12px 4px 4px; padding:10px 12px; border:1px solid var(--kenar); border-radius:var(--radius-ctrl,8px); font-size:13px; line-height:1.45; color:var(--metin-soluk); font-family:var(--font-body); }
+        .sheet-kapat{ display:inline-flex; align-items:center; justify-content:center; width:52px; height:30px; border-radius:var(--radius-ctrl,8px); background:var(--panel-2); border:1px solid var(--kenar); color:var(--metin); cursor:pointer; padding:0; flex-shrink:0; transition:transform .12s ease, background .12s ease; -webkit-tap-highlight-color:transparent; }
         .sheet-kapat:active{ transform:scale(.93); background:var(--panel-3); }
         .sheet-header .sheet-kapat{ position:absolute; right:14px; top:5px; }
         .rating-close{ background:var(--panel-2); border:none; border-radius:50%; width:30px; height:30px; display:flex; align-items:center; justify-content:center; color:var(--metin); cursor:pointer; }
         .rating-top-title{ font-size:16px; font-weight:800; color:var(--aksan); font-family:var(--font-poster); }
-        .rating-send{ background:var(--aksan); border:none; border-radius:50%; width:34px; height:34px; display:flex; align-items:center; justify-content:center; color:#fff; cursor:pointer; }
+        .rating-send{ background:var(--aksan); border:none; border-radius:50%; width:34px; height:34px; display:flex; align-items:center; justify-content:center; color:var(--aksan-yazi,#fff); cursor:pointer; }
         .rating-app-row{ display:flex; align-items:center; gap:12px; padding:16px; }
-        .rating-app-icon{ width:52px; height:52px; border-radius:13px; background:linear-gradient(135deg,var(--motorin) 0%,var(--lpg) 50%,var(--benzin) 100%); color:#fff; display:flex; align-items:center; justify-content:center; }
+        .rating-app-icon{ width:52px; height:52px; border-radius:13px; background:linear-gradient(135deg,var(--ikon-a,var(--motorin)) 0%,var(--ikon-b,var(--lpg)) 50%,var(--ikon-c,var(--benzin)) 100%); color:#fff; display:flex; align-items:center; justify-content:center; }
         .rating-app-name{ font-size:14.5px; font-weight:800; color:var(--metin); font-family:var(--font-poster); line-height:1.25; }
         .rating-app-tag{ font-size:12px; color:var(--metin-soluk); margin-top:2px; }
         .rating-stars-label{ font-size:13px; color:var(--metin-soluk); padding:6px 16px 0; }
@@ -1948,7 +2933,12 @@ function App() {
               <button className="nav-back" onClick={backAction}><Icon.back /> {backLabel}</button>
             </div>
           ) : (
-            <div className="large-title">{titleText}</div>
+            <div className="title-row">
+              <div className="large-title">{titleText}</div>
+              {tab === "hakkinda" && (
+                <img className="hk-kus-ust" src={hudhudKus} alt="Hudhud" draggable={false} />
+              )}
+            </div>
           )}
         </div>
 
@@ -1956,7 +2946,7 @@ function App() {
           {ready && body}
         </div>
 
-        <TabBar haberlerAcik={haberlerAcik} tab={tab} setTab={(t) => {
+        <TabBar haberlerAcik={haberlerAcik} hareket={hareket} menuStil={menuStil} accent={accentHex(accent, ozelRenk)} tab={tab} setTab={(t) => {
           // Açık sekmeye ikinci kez basılınca liste en üste kayar (iOS alışkanlığı)
           if (t === tab && scrollRef.current) scrollRef.current.scrollTo({ top: 0, behavior: "smooth" });
           setTab(t); setSelectedDistrict(null); setAboutSub(null);
@@ -1964,7 +2954,9 @@ function App() {
 
         <CityPicker open={pickerOpen} current={selectedIl} onClose={() => setPickerOpen(false)} onSelect={setSelectedIl} />
         <DistrictSheet open={!!selectedDistrict} d={selectedDistrict} favorites={favorites} toggleFav={toggleFav} onClose={() => setSelectedDistrict(null)} />
-        <ThemePicker open={themePickerOpen} current={theme} onClose={() => setThemePickerOpen(false)} onSelect={changeTheme} accent={accent} onSelectAccent={changeAccent} ozelRenk={ozelRenk} onSelectOzel={changeOzelRenk} />
+        <ThemePicker open={themePickerOpen} current={theme} onClose={() => setThemePickerOpen(false)} onSelect={changeTheme} accent={accent} onSelectAccent={changeAccent} ozelRenk={ozelRenk} onSelectOzel={changeOzelRenk} hareket={hareket} menuStil={menuStil} onAnim={sekmeAnimKaydet} mod={mod} onMod={modDegistir} />
+        <DilPicker open={dilPickerOpen} onClose={() => setDilPickerOpen(false)} />
+        <YaziStiliPicker open={yaziStiliPickerOpen} current={yaziStili} onClose={() => setYaziStiliPickerOpen(false)} onSelect={changeYaziStili} />
         <Toast message={toast} />
       </div>
     </div>
