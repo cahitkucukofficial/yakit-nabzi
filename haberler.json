@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-05T22:04:18.517Z",
+  "guncelleme": "2026-12-05T22:59:27.341Z",
   "kaynaklar": [
+    "ENSONHABER",
     "EKONOMIM",
     "TRTHABER",
     "HABER7",
@@ -8,7 +9,8 @@
     "SOZCU",
     "YENISAFAK",
     "CUMHURIYET",
-    "AA"
+    "AA",
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -50,6 +52,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda 5 petrol tankerinde patlama oldu",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini açıkladı.",
+      "link": "https://www.ensonhaber.com/iran-hurmuz-bogazinda-5-petrol-tankerinde-patlama-oldu-h1588566",
+      "tarih": "2026-12-05T22:40:10.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü ...",
@@ -175,6 +184,13 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol fiyatları 90 doların üzerinde",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
+      "tarih": "2026-12-04T06:59:22.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
