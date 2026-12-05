@@ -1,13 +1,12 @@
 {
-  "guncelleme": "2026-12-05T10:03:36.026Z",
+  "guncelleme": "2026-12-05T10:58:44.907Z",
   "kaynaklar": [
-    "YENISAFAK",
-    "SOZCU",
-    "BIRGUN",
     "EKONOMIM",
+    "SOZCU",
+    "YENISAFAK",
+    "BIRGUN",
     "CUMHURIYET",
     "AA",
-    "SABAH",
     "DUNYA",
     "HABER7",
     "TRTHABER",
@@ -54,18 +53,25 @@
   },
   "haberler": [
     {
-      "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
-      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un haftalık verilerine göre, ABD'deki petrol sondaj kulesi sayısı 4 Aralık'ta sona eren haftada 470'te sabit kaldı. Sondaj kulesi sayısı son bir yılda ise 57 arttı.",
-      "link": "https://www.yenisafak.com/ekonomi/abdde-petrol-sondaj-kulesi-sayisi-470te-sabit-kaldi-4880105",
-      "tarih": "2026-12-05T09:18:53.000Z",
-      "kaynak": "YENISAFAK"
+      "baslik": "Suudi Arabistan Asya için petrol fiyatlarını üçüncü kez indirdi",
+      "ozet": "Suudi Arabistan, Asya için ocak ayı petrol fiyatlarını üst üste üçüncü kez düşürdü. Karar, rafineri marjlarındaki zayıflama ve pazar payı mücadelesinin etkisiyle geldi. Devlet petrol şirketi Saudi Aramco, Asya'ya satı...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/suudi-arabistan-asya-icin-petrol-fiyatlarini-ucuncu-kez-indirdi-haberi-935583",
+      "tarih": "2026-12-05T10:29:00.000Z",
+      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "11 bankadan benzin ve motorin fiyatlarını etkileyecek petrol tahmini: İnecek mi?",
       "ozet": "11 finans kuruluşunun 2026 sonu için petrol fiyatı beklentileri arasında 50 dolarlık fark oluştu. Bir banka varil başına...",
       "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
-      "tarih": "2026-12-05T09:13:09.000Z",
+      "tarih": "2026-12-05T10:20:11.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
+      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un haftalık verilerine göre, ABD'deki petrol sondaj kulesi sayısı 4 Aralık'ta sona eren haftada 470'te sabit kaldı. Sondaj kulesi sayısı son bir yılda ise 57 arttı.",
+      "link": "https://www.yenisafak.com/ekonomi/abdde-petrol-sondaj-kulesi-sayisi-470te-sabit-kaldi-4880105",
+      "tarih": "2026-12-05T09:18:53.000Z",
+      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "5 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
@@ -124,13 +130,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "EPDK'dan elektrik piyasasında yeni düzenleme! Uzlaştırma hesapları ve geçiş tarihleri değişti",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği'nde değişikliğe gitti. Resmî Gazete'de yayımlanan düzenlemeyle enerji dengesizlik miktarının hesaplanmasına...Devamı için ...",
-      "link": "https://www.sabah.com.tr/ekonomi/epdkdan-elektrik-piyasasinda-yeni-duzenleme-uzlastirma-hesaplari-ve-gecis-tarihleri-degisti-7715863",
-      "tarih": "2026-12-05T06:57:56.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Petrol fonları yön değiştirdi: Dört ayın en güçlü alımı",
       "ozet": "Orta Doğu'da yeniden tırmanan gerilim, büyük yatırımcıların petrol piyasasındaki pozisyonlarını değiştirdi. Brent petrolde fonların net alım pozisyonları bir haftada yaklaşık yüzde 35 artarken arz fazlası endişeleri i...",
       "link": "https://www.dunya.com/ekonomi/petrol-fonlari-yon-degistirdi-dort-ayin-en-guclu-alimi-haberi-849959",
@@ -166,20 +165,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Türk boğazlarında tanker krizi: Petrol taşıma maliyetleri 5,5 katına çıktı",
-      "ozet": "İstanbul ve Çanakkale boğazlarında petrol tankerlerinin bekleme süreleri yılın en yüksek seviyesine ulaştı. Gecikmelerden kaynaklanan maliyetlerin varil başına 5,22 dolara çıkması, Karadeniz üzerinden petrol ticaretin...",
-      "link": "https://www.dunya.com/ekonomi/turk-bogazlarinda-tanker-krizi-petrol-tasima-maliyetleri-55-katina-cikti-haberi-849950",
-      "tarih": "2026-12-05T03:53:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Tartıştığı eşini ve iki oğlunu benzin dökerek ateşe verdi!",
-      "ozet": "Kahramanmaraş’ta bir kişi, eşini ve iki oğlunu üzerine benzin dökerek ateşe verdi. Anne ve iki oğlu hastaneye kaldırılırken, baba gözaltına alındı.",
-      "link": "https://www.haber7.com/guncel/haber/3682327-tartistigi-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi",
-      "tarih": "2026-12-04T21:23:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
@@ -205,13 +190,6 @@
       "ozet": "İran, Hürmüz Boğazı’nda, \"izin verilmeyen\" güzergahı kullanan 3 petrol tankerinin deniz mayınlarına çarparak patladığını bildirdi. Patlamaların ardından tankerlerde yangın çıktığı belirtildi.",
       "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-deniz-mayinlarina-carpan-3-petrol-tankeri-patladi-750104",
       "tarih": "2026-12-04T10:30:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "4 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "Araç sahiplerinin yakından takip ettiği 4 Aralık 2026 güncel akaryakıt fiyatları belli oldu. Benzin, motorin ve LPG litre fiyatlarını araştıran vatandaşlar, İstanbul, Ankara ve İzmir'deki pompa fiyatlarını merak ediyo...",
-      "link": "https://www.birgun.net/haber/4-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750071",
-      "tarih": "2026-12-04T07:51:00.000Z",
       "kaynak": "BIRGUN"
     },
     {
