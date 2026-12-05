@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-05T08:13:20.026Z",
+  "guncelleme": "2026-12-05T09:08:26.496Z",
   "kaynaklar": [
+    "BIRGUN",
     "EKONOMIM",
     "CUMHURIYET",
     "AA",
-    "BIRGUN",
     "SOZCU",
     "YENISAFAK",
     "SABAH",
@@ -60,6 +60,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "5 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "5 Aralık 2026 Cumartesi günü akaryakıt fiyatları araç sahiplerinin gündemindeki yerini koruyor. Aralık ayının ilk günlerinde motorine yaklaşık 3,09 TL zam yapılırken LPG fiyatlarında yaklaşık 4,20 TL indirim uygulanmı...",
+      "link": "https://www.birgun.net/haber/5-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750247",
+      "tarih": "2026-12-05T08:21:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Elektrik piyasasında dengesizlik sınırı düzenlemesi: Resmi Gazete'de yayımlandı",
+      "ozet": "EPDK, dengeden sorumlu grup üyesi piyasa katılımcılarının enerji dengesizliklerinin grup içinde değerlendirilmesinde esas alınan sınırı 1 Ocak 2027'den itibaren yüzde 4,9 olarak belirledi. Halen yüzde 5 olarak uygulan...",
+      "link": "https://www.birgun.net/haber/elektrik-piyasasinda-dengesizlik-siniri-duzenlemesi-resmi-gazete-de-yayimlandi-750236",
+      "tarih": "2026-12-05T07:51:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında dengeden sorumlu grup üyesi piyasa katılımcılarının bireysel enerji dengesizlik miktarının tamamının grup içinde değerlendirilmesinde esas alınan dengesizl...",
@@ -135,13 +149,6 @@
       "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindirecek indirim beklentisi gündeme geldi. Petrol fiyatlarındaki hareketliliğin ardından motorinin litre fiyatına 5,72 TL indirim yapılması bekleniyor. İndirimin 8 Aralık Sa...",
       "link": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523",
       "tarih": "2026-12-05T06:28:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "5 Aralık 2026 güncel akaryakıt fiyatları: Benzin, motorin ve LPG ne kadar oldu?",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında yaşanan son değişiklikler araç sahiplerinin gündeminde. Motorine gelen zam ve LPG fiyatlarına yapılan indirimin ardından gözler 5 Aralık 2026 Cumartesi günü güncel akaryakıt fiyatla...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/5-aralik-2026-guncel-akaryakit-fiyatlari-benzin-motorin-ve-lpg-ne-kadar-oldu-galeri-935511",
-      "tarih": "2026-12-05T05:37:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -241,13 +248,6 @@
       "link": "https://www.yenisafak.com/ekonomi/epdk-2027-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-4879734",
       "tarih": "2026-12-04T06:11:41.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Resmi Gazete yayımladı: EPDK 2027'nin petrol ve LPG gelir paylarını belirledi",
-      "ozet": "EPDK, 2027'de petrol ve LPG piyasalarında uygulanacak gelir payı bedellerini belirledi. Benzin, motorin, gazyağı ve diğer yakıt türlerinde metreküp başına 58,39 lira, fuel oil türlerinde ton başına 62,02 lira bedel uy...",
-      "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-epdk-2027-nin-petrol-ve-lpg-gelir-paylarini-belirledi-750051",
-      "tarih": "2026-12-04T06:08:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
