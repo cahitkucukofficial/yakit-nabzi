@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-05T10:58:44.907Z",
+  "guncelleme": "2026-12-05T11:53:54.412Z",
   "kaynaklar": [
+    "BIRGUN",
     "EKONOMIM",
     "SOZCU",
     "YENISAFAK",
-    "BIRGUN",
     "CUMHURIYET",
     "AA",
     "DUNYA",
     "HABER7",
-    "TRTHABER",
     "HABERTURK"
   ],
   "beklenti": {
@@ -53,18 +52,32 @@
   },
   "haberler": [
     {
+      "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
+      "ozet": "Irak hükümeti, IKBY'ye yönelik herhangi bir askerî operasyon veya güvenlik tehdidi planı bulunmadığını açıklayarak Peşmerge'nin sınır hatlarında tahkimat yaptığı iddialarını yalanladı. Başbakan Zeydi, Petrol Bakanlığı...",
+      "link": "https://www.birgun.net/haber/ikby-ye-askeri-operasyon-iddialari-bagdat-tan-aciklama-750292",
+      "tarih": "2026-12-05T11:30:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Trump 65 milyar varil petrol ve Venezuela yönetimi için konuştu",
+      "ozet": "ABD Başkanı Donald Trump, 2026 Reagan Ulusal Savunma Forumu'nda yaptığı konuşmada Venezuela'yı şu an ABD'nin yönettiğini öne sürdü ve İran'a yönelik saldırı emri vermekten memnuniyet duyduğunu dile getirdi.",
+      "link": "https://www.ekonomim.com/dunya/trump-65-milyar-varil-petrol-ve-venezuela-yonetimi-icin-konustu-haberi-935590",
+      "tarih": "2026-12-05T11:25:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "11 dev banka petrol tahminini açıkladı: Biri düşüş bekliyor, diğeri rekor!",
+      "ozet": "11 finans kuruluşunun 2026 sonu için petrol fiyatı beklentileri arasında 50 dolarlık fark oluştu. Bir banka varil başına...",
+      "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
+      "tarih": "2026-12-05T11:05:52.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
       "baslik": "Suudi Arabistan Asya için petrol fiyatlarını üçüncü kez indirdi",
       "ozet": "Suudi Arabistan, Asya için ocak ayı petrol fiyatlarını üst üste üçüncü kez düşürdü. Karar, rafineri marjlarındaki zayıflama ve pazar payı mücadelesinin etkisiyle geldi. Devlet petrol şirketi Saudi Aramco, Asya'ya satı...",
       "link": "https://www.ekonomim.com/sektorler/enerji/suudi-arabistan-asya-icin-petrol-fiyatlarini-ucuncu-kez-indirdi-haberi-935583",
       "tarih": "2026-12-05T10:29:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "11 bankadan benzin ve motorin fiyatlarını etkileyecek petrol tahmini: İnecek mi?",
-      "ozet": "11 finans kuruluşunun 2026 sonu için petrol fiyatı beklentileri arasında 50 dolarlık fark oluştu. Bir banka varil başına...",
-      "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
-      "tarih": "2026-12-05T10:20:11.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
@@ -86,13 +99,6 @@
       "link": "https://www.birgun.net/haber/elektrik-piyasasinda-dengesizlik-siniri-duzenlemesi-resmi-gazete-de-yayimlandi-750236",
       "tarih": "2026-12-05T07:51:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında dengeden sorumlu grup üyesi piyasa katılımcılarının bireysel enerji dengesizlik miktarının tamamının grup içinde değerlendirilmesinde esas alınan dengesizl...",
-      "link": "https://www.ekonomim.com/ekonomi/epdknin-elektrik-piyasasina-iliskin-kararlari-resmi-gazetede-haberi-935542",
-      "tarih": "2026-12-05T07:37:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -144,32 +150,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Rus petrolüne yeni kuşatma: Batı yaptırımların kapsamını genişletmeye hazırlanıyor",
-      "ozet": "Fransa ve İngiltere öncülüğünde Paris'te toplanan yaklaşık 40 ülkenin temsilcileri, Rusya'nın petrol ticaretine yönelik yeni önlemleri ele aldı. Gemi sigortacıları, liman işletmeleri ve bayrak hizmetleri de yaptırım k...",
-      "link": "https://www.dunya.com/gundem/rus-petrolune-yeni-kusatma-bati-yaptirimlarin-kapsamini-genisletmeye-hazirlaniyor-haberi-849955",
-      "tarih": "2026-12-05T05:34:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "EPDK'dan elektrik piyasasına yüzde 4,9'luk sınır",
-      "ozet": "EPDK, elektrik piyasasında enerji dengesizliklerinin hesaplanmasına ilişkin kuralları değiştirdi. Resmi Gazete'de yayımlanan düzenlemelerle yüzde 4,9'luk dengesizlik sınırı belirlenirken bazı uygulamaların yürürlük ta...",
-      "link": "https://www.dunya.com/ekonomi/epdkdan-elektrik-piyasasina-yuzde-49luk-sinir-haberi-849953",
-      "tarih": "2026-12-05T04:54:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Trump'tan güç gösterisi: İran'a tehdit, Venezuela'yı 'biz yönetiyoruz' çıkışı",
       "ozet": "ABD Başkanı Donald Trump, İran'a yönelik deniz ablukasını \"tarihin en başarılısı\" olarak nitelendirerek Tahran'ı tehdit etti. İran'a istedikleri zaman girebileceklerini söyleyen Trump, Venezuela'yı yönettiklerini ve ü...",
       "link": "https://www.birgun.net/haber/trump-tan-guc-gosterisi-iran-a-tehdit-venezuela-yi-biz-yonetiyoruz-cikisi-750200",
       "tarih": "2026-12-05T04:40:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
-      "tarih": "2026-12-04T20:13:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Rusya'dan LPG hamlesi: İhracata yasak kapıda",
@@ -184,13 +169,6 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankeri patladı!",
-      "ozet": "İran, Hürmüz Boğazı’nda, \"izin verilmeyen\" güzergahı kullanan 3 petrol tankerinin deniz mayınlarına çarparak patladığını bildirdi. Patlamaların ardından tankerlerde yangın çıktığı belirtildi.",
-      "link": "https://www.birgun.net/haber/hurmuz-bogazi-nda-deniz-mayinlarina-carpan-3-petrol-tankeri-patladi-750104",
-      "tarih": "2026-12-04T10:30:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol fiyatları 90 doların üzerinde",
