@@ -8,13 +8,16 @@
     <style>
       html, body { margin: 0; background: #DCD3B8; -webkit-text-size-adjust: 100%; overscroll-behavior: none; }
       /* Çentik / alt çubuk güvenli alanları */
-      /* Yalnızca iOS/Android uygulamasında: tam ekran, telefon çerçevesi ve sahte ana ekran çizgisi yok */
+      /* Yalnızca iOS/Android uygulamasında: tam ekran, telefon çerçevesi ve sahte ana ekran çizgisi yok.
+         Bu, uygulamanın kendi .app-root{padding:0} / .phone{width:100%...} kuralıyla aynısı
+         (bkz. src/App.jsx içindeki @media (min-width:700px) - masaüstünde zaten aynen kullanılıyor ve
+         sorunsuz çalışıyor), sadece masaüstü genişliği yerine native sınıfıyla tetikleniyor. */
+      html.native, html.native body, html.native #root { height: 100%; overflow-x: hidden; }
       /* Uygulamada metin seçme / "Kopyala-Araştır-Çeviri" menüsü çıkmasın (giriş alanları hariç) */
       html.native, html.native body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
       html.native input, html.native textarea { -webkit-user-select: text; user-select: text; }
-      /* Yerleşim (genişlik/yükseklik) eskisi gibi kalsın; yalnızca köşe/çerçeve/gölge kaldırılıp
-         üst çentik boşluğu eklendi - status bar rengi artık telefon çerçevesinin köşelerinden sızmıyor */
-      html.native .phone { border-radius: 0; box-shadow: none; border: none; box-sizing: border-box; padding-top: env(safe-area-inset-top); }
+      html.native .app-root { padding: 0; min-height: 0; height: 100%; }
+      html.native .phone { width: 100%; max-width: none; height: 100%; max-height: none; border-radius: 0; box-shadow: none; border: none; box-sizing: border-box; padding-top: env(safe-area-inset-top); overflow-x: hidden; }
       html.native .home-indicator { display: none; }
       html.native .tab-bar { padding-bottom: env(safe-area-inset-bottom); }
       #hata { display:none; white-space:pre-wrap; font:12px monospace; color:#8C3B2E; padding:16px; }
