@@ -1,19 +1,17 @@
 {
-  "guncelleme": "2026-12-05T09:08:26.496Z",
+  "guncelleme": "2026-12-05T10:03:36.026Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "SOZCU",
     "BIRGUN",
     "EKONOMIM",
     "CUMHURIYET",
     "AA",
-    "SOZCU",
-    "YENISAFAK",
     "SABAH",
-    "ENSONHABER",
     "DUNYA",
     "HABER7",
     "TRTHABER",
-    "HABERTURK",
-    "BLOOMBERGHT"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -21,21 +19,16 @@
       "direction": "dusus",
       "amount": 5.72,
       "tarih": "2026-12-08",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-08"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/motorine-indirim-bekleniyor-750227",
-          "tarih": "2026-12-08"
-        },
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523",
           "tarih": "2026-12-08"
         }
       ],
@@ -60,6 +53,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
+      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un haftalık verilerine göre, ABD'deki petrol sondaj kulesi sayısı 4 Aralık'ta sona eren haftada 470'te sabit kaldı. Sondaj kulesi sayısı son bir yılda ise 57 arttı.",
+      "link": "https://www.yenisafak.com/ekonomi/abdde-petrol-sondaj-kulesi-sayisi-470te-sabit-kaldi-4880105",
+      "tarih": "2026-12-05T09:18:53.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "11 bankadan benzin ve motorin fiyatlarını etkileyecek petrol tahmini: İnecek mi?",
+      "ozet": "11 finans kuruluşunun 2026 sonu için petrol fiyatı beklentileri arasında 50 dolarlık fark oluştu. Bir banka varil başına...",
+      "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
+      "tarih": "2026-12-05T09:13:09.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "5 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
       "ozet": "5 Aralık 2026 Cumartesi günü akaryakıt fiyatları araç sahiplerinin gündemindeki yerini koruyor. Aralık ayının ilk günlerinde motorine yaklaşık 3,09 TL zam yapılırken LPG fiyatlarında yaklaşık 4,20 TL indirim uygulanmı...",
@@ -124,13 +131,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Motorine indirim geliyor: 90 liranın altına düşecek",
-      "ozet": "Brent petrolün düşüşüne paralel olarak motorin fiyatlarında düşüş yaşanması bekleniyor. Sektör kaynaklarından elde edilen bilgilere göre, salı gününden itibaren geçerli olmak üzere motorinin litre fiyatında 5 lira 72 ...",
-      "link": "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-h1588354",
-      "tarih": "2026-12-05T06:50:10.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
       "baslik": "Petrol fonları yön değiştirdi: Dört ayın en güçlü alımı",
       "ozet": "Orta Doğu'da yeniden tırmanan gerilim, büyük yatırımcıların petrol piyasasındaki pozisyonlarını değiştirdi. Brent petrolde fonların net alım pozisyonları bir haftada yaklaşık yüzde 35 artarken arz fazlası endişeleri i...",
       "link": "https://www.dunya.com/ekonomi/petrol-fonlari-yon-degistirdi-dort-ayin-en-guclu-alimi-haberi-849959",
@@ -143,13 +143,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
       "tarih": "2026-12-05T06:30:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Tabela değişecek: Motorine büyük indirim geliyor! 90 liranın altına düşecek",
-      "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindirecek indirim beklentisi gündeme geldi. Petrol fiyatlarındaki hareketliliğin ardından motorinin litre fiyatına 5,72 TL indirim yapılması bekleniyor. İndirimin 8 Aralık Sa...",
-      "link": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523",
-      "tarih": "2026-12-05T06:28:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Rus petrolüne yeni kuşatma: Batı yaptırımların kapsamını genişletmeye hazırlanıyor",
@@ -241,20 +234,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
       "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "EPDK 2027 gelir payı bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu, 2027'de petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında uygulanacak gelir payı bedellerini belirledi. Kurumun ilanı Resmi Gazete'de yayımlandı.",
-      "link": "https://www.yenisafak.com/ekonomi/epdk-2027-petrol-ve-lpg-gelir-payi-bedellerini-belirledi-4879734",
-      "tarih": "2026-12-04T06:11:41.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol, arz fazlası endişeleriyle düşüşünü sürdürdü",
-      "ozet": "Petrol, ABD-İran gerilimine rağmen arz fazlası endişeleriyle gerilerken, azalan likidite fiyat dalgalanmalarını artırıyor.",
-      "link": "https://www.bloomberght.com/petrol-arz-fazlasi-endiseleriyle-dususunu-surdurdu-3796521",
-      "tarih": "2026-12-04T05:25:04.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıt fiyatlarında yeni tablo: Motorine zam, LPG'ye indirim",
