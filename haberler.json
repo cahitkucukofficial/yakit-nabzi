@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-05T20:10:04.936Z",
+  "guncelleme": "2026-12-05T21:09:17.132Z",
   "kaynaklar": [
+    "EKONOMIM",
     "AKSAM",
     "TRTHABER",
     "HABER7",
-    "EKONOMIM",
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
     "CUMHURIYET",
-    "AA",
-    "HABERTURK"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -53,6 +52,20 @@
   },
   "haberler": [
     {
+      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü ...",
+      "link": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-haberi-935664",
+      "tarih": "2026-12-05T21:04:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "11 trilyon dolarlık güç savaşı: İşte ABD dışında dünyanın en değerli 25 şirketi!",
+      "ozet": "Küresel ekonomide şirketlerin piyasa değeri üzerinden yürütülen rekabette petrol ve çip devleri karşı karşıya geldi. Kasım 2026 itibarıyla ABD dışında dünyanın en değerli 25 şirketinin toplam piyasa değeri yaklaşık 11...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/11-trilyon-dolarlik-guc-savasi-iste-abd-disinda-dunyanin-en-degerli-25-sirketi-haberi-935652",
+      "tarih": "2026-12-05T21:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Hürmüz Boğazı'nda gerilim tırmanıyor! İran 5 tankerde patlama yaşandığını duyurdu",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye (STS) petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-gerilim-tirmaniyor-iran-5-tankerde-patlama-yasandigini-duyurdu/haber-1719960",
@@ -79,13 +92,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
       "tarih": "2026-12-05T14:16:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "700.000 TL’ye alınabilecek baş ağrıtmayan 7 otomobil; Sahibi noterden başka benzinliğe uğruyor!",
-      "ozet": "Türkiye’nin yollarını aşındıran ve kadranları 500 – 600 bin kilometre seviyelerini rahatlıkla aşan bu 7 otomobili 700.000 TL bütçeyle bulmak mümkün.",
-      "link": "https://www.ekonomim.com/foto-galeri/aktuel/700000-tlye-alinabilecek-bas-agritmayan-7-otomobil-sahibi-noterden-baska-benzinlige-ugruyor-galeri-935611",
-      "tarih": "2026-12-05T12:52:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
@@ -177,13 +183,6 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fiyatları 90 doların üzerinde",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
-      "tarih": "2026-12-04T06:59:22.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
