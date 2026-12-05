@@ -1,23 +1,42 @@
 {
-  "guncelleme": "2026-12-05T06:23:03.556Z",
+  "guncelleme": "2026-12-05T07:18:13.476Z",
   "kaynaklar": [
-    "AKSAM",
-    "EKONOMIM",
-    "DUNYA",
-    "BIRGUN",
-    "HABER7",
-    "ENSONHABER",
-    "TRTHABER",
-    "STAR",
-    "YENISAFAK",
-    "HABERTURK",
     "SOZCU",
+    "YENISAFAK",
+    "SABAH",
+    "ENSONHABER",
+    "DUNYA",
+    "HABER7",
+    "EKONOMIM",
+    "AKSAM",
+    "BIRGUN",
+    "TRTHABER",
+    "HABERTURK",
     "CUMHURIYET",
     "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 5.72,
+      "tarih": "2026-12-08",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-08"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523",
+          "tarih": "2026-12-08"
+        }
+      ],
+      "kaynakBaslik": "Tabela değişecek: Motorine büyük indirim geliyor! 90 liranın altına düşecek",
+      "kaynak": "EKONOMIM",
+      "kaynakLink": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523"
     },
     "benzin": {
       "expected": false
@@ -26,8 +45,65 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-05T06:30:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Motorine büyük indirimin geleceği tarih belli oldu",
+      "ozet": "Küresel petrol piyasalarındaki fiyat hareketliliğinin ardından motorinin litre fiyatına 8 Aralık Salı gününden itibaren ...",
+      "link": "https://www.sozcu.com.tr/motorine-buyuk-indirimin-gelecegi-tarih-belli-oldu-p386912",
+      "tarih": "2026-12-05T07:04:04.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıtta büyük indirim müjdesi: Depoları doldurmadan önce dikkat tarih netleşti",
+      "ozet": "Küresel petrol piyasalarındaki hareketlilik akaryakıt tabelalarına yansımaya devam ediyor. Depolarını doldurmak için bekleyen milyonlarca araç sahibinin yüzünü güldürecek yeni bir fiyat güncellemesi kapıda. Önümüzdeki...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-buyuk-indirim-mujdesi-depolari-doldurmadan-once-dikkat-tarih-netlesti-4880063",
+      "tarih": "2026-12-05T07:02:49.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "EPDK'dan elektrik piyasasında yeni düzenleme! Uzlaştırma hesapları ve geçiş tarihleri değişti",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Elektrik Piyasası Dengeleme ve Uzlaştırma Yönetmeliği'nde değişikliğe gitti. Resmî Gazete'de yayımlanan düzenlemeyle enerji dengesizlik miktarının hesaplanmasına...Devamı için ...",
+      "link": "https://www.sabah.com.tr/ekonomi/epdkdan-elektrik-piyasasinda-yeni-duzenleme-uzlastirma-hesaplari-ve-gecis-tarihleri-degisti-7715863",
+      "tarih": "2026-12-05T06:57:56.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Motorine indirim geliyor: 90 liranın altına düşecek",
+      "ozet": "Brent petrolün düşüşüne paralel olarak motorin fiyatlarında düşüş yaşanması bekleniyor. Sektör kaynaklarından elde edilen bilgilere göre, salı gününden itibaren geçerli olmak üzere motorinin litre fiyatında 5 lira 72 ...",
+      "link": "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-h1588354",
+      "tarih": "2026-12-05T06:50:10.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Petrol fonları yön değiştirdi: Dört ayın en güçlü alımı",
+      "ozet": "Orta Doğu'da yeniden tırmanan gerilim, büyük yatırımcıların petrol piyasasındaki pozisyonlarını değiştirdi. Brent petrolde fonların net alım pozisyonları bir haftada yaklaşık yüzde 35 artarken arz fazlası endişeleri i...",
+      "link": "https://www.dunya.com/ekonomi/petrol-fonlari-yon-degistirdi-dort-ayin-en-guclu-alimi-haberi-849959",
+      "tarih": "2026-12-05T06:38:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
+      "ozet": "Akaryakıt fiyatlarında yapılan yeni düzenleme kapsamında motorinin litre fiyatına 5,72 TL indirim yapılacak. İndirimin 8 Aralık 2026 Salı gününden itibaren pompaya yansıması beklenirken, 7 Aralık’ta benzinde değişikli...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
+      "tarih": "2026-12-05T06:30:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Tabela değişecek: Motorine büyük indirim geliyor! 90 liranın altına düşecek",
+      "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindirecek indirim beklentisi gündeme geldi. Petrol fiyatlarındaki hareketliliğin ardından motorinin litre fiyatına 5,72 TL indirim yapılması bekleniyor. İndirimin 8 Aralık Sa...",
+      "link": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935523",
+      "tarih": "2026-12-05T06:28:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Aile içi vahşet! Eşini ve oğullarını ateşe verdi",
       "ozet": "Kahramanmaraş'ın Dulkadiroğlu ilçesinde çıkan tartışma sonrası 57 yaşındaki D.D., eşi ile 29 ve 18 yaşlarındaki iki oğlunun üzerine benzin dökerek ateşe verdi; vücutlarında yanıklar oluşan anne ve çocukları hastaneye ...",
@@ -78,25 +154,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Kahramanmaraş'ta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi",
-      "ozet": "Kahramanmaraş’ta 57 yaşındaki bir kişi, eşi ve 29 ile 18 yaşlarındaki iki oğlunun üzerine benzin dökerek ateşe verdi. Yaralanan anne ve iki oğlu hastaneye kaldırılırken, şüpheli baba gözaltına alındı.",
-      "link": "https://www.ensonhaber.com/kahramanmarasta-bir-sahis-tartistigi-esini-ve-iki-oglunu-benzin-dokup-atese-verdi-h1588298",
-      "tarih": "2026-12-04T20:18:06.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda petrol transferi yapan tankerde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ham petrol transferi sırasında bir petrol tankerinde patlama yaşandığını bildirdi.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
       "tarih": "2026-12-04T20:13:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "34 yıl aradan sonra toplanacaklar! Türkiye'nin 2040 haritası çiziliyor",
-      "ozet": "Türkiye'nin 2040'a yönelik madencilik stratejisi ve vizyon belgesini oluşturmak amacıyla 34 yıl aradan sonra 2027 Mayıs sonunda düzenlenmesi planlanan 3. Madencilik Şurası'nın hazırlıkları kapsamında 7 ilde çalıştay y...",
-      "link": "https://www.star.com.tr/ekonomi/34-yil-aradan-sonra-toplanacaklar-turkiyenin-2040-haritasi-ciziliyor-haber-2057657/",
-      "tarih": "2026-12-04T12:16:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Rusya'dan LPG hamlesi: İhracata yasak kapıda",
@@ -167,13 +229,6 @@
       "link": "https://www.bloomberght.com/petrol-arz-fazlasi-endiseleriyle-dususunu-surdurdu-3796521",
       "tarih": "2026-12-04T05:25:04.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Yerlileşmeyle yüzde 35 tasarruf",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye Petrolleri’nin yerlileştirme kapsamındaki alımlarının 2025’te 1 milyar 261 milyon liraya ulaştığını ve bu alımlarda ortalama yüzde 35 tasarruf sağlandığını...",
-      "link": "https://www.yenisafak.com/ekonomi/yerlilesmeyle-yuzde-35-tasarruf-4879689",
-      "tarih": "2026-12-04T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Akaryakıt fiyatlarında yeni tablo: Motorine zam, LPG'ye indirim",
