@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T17:24:46.780Z",
+  "guncelleme": "2026-12-05T18:17:29.600Z",
   "kaynaklar": [
     "AKSAM",
     "HABER7",
@@ -8,7 +8,8 @@
     "SOZCU",
     "YENISAFAK",
     "CUMHURIYET",
-    "AA"
+    "AA",
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -77,13 +78,6 @@
       "link": "https://www.birgun.net/haber/ikby-ye-askeri-operasyon-iddialari-bagdat-tan-aciklama-750292",
       "tarih": "2026-12-05T11:30:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Trump 65 milyar varil petrol ve Venezuela yönetimi için konuştu",
-      "ozet": "ABD Başkanı Donald Trump, 2026 Reagan Ulusal Savunma Forumu'nda yaptığı konuşmada Venezuela'yı şu an ABD'nin yönettiğini öne sürdü ve İran'a yönelik saldırı emri vermekten memnuniyet duyduğunu dile getirdi.",
-      "link": "https://www.ekonomim.com/dunya/trump-65-milyar-varil-petrol-ve-venezuela-yonetimi-icin-konustu-haberi-935590",
-      "tarih": "2026-12-05T11:25:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "11 dev banka petrol tahminini açıkladı: Biri düşüş bekliyor, diğeri rekor!",
@@ -168,6 +162,13 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol fiyatları 90 doların üzerinde",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
+      "tarih": "2026-12-04T06:59:22.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
