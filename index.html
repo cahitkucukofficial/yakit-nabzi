@@ -146,8 +146,8 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
         .nav-back{ display:inline-flex; align-items:center; gap:3px; background:var(--panel); border:1px solid var(--kenar); color:var(--aksan); font-size:15px; font-weight:600; padding:6px 14px 6px 8px; border-radius:var(--radius-ctrl,8px); cursor:pointer; font-family:var(--font-body); box-shadow:0 1px 3px rgba(0,0,0,0.08); transition:transform .15s ease, background .15s ease; -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); }
         .nav-back:active{ transform:scale(.94); background:var(--panel-3); }
         .nav-back svg{ width:18px; height:18px; }
-        .title-row{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
-        .title-row .large-title{ margin:2px 0 8px; }
+        .title-row{ display:flex; align-items:center; justify-content:space-between; gap:10px; overflow:hidden; }
+        .title-row .large-title{ margin:2px 0 8px; flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
         .yenile-btn{ width:40px; height:40px; border-radius:50%; background:var(--panel); border:1px solid var(--kenar); color:var(--aksan); display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0; flex-shrink:0; margin-bottom:6px; -webkit-tap-highlight-color:transparent; transition:transform .12s ease; }
         .yenile-btn:active{ transform:scale(.92); }
         .yenile-btn.donuyor svg{ animation:fiyat-spin .8s linear infinite; }
@@ -331,8 +331,11 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
         .app-tag{ font-size:12.5px; color:var(--metin-soluk); margin-top:3px; padding:0 24px; line-height:1.4; }
         .app-version{ font-size:11.5px; color:var(--metin-silik); margin-top:6px; font-family:var(--font-mono); }
         .hk{ display:flex; flex-direction:column; min-height:100%; padding-bottom:14px; }
-        .hk-kus-ust{ height:42px; width:auto; object-fit:contain; margin:0 auto; pointer-events:none; user-select:none; }
+        .hk-kus-ust{ height:42px; width:auto; object-fit:contain; margin:0 auto; pointer-events:none; user-select:none; flex-shrink:0; }
         .hk-surum{ font-size:12px; color:var(--metin-soluk); font-family:inherit; letter-spacing:0; white-space:nowrap; text-align:right; line-height:1.3; }
+        [data-theme="win2000"] .hk-surum{ font-size:10px; letter-spacing:-0.2px; }
+        [data-theme="win2000"] .large-title{ font-size:23px; letter-spacing:-0.2px; }
+        [data-theme="win2000"] .tab-btn{ font-size:9px; }
         .hk-kus{ flex:1; position:relative; min-height:70px; }
         .hk-kus img{ position:absolute; top:4px; bottom:10px; left:0; right:0; margin:auto; height:calc(100% - 14px); width:auto; max-width:72%; max-height:90px; object-fit:contain; pointer-events:none; user-select:none; filter:drop-shadow(0 4px 6px rgba(0,0,0,0.22)); }
         .hk .app-version{ font-size:10.5px; margin:0 0 0 6px; font-weight:400; color:var(--metin-soluk); }
