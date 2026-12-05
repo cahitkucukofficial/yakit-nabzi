@@ -1,14 +1,15 @@
 {
-  "guncelleme": "2026-12-05T05:27:59.944Z",
+  "guncelleme": "2026-12-05T06:23:03.556Z",
   "kaynaklar": [
+    "AKSAM",
+    "EKONOMIM",
     "DUNYA",
+    "BIRGUN",
     "HABER7",
     "ENSONHABER",
     "TRTHABER",
-    "EKONOMIM",
     "STAR",
     "YENISAFAK",
-    "BIRGUN",
     "HABERTURK",
     "SOZCU",
     "CUMHURIYET",
@@ -28,11 +29,39 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Aile içi vahşet! Eşini ve oğullarını ateşe verdi",
+      "ozet": "Kahramanmaraş'ın Dulkadiroğlu ilçesinde çıkan tartışma sonrası 57 yaşındaki D.D., eşi ile 29 ve 18 yaşlarındaki iki oğlunun üzerine benzin dökerek ateşe verdi; vücutlarında yanıklar oluşan anne ve çocukları hastaneye ...",
+      "link": "https://www.aksam.com.tr/yasam/aile-ici-vahset-esini-ve-ogullarini-atese-verdi/haber-1719810",
+      "tarih": "2026-12-05T06:00:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "5 Aralık 2026 güncel akaryakıt fiyatları: Benzin, motorin ve LPG ne kadar oldu?",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında yaşanan son değişiklikler araç sahiplerinin gündeminde. Motorine gelen zam ve LPG fiyatlarına yapılan indirimin ardından gözler 5 Aralık 2026 Cumartesi günü güncel akaryakıt fiyatla...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/5-aralik-2026-guncel-akaryakit-fiyatlari-benzin-motorin-ve-lpg-ne-kadar-oldu-galeri-935511",
+      "tarih": "2026-12-05T05:37:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Rus petrolüne yeni kuşatma: Batı yaptırımların kapsamını genişletmeye hazırlanıyor",
+      "ozet": "Fransa ve İngiltere öncülüğünde Paris'te toplanan yaklaşık 40 ülkenin temsilcileri, Rusya'nın petrol ticaretine yönelik yeni önlemleri ele aldı. Gemi sigortacıları, liman işletmeleri ve bayrak hizmetleri de yaptırım k...",
+      "link": "https://www.dunya.com/gundem/rus-petrolune-yeni-kusatma-bati-yaptirimlarin-kapsamini-genisletmeye-hazirlaniyor-haberi-849955",
+      "tarih": "2026-12-05T05:34:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "EPDK'dan elektrik piyasasına yüzde 4,9'luk sınır",
       "ozet": "EPDK, elektrik piyasasında enerji dengesizliklerinin hesaplanmasına ilişkin kuralları değiştirdi. Resmi Gazete'de yayımlanan düzenlemelerle yüzde 4,9'luk dengesizlik sınırı belirlenirken bazı uygulamaların yürürlük ta...",
       "link": "https://www.dunya.com/ekonomi/epdkdan-elektrik-piyasasina-yuzde-49luk-sinir-haberi-849953",
       "tarih": "2026-12-05T04:54:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Trump'tan güç gösterisi: İran'a tehdit, Venezuela'yı 'biz yönetiyoruz' çıkışı",
+      "ozet": "ABD Başkanı Donald Trump, İran'a yönelik deniz ablukasını \"tarihin en başarılısı\" olarak nitelendirerek Tahran'ı tehdit etti. İran'a istedikleri zaman girebileceklerini söyleyen Trump, Venezuela'yı yönettiklerini ve ü...",
+      "link": "https://www.birgun.net/haber/trump-tan-guc-gosterisi-iran-a-tehdit-venezuela-yi-biz-yonetiyoruz-cikisi-750200",
+      "tarih": "2026-12-05T04:40:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Türk boğazlarında tanker krizi: Petrol taşıma maliyetleri 5,5 katına çıktı",
@@ -61,20 +90,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-petrol-transferi-yapan-tankerde-patlama-meydana-geldi-965497.html",
       "tarih": "2026-12-04T20:13:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Rusya'nın enerji gelirleri kasımda yüzde 45 arttı",
-      "ozet": "Rusya'nın petrol ve doğal gazdan elde ettiği bütçe gelirleri, kasımda geçen yılın aynı dönemine göre yüzde 45 artarak 769 milyar rubleye (yaklaşık 9,2 milyar dolar) yükseldi.",
-      "link": "https://www.ensonhaber.com/rusyanin-enerji-gelirleri-kasimda-yuzde-45-artti-h1588284",
-      "tarih": "2026-12-04T18:10:43.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Irak'ın güneyinde milyarlarca varillik petrol rezervi keşfedildi",
-      "ozet": "Irak'ın güneyindeki Necef kentinde gerçekleştirilen petrol arama çalışmaları sonucunda 3 ila 4 milyar varil arasında petrol rezervi bulunduğu tahmin edildi. Irak Petrol Bakanı Basim Muhammed Hudayyır, dört keşif ve de...",
-      "link": "https://www.ekonomim.com/dunya/irakin-guneyinde-milyarlarca-varillik-petrol-rezervi-kesfedildi-haberi-935459",
-      "tarih": "2026-12-04T14:41:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "34 yıl aradan sonra toplanacaklar! Türkiye'nin 2040 haritası çiziliyor",
