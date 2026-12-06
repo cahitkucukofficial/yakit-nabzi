@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-12-06T14:36:50.816Z",
+  "guncelleme": "2026-12-06T15:31:58.564Z",
   "kaynaklar": [
     "ENSONHABER",
+    "YENISAFAK",
     "AA",
     "BIRGUN",
-    "STAR",
     "SOZCU",
-    "YENISAFAK",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -22,6 +21,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Batman Petrolspor, Ankara Keçiörengücü'nü iki golle geçti",
+      "ozet": "Batman Petrolspor, 1. Lig'in 17. haftasında evinde Ankara Keçiörengücü'nü 2-0'lık skorla mağlup etti.",
+      "link": "https://www.ensonhaber.com/batman-petrolspor-ankara-keciorengucunu-iki-golle-gecti-h1588756",
+      "tarih": "2026-12-06T15:02:05.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Rusya'da akaryakıt piyasasında zor günler: Benzin ithalatı gündemde",
+      "ozet": "Rusya'da akaryakıt tedarikinde yaşanan sorunlar derinleşiyor. Başbakan Yardımcısı Aleksandr Novak, ülkedeki akaryakıt piyasasının oldukça zor durumda olduğunu belirterek iç piyasadaki arz sıkıntısını gidermek için pet...",
+      "link": "https://www.yenisafak.com/ekonomi/rusyada-akaryakit-piyasasinda-zor-gunler-benzin-ithalati-gundemde-4880490",
+      "tarih": "2026-12-06T14:40:49.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Rusya'da akaryakıt tedariki zorlaşıyor",
       "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Moskova'da gazetecilere yaptığı açıklamada, ülkede akaryakıt tedarikindeki durumun oldukça zor olduğunu belirtti. Novak, iç piyasanın ihtiyaçlarını karşılamak için petrol şir...",
@@ -42,13 +55,6 @@
       "link": "https://www.birgun.net/haber/batman-petrolspor-keciorengucunu-uc-dakikada-buldugu-gollerle-gecti-750450",
       "tarih": "2026-12-06T12:53:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran'ı 47 yıl sonra bir ilk bekliyor! ABD'den Tahran'a petrol tehdidi",
-      "ozet": "ABD'nin İran'a yönelik deniz ablukasının petrol gelirlerini ortadan kaldıracağını savunan ABD Merkezi Haberalma Teşkilatı (CIA) Direktörü John Ratcliffe, aralık ayı sonunda abluka dışında kalan son İran petrolünün de ...",
-      "link": "https://www.star.com.tr/ekonomi/irani-47-yil-sonra-bir-ilk-bekliyor-abdden-tahrana-petrol-tehdidi-haber-2058018/",
-      "tarih": "2026-12-06T07:18:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "CIA Direktörü’den İran açıklaması: 47 yıl sonra bir ilk",
