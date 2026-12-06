@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-06T10:56:13.794Z",
+  "guncelleme": "2026-12-06T11:51:24.428Z",
   "kaynaklar": [
+    "AKSAM",
     "STAR",
     "SOZCU",
-    "DUNYA",
     "YENISAFAK",
     "EKONOMIM",
     "TRTHABER",
     "BIRGUN",
-    "CUMHURIYET",
-    "HABERTURK"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +24,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran açıkladı: Hürmüz Boğazı'nda petrol tankerinde yangın",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda \"izin verilmeyen güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-petrol-tankerinde-yangin/haber-1720129",
+      "tarih": "2026-12-06T11:13:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "İran'ı 47 yıl sonra bir ilk bekliyor! ABD'den Tahran'a petrol tehdidi",
       "ozet": "ABD'nin İran'a yönelik deniz ablukasının petrol gelirlerini ortadan kaldıracağını savunan ABD Merkezi Haberalma Teşkilatı (CIA) Direktörü John Ratcliffe, aralık ayı sonunda abluka dışında kalan son İran petrolünün de ...",
       "link": "https://www.star.com.tr/ekonomi/irani-47-yil-sonra-bir-ilk-bekliyor-abdden-tahrana-petrol-tehdidi-haber-2058018/",
@@ -37,13 +43,6 @@
       "link": "https://www.sozcu.com.tr/cia-direktoru-den-iran-aciklamasi-47-yil-sonra-bir-ilk-p387124",
       "tarih": "2026-12-06T06:58:13.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "CIA'den İran açıklaması: 47 yıl sonra bir ilk yaşanabilir",
-      "ozet": "CIA Direktörü John Ratcliffe, ABD'nin deniz ablukası nedeniyle İran'ın petrol ihracatının aralık ayı sonunda tamamen duracağını ileri sürdü. Ratcliffe, ekonomik baskının devam etmesi halinde Tahran yönetiminin taviz v...",
-      "link": "https://www.dunya.com/dunya/ciaden-iran-aciklamasi-47-yil-sonra-bir-ilk-yasanabilir-haberi-850022",
-      "tarih": "2026-12-06T06:42:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
@@ -88,13 +87,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "5 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "5 Aralık 2026 Cumartesi günü akaryakıt fiyatları araç sahiplerinin gündemindeki yerini koruyor. Aralık ayının ilk günlerinde motorine yaklaşık 3,09 TL zam yapılırken LPG fiyatlarında yaklaşık 4,20 TL indirim uygulanmı...",
-      "link": "https://www.birgun.net/haber/5-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750247",
-      "tarih": "2026-12-05T08:21:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
@@ -121,13 +113,6 @@
       "link": "https://www.yenisafak.com/ekonomi/rusyadan-lpg-hamlesi-ihracata-yasak-kapida-4879890",
       "tarih": "2026-12-04T11:57:11.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fiyatları 90 doların üzerinde",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
-      "tarih": "2026-12-04T06:59:22.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
