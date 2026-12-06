@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-06T05:25:28.063Z",
+  "guncelleme": "2026-12-06T06:20:34.982Z",
   "kaynaklar": [
+    "YENISAFAK",
     "EKONOMIM",
     "DUNYA",
     "ENSONHABER",
@@ -8,10 +9,8 @@
     "HABER7",
     "BIRGUN",
     "SOZCU",
-    "YENISAFAK",
     "CUMHURIYET",
-    "AA",
-    "HABERTURK"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -53,6 +52,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu. Açıklamada tankerlere yönelik uyarı da yapıldı.",
+      "link": "https://www.yenisafak.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-duyuruldu-4880301",
+      "tarih": "2026-12-06T06:11:24.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Benzine zam ya da indirim var mı? İşte 6 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -199,13 +205,6 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fiyatları 90 doların üzerinde",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
-      "tarih": "2026-12-04T06:59:22.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
