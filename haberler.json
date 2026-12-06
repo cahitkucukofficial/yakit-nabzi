@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T08:10:52.923Z",
+  "guncelleme": "2026-12-06T09:05:59.025Z",
   "kaynaklar": [
     "STAR",
     "SOZCU",
@@ -7,10 +7,8 @@
     "YENISAFAK",
     "EKONOMIM",
     "TRTHABER",
-    "HABER7",
     "BIRGUN",
-    "CUMHURIYET",
-    "AA"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -108,13 +106,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda 5 petrol tankeri patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
-      "link": "https://www.haber7.com/dunya/haber/3682543-hurmuz-bogazinda-5-petrol-tankeri-patladi",
-      "tarih": "2026-12-05T19:06:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
       "ozet": "Irak hükümeti, IKBY'ye yönelik herhangi bir askerî operasyon veya güvenlik tehdidi planı bulunmadığını açıklayarak Peşmerge'nin sınır hatlarında tahkimat yaptığı iddialarını yalanladı. Başbakan Zeydi, Petrol Bakanlığı...",
       "link": "https://www.birgun.net/haber/ikby-ye-askeri-operasyon-iddialari-bagdat-tan-aciklama-750292",
@@ -155,13 +146,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
       "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu, elektrik piyasasında dengeden sorumlu grup üyelerinin enerji dengesizliklerinin grup içinde değerlendirilmesinde esas alınan oran sınırını 1 Ocak 2027'den itibaren yüzde 4,9 olarak be...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdknin-elektrik-piyasasina-iliskin-kararlari-resmi-gazetede/4148621",
-      "tarih": "2026-12-05T07:35:04.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Motorine indirim bekleniyor",
