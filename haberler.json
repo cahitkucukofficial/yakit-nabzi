@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-06T06:20:34.982Z",
+  "guncelleme": "2026-12-06T07:15:43.154Z",
   "kaynaklar": [
+    "SOZCU",
+    "DUNYA",
     "YENISAFAK",
     "EKONOMIM",
-    "DUNYA",
-    "ENSONHABER",
     "TRTHABER",
     "HABER7",
     "BIRGUN",
-    "SOZCU",
     "CUMHURIYET",
     "AA"
   ],
@@ -42,16 +41,22 @@
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "dusus",
-      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
-      "kaynak": "HABER7",
-      "tarih": "2026-12-05T14:16:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "CIA Direktörü’den İran açıklaması: 47 yıl sonra bir ilk",
+      "ozet": "ABD'nin deniz ablukasının İran'ın petrol gelirlerini sıfırlayacağını öne süren CIA Direktörü John Ratcliffe, aralık ayı ...",
+      "link": "https://www.sozcu.com.tr/cia-direktoru-den-iran-aciklamasi-47-yil-sonra-bir-ilk-p387124",
+      "tarih": "2026-12-06T06:58:13.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "CIA'den İran açıklaması: 47 yıl sonra bir ilk yaşanabilir",
+      "ozet": "CIA Direktörü John Ratcliffe, ABD'nin deniz ablukası nedeniyle İran'ın petrol ihracatının aralık ayı sonunda tamamen duracağını ileri sürdü. Ratcliffe, ekonomik baskının devam etmesi halinde Tahran yönetiminin taviz v...",
+      "link": "https://www.dunya.com/dunya/ciaden-iran-aciklamasi-47-yil-sonra-bir-ilk-yasanabilir-haberi-850022",
+      "tarih": "2026-12-06T06:42:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu. Açıklamada tankerlere yönelik uyarı da yapıldı.",
@@ -72,13 +77,6 @@
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-6-aralik-2026-haberi-850011",
       "tarih": "2026-12-06T04:20:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda 5 petrol tankerinde patlama oldu",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini açıkladı.",
-      "link": "https://www.ensonhaber.com/iran-hurmuz-bogazinda-5-petrol-tankerinde-patlama-oldu-h1588566",
-      "tarih": "2026-12-05T22:40:10.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
@@ -106,13 +104,6 @@
       "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
       "link": "https://www.haber7.com/dunya/haber/3682543-hurmuz-bogazinda-5-petrol-tankeri-patladi",
       "tarih": "2026-12-05T19:06:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Depoları doldurmak için 8 Aralık’ı bekleyin: Tam 5,72 TL indirim geliyor!",
-      "ozet": "Akaryakıt fiyatlarında yapılan yeni düzenleme kapsamında motorinin litre fiyatına 5,72 TL indirim yapılacak. İndirimin 8 Aralık 2026 Salı gününden itibaren pompaya yansıması beklenirken, 7 Aralık’ta benzinde değişikli...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
-      "tarih": "2026-12-05T14:16:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -197,13 +188,6 @@
       "ozet": "Ukrayna'nın rafinerilere yönelik saldırıları sonrası akaryakıt sıkıntısı yaşayan Rusya, iç piyasayı korumak için harekete geçti. Üretici olmayan şirketlerin LPG ihracatına yasak getirilmesi gündemde.",
       "link": "https://www.yenisafak.com/ekonomi/rusyadan-lpg-hamlesi-ihracata-yasak-kapida-4879890",
       "tarih": "2026-12-04T11:57:11.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Necef vilayetinde petrol keşfi: 3 ila 4 milyar varil rezerv tahmin ediliyor",
-      "ozet": "Irak Petrol Bakanı Basim Muhammed Hudayr, Necef vilayetinde ilk kez 4 arama ve değerlendirme petrol kuyusunun sondajının tamamlandığını bildirdi. Keşifte 3 ila 4 milyar varil arasında rezerv tahmin ediliyor.",
-      "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
-      "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
     },
     {
