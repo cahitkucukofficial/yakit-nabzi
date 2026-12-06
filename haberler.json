@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-06T03:35:10.867Z",
+  "guncelleme": "2026-12-06T04:30:21.655Z",
   "kaynaklar": [
+    "DUNYA",
     "ENSONHABER",
     "EKONOMIM",
     "TRTHABER",
@@ -51,6 +52,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (6 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 6 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-6-aralik-2026-haberi-850011",
+      "tarih": "2026-12-06T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran: Hürmüz Boğazı'nda 5 petrol tankerinde patlama oldu",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini açıkladı.",
