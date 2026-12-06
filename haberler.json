@@ -1,13 +1,12 @@
 {
-  "guncelleme": "2026-12-06T13:41:43.218Z",
+  "guncelleme": "2026-12-06T14:36:50.816Z",
   "kaynaklar": [
+    "ENSONHABER",
     "AA",
-    "AKSAM",
     "BIRGUN",
     "STAR",
     "SOZCU",
     "YENISAFAK",
-    "TRTHABER",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -24,18 +23,18 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Rusya'da akaryakıt tedariki zorlaşıyor",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, Moskova'da gazetecilere yaptığı açıklamada, ülkede akaryakıt tedarikindeki durumun oldukça zor olduğunu belirtti. Novak, iç piyasanın ihtiyaçlarını karşılamak için petrol şir...",
+      "link": "https://www.ensonhaber.com/rusyada-akaryakit-tedariki-zorlasiyor-h1588740",
+      "tarih": "2026-12-06T14:18:33.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
       "baslik": "Rusya'da akaryakıt piyasasında zorluklar devam ediyor",
       "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkede akaryakıt piyasasındaki durumun oldukça zor olduğunu ve iç piyasadaki arz sıkıntısını gidermek için petrol şirketleriyle çalıştıklarını söyledi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572",
       "tarih": "2026-12-06T13:28:43.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Batman Petrolspor evinde 2 golle kazandı",
-      "ozet": "Batman Petrolspor, Trendyol 1. Lig'in 17. hafta mücadelesinde sahasında Ankara Keçiörengücü'nü 2-0 mağlup etti.",
-      "link": "https://www.aksam.com.tr/spor/batman-petrolspor-evinde-2-golle-kazandi/haber-1720150",
-      "tarih": "2026-12-06T13:12:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Batman Petrolspor, Keçiörengücü’nü üç dakikada bulduğu gollerle geçti",
@@ -64,13 +63,6 @@
       "link": "https://www.yenisafak.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-duyuruldu-4880301",
       "tarih": "2026-12-06T06:11:24.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye STS petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html",
-      "tarih": "2026-12-05T19:20:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
