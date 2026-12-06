@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T10:01:05.372Z",
+  "guncelleme": "2026-12-06T10:56:13.794Z",
   "kaynaklar": [
     "STAR",
     "SOZCU",
@@ -8,7 +8,8 @@
     "EKONOMIM",
     "TRTHABER",
     "BIRGUN",
-    "CUMHURIYET"
+    "CUMHURIYET",
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -59,13 +60,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü ...",
-      "link": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-haberi-935664",
-      "tarih": "2026-12-05T21:04:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye STS petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-965568.html",
@@ -101,13 +95,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Elektrik piyasasında dengesizlik sınırı düzenlemesi: Resmi Gazete'de yayımlandı",
-      "ozet": "EPDK, dengeden sorumlu grup üyesi piyasa katılımcılarının enerji dengesizliklerinin grup içinde değerlendirilmesinde esas alınan sınırı 1 Ocak 2027'den itibaren yüzde 4,9 olarak belirledi. Halen yüzde 5 olarak uygulan...",
-      "link": "https://www.birgun.net/haber/elektrik-piyasasinda-dengesizlik-siniri-duzenlemesi-resmi-gazete-de-yayimlandi-750236",
-      "tarih": "2026-12-05T07:51:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
@@ -136,11 +123,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Petrol yeniden düşüşe geçti",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor.",
-      "link": "https://www.sozcu.com.tr/petrol-yeniden-dususe-gecti-p386651",
-      "tarih": "2026-12-04T06:45:20.000Z",
-      "kaynak": "SOZCU"
+      "baslik": "Petrol fiyatları 90 doların üzerinde",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
+      "tarih": "2026-12-04T06:59:22.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
