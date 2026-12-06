@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-05T23:54:35.856Z",
+  "guncelleme": "2026-12-06T00:23:07.187Z",
   "kaynaklar": [
     "ENSONHABER",
     "EKONOMIM",
@@ -9,8 +9,7 @@
     "SOZCU",
     "YENISAFAK",
     "CUMHURIYET",
-    "AA",
-    "HABERTURK"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -184,13 +183,6 @@
       "link": "https://www.yenisafak.com/ekonomi/necef-vilayetinde-petrol-kesfi-3-4-milyar-varil-rezerv-4879838",
       "tarih": "2026-12-04T10:32:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fiyatları 90 doların üzerinde",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 92,47 dolardan işlem görüyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-uzerinde-3932274",
-      "tarih": "2026-12-04T06:59:22.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrol yeniden düşüşe geçti",
