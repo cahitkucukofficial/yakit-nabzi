@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-06T19:12:32.048Z",
+  "guncelleme": "2026-12-06T20:07:37.411Z",
   "kaynaklar": [
+    "BIRGUN",
     "EKONOMIM",
     "YENISAFAK",
     "AA",
-    "BIRGUN",
     "SOZCU",
     "CUMHURIYET"
   ],
@@ -21,6 +21,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Umman Denizi'ndeki petrol tankeri deniz mayınına çarptı",
+      "ozet": "İran ordusu, tanımlama ve takip sistemlerini kapatarak Umman Denizi'nin batısındaki yasak bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını açıkladı. Açıklamada, kurallara uymayarak y...",
+      "link": "https://www.birgun.net/haber/iran-ordusu-umman-denizi-ndeki-petrol-tankeri-deniz-mayinina-carpti-750468",
+      "tarih": "2026-12-06T18:56:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "A101 YENİ KATALOG: BENZİNLİ MOTOSİKLET, ELEKTRİKLİ ARAÇ VE MOPED SATIŞA ÇIKIYOR! (A101 10-16 ARALIK)",
       "ozet": "A101, 10-16 Aralık tarihleri arasında geçerli olacak Aldın Aldın kataloğunda motorlu ve elektrikli ulaşım araçlarına da yer veriyor. Üç tekerlekli moped modellerinden benzinli motosiklete, dört tekerlekli golf arabası...",
@@ -62,13 +69,6 @@
       "link": "https://www.yenisafak.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-duyuruldu-4880301",
       "tarih": "2026-12-06T06:11:24.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "IKBY'ye askeri operasyon iddiaları: Bağdat'tan açıklama",
-      "ozet": "Irak hükümeti, IKBY'ye yönelik herhangi bir askerî operasyon veya güvenlik tehdidi planı bulunmadığını açıklayarak Peşmerge'nin sınır hatlarında tahkimat yaptığı iddialarını yalanladı. Başbakan Zeydi, Petrol Bakanlığı...",
-      "link": "https://www.birgun.net/haber/ikby-ye-askeri-operasyon-iddialari-bagdat-tan-aciklama-750292",
-      "tarih": "2026-12-05T11:30:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "11 dev banka petrol tahminini açıkladı: Biri düşüş bekliyor, diğeri rekor!",
