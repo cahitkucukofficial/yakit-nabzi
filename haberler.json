@@ -1,12 +1,13 @@
 {
-  "guncelleme": "2026-12-06T12:46:33.655Z",
+  "guncelleme": "2026-12-06T13:41:43.218Z",
   "kaynaklar": [
+    "AA",
     "AKSAM",
+    "BIRGUN",
     "STAR",
     "SOZCU",
     "YENISAFAK",
     "TRTHABER",
-    "BIRGUN",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -23,11 +24,25 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "İran açıkladı: Hürmüz Boğazı'nda petrol tankerinde yangın",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda \"izin verilmeyen güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-petrol-tankerinde-yangin/haber-1720129",
-      "tarih": "2026-12-06T11:13:00.000Z",
+      "baslik": "Rusya'da akaryakıt piyasasında zorluklar devam ediyor",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkede akaryakıt piyasasındaki durumun oldukça zor olduğunu ve iç piyasadaki arz sıkıntısını gidermek için petrol şirketleriyle çalıştıklarını söyledi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572",
+      "tarih": "2026-12-06T13:28:43.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Batman Petrolspor evinde 2 golle kazandı",
+      "ozet": "Batman Petrolspor, Trendyol 1. Lig'in 17. hafta mücadelesinde sahasında Ankara Keçiörengücü'nü 2-0 mağlup etti.",
+      "link": "https://www.aksam.com.tr/spor/batman-petrolspor-evinde-2-golle-kazandi/haber-1720150",
+      "tarih": "2026-12-06T13:12:00.000Z",
       "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Batman Petrolspor, Keçiörengücü’nü üç dakikada bulduğu gollerle geçti",
+      "ozet": "Batman Petrolspor, sahasında Keçiörengücü’nü 2-0 mağlup etti. Ev sahibi ekibe galibiyeti, 50. dakikada Gökhan Altıparmak ve 53. dakikada David’in golleri getirdi.",
+      "link": "https://www.birgun.net/haber/batman-petrolspor-keciorengucunu-uc-dakikada-buldugu-gollerle-gecti-750450",
+      "tarih": "2026-12-06T12:53:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "İran'ı 47 yıl sonra bir ilk bekliyor! ABD'den Tahran'a petrol tehdidi",
