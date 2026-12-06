@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-06T09:05:59.025Z",
+  "guncelleme": "2026-12-06T10:01:05.372Z",
   "kaynaklar": [
     "STAR",
     "SOZCU",
@@ -12,26 +12,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 5.72,
-      "tarih": "2026-12-08",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-08"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/motorine-indirim-bekleniyor-750227",
-          "tarih": "2026-12-08"
-        }
-      ],
-      "kaynakBaslik": "Motorine indirim bekleniyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/motorine-indirim-bekleniyor-750227"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -78,24 +59,10 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (6 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 6 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-6-aralik-2026-haberi-850011",
-      "tarih": "2026-12-06T04:20:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Hürmüz Boğazı'nda 5 petrol tankerinde patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 tankerde patlama ve yangın meydana geldiğini duyurdu. Tankerlerin konum belirleme sistemlerini kapatarak ham petrolü ...",
       "link": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-haberi-935664",
       "tarih": "2026-12-05T21:04:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "11 trilyon dolarlık güç savaşı: İşte ABD dışında dünyanın en değerli 25 şirketi!",
-      "ozet": "Küresel ekonomide şirketlerin piyasa değeri üzerinden yürütülen rekabette petrol ve çip devleri karşı karşıya geldi. Kasım 2026 itibarıyla ABD dışında dünyanın en değerli 25 şirketinin toplam piyasa değeri yaklaşık 11...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/11-trilyon-dolarlik-guc-savasi-iste-abd-disinda-dunyanin-en-degerli-25-sirketi-haberi-935652",
-      "tarih": "2026-12-05T21:00:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -146,13 +113,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
       "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine indirim bekleniyor",
-      "ozet": "Motorine, salı gününden geçerli olacak şekilde 5 TL 72 kuruş indirim bekleniyor. Motorin fiyatları, bu hafta iki kez üst üste atmıştı. Litre artışı, toplam 6 TL 69 kuruşu buldu.",
-      "link": "https://www.birgun.net/haber/motorine-indirim-bekleniyor-750227",
-      "tarih": "2026-12-05T07:25:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorine büyük indirimin geleceği tarih belli oldu",
