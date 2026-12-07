@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-07T19:10:52.839Z",
+  "guncelleme": "2026-12-07T20:06:01.522Z",
   "kaynaklar": [
-    "HABER7",
     "TRTHABER",
+    "HABER7",
     "EKONOMIM",
     "CUMHURIYET",
     "YENISAFAK",
@@ -10,8 +10,7 @@
     "SOZCU",
     "BIRGUN",
     "HABERTURK",
-    "SABAH",
-    "BLOOMBERGHT"
+    "SABAH"
   ],
   "beklenti": {
     "motorin": {
@@ -60,6 +59,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Bartın'da maden ocağında patlama",
+      "ozet": "Bartında özel bir maden ocağında patlama meydana geldi. Göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri hastanede sürüyor. Kazanın araştırılması için Maden ve Petrol İşleri Genel Müdürl...",
+      "link": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html",
+      "tarih": "2026-12-07T16:59:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Sobaya benzin döken işçi alev alev yandı: Dehşet anları kamerada",
       "ozet": "Edirne'de sobaya benzin döken 15 yaşındaki işçinin saniyeler içinde alev topuna dönüşerek yandığı anlar güvenlik kamerasına yansıdı.",
@@ -187,13 +193,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Petrolde yeniden yukarı yönlü hareket",
-      "ozet": "Petrol fiyatları, Orta Doğu'da devam eden çatışmaların arzı kesintiye uğratabilecek bir tırmanışa yol açacağı endişeleriyle iki günlük düşüşün ardından yeniden yükselişe geçti.",
-      "link": "https://www.bloomberght.com/petrolde-yeniden-yukari-yonlu-hareket-3796732",
-      "tarih": "2026-12-07T05:52:32.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Akaryakıtta tabela değişecek: Motorine indirim kapıda",
       "ozet": "Akaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir gelişme yaşandı. Sürücülerin merakla beklediği in...",
       "link": "https://www.sozcu.com.tr/akaryakitta-tabela-degisecek-motorine-indirim-kapida-p387354",
@@ -220,13 +219,6 @@
       "link": "https://www.yenisafak.com/ekonomi/rusyada-akaryakit-piyasasinda-zor-gunler-benzin-ithalati-gundemde-4880490",
       "tarih": "2026-12-06T14:40:49.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Batman Petrolspor, Keçiörengücü’nü üç dakikada bulduğu gollerle geçti",
-      "ozet": "Batman Petrolspor, sahasında Keçiörengücü’nü 2-0 mağlup etti. Ev sahibi ekibe galibiyeti, 50. dakikada Gökhan Altıparmak ve 53. dakikada David’in golleri getirdi.",
-      "link": "https://www.birgun.net/haber/batman-petrolspor-keciorengucunu-uc-dakikada-buldugu-gollerle-gecti-750450",
-      "tarih": "2026-12-06T12:53:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
