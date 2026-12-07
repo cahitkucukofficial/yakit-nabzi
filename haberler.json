@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-07T10:53:52.005Z",
+  "guncelleme": "2026-12-07T11:49:01.655Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "SOZCU",
     "YENISAFAK",
     "BIRGUN",
     "HABERTURK",
     "SABAH",
-    "DUNYA",
     "TRTHABER",
     "BLOOMBERGHT",
-    "SOZCU",
-    "AA",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -48,6 +47,20 @@
   },
   "haberler": [
     {
+      "baslik": "Edirne'de sobaya benzin döken işçi alevlere kapıldı",
+      "ozet": "Sanayi Sitesinde bir iş yerinde sobaya benzin döken 15 yaşındaki işçi, saniyeler içinde alev topuna dönüşüp yandı. O anlar anlar güvenlik kamerasına yansırken hastaneye kaldırılan işçinin durumunun iyi olduğu öğrenildi.",
+      "link": "https://www.ensonhaber.com/edirnede-sobaya-benzin-doken-isci-alevlere-kapildi-h1589001",
+      "tarih": "2026-12-07T11:14:36.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "ABD'de motorin fiyatı ağustostan bu yana ilk kez eşik altına indi",
+      "ozet": "ABD'de perakende motorinin galon fiyatı hafta sonu 5,49 dolara gerileyerek ağustostan bu yana ilk kez 5,50 doların altın...",
+      "link": "https://www.sozcu.com.tr/abdde-motorin-fiyati-agustostan-bu-yana-ilk-kez-esik-altina-indi-p387508",
+      "tarih": "2026-12-07T11:12:01.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
       "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
       "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin için yeni indirim beklentisi gündeme geldi. Beklenen indirimin gerçekleşmesi halinde bu gece yarısından itibaren pompa fiyatları değişecek. Araç sahipleri ise 7 Ara...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
@@ -74,13 +87,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/brent-petrol-93-dolari-asti-orta-dogudaki-gerilim-fiyatlari-yukseltiyor-7717124",
       "tarih": "2026-12-07T07:30:01.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "ABD'den benzinde yeni düzenleme: Tarım ve enerji piyasalarını etkileyecek hamle",
-      "ozet": "ABD Kongresi'nde hazırlanan beş yıllık tarım yasa tasarısıyla yüzde 15 etanol içeren benzinin ülke genelinde yıl boyunca satışına izin verilmesi öngörülüyor. Düzenleme, mısır talebinden akaryakıt fiyatlarına kadar gen...",
-      "link": "https://www.dunya.com/ekonomi/abdden-benzinde-yeni-duzenleme-tarim-ve-enerji-piyasalarini-etkileyecek-hamle-haberi-850129",
-      "tarih": "2026-12-07T07:05:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Brent petrolün varili 93,03 dolardan işlem görüyor: Yükselişte Orta Doğu etkili",
@@ -130,13 +136,6 @@
       "link": "https://www.yenisafak.com/ekonomi/rusyada-akaryakit-piyasasinda-zor-gunler-benzin-ithalati-gundemde-4880490",
       "tarih": "2026-12-06T14:40:49.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Rusya'da akaryakıt piyasasında zorluklar devam ediyor",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkede akaryakıt piyasasındaki durumun oldukça zor olduğunu ve iç piyasadaki arz sıkıntısını gidermek için petrol şirketleriyle çalıştıklarını söyledi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/rusyada-akaryakit-piyasasinda-zorluklar-devam-ediyor/4149572",
-      "tarih": "2026-12-06T13:28:43.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Batman Petrolspor, Keçiörengücü’nü üç dakikada bulduğu gollerle geçti",
