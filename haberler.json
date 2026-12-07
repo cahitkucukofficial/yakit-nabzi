@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-07T21:01:09.787Z",
+  "guncelleme": "2026-12-07T21:56:13.425Z",
   "kaynaklar": [
+    "EKONOMIM",
     "ENSONHABER",
     "TRTHABER",
     "HABER7",
-    "EKONOMIM",
     "CUMHURIYET",
     "YENISAFAK",
     "AA",
@@ -34,6 +34,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine büyük indirim geldi: 90 liranın altına düştü! İşte güncel akaryakıt fiyatları...",
+      "ozet": "Motorinin litre fiyatına gece yarısından itibaren 5,72 TL indirim uygulanırken, İstanbul, Ankara ve İzmir'de motorinin litresi 90 TL'nin altına geriledi.",
+      "link": "https://www.ekonomim.com/ekonomi/motorine-buyuk-indirim-geldi-90-liranin-altina-dustu-iste-guncel-akaryakit-fiyatlari-haberi-936019",
+      "tarih": "2026-12-07T21:42:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda mayına çarpan 3 tankerde patlama oldu",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini açıkladı.",
@@ -89,13 +96,6 @@
       "link": "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
       "tarih": "2026-12-07T14:35:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Rusya'da akaryakıt satışına kota: Benzin alımına 50 litre sınırı",
-      "ozet": "Rusya'da Tatneft ve Rosneft, akaryakıt arzındaki sıkıntılar nedeniyle istasyonlarında benzin ve motorin satışına sınırlama getirdi. Tatneft, benzin satışını bireysel müşteriler için 50, kuruluşlar için 30 litreyle sın...",
-      "link": "https://www.ekonomim.com/dunya/rusyada-akaryakit-satisina-kota-benzin-alimina-50-litre-siniri-haberi-935964",
-      "tarih": "2026-12-07T14:31:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Faciadan dönüldü! Kontrolden çıkan otomobil LPG pompasına daldı",
@@ -180,13 +180,6 @@
       "link": "https://www.sozcu.com.tr/suudi-arabistan-in-hamlesi-petrolu-dusurdu-gozler-akaryakit-fiyatlarinda-p387343",
       "tarih": "2026-12-07T04:40:47.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran ordusu: Umman Denizi'ndeki petrol tankeri deniz mayınına çarptı",
-      "ozet": "İran ordusu, tanımlama ve takip sistemlerini kapatarak Umman Denizi'nin batısındaki yasak bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını açıkladı. Açıklamada, kurallara uymayarak y...",
-      "link": "https://www.birgun.net/haber/iran-ordusu-umman-denizi-ndeki-petrol-tankeri-deniz-mayinina-carpti-750468",
-      "tarih": "2026-12-06T18:56:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Rusya'da akaryakıt piyasasında zor günler: Benzin ithalatı gündemde",
