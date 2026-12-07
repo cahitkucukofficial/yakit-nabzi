@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-07T23:07:49.675Z",
+  "guncelleme": "2026-12-07T23:46:31.066Z",
   "kaynaklar": [
+    "SOZCU",
     "ENSONHABER",
     "EKONOMIM",
     "TRTHABER",
@@ -8,14 +9,32 @@
     "CUMHURIYET",
     "YENISAFAK",
     "AA",
-    "SOZCU",
     "BIRGUN",
     "HABERTURK",
     "SABAH"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 5.6,
+      "tarih": "2026-12-09",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-09"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "SOZCU",
+          "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
+          "tarih": "2026-12-09"
+        }
+      ],
+      "kaynakBaslik": "Motorine 5,60 TL indirim",
+      "kaynak": "SOZCU",
+      "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646"
     },
     "benzin": {
       "expected": false
@@ -24,16 +43,15 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta tabela değişecek: Motorine indirim kapıda",
-      "link": "https://www.sozcu.com.tr/akaryakitta-tabela-degisecek-motorine-indirim-kapida-p387354",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-07T05:17:45.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "Motorine 5,60 TL indirim",
+      "ozet": "Motorinin litre fiyatında gece yarısından itibaren geçerli olmak üzere 5,60 lira indirim yapıldı. İndirimin ardından lit...",
+      "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
+      "tarih": "2026-12-07T23:13:50.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Motorine 5,60 lira indirim geldi: Litresi 90 liranın altına indi",
       "ozet": "Akaryakıtta tabelalar yine güncellendi. Gece yarısından itibaren motorinde 5,60 lira indirim yapıldı. Motorin fiyatları 90 liranın altına düştü.",
