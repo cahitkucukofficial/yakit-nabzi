@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-07T21:56:13.425Z",
+  "guncelleme": "2026-12-07T22:51:23.643Z",
   "kaynaklar": [
-    "EKONOMIM",
     "ENSONHABER",
+    "EKONOMIM",
     "TRTHABER",
     "HABER7",
     "CUMHURIYET",
@@ -34,6 +34,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine 5,60 lira indirim geldi: Litresi 90 liranın altına indi",
+      "ozet": "Akaryakıtta tabelalar yine güncellendi. Gece yarısından itibaren motorinde 5,60 lira indirim yapıldı. Motorin fiyatları 90 liranın altına düştü.",
+      "link": "https://www.ensonhaber.com/motorine-560-lira-indirim-geldi-litresi-90-liranin-altina-indi-h1589131",
+      "tarih": "2026-12-07T22:10:14.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Motorine büyük indirim geldi: 90 liranın altına düştü! İşte güncel akaryakıt fiyatları...",
       "ozet": "Motorinin litre fiyatına gece yarısından itibaren 5,72 TL indirim uygulanırken, İstanbul, Ankara ve İzmir'de motorinin litresi 90 TL'nin altına geriledi.",
