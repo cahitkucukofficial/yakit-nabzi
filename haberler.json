@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-07T08:47:57.795Z",
+  "guncelleme": "2026-12-07T09:03:36.228Z",
   "kaynaklar": [
     "YENISAFAK",
     "BIRGUN",
@@ -15,26 +15,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 5.72,
-      "tarih": "2026-12-08",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-08"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "SABAH",
-          "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003",
-          "tarih": "2026-12-08"
-        }
-      ],
-      "kaynakBaslik": "Motorin 90 liranın altına iniyor",
-      "kaynak": "SABAH",
-      "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -44,6 +25,13 @@
     }
   },
   "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-07T08:29:16.000Z"
+    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
@@ -138,13 +126,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Motorin 90 liranın altına iniyor",
-      "ozet": "Motorinin litre fiyatına 8 Aralık Salı gününden itibaren geçerli olmak üzere 5.72 lira indirim yapılması bekleniyor. Beklenen indirimin pompaya yansımasıyla birlikte motorinin litre fiyatı üç büyükşehirde...Devamı içi...",
-      "link": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003",
-      "tarih": "2026-12-07T00:06:19.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "İran ordusu: Umman Denizi'ndeki petrol tankeri deniz mayınına çarptı",
       "ozet": "İran ordusu, tanımlama ve takip sistemlerini kapatarak Umman Denizi'nin batısındaki yasak bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını açıkladı. Açıklamada, kurallara uymayarak y...",
       "link": "https://www.birgun.net/haber/iran-ordusu-umman-denizi-ndeki-petrol-tankeri-deniz-mayinina-carpti-750468",
@@ -192,13 +173,6 @@
       "link": "https://www.sozcu.com.tr/11-bankadan-benzin-ve-motorin-fiyatlarini-etkileyecek-petrol-tahmini-geldi-p386949",
       "tarih": "2026-12-05T11:05:52.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD'de petrol sondaj kulesi sayısı geçen haftaya göre değişmedi",
-      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un haftalık verilerine göre, ABD'deki petrol sondaj kulesi sayısı 4 Aralık'ta sona eren haftada 470'te sabit kaldı. Sondaj kulesi sayısı son bir yılda ise 57 arttı.",
-      "link": "https://www.yenisafak.com/ekonomi/abdde-petrol-sondaj-kulesi-sayisi-470te-sabit-kaldi-4880105",
-      "tarih": "2026-12-05T09:18:53.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
