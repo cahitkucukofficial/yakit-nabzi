@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-07T14:34:31.528Z",
+  "guncelleme": "2026-12-07T15:29:39.716Z",
   "kaynaklar": [
+    "HABER7",
     "EKONOMIM",
     "AKSAM",
-    "HABER7",
     "CUMHURIYET",
     "YENISAFAK",
     "AA",
@@ -60,6 +60,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran ordusu son dakika duyurdu: Petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.haber7.com/dunya/haber/3682991-iran-ordusu-son-dakika-duyurdu-petrol-tankeri-alev-aldi",
+      "tarih": "2026-12-07T15:24:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Çanakkale'de ham petrol tankeri karaya oturdu",
+      "ozet": "Çanakkale'nin Lapseki ilçesi açıklarında Rus bayraklı boş ham petrol tankerinin makine arızası yapıp 1915 Çanakkale Köprüsü'nün ayağına temas ettikten sonra karaya oturdu. Denetimde, bölgede petrol kaynaklı kirlilik t...",
+      "link": "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu",
+      "tarih": "2026-12-07T14:46:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıta indirim geliyor! Fiyat 90 liranın altına düşecek...",
+      "ozet": "Motorinin litre fiyatına 8 Aralık Salı gününden itibaren geçerli olmak üzere 5,72 lira indirim yapılması beklenirken, fiyatlar yurt genelinde 90 liranın altına gerileyecek.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682793-akaryakita-indirim-geliyor-fiyat-90-liranin-altina-dusecek",
+      "tarih": "2026-12-07T14:40:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Oto tamirhanesinde korkutan olay! 15 yaşındaki çocuk alevler içinde kaldı",
+      "ozet": "Edirne'de oto tamirhanesinde sobaya döktüğü benzinin parlaması sonucu K.T.'nin (15) üzerine sıçrayan alevleri, çevredeki esnaf söndürdü. K.T.'nin yandığı anlar, güvenlik kamerasına yansıdı.",
+      "link": "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
+      "tarih": "2026-12-07T14:35:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Rusya'da akaryakıt satışına kota: Benzin alımına 50 litre sınırı",
       "ozet": "Rusya'da Tatneft ve Rosneft, akaryakıt arzındaki sıkıntılar nedeniyle istasyonlarında benzin ve motorin satışına sınırlama getirdi. Tatneft, benzin satışını bireysel müşteriler için 50, kuruluşlar için 30 litreyle sın...",
