@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-07T08:08:27.281Z",
+  "guncelleme": "2026-12-07T08:47:57.795Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "BIRGUN",
     "HABERTURK",
     "SABAH",
     "DUNYA",
-    "YENISAFAK",
     "TRTHABER",
     "HABER7",
     "BLOOMBERGHT",
     "SOZCU",
-    "BIRGUN",
     "AA",
     "CUMHURIYET"
   ],
@@ -43,8 +43,37 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-07T08:29:16.000Z"
+    },
+    "lpg": {
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-07T08:29:16.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
+      "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin için yeni indirim beklentisi gündeme geldi. Beklenen indirimin gerçekleşmesi halinde bu gece yarısından itibaren pompa fiyatları değişecek. Araç sahipleri ise 7 Ara...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
+      "tarih": "2026-12-07T08:29:16.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "7 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "Yeni haftanın başlamasıyla birlikte 7 Aralık 2026 benzin, motorin ve LPG fiyatları araç sahiplerinin gündemine geldi. İstanbul, Ankara ve İzmir'de güncel akaryakıt fiyatları merak edilirken motorin kullanıcılarını sev...",
+      "link": "https://www.birgun.net/haber/7-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750532",
+      "tarih": "2026-12-07T07:56:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Petrol fiyatlarında son durum ne?",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 93,03 dolardan işlem görüyor. Cuma 93,17 dolara kadar yükselen Brent petrolün varil fiyatı, günü 91,63 dolardan tamamladı",
@@ -107,13 +136,6 @@
       "link": "https://www.sozcu.com.tr/suudi-arabistan-in-hamlesi-petrolu-dusurdu-gozler-akaryakit-fiyatlarinda-p387343",
       "tarih": "2026-12-07T04:40:47.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (7 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 7 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-7-aralik-2026-haberi-850111",
-      "tarih": "2026-12-07T04:24:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Motorin 90 liranın altına iniyor",
