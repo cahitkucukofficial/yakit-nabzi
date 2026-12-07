@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-07T04:27:52.006Z",
+  "guncelleme": "2026-12-07T05:22:56.919Z",
   "kaynaklar": [
+    "SOZCU",
+    "EKONOMIM",
     "DUNYA",
     "SABAH",
-    "EKONOMIM",
     "BIRGUN",
     "YENISAFAK",
     "AA",
-    "SOZCU",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -40,8 +40,58 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Akaryakıta indirim bekleniyor: İşte 7 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-7-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935824",
+      "kaynak": "EKONOMIM",
+      "tarih": "2026-12-07T04:40:00.000Z"
+    },
+    "lpg": {
+      "yon": "dusus",
+      "baslik": "Akaryakıta indirim bekleniyor: İşte 7 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-7-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935824",
+      "kaynak": "EKONOMIM",
+      "tarih": "2026-12-07T04:40:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Akaryakıtta tabela değişecek: Motorine indirim kapıda",
+      "ozet": "Akaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir gelişme yaşandı. Sürücülerin merakla beklediği in...",
+      "link": "https://www.sozcu.com.tr/akaryakitta-tabela-degisecek-motorine-indirim-kapida-p387354",
+      "tarih": "2026-12-07T05:17:45.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Ortadoğu'da çatışma, petrol fiyatlarında düşüş! Piyasaların gözü arzda",
+      "ozet": "Brent petrol, Ortadoğu'da artan çatışma ve tanker saldırılarına rağmen küresel arz fazlası beklentilerinin etkisiyle düşüşünü sürdürdü. Petrol fiyatlarında arz endişelerinin jeopolitik risklerin önüne geçmesiyle piyas...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/ortadoguda-catisma-petrol-fiyatlarinda-dusus-piyasalarin-gozu-arzda-haberi-935830",
+      "tarih": "2026-12-07T05:10:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Otomobil devinden kritik karar: Benzinli araç üretimi durduruluyor",
+      "ozet": "Çin merkezli otomotiv üreticisi SAIC Motor'un çatısı altında bulunan MG, benzinli araç üretimi konusunda yeni bir adım atmaya hazırlanıyor. Şirket, 1 Ocak 2027 itibarıyla Çin pazarında satışa sunulan mevcut benzinli m...",
+      "link": "https://www.ekonomim.com/sirketler/otomobil-devinden-kritik-karar-benzinli-arac-uretimi-durduruluyor-haberi-935826",
+      "tarih": "2026-12-07T04:51:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Suudi Arabistan'ın hamlesi petrolü düşürdü: Gözler akaryakıt fiyatlarında",
+      "ozet": "Küresel piyasalarda arz fazlası beklentileri ve Orta Doğu sevkiyatındaki toparlanmayla Brent petrolün varil fiyatı 91,60...",
+      "link": "https://www.sozcu.com.tr/suudi-arabistan-in-hamlesi-petrolu-dusurdu-gozler-akaryakit-fiyatlarinda-p387343",
+      "tarih": "2026-12-07T04:40:47.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıta indirim bekleniyor: İşte 7 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-7-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-935824",
+      "tarih": "2026-12-07T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (7 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 7 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
