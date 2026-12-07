@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-07T05:22:56.919Z",
+  "guncelleme": "2026-12-07T06:18:06.504Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "BLOOMBERGHT",
     "SOZCU",
     "EKONOMIM",
     "DUNYA",
@@ -16,22 +18,27 @@
       "direction": "dusus",
       "amount": 5.72,
       "tarih": "2026-12-08",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-08"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "ENSONHABER",
+          "kaynakLink": "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-94464-h1588872",
+          "tarih": "2026-12-08"
+        },
         {
           "kaynak": "SABAH",
           "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003",
           "tarih": "2026-12-08"
         }
       ],
-      "kaynakBaslik": "Motorin 90 liranın altına iniyor",
-      "kaynak": "SABAH",
-      "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003"
+      "kaynakBaslik": "Motorine indirim geliyor: 90 liranın altına düşecek",
+      "kaynak": "ENSONHABER",
+      "kaynakLink": "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-94464-h1588872"
     },
     "benzin": {
       "expected": false
@@ -57,6 +64,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine indirim geliyor: 90 liranın altına düşecek",
+      "ozet": "Brent petrol fiyatlarındaki sert geri çekilmenin ardından akaryakıt tabelalarında indirim göründü. Motorinin litre fiyatına 8 Aralık Salı gününden itibaren geçerli olmak üzere 5,72 lira indirim yapılması beklenirken, ...",
+      "link": "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-94464-h1588872",
+      "tarih": "2026-12-07T06:06:52.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Petrolde yeniden yukarı yönlü hareket",
+      "ozet": "Petrol fiyatları, Orta Doğu'da devam eden çatışmaların arzı kesintiye uğratabilecek bir tırmanışa yol açacağı endişeleriyle iki günlük düşüşün ardından yeniden yükselişe geçti.",
+      "link": "https://www.bloomberght.com/petrolde-yeniden-yukari-yonlu-hareket-3796732",
+      "tarih": "2026-12-07T05:52:32.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Küresel piyasalarda Fed haftası: Altında kâr satışı, petrolde yükseliş",
+      "ozet": "Küresel piyasalarda ABD Merkez Bankası faiz kararı beklenirken altın fiyatları yeni haftaya kâr satışlarıyla giriş yaptı. Serbest piyasada gram altın 6 bin 185 liradan, gram gümüş ise 75,98 liradan işlem görüyor. Ulus...",
+      "link": "https://www.ensonhaber.com/altin-haftaya-sinirli-dususle-basladi-h1588854",
+      "tarih": "2026-12-07T05:22:10.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Akaryakıtta tabela değişecek: Motorine indirim kapıda",
       "ozet": "Akaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir gelişme yaşandı. Sürücülerin merakla beklediği in...",
