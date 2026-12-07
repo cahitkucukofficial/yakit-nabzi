@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-07T15:29:39.716Z",
+  "guncelleme": "2026-12-07T16:24:49.272Z",
   "kaynaklar": [
     "HABER7",
+    "TRTHABER",
     "EKONOMIM",
-    "AKSAM",
     "CUMHURIYET",
     "YENISAFAK",
     "AA",
@@ -61,11 +61,25 @@
   },
   "haberler": [
     {
+      "baslik": "Sobaya benzin döken işçi alev alev yandı: Dehşet anları kamerada",
+      "ozet": "Edirne'de sobaya benzin döken 15 yaşındaki işçinin saniyeler içinde alev topuna dönüşerek yandığı anlar güvenlik kamerasına yansıdı.",
+      "link": "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
+      "tarih": "2026-12-07T15:38:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "İran ordusu son dakika duyurdu: Petrol tankeri alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
       "link": "https://www.haber7.com/dunya/haber/3682991-iran-ordusu-son-dakika-duyurdu-petrol-tankeri-alev-aldi",
       "tarih": "2026-12-07T15:24:00.000Z",
       "kaynak": "HABER7"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html",
+      "tarih": "2026-12-07T15:23:00.000Z",
+      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Çanakkale'de ham petrol tankeri karaya oturdu",
@@ -94,13 +108,6 @@
       "link": "https://www.ekonomim.com/dunya/rusyada-akaryakit-satisina-kota-benzin-alimina-50-litre-siniri-haberi-935964",
       "tarih": "2026-12-07T14:31:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Tanker kurtarıldı, ekipler sahile indi... Lapseki'de petrol kirliliğine müdahale",
-      "ozet": "Çanakkale'nin Lapseki ilçesinde meydana gelen gemi arızası sonrası denizde yaşanan petrol kaynaklı kirlilik nedeniyle temizlik çalışması yürütülüyor.",
-      "link": "https://www.aksam.com.tr/guncel/tanker-kurtarildi-ekipler-sahile-indi-lapsekide-petrol-kirliligine-mudahale/haber-1720421",
-      "tarih": "2026-12-07T14:00:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Faciadan dönüldü! Kontrolden çıkan otomobil LPG pompasına daldı",
@@ -220,13 +227,6 @@
       "link": "https://www.birgun.net/haber/batman-petrolspor-keciorengucunu-uc-dakikada-buldugu-gollerle-gecti-750450",
       "tarih": "2026-12-06T12:53:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda gemiden gemiye petrol transferi yapan 5 petrol tankerinde patlama meydana geldiğini duyurdu. Açıklamada tankerlere yönelik uyarı da yapıldı.",
-      "link": "https://www.yenisafak.com/dunya/hurmuz-bogazinda-5-petrol-tankerinde-patlama-duyuruldu-4880301",
-      "tarih": "2026-12-06T06:11:24.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
