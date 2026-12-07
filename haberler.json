@@ -1,9 +1,11 @@
 {
-  "guncelleme": "2026-12-07T12:44:16.755Z",
+  "guncelleme": "2026-12-07T13:39:22.028Z",
   "kaynaklar": [
-    "ENSONHABER",
-    "SOZCU",
+    "EKONOMIM",
     "YENISAFAK",
+    "AA",
+    "AKSAM",
+    "SOZCU",
     "BIRGUN",
     "HABERTURK",
     "SABAH",
@@ -12,7 +14,31 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 5.72,
+      "tarih": "2026-12-08",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
+      "tarihAdaylari": [
+        "2026-12-08"
+      ],
+      "dogrulayanKaynakSayisi": 2,
+      "kaynaklar": [
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935955",
+          "tarih": "2026-12-08"
+        },
+        {
+          "kaynak": "AKSAM",
+          "kaynakLink": "https://www.aksam.com.tr/ekonomi/gece-yarisi-tabelalar-degisecek-motorine-buyuk-indirim/haber-1720402",
+          "tarih": "2026-12-08"
+        }
+      ],
+      "kaynakBaslik": "Tabela değişecek: Motorine büyük indirim geliyor! 90 liranın altına düşecek",
+      "kaynak": "EKONOMIM",
+      "kaynakLink": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935955"
     },
     "benzin": {
       "expected": false
@@ -22,13 +48,6 @@
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-07T08:29:16.000Z"
-    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Akaryakıtta indirim oranı sızdı: Gece yarısı tabela değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
@@ -46,11 +65,32 @@
   },
   "haberler": [
     {
-      "baslik": "Edirne'de sobaya benzin döken işçi alevlere kapıldı",
-      "ozet": "Sanayi Sitesinde bir iş yerinde sobaya benzin döken 15 yaşındaki işçi, saniyeler içinde alev topuna dönüşüp yandı. O anlar anlar güvenlik kamerasına yansırken hastaneye kaldırılan işçinin durumunun iyi olduğu öğrenildi.",
-      "link": "https://www.ensonhaber.com/edirnede-sobaya-benzin-doken-isci-alevlere-kapildi-h1589001",
-      "tarih": "2026-12-07T11:14:36.000Z",
-      "kaynak": "ENSONHABER"
+      "baslik": "Tabela değişecek: Motorine büyük indirim geliyor! 90 liranın altına düşecek",
+      "ozet": "Motorinin litre fiyatına bu gece yarısından itibaren geçerli olmak üzere 5,72 lira indirim yapılacak. İndirimin ardından motorinin litre fiyatının İstanbul'da 85,50 liraya, Ankara'da 86,69 liraya, İzmir'de 86,99 liray...",
+      "link": "https://www.ekonomim.com/ekonomi/tabela-degisecek-motorine-buyuk-indirim-geliyor-90-liranin-altina-dusecek-haberi-935955",
+      "tarih": "2026-12-07T13:28:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Çinli otomobil devi benzinli araç üretimini durduruyor",
+      "ozet": "Çinli otomotiv devi MG otomobil üretiminde köklü bir değişikliğe hazırlanıyor. Şirket, değişen tüketici tercihleri ve benzinli araçlara yönelik talebin gerilemesi üzerine üretim planını elektrikli ve şarj edilebilir h...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/cinli-otomobil-devi-benzinli-arac-uretimini-durduruyor-4880852",
+      "tarih": "2026-12-07T12:56:26.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Tatneft Rusya genelindeki istasyonlarında benzin satışına sınırlama getirdi",
+      "ozet": "Rus petrol şirketi Tatneft, Rusya genelindeki akaryakıt istasyonlarında benzin satışına geçici sınırlama getirdiğini duyurdu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tatneft-rusya-genelindeki-istasyonlarinda-benzin-satisina-sinirlama-getirdi/4150523",
+      "tarih": "2026-12-07T12:55:00.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Gece yarısı tabelalar değişecek! Motorine büyük indirim",
+      "ozet": "Brent petrol fiyatlarında yaşanan dalgalanmaların ardından akaryakıt fiyatlarına gelen indirim devam ediyor. Son olarak 91 dolar seviyelerinde olması nedeniyle motorinin litre fiyatına 5,72 TL indirim gelecek.",
+      "link": "https://www.aksam.com.tr/ekonomi/gece-yarisi-tabelalar-degisecek-motorine-buyuk-indirim/haber-1720402",
+      "tarih": "2026-12-07T12:55:00.000Z",
+      "kaynak": "AKSAM"
     },
     {
       "baslik": "ABD'de motorin fiyatı ağustostan bu yana ilk kez eşik altına indi",
@@ -135,13 +175,6 @@
       "link": "https://www.birgun.net/haber/batman-petrolspor-keciorengucunu-uc-dakikada-buldugu-gollerle-gecti-750450",
       "tarih": "2026-12-06T12:53:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "CIA Direktörü’den İran açıklaması: 47 yıl sonra bir ilk",
-      "ozet": "ABD'nin deniz ablukasının İran'ın petrol gelirlerini sıfırlayacağını öne süren CIA Direktörü John Ratcliffe, aralık ayı ...",
-      "link": "https://www.sozcu.com.tr/cia-direktoru-den-iran-aciklamasi-47-yil-sonra-bir-ilk-p387124",
-      "tarih": "2026-12-06T06:58:13.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "İran duyurdu: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama",
