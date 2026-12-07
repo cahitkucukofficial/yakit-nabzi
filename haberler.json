@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2026-12-07T03:32:45.163Z",
+  "guncelleme": "2026-12-07T04:27:52.006Z",
   "kaynaklar": [
     "DUNYA",
+    "SABAH",
     "EKONOMIM",
     "BIRGUN",
     "YENISAFAK",
@@ -11,7 +12,26 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 5.72,
+      "tarih": "2026-12-08",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-08"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "SABAH",
+          "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003",
+          "tarih": "2026-12-08"
+        }
+      ],
+      "kaynakBaslik": "Motorin 90 liranın altına iniyor",
+      "kaynak": "SABAH",
+      "kaynakLink": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003"
     },
     "benzin": {
       "expected": false
@@ -23,11 +43,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (7 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 7 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-7-aralik-2026-haberi-850111",
+      "tarih": "2026-12-07T04:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Hürmüz'de gerilim sürüyor, petrol düşüyor: Suudi Arabistan'dan yeni fiyat hamlesi",
       "ozet": "Petrol fiyatları, Orta Doğu'da tankerlere yönelik saldırılara rağmen düşüşünü üçüncü işlem gününe taşıdı. Küresel arz fazlası beklentileri güçlenirken Suudi Arabistan'ın Asyalı müşterilerine yönelik yeni fiyat indirim...",
       "link": "https://www.dunya.com/ekonomi/hurmuzde-gerilim-suruyor-petrol-dusuyor-suudi-arabistandan-yeni-fiyat-hamlesi-haberi-850103",
       "tarih": "2026-12-07T03:18:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Motorin 90 liranın altına iniyor",
+      "ozet": "Motorinin litre fiyatına 8 Aralık Salı gününden itibaren geçerli olmak üzere 5.72 lira indirim yapılması bekleniyor. Beklenen indirimin pompaya yansımasıyla birlikte motorinin litre fiyatı üç büyükşehirde...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/motorin-90-liranin-altina-iniyor-7717003",
+      "tarih": "2026-12-07T00:06:19.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "İBB, 153 milyon TL'lik petrol atığını satışa çıkarıyor",
