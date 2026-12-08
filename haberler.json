@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-12-08T16:19:08.475Z",
+  "guncelleme": "2026-12-08T17:14:18.601Z",
   "kaynaklar": [
-    "AA",
-    "HABER7",
     "BLOOMBERGHT",
     "AKSAM",
+    "AA",
+    "HABER7",
     "EKONOMIM",
-    "DUNYA",
     "YENISAFAK",
     "STAR",
     "TRTHABER",
@@ -27,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Bessent: Dünyaya İran petrolü olmadan yaşanabileceğini kanıtladık",
+      "ozet": "ABD Hazine Bakanı Scott Bessent, ekonomik baskı kampanyasının ilk 100 gününde İran'ın petrol gelirlerinin çöktüğünü savundu. Bessent, Hazine Bakanlığının İran ekonomisinde Mart'tan Mart'a uzanan dönemde yüzde 25 daral...",
+      "link": "https://www.bloomberght.com/bessent-dunyaya-iran-petrolu-olmadan-yasanabilecegini-kanitladik-3797074",
+      "tarih": "2026-12-08T16:58:15.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda patlama! Petrol tankeri mayına çarpıp alev aldı",
+      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarptığını ve alev aldığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-patlama-petrol-tankeri-mayina-carpip-alev-aldi/haber-1720810",
+      "tarih": "2026-12-08T16:36:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "ABD'den İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım",
       "ozet": "ABD Hazine Bakanlığı, İran petrolünün taşınmasına ve satışına aracılık eden, eski Ukraynalı milletvekili ve Rusya vatandaşı Viktor Baranskyi ile bağlantılı uluslararası deniz taşımacılığı ağına yaptırım uyguladı.",
@@ -75,13 +88,6 @@
       "link": "https://www.ekonomim.com/dunya/pasinyan-duyurdu-ermenistan-uzerinden-dogal-gaz-ve-petrol-tasinabilir-haberi-936200",
       "tarih": "2026-12-08T13:12:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrol devi Rusya'da akaryakıt krizi: Benzin satışına litre sınırı getirildi",
-      "ozet": "Trump yönetimi, yapay zeka destekli siber saldırılara ilişkin artan endişeler karşısında özel sektör ile kamu kurumları arasındaki bilgi paylaşımını güçlendirmeye hazırlanıyor. Yeni genelgeyle güvenlik açıklarını gönü...",
-      "link": "https://www.dunya.com/ekonomi/petrol-devi-rusyada-akaryakit-krizi-benzin-satisina-litre-siniri-getirildi-haberi-850287",
-      "tarih": "2026-12-08T11:37:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
