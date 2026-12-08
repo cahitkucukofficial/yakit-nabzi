@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-08T20:54:47.221Z",
+  "guncelleme": "2026-12-08T21:49:58.114Z",
   "kaynaklar": [
+    "EKONOMIM",
     "TRTHABER",
     "HABER7",
     "BLOOMBERGHT",
     "AA",
-    "EKONOMIM",
     "YENISAFAK",
     "STAR",
     "SOZCU",
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Depolamalı enerji üretim yatırımları hızlanıyor",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından başlatılan, depolama yatırımı kapasitesi kadar üretim lisansı verilmesi programında yatırımlar gerçekleşmeye başladı. Enerji Depolama Endüstrileri Derneği (EDEDER) ta...",
+      "link": "https://www.ekonomim.com/ekonomi/depolamali-enerji-uretim-yatirimlari-hizlaniyor-haberi-936255",
+      "tarih": "2026-12-08T21:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan 2 petrol tankerinin deniz mayınlarına çarptığını ve gemilerde patlama ile yangın meydana ...",
@@ -80,13 +87,6 @@
       "link": "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
       "tarih": "2026-12-08T14:44:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Paşinyan duyurdu, Ermenistan üzerinden doğal gaz ve petrol taşınabilir",
-      "ozet": "Ermenistan Başbakanı Nikol Paşinyan, ülkesinin kara ve demir yollarının yanı sıra petrol ve doğal gaz boru hatları için de transit güzergah olabileceğini açıkladı. Azerbaycan ile bu konuda aktif müzakereler yürüttükle...",
-      "link": "https://www.ekonomim.com/dunya/pasinyan-duyurdu-ermenistan-uzerinden-dogal-gaz-ve-petrol-tasinabilir-haberi-936200",
-      "tarih": "2026-12-08T13:12:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
