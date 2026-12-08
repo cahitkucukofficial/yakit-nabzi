@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-08T09:53:04.725Z",
+  "guncelleme": "2026-12-08T10:48:12.990Z",
   "kaynaklar": [
+    "EKONOMIM",
     "STAR",
+    "BIRGUN",
     "TRTHABER",
     "HABER7",
-    "AKSAM",
     "AA",
     "SOZCU",
-    "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
     "HABERTURK",
     "SABAH",
-    "CUMHURIYET",
-    "BIRGUN"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -56,11 +55,25 @@
   },
   "haberler": [
     {
+      "baslik": "Depolamalı enerji üretim yatırımlarının 2026 sonunda 1,5 GW'a ulaşması bekleniyor",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından başlatılan, depolama yatırımı kapasitesi kadar üretim lisansı verilmesi programında yatırımlar gerçekleşmeye başladı. Enerji Depolama Endüstrileri Derneği (EDEDER) ta...",
+      "link": "https://www.ekonomim.com/ekonomi/depolamali-enerji-uretim-yatirimlarinin-2026-sonunda-15-gwa-ulasmasi-bekleniyor-haberi-936152",
+      "tarih": "2026-12-08T10:26:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Kritik hatta enerji dönüşümü! Paşinyan'dan Türkiye'ye petrol ve gaz teklifi",
       "ozet": "Ermenistan Başbakanı Nikol Paşinyan, ülkesinden kara ve demir yollarının yanı sıra petrol ve doğal gaz boru hatlarının da geçebileceğini belirterek, bu konuda Azerbaycan'la aktif müzakereler yürüttüklerini, Türkiye il...",
       "link": "https://www.star.com.tr/ekonomi/kritik-hatta-enerji-donusumu-pasinyandan-turkiyeye-petrol-ve-gaz-teklifi-haber-2058482/",
       "tarih": "2026-12-08T09:42:00.000Z",
       "kaynak": "STAR"
+    },
+    {
+      "baslik": "Turp üreticisi iklim ve maliyet kıskacında: Sezona zararla başlandı",
+      "ozet": "Türkiye'nin turp ihtiyacının yüzde 70'ini karşılayan Osmaniye'nin Kadirli ilçesinde üretici, düşük verim nedeniyle sezonu zararla geçiriyor. İklim koşulları nedeniyle turpların büyümediğini belirten çiftçiler, yüksek ...",
+      "link": "https://www.birgun.net/haber/turp-ureticisi-iklim-ve-maliyet-kiskacinda-sezona-zararla-baslandi-750823",
+      "tarih": "2026-12-08T09:40:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz'ün güneyinde bir petrol tankerinde patlama oldu",
@@ -84,13 +97,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Dev projeler için Ankara'yı işaret etti! Paşinyan: Türkiye ile görüşüyoruz",
-      "ozet": "Ermenistan Başbakanı Nikol Paşinyan, kara ve demir yollarının yanı sıra petrol ve doğal gaz boru hattı projeleri için Azerbaycan'la müzakereler yürüttüklerini, Türkiye ile de görüşmeler yaptıklarını söyledi.",
-      "link": "https://www.aksam.com.tr/dunya/dev-projeler-icin-ankarayi-isaret-etti-pasinyan-turkiye-ile-gorusuyoruz/haber-1720639",
-      "tarih": "2026-12-08T09:06:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
       "ozet": "Rusya'da petrol rafinerilerinin devre dışı kalması nedeniyle akaryakıt tedarikinde yaşanan sorunlar devam ederken bazı bölgelerde benzin satışına yeniden kısıtlamalar getirildi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/rusya-kis-sezonuna-akaryakit-arzindaki-sikintilarla-girdi/4151524",
@@ -109,13 +115,6 @@
       "ozet": "Küresel petrol fiyatlarındaki gerileme ve düşen navlun maliyetleri, Çinli rafinerilerin alım iştahını yeniden canlandırdı. İran Savaşı sürecinde eriyen rezervlerini takviye etmeye yönelen Çin, kasım ayında 50,31 milyo...",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/cinin-petrol-istahi-kuresel-dengeleri-degistirir-mi-haberi-936121",
       "tarih": "2026-12-08T08:38:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Navigasyon sistemini kapatan tanker Hürmüz Boğazı doğusunda mayına çarptı",
-      "ozet": "İran ordusu, konum belirleme sistemlerini devre dışı bırakarak Hürmüz Boğazı'nın doğusundaki kapalı sahada ilerleyen bir petrol tankerinin deniz mayınına çarpmasıyla yangın çıktığını bildirdi.",
-      "link": "https://www.ekonomim.com/dunya/navigasyon-sistemini-kapatan-tanker-hurmuz-bogazi-dogusunda-mayina-carpti-haberi-936103",
-      "tarih": "2026-12-08T08:00:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -280,13 +279,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Akaryakıtta tabela değişecek: Motorine indirim kapıda",
-      "ozet": "Akaryakıt fiyatlarında araç sahiplerini yakından ilgilendiren yeni bir gelişme yaşandı. Sürücülerin merakla beklediği in...",
-      "link": "https://www.sozcu.com.tr/akaryakitta-tabela-degisecek-motorine-indirim-kapida-p387354",
-      "tarih": "2026-12-07T05:17:45.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
@@ -333,6 +325,13 @@
       "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
       "tarih": "2026-12-01T08:57:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+      "tarih": "2026-12-01T06:24:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
