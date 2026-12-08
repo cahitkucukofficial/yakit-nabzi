@@ -1,10 +1,9 @@
 {
-  "guncelleme": "2026-12-08T08:02:44.034Z",
+  "guncelleme": "2026-12-08T08:57:52.479Z",
   "kaynaklar": [
+    "SOZCU",
     "EKONOMIM",
     "BLOOMBERGHT",
-    "SOZCU",
-    "AKSAM",
     "YENISAFAK",
     "HABERTURK",
     "SABAH",
@@ -54,6 +53,20 @@
   },
   "haberler": [
     {
+      "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
+      "ozet": "Dünyanın en büyük petrol üreticilerinden Rusya'da Ukrayna'nın petrol rafinerilerine yönelik saldırılarının ardından orta...",
+      "link": "https://www.sozcu.com.tr/rusya-kis-sezonuna-akaryakit-arzindaki-sikintilarla-girdi-p387773",
+      "tarih": "2026-12-08T08:38:17.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Çin’in petrol iştahı küresel dengeleri değiştirir mi?",
+      "ozet": "Küresel petrol fiyatlarındaki gerileme ve düşen navlun maliyetleri, Çinli rafinerilerin alım iştahını yeniden canlandırdı. İran Savaşı sürecinde eriyen rezervlerini takviye etmeye yönelen Çin, kasım ayında 50,31 milyo...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/cinin-petrol-istahi-kuresel-dengeleri-degistirir-mi-haberi-936121",
+      "tarih": "2026-12-08T08:38:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Navigasyon sistemini kapatan tanker Hürmüz Boğazı doğusunda mayına çarptı",
       "ozet": "İran ordusu, konum belirleme sistemlerini devre dışı bırakarak Hürmüz Boğazı'nın doğusundaki kapalı sahada ilerleyen bir petrol tankerinin deniz mayınına çarpmasıyla yangın çıktığını bildirdi.",
       "link": "https://www.ekonomim.com/dunya/navigasyon-sistemini-kapatan-tanker-hurmuz-bogazi-dogusunda-mayina-carpti-haberi-936103",
@@ -73,13 +86,6 @@
       "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
       "tarih": "2026-12-08T07:47:08.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Hürmüz'den alevler yükseldi! İran ordusu duyurdu",
-      "ozet": "İran ordusu: Hürmüz Boğazı'nın doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzden-alevler-yukseldi-iran-ordusu-duyurdu/haber-1720592",
-      "tarih": "2026-12-08T07:45:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Brent petrolün varili 89,69 dolara geriledi",
@@ -194,13 +200,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Araç kiralamada kurallar değişiyor: 6 yaş sınırı",
-      "ozet": "Araç kiralamada yeni kurallar devreye giriyor: 6 yaşından büyük araçlar kiraya verilemeyecek, benzinli ve dizel araçlarda 180 bin, elektrikli araçlarda 300 bin kilometre sınırı uygulanacak. Ön ödemeli...Devamı için tı...",
-      "link": "https://www.sabah.com.tr/ekonomi/arac-kiralamada-kurallar-degisiyor-6-yas-siniri-7717466",
-      "tarih": "2026-12-07T19:09:39.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
       "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
@@ -234,13 +233,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
       "tarih": "2026-12-07T08:29:16.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "7 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "Yeni haftanın başlamasıyla birlikte 7 Aralık 2026 benzin, motorin ve LPG fiyatları araç sahiplerinin gündemine geldi. İstanbul, Ankara ve İzmir'de güncel akaryakıt fiyatları merak edilirken motorin kullanıcılarını sev...",
-      "link": "https://www.birgun.net/haber/7-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-750532",
-      "tarih": "2026-12-07T07:56:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Brent petrolün varili 93,03 dolardan işlem görüyor: Yükselişte Orta Doğu etkili",
