@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-08T00:41:38.876Z",
+  "guncelleme": "2026-12-08T01:36:45.493Z",
   "kaynaklar": [
+    "YENISAFAK",
     "SOZCU",
     "ENSONHABER",
     "EKONOMIM",
     "TRTHABER",
     "HABER7",
     "CUMHURIYET",
-    "YENISAFAK",
     "AA",
     "BIRGUN",
     "HABERTURK",
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Enerjide yeni rota Suriye",
+      "ozet": "Somali’den Pakistan’a, Libya’dan Gine-Bissau’ya uzanan petrol ve doğal gaz arama hamlesine yeni bir halka eklemeye hazırlanan Türkiye, rotasını Suriye açıklarına çevirdi. Küresel enerji devlerinin yatırım için hareket...",
+      "link": "https://www.yenisafak.com/ekonomi/enerjide-yeni-rota-suriye-4880986",
+      "tarih": "2026-12-08T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Motorine 5,60 TL indirim",
       "ozet": "Motorinin litre fiyatında gece yarısından itibaren geçerli olmak üzere 5,60 lira indirim yapıldı. İndirimin ardından lit...",
