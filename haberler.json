@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-08T06:12:29.191Z",
+  "guncelleme": "2026-12-08T07:07:37.505Z",
   "kaynaklar": [
+    "SABAH",
+    "CUMHURIYET",
+    "BLOOMBERGHT",
+    "AA",
     "EKONOMIM",
     "SOZCU",
-    "BLOOMBERGHT",
     "YENISAFAK",
     "HABER7",
     "BIRGUN",
     "HABERTURK",
     "DUNYA",
-    "ENSONHABER",
-    "SABAH",
-    "TRTHABER",
-    "CUMHURIYET",
-    "AA"
+    "TRTHABER"
   ],
   "beklenti": {
     "motorin": {
@@ -43,6 +42,41 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol fiyatlarında iki haftanın en düşük seviyesi",
+      "ozet": "Orta Doğu'daki jeopolitik risklere rağmen petrol fiyatlarında düşüş sürüyor. Uluslararası Enerji Ajansı (IEA), 2027 yılında küresel petrol arzının talebi günlük 3,8 milyon varil aşabileceğini öngörürken,...Devamı için...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-fiyatlarinda-iki-haftanin-en-dusuk-seviyesi-7717768",
+      "tarih": "2026-12-08T06:47:32.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
+      "tarih": "2026-12-08T06:35:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol fiyatlarında arz bolluğunun baskısı sürüyor",
+      "ozet": "Petrol fiyatları, Basra Körfezi'ndeki istikrarlı ham petrol ihracatının tankerlere yönelik artan saldırıların etkisini gölgede bırakırken, üç gündür düşüşünü sürdürdü.",
+      "link": "https://www.bloomberght.com/petrol-fiyatlarinda-arz-bollugunun-baskisi-suruyor-3797015",
+      "tarih": "2026-12-08T06:32:15.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Çin'in ithalatında petrol alımları ve çip fiyatlarıyla beş yılın en hızlı artışı",
+      "ozet": "Çin'in ithalatı, toparlanan petrol alımları ile yükselen çip ve metal fiyatlarının etkisiyle yıllık bazda yüzde 41,8 artarak Mayıs 2021'den bu yana en hızlı büyümesini gerçekleştirdi.",
+      "link": "https://www.bloomberght.com/cinin-ithalatinda-petrol-alimlari-ve-cip-fiyatlariyla-bes-yilin-en-hizli-artisi-3797012",
+      "tarih": "2026-12-08T06:19:24.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Küresel piyasalar karışık seyrediyor",
+      "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-karisik-seyrediyor/4151304",
+      "tarih": "2026-12-08T06:16:37.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "Küresel piyasalar karışık seyrediyor",
       "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor.",
@@ -79,9 +113,9 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Son dakika haberi: Motorine 5,60 liralık indirim",
+      "baslik": "Motorine 5,60 liralık indirim",
       "ozet": "Küresel petrol piyasasındaki hareketliliğin ardından 8 Aralık Salı günü itibarıyla motorinin litresine 5,60 lira indirim yapıldı. Yeni tarifeyle motorin İstanbul'da 85,70 liraya inerken, benzin ve LPG fiyatlarında değ...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683054-son-dakika-haberi-motorine-560-liralik-indirim",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683054-motorine-560-liralik-indirim",
       "tarih": "2026-12-08T05:12:00.000Z",
       "kaynak": "HABER7"
     },
@@ -121,13 +155,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Petrol piyasasında savaşın etkisi azalıyor: Brent 90 doların altına geriledi",
-      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar sürerken petrol fiyatları üst üste dördüncü işlem gününde geriledi. Küresel arz fazlası beklentisi ve Suudi Arabistan'ın fiyat indirimleri piyasada satış baskıs...",
-      "link": "https://www.dunya.com/ekonomi/petrol-piyasasinda-savasin-etkisi-azaliyor-brent-90-dolarin-altina-geriledi-haberi-850207",
-      "tarih": "2026-12-08T03:31:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Enerjide yeni rota Suriye",
       "ozet": "Somali’den Pakistan’a, Libya’dan Gine-Bissau’ya uzanan petrol ve doğal gaz arama hamlesine yeni bir halka eklemeye hazırlanan Türkiye, rotasını Suriye açıklarına çevirdi. Küresel enerji devlerinin yatırım için hareket...",
       "link": "https://www.yenisafak.com/ekonomi/enerjide-yeni-rota-suriye-4880986",
@@ -140,20 +167,6 @@
       "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
       "tarih": "2026-12-07T23:13:50.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Motorine 5,60 lira indirim geldi: Litresi 90 liranın altına indi",
-      "ozet": "Akaryakıtta tabelalar yine güncellendi. Gece yarısından itibaren motorinde 5,60 lira indirim yapıldı. Motorin fiyatları 90 liranın altına düştü.",
-      "link": "https://www.ensonhaber.com/motorine-560-lira-indirim-geldi-litresi-90-liranin-altina-indi-h1589131",
-      "tarih": "2026-12-07T22:10:14.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Motorine büyük indirim geldi: 90 liranın altına düştü! İşte güncel akaryakıt fiyatları...",
-      "ozet": "Motorinin litre fiyatına gece yarısından itibaren 5,72 TL indirim uygulanırken, İstanbul, Ankara ve İzmir'de motorinin litresi 90 TL'nin altına geriledi.",
-      "link": "https://www.ekonomim.com/ekonomi/motorine-buyuk-indirim-geldi-90-liranin-altina-dustu-iste-guncel-akaryakit-fiyatlari-haberi-936019",
-      "tarih": "2026-12-07T21:42:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Araç kiralamada kurallar değişiyor: 6 yaş sınırı",
@@ -174,41 +187,6 @@
       "ozet": "Edirne'de sobaya benzin döken 15 yaşındaki işçinin saniyeler içinde alev topuna dönüşerek yandığı anlar güvenlik kamerasına yansıdı.",
       "link": "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
       "tarih": "2026-12-07T15:38:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "İran ordusu son dakika duyurdu: Petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.haber7.com/dunya/haber/3682991-iran-ordusu-son-dakika-duyurdu-petrol-tankeri-alev-aldi",
-      "tarih": "2026-12-07T15:24:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda izin verilmeyen bölgede ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html",
-      "tarih": "2026-12-07T15:23:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Çanakkale'de ham petrol tankeri karaya oturdu",
-      "ozet": "Çanakkale'nin Lapseki ilçesi açıklarında Rus bayraklı boş ham petrol tankerinin makine arızası yapıp 1915 Çanakkale Köprüsü'nün ayağına temas ettikten sonra karaya oturdu. Denetimde, bölgede petrol kaynaklı kirlilik t...",
-      "link": "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu",
-      "tarih": "2026-12-07T14:46:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Akaryakıta indirim geliyor! Fiyat 90 liranın altına düşecek...",
-      "ozet": "Motorinin litre fiyatına 8 Aralık Salı gününden itibaren geçerli olmak üzere 5,72 lira indirim yapılması beklenirken, fiyatlar yurt genelinde 90 liranın altına gerileyecek.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3682793-akaryakita-indirim-geliyor-fiyat-90-liranin-altina-dusecek",
-      "tarih": "2026-12-07T14:40:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Oto tamirhanesinde korkutan olay! 15 yaşındaki çocuk alevler içinde kaldı",
-      "ozet": "Edirne'de oto tamirhanesinde sobaya döktüğü benzinin parlaması sonucu K.T.'nin (15) üzerine sıçrayan alevleri, çevredeki esnaf söndürdü. K.T.'nin yandığı anlar, güvenlik kamerasına yansıdı.",
-      "link": "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
-      "tarih": "2026-12-07T14:35:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -321,6 +299,27 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
       "tarih": "2026-12-02T06:51:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
+      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
+      "tarih": "2026-12-01T08:57:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+      "tarih": "2026-12-01T06:24:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar bu gece değişecek",
+      "ozet": "Benzin ve motorin fiyatlarına 1 Aralık'tan itibaren ÖTV düzenlemesi kaynaklı zam yapılması bekleniyor. Son indirimlerle gerileyen motorin fiyatları, yeni artışla birlikte yeniden 90 lira sınırına dayanacak.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-bu-gece-degisecek-2560642",
+      "tarih": "2026-11-30T08:48:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
