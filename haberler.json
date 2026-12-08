@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-08T15:23:56.843Z",
+  "guncelleme": "2026-12-08T16:19:08.475Z",
   "kaynaklar": [
+    "AA",
     "HABER7",
+    "BLOOMBERGHT",
+    "AKSAM",
     "EKONOMIM",
     "DUNYA",
     "YENISAFAK",
     "STAR",
     "TRTHABER",
-    "AA",
     "SOZCU",
-    "BLOOMBERGHT",
     "HABERTURK",
     "CUMHURIYET"
   ],
@@ -26,6 +27,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD'den İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım",
+      "ozet": "ABD Hazine Bakanlığı, İran petrolünün taşınmasına ve satışına aracılık eden, eski Ukraynalı milletvekili ve Rusya vatandaşı Viktor Baranskyi ile bağlantılı uluslararası deniz taşımacılığı ağına yaptırım uyguladı.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/abdden-iran-petrolunun-tasinmasina-aracilik-eden-uluslararasi-aga-yaptirim/4152187",
+      "tarih": "2026-12-08T16:12:56.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "ABD'nin yeni yaptırım listesi ortaya çıktı! İşte kara listeye alınanlar",
+      "ozet": "ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan ağda yer alan 11 kişi, 22 kuruluş ve 2 geminin yaptırım listesine alındığını duyurdu.",
+      "link": "https://www.haber7.com/guncel/haber/3683289-abdnin-yeni-yaptirim-listesi-ortaya-cikti-iste-kara-listeye-alinanlar",
+      "tarih": "2026-12-08T15:52:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "ABD'den İran petrolü taşıyan nakliye ağına yaptırım",
+      "ozet": "ABD, İran adına milyonlarca dolarlık petrol taşıdığı belirtilen nakliye ağına yaptırım uyguladı. Hazine Bakanlığı, Viktor Baranskiy ile bağlantılı ağın yanıltıcı nakliye yöntemleriyle ABD'nin Hürmüz Boğazı'ndaki abluk...",
+      "link": "https://www.bloomberght.com/abd-den-iran-petrolu-tasiyan-nakliye-agina-yaptirim-3797072",
+      "tarih": "2026-12-08T15:35:41.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "ABD'den İran petrol ağına dev darbe! 11 kişi, 22 kuruluş ve 2 gemi yaptırım listesine alındı",
+      "ozet": "ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan ağdaki 11 kişi, 22 kuruluş ve 2 gemiye yaptırım uyguladı.",
+      "link": "https://www.aksam.com.tr/dunya/abdden-iran-petrol-agina-dev-darbe-11-kisi-22-kurulus-ve-2-gemi-yaptirim-listesine-alindi/haber-1720802",
+      "tarih": "2026-12-08T15:34:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Batman’da yolda obruk oluştu, bulvar trafiğe kapatıldı",
       "ozet": "Batman’ın Belde Mahallesi’nde bulunan Türkiye Petrolleri Bulvarında obruk oluştu. Yolda meydana gelen göçük kazaya yol açmazken, bulvar trafiğe kapatıldı.",
@@ -48,13 +77,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Tarım devinden küresel küçülme kararı: 1.000 kişi işten çıkarılacak",
-      "ozet": "Uluslararası tohum ve tarım ilacı şirketi Syngenta, artan mazot ve gübre maliyetlerinin çiftçi talebini zayıflatması nedeniyle dünya genelinde yaklaşık 1.000 kişiyi işten çıkarmayı planlıyor. Şirketin toplam çalışan s...",
-      "link": "https://www.ekonomim.com/sirketler/tarim-devinden-kuresel-kuculme-karari-1000-kisi-isten-cikarilacak-haberi-936179",
-      "tarih": "2026-12-08T11:54:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Petrol devi Rusya'da akaryakıt krizi: Benzin satışına litre sınırı getirildi",
       "ozet": "Trump yönetimi, yapay zeka destekli siber saldırılara ilişkin artan endişeler karşısında özel sektör ile kamu kurumları arasındaki bilgi paylaşımını güçlendirmeye hazırlanıyor. Yeni genelgeyle güvenlik açıklarını gönü...",
       "link": "https://www.dunya.com/ekonomi/petrol-devi-rusyada-akaryakit-krizi-benzin-satisina-litre-siniri-getirildi-haberi-850287",
@@ -67,13 +89,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/satisa-cikar-cikmaz-fiyat-dusurdu-1420-kilometre-menzilli-arac-rekoru-altust-etti-4881200",
       "tarih": "2026-12-08T11:34:33.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Emtia piyasasında yön değişti, doğal gaz zirveye tırmandı",
-      "ozet": "Küresel emtia piyasalarında 8 Aralık 2026 itibarıyla farklı yönlerde hareketler yaşandı. Avrupa doğal gaz fiyatları yüzde 5,33, ABD doğal gaz fiyatları yüzde 4,61 yükselirken petrol, gümüş ve bakır da değer kazandı. A...",
-      "link": "https://www.ekonomim.com/emtia/emtia-piyasasinda-yon-degisti-dogal-gaz-zirveye-tirmandi-haberi-936173",
-      "tarih": "2026-12-08T11:34:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Kritik hatta enerji dönüşümü! Paşinyan'dan Türkiye'ye petrol ve gaz teklifi",
@@ -221,13 +236,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/cinli-otomobil-devi-benzinli-arac-uretimini-durduruyor-4880852",
       "tarih": "2026-12-07T12:56:26.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Tatneft Rusya genelindeki istasyonlarında benzin satışına sınırlama getirdi",
-      "ozet": "Rus petrol şirketi Tatneft, Rusya genelindeki akaryakıt istasyonlarında benzin satışına geçici sınırlama getirdiğini duyurdu.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/tatneft-rusya-genelindeki-istasyonlarinda-benzin-satisina-sinirlama-getirdi/4150523",
-      "tarih": "2026-12-07T12:55:00.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "ABD'de motorin fiyatı ağustostan bu yana ilk kez eşik altına indi",
