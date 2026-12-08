@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-08T04:22:12.475Z",
+  "guncelleme": "2026-12-08T05:17:22.551Z",
   "kaynaklar": [
+    "HABER7",
+    "HABERTURK",
+    "EKONOMIM",
     "DUNYA",
     "SOZCU",
     "YENISAFAK",
     "ENSONHABER",
-    "EKONOMIM",
     "SABAH",
     "TRTHABER",
-    "HABER7",
     "CUMHURIYET",
     "AA",
-    "BIRGUN",
-    "HABERTURK"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -25,8 +25,37 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Motorin fiyatlarına indirim",
+      "link": "https://www.haberturk.com/ekonomi/motorin-fiyatlarina-indirim-geldi-3933147",
+      "kaynak": "HABERTURK",
+      "tarih": "2026-12-08T04:42:24.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Son dakika haberi: Motorine 5,60 liralık indirim",
+      "ozet": "Küresel petrol piyasasındaki hareketliliğin ardından 8 Aralık Salı günü itibarıyla motorinin litresine 5,60 lira indirim yapıldı. Yeni tarifeyle motorin İstanbul'da 85,70 liraya inerken, benzin ve LPG fiyatlarında değ...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683054-son-dakika-haberi-motorine-560-liralik-indirim",
+      "tarih": "2026-12-08T05:12:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Motorin fiyatlarına indirim",
+      "ozet": "Motorinin litre fiyatına yaklaşık 5 lira 72 kuruş indirim geldi. Güncel fiyatlar tabelaya bugün itibarıyla yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/motorin-fiyatlarina-indirim-geldi-3933147",
+      "tarih": "2026-12-08T04:42:24.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Akaryakıta indirim geldi: İşte 8 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-geldi-iste-8-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-936035",
+      "tarih": "2026-12-08T04:41:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (8 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatına yapılan 5,72 TL'lik indirim pompaya yansıdı. İndirimin ardından ...",
@@ -137,13 +166,6 @@
       "ozet": "Edirne'de oto tamirhanesinde sobaya döktüğü benzinin parlaması sonucu K.T.'nin (15) üzerine sıçrayan alevleri, çevredeki esnaf söndürdü. K.T.'nin yandığı anlar, güvenlik kamerasına yansıdı.",
       "link": "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
       "tarih": "2026-12-07T14:35:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Faciadan dönüldü! Kontrolden çıkan otomobil LPG pompasına daldı",
-      "ozet": "Bursa’nın İnegöl ilçesinde sürücüsünün direksiyon kontrolünü kaybettiği otomobil akaryakıt istasyonundaki LPG pompasına çarptı. O anlar güvenlik kamerasına yansıdı.",
-      "link": "https://www.haber7.com/guncel/haber/3682961-faciadan-donuldu-kontrolden-cikan-otomobil-lpg-pompasina-daldi",
-      "tarih": "2026-12-07T13:50:00.000Z",
       "kaynak": "HABER7"
     },
     {
