@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-08T11:05:57.866Z",
+  "guncelleme": "2026-12-08T11:43:22.105Z",
   "kaynaklar": [
+    "YENISAFAK",
     "EKONOMIM",
     "STAR",
     "BIRGUN",
@@ -9,7 +10,6 @@
     "AA",
     "SOZCU",
     "BLOOMBERGHT",
-    "YENISAFAK",
     "HABERTURK",
     "SABAH",
     "CUMHURIYET"
@@ -54,6 +54,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
+      "ozet": "Otomotiv sektöründe uzun menzil sunan yeni nesil araçlar dikkat çekmeye devam ediyor. Çinli SAIC ile ABD merkezli General Motors ortaklığında geliştirilen Buick GL8 Encasa, şarj edilebilir hibrit teknolojisiyle menzil...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/satisa-cikar-cikmaz-fiyat-dusurdu-1420-kilometre-menzilli-arac-rekoru-altust-etti-4881200",
+      "tarih": "2026-12-08T11:34:33.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Emtia piyasasında yön değişti, doğal gaz zirveye tırmandı",
+      "ozet": "Küresel emtia piyasalarında 8 Aralık 2026 itibarıyla farklı yönlerde hareketler yaşandı. Avrupa doğal gaz fiyatları yüzde 5,33, ABD doğal gaz fiyatları yüzde 4,61 yükselirken petrol, gümüş ve bakır da değer kazandı. A...",
+      "link": "https://www.ekonomim.com/emtia/emtia-piyasasinda-yon-degisti-dogal-gaz-zirveye-tirmandi-haberi-936173",
+      "tarih": "2026-12-08T11:34:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Piyasalar Trump'ın tehditlerine alıştı: Etkisi giderek azalıyor",
       "ozet": "ABD Başkanı Donald Trump'ın gümrük vergilerine ilişkin tehditleri, yatırımcıların geri adım beklentisiyle piyasalar üzerindeki etkisini kaybetmeye başladı. The Economist'in analizine göre, hisse senedi piyasalarında T...",
@@ -116,13 +130,6 @@
       "link": "https://www.sozcu.com.tr/rusya-kis-sezonuna-akaryakit-arzindaki-sikintilarla-girdi-p387773",
       "tarih": "2026-12-08T08:38:17.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Çin’in petrol iştahı küresel dengeleri değiştirir mi?",
-      "ozet": "Küresel petrol fiyatlarındaki gerileme ve düşen navlun maliyetleri, Çinli rafinerilerin alım iştahını yeniden canlandırdı. İran Savaşı sürecinde eriyen rezervlerini takviye etmeye yönelen Çin, kasım ayında 50,31 milyo...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/cinin-petrol-istahi-kuresel-dengeleri-degistirir-mi-haberi-936121",
-      "tarih": "2026-12-08T08:38:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Syngenta'da bin kişilik işten çıkarma planı",
@@ -276,13 +283,6 @@
       "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin için yeni indirim beklentisi gündeme geldi. Beklenen indirimin gerçekleşmesi halinde bu gece yarısından itibaren pompa fiyatları değişecek. Araç sahipleri ise 7 Ara...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-indirim-orani-sizdi-gece-yarisi-tabela-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4880719",
       "tarih": "2026-12-07T08:29:16.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrolün varili 93,03 dolardan işlem görüyor: Yükselişte Orta Doğu etkili",
-      "ozet": "Brent petrolün şubat vadeli varili 93,03 dolardan işlem görüyor. Yükselişte Orta Doğu'da enerji altyapısı ile petrol sevkiyatını hedef alan saldırılar ile Rusya'ya yönelik yaptırım baskısı etkili oluyor.",
-      "link": "https://www.yenisafak.com/ekonomi/brent-petrol-9303-dolardan-islem-goruyor-4880655",
-      "tarih": "2026-12-07T06:48:04.000Z",
       "kaynak": "YENISAFAK"
     },
     {
