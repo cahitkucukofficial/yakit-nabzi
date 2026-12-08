@@ -375,9 +375,40 @@ function goreliTarihBul(pencere, haberTarihi) {
 function adaylariCikar(metin, haberTarihi) {
   const sonuc = [];
   const tarihler = tarihleriBul(metin);
-  for (const ta of tutarlariBul(metin)) {
+  const tumTutarlar = tutarlariBul(metin);
+
+  // Ayni tutar (orn. "5,60") metinde BIRDEN FAZLA yerde geciyorsa (baslik + ozet
+  // ayni degisikligi tekrar ediyorsa en sik rastlanan durum budur), ve bu
+  // gecislerden HERHANGI biri hemen ardindan gecmis-zaman ifadesiyle
+  // ("...indirim yapildi") aniliyorsa, o tutar ARTIK GERCEKLESMIS demektir -
+  // baslikta kisa gectigi icin yakininda gecmis-zaman ifadesi olmayan DIGER
+  // gecisi de ayni olayi anlatir, beklenti sayilmaz. (Canli ornek: Sozcu
+  // basligi "Motorine 5,60 TL indirim" + ozeti "...5,60 lira indirim yapildi"
+  // -> baslikdaki tekrar gecmis-zaman filtresini atlatip "gece yarisi"ndan
+  // yanlislikla gelecek tarih (ertesi gun) uretiyordu.)
+  // Yalniz tutar BIRDEN FAZLA gectiyse devreye girer (tekil gecislerde, "4,95
+  // lira indirim bekleniyor" gibi genuine beklenti cumlelerinde, metnin
+  // BASKA bir yerindeki alakasiz "oldu/geldi" kelimesi (orn. baslikta "Tarih
+  // belli oldu") yanlislikla gecmis sayilmasin diye).
+  const gecmisTutarlar = new Set();
+  if (tumTutarlar.length > 1) {
+    const sayim = new Map();
+    for (const t of tumTutarlar) {
+      const k = t.tutar.toFixed(2);
+      sayim.set(k, (sayim.get(k) || 0) + 1);
+    }
+    for (const t of tumTutarlar) {
+      const k = t.tutar.toFixed(2);
+      if (sayim.get(k) < 2) continue;
+      const sonra = metin.slice(t.son, t.son + 70);
+      if (GECMIS_ZAMAN.test(sonra)) gecmisTutarlar.add(k);
+    }
+  }
+
+  for (const ta of tumTutarlar) {
     const { bas, son, tutar } = ta;
     if (!(tutar >= 0.05 && tutar <= MAKS_DEGISIM_TL)) continue;
+    if (gecmisTutarlar.has(tutar.toFixed(2))) continue;
 
     // Fiyat SEVIYESI gibi gorunenleri ele: "...liraya/TL'ye/liradan" (hedef fiyat),
     // "Ankara'da 91,13", "Benzin: 85,40".
