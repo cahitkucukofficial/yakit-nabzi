@@ -1,10 +1,9 @@
 {
-  "guncelleme": "2026-12-08T19:04:33.521Z",
+  "guncelleme": "2026-12-08T19:59:38.826Z",
   "kaynaklar": [
     "TRTHABER",
     "HABER7",
     "BLOOMBERGHT",
-    "AKSAM",
     "AA",
     "EKONOMIM",
     "YENISAFAK",
@@ -46,13 +45,6 @@
       "link": "https://www.bloomberght.com/bessent-dunyaya-iran-petrolu-olmadan-yasanabilecegini-kanitladik-3797074",
       "tarih": "2026-12-08T16:58:15.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda patlama! Petrol tankeri mayına çarpıp alev aldı",
-      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarptığını ve alev aldığını duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-patlama-petrol-tankeri-mayina-carpip-alev-aldi/haber-1720810",
-      "tarih": "2026-12-08T16:36:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "ABD'den İran petrolünün taşınmasına aracılık eden uluslararası ağa yaptırım",
@@ -109,13 +101,6 @@
       "link": "https://www.star.com.tr/ekonomi/kritik-hatta-enerji-donusumu-pasinyandan-turkiyeye-petrol-ve-gaz-teklifi-haber-2058482/",
       "tarih": "2026-12-08T09:42:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları: Hürmüz'ün güneyinde bir petrol tankerinde patlama oldu",
-      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın güneyinde bir petrol tankerinde patlama meydana geldi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuzun-guneyinde-bir-petrol-tankerinde-patlama-oldu-965833.html",
-      "tarih": "2026-12-08T09:30:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
@@ -186,13 +171,6 @@
       "link": "https://www.bloomberght.com/cinin-ithalatinda-petrol-alimlari-ve-cip-fiyatlariyla-bes-yilin-en-hizli-artisi-3797012",
       "tarih": "2026-12-08T06:19:24.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Küresel piyasalar karışık seyrediyor",
-      "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-karisik-seyrediyor/4151304",
-      "tarih": "2026-12-08T06:16:37.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Petrolde düşüşler hızlandı: Akaryakıta indirim yolu göründü",
@@ -304,6 +282,13 @@
       "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
       "tarih": "2026-12-01T08:57:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
+      "tarih": "2026-12-01T06:24:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
