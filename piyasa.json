@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-07T16:59:43.887Z",
-  "brent": "90,73",
-  "brentOncekiKapanis": "98,32",
-  "usdTry": "51,01",
+  "guncelleme": "2026-12-08T16:43:28.984Z",
+  "brent": "89,68",
+  "brentOncekiKapanis": "92,57",
+  "usdTry": "51,04",
   "usdTryOncekiKapanis": "50,15",
-  "brentSayi": 90.73,
-  "brentOncekiSayi": 98.32,
-  "usdTrySayi": 51.0083,
+  "brentSayi": 89.68,
+  "brentOncekiSayi": 92.57,
+  "usdTrySayi": 51.0425,
   "usdTryOncekiSayi": 50.1529,
-  "brent7GunSayi": 95.66000366210938,
-  "usdTry7GunSayi": 50.82889938354492,
+  "brent7GunSayi": 94.79000091552734,
+  "usdTry7GunSayi": 50.855499267578125,
   "kaynak": "Yahoo Finance (BZ=F, TRY=X)"
 }
