@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-12-08T11:43:22.105Z",
+  "guncelleme": "2026-12-08T12:38:31.532Z",
   "kaynaklar": [
-    "YENISAFAK",
     "EKONOMIM",
+    "DUNYA",
+    "YENISAFAK",
     "STAR",
     "BIRGUN",
     "TRTHABER",
@@ -54,6 +55,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Tarım devinden küresel küçülme kararı: 1.000 kişi işten çıkarılacak",
+      "ozet": "Uluslararası tohum ve tarım ilacı şirketi Syngenta, artan mazot ve gübre maliyetlerinin çiftçi talebini zayıflatması nedeniyle dünya genelinde yaklaşık 1.000 kişiyi işten çıkarmayı planlıyor. Şirketin toplam çalışan s...",
+      "link": "https://www.ekonomim.com/sirketler/tarim-devinden-kuresel-kuculme-karari-1000-kisi-isten-cikarilacak-haberi-936179",
+      "tarih": "2026-12-08T11:54:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol devi Rusya'da akaryakıt krizi: Benzin satışına litre sınırı getirildi",
+      "ozet": "Trump yönetimi, yapay zeka destekli siber saldırılara ilişkin artan endişeler karşısında özel sektör ile kamu kurumları arasındaki bilgi paylaşımını güçlendirmeye hazırlanıyor. Yeni genelgeyle güvenlik açıklarını gönü...",
+      "link": "https://www.dunya.com/ekonomi/petrol-devi-rusyada-akaryakit-krizi-benzin-satisina-litre-siniri-getirildi-haberi-850287",
+      "tarih": "2026-12-08T11:37:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
       "ozet": "Otomotiv sektöründe uzun menzil sunan yeni nesil araçlar dikkat çekmeye devam ediyor. Çinli SAIC ile ABD merkezli General Motors ortaklığında geliştirilen Buick GL8 Encasa, şarj edilebilir hibrit teknolojisiyle menzil...",
@@ -318,20 +333,6 @@
       "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
       "tarih": "2026-12-02T07:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
-      "tarih": "2026-12-02T06:51:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
-      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
-      "tarih": "2026-12-01T08:57:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
