@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-08T03:27:02.180Z",
+  "guncelleme": "2026-12-08T04:22:12.475Z",
   "kaynaklar": [
-    "YENISAFAK",
+    "DUNYA",
     "SOZCU",
+    "YENISAFAK",
     "ENSONHABER",
     "EKONOMIM",
+    "SABAH",
     "TRTHABER",
     "HABER7",
     "CUMHURIYET",
     "AA",
     "BIRGUN",
-    "HABERTURK",
-    "SABAH"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +27,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (8 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatına yapılan 5,72 TL'lik indirim pompaya yansıdı. İndirimin ardından ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-8-aralik-2026-haberi-850212",
+      "tarih": "2026-12-08T04:19:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Brent petrol 90 doların altına indi",
+      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırılar sürmesine rağmen petrol fiyatları üst üste dördüncü işlem gününde gerile...",
+      "link": "https://www.sozcu.com.tr/hurmuzdeki-saldirilara-ragmen-brent-petrol-90-dolarin-altina-indi-p387658",
+      "tarih": "2026-12-08T03:43:46.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrol piyasasında savaşın etkisi azalıyor: Brent 90 doların altına geriledi",
+      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar sürerken petrol fiyatları üst üste dördüncü işlem gününde geriledi. Küresel arz fazlası beklentisi ve Suudi Arabistan'ın fiyat indirimleri piyasada satış baskıs...",
+      "link": "https://www.dunya.com/ekonomi/petrol-piyasasinda-savasin-etkisi-azaliyor-brent-90-dolarin-altina-geriledi-haberi-850207",
+      "tarih": "2026-12-08T03:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Enerjide yeni rota Suriye",
       "ozet": "Somali’den Pakistan’a, Libya’dan Gine-Bissau’ya uzanan petrol ve doğal gaz arama hamlesine yeni bir halka eklemeye hazırlanan Türkiye, rotasını Suriye açıklarına çevirdi. Küresel enerji devlerinin yatırım için hareket...",
@@ -60,6 +82,13 @@
       "link": "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-3-tankerde-patlama-oldu-h1589122",
       "tarih": "2026-12-07T20:49:29.000Z",
       "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Araç kiralamada kurallar değişiyor: 6 yaş sınırı",
+      "ozet": "Araç kiralamada yeni kurallar devreye giriyor: 6 yaşından büyük araçlar kiraya verilemeyecek, benzinli ve dizel araçlarda 180 bin, elektrikli araçlarda 300 bin kilometre sınırı uygulanacak. Ön ödemeli...Devamı için tı...",
+      "link": "https://www.sabah.com.tr/ekonomi/arac-kiralamada-kurallar-degisiyor-6-yas-siniri-7717466",
+      "tarih": "2026-12-07T19:09:39.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Bartın'da maden ocağında patlama",
@@ -165,13 +194,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-son-durum-ne-3932908",
       "tarih": "2026-12-07T07:31:51.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Brent petrol 93 doları aştı! Orta Doğu'daki gerilim fiyatları yükseltiyor",
-      "ozet": "Uluslararası piyasalarda Brent petrolün şubat vadeli varil fiyatı yüzde 1,5 yükselişle 93,03 dolara çıktı. Hürmüz Boğazı'ndaki tanker patlaması, İran'a yönelik ABD ablukası ve Rus petrolüne yönelik yaptırım...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/brent-petrol-93-dolari-asti-orta-dogudaki-gerilim-fiyatlari-yukseltiyor-7717124",
-      "tarih": "2026-12-07T07:30:01.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Brent petrolün varili 93,03 dolardan işlem görüyor: Yükselişte Orta Doğu etkili",
