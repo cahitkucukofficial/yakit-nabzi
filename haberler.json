@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-08T17:14:18.601Z",
+  "guncelleme": "2026-12-08T18:09:24.375Z",
   "kaynaklar": [
+    "TRTHABER",
+    "HABER7",
     "BLOOMBERGHT",
     "AKSAM",
     "AA",
-    "HABER7",
     "EKONOMIM",
     "YENISAFAK",
     "STAR",
-    "TRTHABER",
     "SOZCU",
     "HABERTURK",
     "CUMHURIYET"
@@ -26,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan 2 petrol tankerinin deniz mayınlarına çarptığını ve gemilerde patlama ile yangın meydana ...",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-965878.html",
+      "tarih": "2026-12-08T18:01:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Benzin fiyatlarının en çok yükseldiği ülkeler açıklandı! ilk sırada yüzde 105 arttı!",
+      "ozet": "ABD-İran savaşından sonra petrol fiyatlarının en fazla yükseldiği ülkeler açıklandı. İlk sıradaki ülkede Yüzde 105 oranındaki artış yaşandı...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683148-benzin-fiyatlarinin-en-cok-yukseldigi-ulkeler-aciklandi-ilk-sirada-yuzde-105-artti",
+      "tarih": "2026-12-08T17:34:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Bessent: Dünyaya İran petrolü olmadan yaşanabileceğini kanıtladık",
       "ozet": "ABD Hazine Bakanı Scott Bessent, ekonomik baskı kampanyasının ilk 100 gününde İran'ın petrol gelirlerinin çöktüğünü savundu. Bessent, Hazine Bakanlığının İran ekonomisinde Mart'tan Mart'a uzanan dönemde yüzde 25 daral...",
@@ -290,20 +304,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
       "tarih": "2026-12-02T06:51:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
-      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
-      "tarih": "2026-12-01T08:57:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
-      "tarih": "2026-12-01T06:24:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
