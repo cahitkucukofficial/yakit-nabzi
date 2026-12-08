@@ -1,22 +1,40 @@
 {
-  "guncelleme": "2026-12-08T07:07:37.505Z",
+  "guncelleme": "2026-12-08T08:02:44.034Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "BLOOMBERGHT",
+    "SOZCU",
+    "AKSAM",
+    "YENISAFAK",
+    "HABERTURK",
     "SABAH",
     "CUMHURIYET",
-    "BLOOMBERGHT",
     "AA",
-    "EKONOMIM",
-    "SOZCU",
-    "YENISAFAK",
     "HABER7",
-    "BIRGUN",
-    "HABERTURK",
-    "DUNYA",
-    "TRTHABER"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 5.6,
+      "tarih": "2026-12-09",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-09"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "SOZCU",
+          "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
+          "tarih": "2026-12-09"
+        }
+      ],
+      "kaynakBaslik": "Motorine 5,60 TL indirim",
+      "kaynak": "SOZCU",
+      "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646"
     },
     "benzin": {
       "expected": false
@@ -26,13 +44,6 @@
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta dev indirim: İşte güncel motorin ve benzin fiyatları",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/son-dakika-akaryakitta-dev-indirim-iste-guncel-fiyatlar-4881017",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-08T05:18:21.000Z"
-    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Akaryakıtta dev indirim: İşte güncel motorin ve benzin fiyatları",
@@ -42,6 +53,55 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Navigasyon sistemini kapatan tanker Hürmüz Boğazı doğusunda mayına çarptı",
+      "ozet": "İran ordusu, konum belirleme sistemlerini devre dışı bırakarak Hürmüz Boğazı'nın doğusundaki kapalı sahada ilerleyen bir petrol tankerinin deniz mayınına çarpmasıyla yangın çıktığını bildirdi.",
+      "link": "https://www.ekonomim.com/dunya/navigasyon-sistemini-kapatan-tanker-hurmuz-bogazi-dogusunda-mayina-carpti-haberi-936103",
+      "tarih": "2026-12-08T08:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Syngenta'da bin kişilik işten çıkarma planı",
+      "ozet": "Syngenta, mazot ve gübre maliyetlerindeki artışın çiftçi talebini zayıflatması üzerine dünya genelinde çalışan sayısını yaklaşık yüzde 2 azaltmayı planlıyor.",
+      "link": "https://www.bloomberght.com/syngentada-bin-kisilik-isten-cikarma-plani-3797032",
+      "tarih": "2026-12-08T07:49:47.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Motorine 5,60 TL indirim",
+      "ozet": "Motorinin litre fiyatında gece yarısından itibaren geçerli olmak üzere 5,60 lira indirim yapıldı. İndirimin ardından lit...",
+      "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
+      "tarih": "2026-12-08T07:47:08.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Hürmüz'den alevler yükseldi! İran ordusu duyurdu",
+      "ozet": "İran ordusu: Hürmüz Boğazı'nın doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzden-alevler-yukseldi-iran-ordusu-duyurdu/haber-1720592",
+      "tarih": "2026-12-08T07:45:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Brent petrolün varili 89,69 dolara geriledi",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.20 itibarıyla kapanışa göre yaklaşık yüzde 0,22 azalarak 89,69 dolara geriledi. Batı Teksas türü (WTI) ham petrolün ocak vadeli varil fiyatı ise 81,31 dolar oldu.",
+      "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varil-fiyati-8969-dolara-geriledi-4881062",
+      "tarih": "2026-12-08T07:11:24.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol fiyatları 90 doların altında",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,69 dolar seviyesinde bulunuyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlari-90-dolarin-altinda-3933189",
+      "tarih": "2026-12-08T07:02:27.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Küresel piyasalarda karışık seyir",
+      "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor",
+      "link": "https://www.haberturk.com/ekonomi/kuresel-piyasalar-karisik-seyrediyor-3933186",
+      "tarih": "2026-12-08T06:58:51.000Z",
+      "kaynak": "HABERTURK"
+    },
     {
       "baslik": "Petrol fiyatlarında iki haftanın en düşük seviyesi",
       "ozet": "Orta Doğu'daki jeopolitik risklere rağmen petrol fiyatlarında düşüş sürüyor. Uluslararası Enerji Ajansı (IEA), 2027 yılında küresel petrol arzının talebi günlük 3,8 milyon varil aşabileceğini öngörürken,...Devamı için...",
@@ -76,20 +136,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-karisik-seyrediyor/4151304",
       "tarih": "2026-12-08T06:16:37.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Küresel piyasalar karışık seyrediyor",
-      "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor.",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/kuresel-piyasalar-karisik-seyrediyor-haberi-936056",
-      "tarih": "2026-12-08T06:09:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrolde düşüş beklentisi güçleniyor! Brent 90 doların altına geriledi",
-      "ozet": "Küresel petrol arzının artacağına yönelik beklentiler, Orta Doğu'da tırmanan jeopolitik gerilimin önüne geçti. Hürmüz Boğazı'ndaki tanker saldırıları ve sevkiyat güvenliğine ilişkin endişelere rağmen petrol fiyatları ...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-dusus-beklentisi-gucleniyor-brent-90-dolarin-altina-geriledi-haberi-936047",
-      "tarih": "2026-12-08T05:43:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrolde düşüşler hızlandı: Akaryakıta indirim yolu göründü",
@@ -134,20 +180,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Akaryakıta indirim geldi: İşte 8 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-geldi-iste-8-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-936035",
-      "tarih": "2026-12-08T04:41:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (8 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatına yapılan 5,72 TL'lik indirim pompaya yansıdı. İndirimin ardından ...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-8-aralik-2026-haberi-850212",
-      "tarih": "2026-12-08T04:19:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Brent petrol 90 doların altına indi",
       "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırılar sürmesine rağmen petrol fiyatları üst üste dördüncü işlem gününde gerile...",
       "link": "https://www.sozcu.com.tr/hurmuzdeki-saldirilara-ragmen-brent-petrol-90-dolarin-altina-indi-p387658",
@@ -162,32 +194,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Motorine 5,60 TL indirim",
-      "ozet": "Motorinin litre fiyatında gece yarısından itibaren geçerli olmak üzere 5,60 lira indirim yapıldı. İndirimin ardından lit...",
-      "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
-      "tarih": "2026-12-07T23:13:50.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Araç kiralamada kurallar değişiyor: 6 yaş sınırı",
       "ozet": "Araç kiralamada yeni kurallar devreye giriyor: 6 yaşından büyük araçlar kiraya verilemeyecek, benzinli ve dizel araçlarda 180 bin, elektrikli araçlarda 300 bin kilometre sınırı uygulanacak. Ön ödemeli...Devamı için tı...",
       "link": "https://www.sabah.com.tr/ekonomi/arac-kiralamada-kurallar-degisiyor-6-yas-siniri-7717466",
       "tarih": "2026-12-07T19:09:39.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Bartın'da maden ocağında patlama",
-      "ozet": "Bartında özel bir maden ocağında patlama meydana geldi. Göçükte mahsur kalan 46 madenci tahliye edildi. Yaralanan 16 kişinin tedavileri hastanede sürüyor. Kazanın araştırılması için Maden ve Petrol İşleri Genel Müdürl...",
-      "link": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocaginda-patlama-965740.html",
-      "tarih": "2026-12-07T16:59:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Sobaya benzin döken işçi alev alev yandı: Dehşet anları kamerada",
-      "ozet": "Edirne'de sobaya benzin döken 15 yaşındaki işçinin saniyeler içinde alev topuna dönüşerek yandığı anlar güvenlik kamerasına yansıdı.",
-      "link": "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
-      "tarih": "2026-12-07T15:38:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
@@ -251,13 +262,6 @@
       "link": "https://www.sozcu.com.tr/suudi-arabistan-in-hamlesi-petrolu-dusurdu-gozler-akaryakit-fiyatlarinda-p387343",
       "tarih": "2026-12-07T04:40:47.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Rusya'da akaryakıt piyasasında zor günler: Benzin ithalatı gündemde",
-      "ozet": "Rusya'da akaryakıt tedarikinde yaşanan sorunlar derinleşiyor. Başbakan Yardımcısı Aleksandr Novak, ülkedeki akaryakıt piyasasının oldukça zor durumda olduğunu belirterek iç piyasadaki arz sıkıntısını gidermek için pet...",
-      "link": "https://www.yenisafak.com/ekonomi/rusyada-akaryakit-piyasasinda-zor-gunler-benzin-ithalati-gundemde-4880490",
-      "tarih": "2026-12-06T14:40:49.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
