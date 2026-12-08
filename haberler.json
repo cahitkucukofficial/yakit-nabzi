@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-08T14:28:47.604Z",
+  "guncelleme": "2026-12-08T15:23:56.843Z",
   "kaynaklar": [
+    "HABER7",
     "EKONOMIM",
     "DUNYA",
     "YENISAFAK",
     "STAR",
-    "BIRGUN",
     "TRTHABER",
     "AA",
     "SOZCU",
     "BLOOMBERGHT",
     "HABERTURK",
-    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -27,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Batman’da yolda obruk oluştu, bulvar trafiğe kapatıldı",
+      "ozet": "Batman’ın Belde Mahallesi’nde bulunan Türkiye Petrolleri Bulvarında obruk oluştu. Yolda meydana gelen göçük kazaya yol açmazken, bulvar trafiğe kapatıldı.",
+      "link": "https://www.haber7.com/guncel/haber/3683279-batmanda-yolda-obruk-olustu-bulvar-trafige-kapatildi",
+      "tarih": "2026-12-08T14:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Benzinli jeneratör patladı: 1 kişi ağır yaralandı!",
+      "ozet": "Hakkari'nin Yüksekova ilçesinde benzinli jeneratörün patlaması sonucunda 1 kişi ağır yaralandı.",
+      "link": "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
+      "tarih": "2026-12-08T14:44:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Paşinyan duyurdu, Ermenistan üzerinden doğal gaz ve petrol taşınabilir",
       "ozet": "Ermenistan Başbakanı Nikol Paşinyan, ülkesinin kara ve demir yollarının yanı sıra petrol ve doğal gaz boru hatları için de transit güzergah olabileceğini açıkladı. Azerbaycan ile bu konuda aktif müzakereler yürüttükle...",
@@ -68,13 +81,6 @@
       "link": "https://www.star.com.tr/ekonomi/kritik-hatta-enerji-donusumu-pasinyandan-turkiyeye-petrol-ve-gaz-teklifi-haber-2058482/",
       "tarih": "2026-12-08T09:42:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "Turp üreticisi iklim ve maliyet kıskacında: Sezona zararla başlandı",
-      "ozet": "Türkiye'nin turp ihtiyacının yüzde 70'ini karşılayan Osmaniye'nin Kadirli ilçesinde üretici, düşük verim nedeniyle sezonu zararla geçiriyor. İklim koşulları nedeniyle turpların büyümediğini belirten çiftçiler, yüksek ...",
-      "link": "https://www.birgun.net/haber/turp-ureticisi-iklim-ve-maliyet-kiskacinda-sezona-zararla-baslandi-750823",
-      "tarih": "2026-12-08T09:40:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz'ün güneyinde bir petrol tankerinde patlama oldu",
@@ -133,13 +139,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Petrol fiyatlarında iki haftanın en düşük seviyesi",
-      "ozet": "Orta Doğu'daki jeopolitik risklere rağmen petrol fiyatlarında düşüş sürüyor. Uluslararası Enerji Ajansı (IEA), 2027 yılında küresel petrol arzının talebi günlük 3,8 milyon varil aşabileceğini öngörürken,...Devamı için...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrol-fiyatlarinda-iki-haftanin-en-dusuk-seviyesi-7717768",
-      "tarih": "2026-12-08T06:47:32.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
@@ -187,13 +186,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/son-dakika-akaryakitta-dev-indirim-iste-guncel-fiyatlar-4881017",
       "tarih": "2026-12-08T05:18:21.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Tabela bir kez daha değişti: Motorine gece yarısı indirimi",
-      "ozet": "Motorinin litre fiyatına 5,72 TL indirim yapıldı. Gece yarısından itibaren pompa fiyatlarına yansıyan indirimle motorinin litresi İstanbul’da 85,5 TL’ye, Ankara’da 86,92 TL’ye, İzmir’de 87,23 TL’ye geriledi. Benzin fi...",
-      "link": "https://www.birgun.net/haber/tabela-bir-kez-daha-degisti-motorine-gece-yarisi-indirimi-750714",
-      "tarih": "2026-12-08T04:59:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorin fiyatlarına indirim",
@@ -298,13 +290,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
       "tarih": "2026-12-01T06:24:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorine dev zam yolda: Tabelalar bu gece değişecek",
-      "ozet": "Benzin ve motorin fiyatlarına 1 Aralık'tan itibaren ÖTV düzenlemesi kaynaklı zam yapılması bekleniyor. Son indirimlerle gerileyen motorin fiyatları, yeni artışla birlikte yeniden 90 lira sınırına dayanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-dev-zam-yolda-tabelalar-bu-gece-degisecek-2560642",
-      "tarih": "2026-11-30T08:48:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
