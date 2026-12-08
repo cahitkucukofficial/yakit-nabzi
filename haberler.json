@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-08T12:38:31.532Z",
+  "guncelleme": "2026-12-08T13:28:43.621Z",
   "kaynaklar": [
     "EKONOMIM",
     "DUNYA",
@@ -17,26 +17,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 5.6,
-      "tarih": "2026-12-09",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-09"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "SOZCU",
-          "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
-          "tarih": "2026-12-09"
-        }
-      ],
-      "kaynakBaslik": "Motorine 5,60 TL indirim",
-      "kaynak": "SOZCU",
-      "kaynakLink": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -45,15 +26,7 @@
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta dev indirim: İşte güncel motorin ve benzin fiyatları",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/son-dakika-akaryakitta-dev-indirim-iste-guncel-fiyatlar-4881017",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-08T05:18:21.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
       "baslik": "Tarım devinden küresel küçülme kararı: 1.000 kişi işten çıkarılacak",

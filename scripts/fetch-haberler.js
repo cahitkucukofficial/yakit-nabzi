@@ -660,9 +660,12 @@ function gundemCikar(haberler, fiyatVerisi) {
       .filter((n) => {
         const metin = (n.baslik || "") + " " + (n.ozet || "");
         if (!URUN_DESENLERI[urun].some((d) => d.test(metin))) return false;
-        if (GUNDEM_SIYAH.test(n.baslik || "") || GUNDEM_YANSIDI.test(n.baslik || "")) return false; // gerceklesmis degisiklik
+        if (GUNDEM_SIYAH.test(n.baslik || "") || GUNDEM_YANSIDI.test(metin)) return false; // gerceklesmis degisiklik
         if (!YON_KAPISI.test(metin) || !BEKLENTI_KAPISI.test(metin)) return false;
-        if (GECMIS_ZAMAN.test(n.baslik || "")) return false;
+        // Sadece baslik degil, ozet de gecmis-zaman icerebilir (orn. baslik "Motorine
+        // 5,60 TL indirim" notr ama ozeti "...gece yarisindan itibaren...yapildi" diyor,
+        // yani degisiklik zaten gerceklesmis - "gundemde" denmemeli).
+        if (GECMIS_ZAMAN.test(metin)) return false;
         // Ham petrol/Brent/OPEC haberi pompa fiyati beklentisi degildir (urun adi baslikta yoksa ele)
         if (/petrol|brent|varil|opec/i.test(n.baslik || "") && !URUN_DESENLERI[urun].some((d) => d.test(n.baslik || ""))) return false;
         return true;
