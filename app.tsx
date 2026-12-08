@@ -1932,7 +1932,6 @@ function HakkindaView({ onOpenSub, onRate, onFeedback, onShare, showToast, theme
         <SettingsRow icon={<Icon.calculator />} color="#4A6FA5" label="Hesap Makinesi Hudhud" onClick={() => window.open("https://apps.apple.com/app/hudhud-hesap-makinesi/id6836351881", "_blank", "noopener")} />
         <SettingsRow icon={<Icon.tree />} color="#2E7D6B" label={t("Soyağacım", "Soyağacım")} onClick={() => window.open("https://apps.apple.com/app/id6836665022", "_blank", "noopener")} />
         <SettingsRow icon={<Icon.speech />} color="#8E4FA6" label="Dilbaz Berra" onClick={() => window.open("https://apps.apple.com/app/id6841350236", "_blank", "noopener")} />
-        <SettingsRow icon={<Icon.walletFlow />} color="#8A6D3B" label="Gelir Gider Hudhud" trailing={<span className="ios-row-value">{t("Yakında", "Coming soon")}</span>} onClick={() => window.open("https://www.hudhudapps.com", "_blank", "noopener")} />
       </IosSection>
 
       <div className="about-footer">
