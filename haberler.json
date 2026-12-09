@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-09T13:27:20.536Z",
+  "guncelleme": "2026-12-09T14:22:29.665Z",
   "kaynaklar": [
+    "TRTHABER",
+    "AKSAM",
     "HABER7",
     "ENSONHABER",
     "YENISAFAK",
@@ -8,8 +10,7 @@
     "SABAH",
     "BLOOMBERGHT",
     "CUMHURIYET",
-    "SOZCU",
-    "STAR"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -24,6 +25,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda bir petrol tankeri deniz mayına çarparak alev aldı",
+      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bir-petrol-tankeri-deniz-mayina-carparak-alev-aldi-965993.html",
+      "tarih": "2026-12-09T13:49:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "İran ordusu duyurdu! Hürmüz'de bir tanker daha alev aldı",
+      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda “izinsiz güzergahı” kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/iran-ordusu-duyurdu-hurmuzde-bir-tanker-daha-alev-aldi/haber-1721051",
+      "tarih": "2026-12-09T13:34:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "47 yıl sonra ilk kez tehlikede! İran'ın en çok petrol sattığı ülkeler açıklandı!",
       "ozet": "CIA direktörü John Ratcliffe, İran'ın 2027 yılında petrol satamayacağını iddia etmesinin ardından İran'dan en çok petrol satın alan ülkeler de merak konusu oldu.",
@@ -65,13 +80,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/eia-petrol-fiyati-tahminini-dusurdu-brent-petrolde-2027-beklentisi-85-dolar-7718601",
       "tarih": "2026-12-09T08:59:27.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Fosil yakıtın tahtı sallanıyor: Avrupa’da elektrikli araçlar benzin ve dizeli geçti!",
-      "ozet": "IEA Başkanı Fatih Birol, Orta Doğu’daki savaş sonrası elektrifikasyonun enerji güvenliği politikasına dönüştüğünü ve COP31’de 80’i aşkın ülkenin desteğiyle payın yüzde 33,2’ye çıkacağını açıkladı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683426-fosil-yakitin-tahti-sallaniyor-avrupada-elektrikli-araclar-benzin-ve-dizeli-gecti",
-      "tarih": "2026-12-09T08:50:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
@@ -123,25 +131,11 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "ABD'den İran petrolü taşıyan nakliye ağına yaptırım",
-      "ozet": "ABD, İran adına milyonlarca dolarlık petrol taşıdığı belirtilen nakliye ağına yaptırım uyguladı. Hazine Bakanlığı, Viktor Baranskiy ile bağlantılı ağın yanıltıcı nakliye yöntemleriyle ABD'nin Hürmüz Boğazı'ndaki abluk...",
-      "link": "https://www.bloomberght.com/abd-den-iran-petrolu-tasiyan-nakliye-agina-yaptirim-3797072",
-      "tarih": "2026-12-08T15:35:41.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
       "ozet": "Otomotiv sektöründe uzun menzil sunan yeni nesil araçlar dikkat çekmeye devam ediyor. Çinli SAIC ile ABD merkezli General Motors ortaklığında geliştirilen Buick GL8 Encasa, şarj edilebilir hibrit teknolojisiyle menzil...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/satisa-cikar-cikmaz-fiyat-dusurdu-1420-kilometre-menzilli-arac-rekoru-altust-etti-4881200",
       "tarih": "2026-12-08T11:34:33.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Kritik hatta enerji dönüşümü! Paşinyan'dan Türkiye'ye petrol ve gaz teklifi",
-      "ozet": "Ermenistan Başbakanı Nikol Paşinyan, ülkesinden kara ve demir yollarının yanı sıra petrol ve doğal gaz boru hatlarının da geçebileceğini belirterek, bu konuda Azerbaycan'la aktif müzakereler yürüttüklerini, Türkiye il...",
-      "link": "https://www.star.com.tr/ekonomi/kritik-hatta-enerji-donusumu-pasinyandan-turkiyeye-petrol-ve-gaz-teklifi-haber-2058482/",
-      "tarih": "2026-12-08T09:42:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
@@ -163,13 +157,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
       "tarih": "2026-12-08T06:35:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrolde düşüşler hızlandı: Akaryakıta indirim yolu göründü",
-      "ozet": "Küresel petrol arzının artacağı beklentisi, Hürmüz Boğazı'ndaki tanker saldırıları ve sevkiyat risklerine ağır bastı. Br...",
-      "link": "https://www.sozcu.com.tr/tanker-saldirilarina-ragmen-brent-petrol-90-dolarin-altina-indi-p387681",
-      "tarih": "2026-12-08T05:39:54.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
