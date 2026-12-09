@@ -1,13 +1,11 @@
 {
-  "guncelleme": "2026-12-09T11:49:12.175Z",
+  "guncelleme": "2026-12-09T12:32:17.070Z",
   "kaynaklar": [
+    "YENISAFAK",
     "AA",
-    "DUNYA",
     "SABAH",
     "HABER7",
-    "YENISAFAK",
     "BLOOMBERGHT",
-    "TRTHABER",
     "CUMHURIYET",
     "SOZCU",
     "STAR"
@@ -26,18 +24,18 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "700-800 bin TL bandında alınabilecek ikinci el araçlar sıralandı: 500 bin kilometreyi baş ağrıtmadan deviriyor",
+      "ozet": "İkinci el otomobil piyasasında fiyatların yüksek seyretmesi, araç almak isteyen vatandaşları daha ekonomik seçeneklere yönlendiriyor. Yaklaşık 700 bin TL bütçeyle otomobil sahibi olmak isteyenler ise düşük bakım maliy...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/700-800-bin-tl-bandinda-alinabilecek-ikinci-el-araclar-siralandi-500-bin-kilometreyi-bas-agritmadan-deviriyor-4881525",
+      "tarih": "2026-12-09T11:59:18.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "ABD Enerji Enformasyon İdaresi, petrol fiyatı tahminlerini aşağı yönlü revize etti",
       "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'dan petrol ihracatının toparlanması ve küresel petrol stoklarındaki artışın gelecek yıl da süreceği beklentisiyle petrol fiyatı tahminlerinde aşağı yönlü revizyona gitti.",
       "link": "https://www.aa.com.tr/tr/ekonomi/abd-enerji-enformasyon-idaresi-petrol-fiyati-tahminlerini-asagi-yonlu-revize-etti/4152892",
       "tarih": "2026-12-09T09:51:26.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "ABD'den yeni petrol fiyatı tahmini: 2027'de hangi seviyeler görülecek?",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'daki arz sorunlarına rağmen petrol fiyatlarına ilişkin beklentilerini aşağı yönlü güncelledi. Küresel stoklarda beklenen güçlü artışın fiyatlar üzerinde baskı oluşturaca...",
-      "link": "https://www.dunya.com/ekonomi/abdden-yeni-petrol-fiyati-tahmini-2027de-hangi-seviyeler-gorulecek-haberi-850398",
-      "tarih": "2026-12-09T09:04:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "EIA petrol fiyatı tahminini düşürdü: Brent petrolde 2027 beklentisi 85 dolar",
@@ -66,13 +64,6 @@
       "link": "https://www.bloomberght.com/cin-de-enflasyona-petrol-destegi-3797111",
       "tarih": "2026-12-09T07:01:24.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Brent petrolün varili 90,61 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,61 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/ekonomi/brent-petrolun-varili-9061-dolardan-islem-goruyor-965927.html",
-      "tarih": "2026-12-09T06:46:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
