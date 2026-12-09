@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-09T16:12:57.648Z",
+  "guncelleme": "2026-12-09T17:07:59.792Z",
   "kaynaklar": [
+    "ENSONHABER",
     "TRTHABER",
     "HABER7",
     "YENISAFAK",
@@ -23,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Küveti su yerine petrolle dolduruyorlar: 10 dakika durup duş alıyorlar",
+      "ozet": "Bakü’nün yaklaşık 320 kilometre batısındaki Naftalan, adını bölgeye özgü bir banyo uygulamasıyla duyurdu. Sovyet döneminde binlerce ziyaretçiyi kente çeken bu uygulamada, küvette kalma süresi dakikalarla sınırlı.",
+      "link": "https://www.ensonhaber.com/kuveti-su-yerine-petrolle-dolduruyorlar-10-dakika-durup-dus-aliyorlar-h1589720",
+      "tarih": "2026-12-09T16:17:47.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda bir petrol tankeri deniz mayına çarparak alev aldı",
       "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahı\" kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
