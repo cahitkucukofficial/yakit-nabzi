@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-09T20:48:39.837Z",
+  "guncelleme": "2026-12-09T21:43:53.544Z",
   "kaynaklar": [
+    "SABAH",
     "TRTHABER",
     "HABER7",
     "ENSONHABER",
     "YENISAFAK",
     "AA",
-    "SABAH",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "SOZCU"
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ",
+      "ozet": "T.C. SÖKE 3. ASLİYE HUKUK MAHKEMESİ Sayı : 2026/269 Esas 04.12.2026 KAMULAŞTIRMA İLANI Davacı , BOTAŞ BORU HATLARI İLE PETROL TAŞIMA ANONİM ŞİRKETİ ile Davalı , SUAT...Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/resmi-ilan/2026/12/09/tc-soke-3-asliye-hukuk-mahkemesi",
+      "tarih": "2026-12-09T21:00:35.000Z",
+      "kaynak": "SABAH"
+    },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda ham petrol transferi yapan 2 tankerde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin ham petrol transferi sırasında şiddetli patlama ve yangına maruz kaldığını duyurdu.",
@@ -60,20 +67,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "47 yıl sonra ilk kez tehlikede! İran'ın en çok petrol sattığı ülkeler açıklandı!",
-      "ozet": "CIA direktörü John Ratcliffe, İran'ın 2027 yılında petrol satamayacağını iddia etmesinin ardından İran'dan en çok petrol satın alan ülkeler de merak konusu oldu.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683503-47-yil-sonra-ilk-kez-tehlikede-iranin-en-cok-petrol-sattigi-ulkeler-aciklandi",
-      "tarih": "2026-12-09T13:22:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Enerjide tam bağımsızlık hamlesi büyüyor: Gabar’da rekor rakamlar peş peşe geldi!",
-      "ozet": "T.C. İletişim Başkanlığı, resmi X hesabından yaptığı açıklamada, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderliğinde Gabar’da bugüne kadar üretilen petrolün 75 milyon varili aştığını ve günlük üretimin 84 bin varile ul...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683500-enerjide-tam-bagimsizlik-hamlesi-buyuyor-gabarda-rekor-rakamlar-pes-pese-geldi",
-      "tarih": "2026-12-09T13:11:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "700-800 bin TL bandında alınabilecek ikinci el araçlar sıralandı: 500 bin kilometreyi baş ağrıtmadan deviriyor",
       "ozet": "İkinci el otomobil piyasasında fiyatların yüksek seyretmesi, araç almak isteyen vatandaşları daha ekonomik seçeneklere yönlendiriyor. Yaklaşık 700 bin TL bütçeyle otomobil sahibi olmak isteyenler ise düşük bakım maliy...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/700-800-bin-tl-bandinda-alinabilecek-ikinci-el-araclar-siralandi-500-bin-kilometreyi-bas-agritmadan-deviriyor-4881525",
@@ -86,13 +79,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/abd-enerji-enformasyon-idaresi-petrol-fiyati-tahminlerini-asagi-yonlu-revize-etti/4152892",
       "tarih": "2026-12-09T09:51:26.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "EIA petrol fiyatı tahminini düşürdü: Brent petrolde 2027 beklentisi 85 dolar",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'dan petrol ihracatının toparlanması ve küresel petrol stoklarındaki artışın gelecek yıl da süreceği beklentisiyle petrol fiyatı tahminlerinde aşağı yönlü...Devamı için t...",
-      "link": "https://www.sabah.com.tr/ekonomi/eia-petrol-fiyati-tahminini-dusurdu-brent-petrolde-2027-beklentisi-85-dolar-7718601",
-      "tarih": "2026-12-09T08:59:27.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
