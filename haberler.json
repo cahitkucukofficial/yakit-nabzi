@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-09T10:41:55.050Z",
+  "guncelleme": "2026-12-09T11:37:02.813Z",
   "kaynaklar": [
     "AA",
     "DUNYA",
     "SABAH",
     "HABER7",
-    "EKONOMIM",
     "YENISAFAK",
     "BLOOMBERGHT",
     "TRTHABER",
@@ -55,13 +54,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Morgan Stanley ve EIA'dan petrol fiyatlarına aşağı yönlü revizyon",
-      "ozet": "Küresel petrol piyasasında arz fazlası beklentisi, 2027 yılına ilişkin fiyat tahminlerini aşağı çekti. Morgan Stanley ilk çeyrek için Brent petrol beklentisini 95 dolara, ABD Enerji Enformasyon İdaresi ise yıllık orta...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/morgan-stanley-ve-eiadan-petrol-fiyatlarina-asagi-yonlu-revizyon-haberi-936355",
-      "tarih": "2026-12-09T08:20:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
       "ozet": "Brent petrolün varil fiyatı 90,61 dolara gerilerken küresel piyasalarda arz fazlası endişesi güç kazandı. Fed'in faiz kararı ve Orta Doğu'daki petrol akışına ilişkin gelişmeler fiyatların seyrinde belirleyici olacak.",
       "link": "https://www.yenisafak.com/ekonomi/petrol-fiyatlarinda-dusus-beklentisi-gozler-fedin-kararinda-4881427",
@@ -88,13 +80,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
       "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 90,61dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,61 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683371-brent-petrolun-varili-9061dolardan-islem-goruyor",
-      "tarih": "2026-12-09T06:39:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrolde yeniden 90 dolar testi",
@@ -241,13 +226,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
       "tarih": "2026-12-02T06:51:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
-      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
-      "tarih": "2026-12-01T08:57:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
