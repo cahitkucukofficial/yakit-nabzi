@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-09T03:20:43.765Z",
+  "guncelleme": "2026-12-09T04:15:56.723Z",
   "kaynaklar": [
+    "DUNYA",
     "EKONOMIM",
     "TRTHABER",
     "HABER7",
@@ -25,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Rus petrolünde 500 bin varillik artış beklentisi: Türk boğazlarında yeni risk",
+      "ozet": "Ukrayna'nın rafinerilere yönelik saldırıları Rusya'nın ham petrol ihracatını artırmasına yol açıyor. Aralık ayında günlük 500 bin varile ulaşabileceği belirtilen ihracat artışı, Türk boğazlarındaki tanker trafiği açıs...",
+      "link": "https://www.dunya.com/gundem/rus-petrolunde-500-bin-varillik-artis-beklentisi-turk-bogazlarinda-yeni-risk-haberi-850346",
+      "tarih": "2026-12-09T03:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrol fiyatlarında arz baskısı: ABD'den 2027 için yeni tahmin",
+      "ozet": "Petrol fiyatları ABD'de stokların beklentilerin üzerinde artmasıyla gerilerken küresel tüketimin bu yıl günlük 2,3 milyon varil azalacağı öngörülüyor. ABD Enerji Enformasyon İdaresi, Brent petrol için 2027 fiyat tahmi...",
+      "link": "https://www.dunya.com/gundem/petrol-fiyatlarinda-arz-baskisi-abdden-2027-icin-yeni-tahmin-haberi-850345",
+      "tarih": "2026-12-09T03:42:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Depolamalı enerji üretim yatırımları hızlanıyor",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından başlatılan, depolama yatırımı kapasitesi kadar üretim lisansı verilmesi programında yatırımlar gerçekleşmeye başladı. Enerji Depolama Endüstrileri Derneği (EDEDER) ta...",
