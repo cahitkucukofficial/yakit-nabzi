@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-09T18:58:21.908Z",
+  "guncelleme": "2026-12-09T19:53:34.292Z",
   "kaynaklar": [
+    "TRTHABER",
     "HABER7",
     "ENSONHABER",
-    "TRTHABER",
     "YENISAFAK",
     "AA",
     "SABAH",
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda ham petrol transferi yapan 2 tankerde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin ham petrol transferi sırasında şiddetli patlama ve yangına maruz kaldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-ham-petrol-transferi-yapan-2-tankerde-patlama-meydana-geldi-966012.html",
+      "tarih": "2026-12-09T19:07:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Hürmüz Boğazı’nda petrol transferi yapan iki tankerde yangın",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda gemiden gemiye ham petrol aktarımı yapan iki tankerde yangın çıktığını bildirdi.",
