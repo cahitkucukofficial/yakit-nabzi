@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-09T05:11:05.405Z",
+  "guncelleme": "2026-12-09T06:06:12.396Z",
   "kaynaklar": [
     "EKONOMIM",
-    "SOZCU",
     "DUNYA",
+    "SOZCU",
     "TRTHABER",
     "HABER7",
     "BLOOMBERGHT",
@@ -27,11 +27,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Bessent'ten İran'a sert mesaj: Ekonomi 100 günde çöktü, yüzde 25 daralma bekleniyor",
+      "ozet": "ABD Hazine Bakanı Scott Bessent, İran'a yönelik ekonomik baskı kampanyasının ilk 100 gününde ülkenin petrol gelirlerinin çöktüğünü bildirdi.",
+      "link": "https://www.ekonomim.com/dunya/bessentten-irana-sert-mesaj-ekonomi-100-gunde-coktu-yuzde-25-daralma-bekleniyor-haberi-936306",
+      "tarih": "2026-12-09T05:54:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Petrol fiyatları neden düşmüyor? Stoklar arttı, fiyatlar direniyor",
       "ozet": "ABD'de petrol ve akaryakıt stoklarının beklentilerin üzerinde artması, küresel petrol fiyatlarında aşağı yönlü baskıyı artırdı. Ancak Orta Doğu'daki çatışmalar ve Hürmüz Boğazı'na ilişkin sevkiyat endişeleri, fiyatlar...",
       "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlari-neden-dusmuyor-stoklar-artti-fiyatlar-direniyor-haberi-936295",
       "tarih": "2026-12-09T05:06:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol fiyatlarının geleceği ne olacak? Morgan Stanley iki senaryoya işaret etti",
+      "ozet": "Morgan Stanley, 2027'nin ilk çeyreğine ilişkin Dated Brent petrolünün varil fiyatı tahminini 100 dolardan 95 dolara düşürdü. Gelecek yıl küresel petrol piyasasında günlük 2,8 milyon varillik arz fazlası bekleyen banka...",
+      "link": "https://www.dunya.com/foto-galeri/ekonomi/petrol-fiyatlarinin-gelecegi-ne-olacak-morgan-stanley-iki-senaryoya-isaret-etti-galeri-850361",
+      "tarih": "2026-12-09T05:05:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Petrol fiyatları stok artışlarına rağmen düşüşe karşı dirençli",
@@ -67,13 +81,6 @@
       "link": "https://www.dunya.com/gundem/petrol-fiyatlarinda-arz-baskisi-abdden-2027-icin-yeni-tahmin-haberi-850345",
       "tarih": "2026-12-09T03:42:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Depolamalı enerji üretim yatırımları hızlanıyor",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından başlatılan, depolama yatırımı kapasitesi kadar üretim lisansı verilmesi programında yatırımlar gerçekleşmeye başladı. Enerji Depolama Endüstrileri Derneği (EDEDER) ta...",
-      "link": "https://www.ekonomim.com/ekonomi/depolamali-enerji-uretim-yatirimlari-hizlaniyor-haberi-936255",
-      "tarih": "2026-12-08T21:00:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
@@ -221,13 +228,6 @@
       "link": "https://www.sozcu.com.tr/tanker-saldirilarina-ragmen-brent-petrol-90-dolarin-altina-indi-p387681",
       "tarih": "2026-12-08T05:39:54.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Motorine indirim geldi",
-      "ozet": "Motorinin litre fiyatına 8 Aralık tarihinden itibaren geçerli olmak üzere 5,49 TL indirim geldi.",
-      "link": "https://www.bloomberght.com/motorine-indirim-geldi-3797009",
-      "tarih": "2026-12-08T05:23:18.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıtta dev indirim: İşte güncel motorin ve benzin fiyatları",
