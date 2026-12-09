@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-09T08:51:38.220Z",
+  "guncelleme": "2026-12-09T09:46:45.544Z",
   "kaynaklar": [
+    "DUNYA",
+    "SABAH",
     "HABER7",
     "EKONOMIM",
     "YENISAFAK",
@@ -24,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD'den yeni petrol fiyatı tahmini: 2027'de hangi seviyeler görülecek?",
+      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'daki arz sorunlarına rağmen petrol fiyatlarına ilişkin beklentilerini aşağı yönlü güncelledi. Küresel stoklarda beklenen güçlü artışın fiyatlar üzerinde baskı oluşturaca...",
+      "link": "https://www.dunya.com/ekonomi/abdden-yeni-petrol-fiyati-tahmini-2027de-hangi-seviyeler-gorulecek-haberi-850398",
+      "tarih": "2026-12-09T09:04:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "EIA petrol fiyatı tahminini düşürdü: Brent petrolde 2027 beklentisi 85 dolar",
+      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'dan petrol ihracatının toparlanması ve küresel petrol stoklarındaki artışın gelecek yıl da süreceği beklentisiyle petrol fiyatı tahminlerinde aşağı yönlü...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/eia-petrol-fiyati-tahminini-dusurdu-brent-petrolde-2027-beklentisi-85-dolar-7718601",
+      "tarih": "2026-12-09T08:59:27.000Z",
+      "kaynak": "SABAH"
+    },
     {
       "baslik": "Fosil yakıtın tahtı sallanıyor: Avrupa’da elektrikli araçlar benzin ve dizeli geçti!",
       "ozet": "IEA Başkanı Fatih Birol, Orta Doğu’daki savaş sonrası elektrifikasyonun enerji güvenliği politikasına dönüştüğünü ve COP31’de 80’i aşkın ülkenin desteğiyle payın yüzde 33,2’ye çıkacağını açıkladı.",
@@ -198,13 +214,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
       "tarih": "2026-12-07T13:41:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de motorin fiyatı ağustostan bu yana ilk kez eşik altına indi",
-      "ozet": "ABD'de perakende motorinin galon fiyatı hafta sonu 5,49 dolara gerileyerek ağustostan bu yana ilk kez 5,50 doların altın...",
-      "link": "https://www.sozcu.com.tr/abdde-motorin-fiyati-agustostan-bu-yana-ilk-kez-esik-altina-indi-p387508",
-      "tarih": "2026-12-07T11:12:01.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
