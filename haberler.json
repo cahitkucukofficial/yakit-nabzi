@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-09T06:06:12.396Z",
+  "guncelleme": "2026-12-09T07:01:19.663Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "HABER7",
+    "ENSONHABER",
     "EKONOMIM",
+    "BLOOMBERGHT",
     "DUNYA",
     "SOZCU",
     "TRTHABER",
-    "HABER7",
-    "BLOOMBERGHT",
     "AA",
     "YENISAFAK",
     "STAR",
-    "HABERTURK",
-    "CUMHURIYET"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +27,55 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
+      "tarih": "2026-12-09T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 90,61dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,61 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683371-brent-petrolun-varili-9061dolardan-islem-goruyor",
+      "tarih": "2026-12-09T06:39:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Yeni Corolla elektrikli mi olacak: Toyota kararını açıkladı",
+      "ozet": "Toyota, yeni nesil Corolla'nın tamamen elektrikli olmayacağını, fiyatı erişilebilir tutmak için hibrit ve benzinli motor seçenekleriyle sunulacağını açıkladı.",
+      "link": "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
+      "tarih": "2026-12-09T06:29:32.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Hakan Güldağ ve Ali Ağaoğlu değerlendirdi: Ekonomide riskler ve yeni dengeler",
+      "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Şans Sohbetleri programında değerlendirmelerde bulunan Ekonomi Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu gündemdeki son gelişmeleri...",
+      "link": "https://www.ekonomim.com/ekonomi/hakan-guldag-ve-ali-agaoglu-degerlendirdi-ekonomide-riskler-ve-yeni-dengeler-haberi-936313",
+      "tarih": "2026-12-09T06:19:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin fiyatlarının en çok yükseldiği ülkeler açıklandı! ilk sırada yüzde 105 arttı!",
+      "ozet": "ABD-İran savaşından sonra petrol fiyatlarının en fazla yükseldiği ülkeler açıklandı. İlk sıradaki ülkede Yüzde 105 oranındaki artış yaşandı...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683148-benzin-fiyatlarinin-en-cok-yukseldigi-ulkeler-aciklandi-ilk-sirada-yuzde-105-artti",
+      "tarih": "2026-12-09T06:14:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıtta tabela dün gece değişti: Benzin, motorin ve LPG'de son durum",
+      "ozet": "ABD’nin ticari ham petrol stokları 2,23 milyon varil artarken EIA 2027 için günlük 3,8 milyon varil arz fazlası öngördü. Türkiye’de ise motorine 5,72 TL indirim yapıldı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683356-akaryakitta-tabela-dun-gece-degisti-benzin-motorin-ve-lpgde-son-durum",
+      "tarih": "2026-12-09T06:13:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrolde yeniden 90 dolar testi",
+      "ozet": "Tanker saldırılarıyla Brent petrol 90 dolar civarında seyrediyor.",
+      "link": "https://www.bloomberght.com/petrolde-yeniden-90-dolar-testi-3797093",
+      "tarih": "2026-12-09T05:57:53.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Bessent'ten İran'a sert mesaj: Ekonomi 100 günde çöktü, yüzde 25 daralma bekleniyor",
       "ozet": "ABD Hazine Bakanı Scott Bessent, İran'a yönelik ekonomik baskı kampanyasının ilk 100 gününde ülkenin petrol gelirlerinin çöktüğünü bildirdi.",
@@ -69,32 +119,11 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Rus petrolünde 500 bin varillik artış beklentisi: Türk boğazlarında yeni risk",
-      "ozet": "Ukrayna'nın rafinerilere yönelik saldırıları Rusya'nın ham petrol ihracatını artırmasına yol açıyor. Aralık ayında günlük 500 bin varile ulaşabileceği belirtilen ihracat artışı, Türk boğazlarındaki tanker trafiği açıs...",
-      "link": "https://www.dunya.com/gundem/rus-petrolunde-500-bin-varillik-artis-beklentisi-turk-bogazlarinda-yeni-risk-haberi-850346",
-      "tarih": "2026-12-09T03:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol fiyatlarında arz baskısı: ABD'den 2027 için yeni tahmin",
-      "ozet": "Petrol fiyatları ABD'de stokların beklentilerin üzerinde artmasıyla gerilerken küresel tüketimin bu yıl günlük 2,3 milyon varil azalacağı öngörülüyor. ABD Enerji Enformasyon İdaresi, Brent petrol için 2027 fiyat tahmi...",
-      "link": "https://www.dunya.com/gundem/petrol-fiyatlarinda-arz-baskisi-abdden-2027-icin-yeni-tahmin-haberi-850345",
-      "tarih": "2026-12-09T03:42:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan 2 petrol tankerinin deniz mayınlarına çarptığını ve gemilerde patlama ile yangın meydana ...",
       "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-965878.html",
       "tarih": "2026-12-08T18:01:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Benzin fiyatlarının en çok yükseldiği ülkeler açıklandı! ilk sırada yüzde 105 arttı!",
-      "ozet": "ABD-İran savaşından sonra petrol fiyatlarının en fazla yükseldiği ülkeler açıklandı. İlk sıradaki ülkede Yüzde 105 oranındaki artış yaşandı...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683148-benzin-fiyatlarinin-en-cok-yukseldigi-ulkeler-aciklandi-ilk-sirada-yuzde-105-artti",
-      "tarih": "2026-12-08T17:34:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Bessent: Dünyaya İran petrolü olmadan yaşanabileceğini kanıtladık",
@@ -111,32 +140,11 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "ABD'nin yeni yaptırım listesi ortaya çıktı! İşte kara listeye alınanlar",
-      "ozet": "ABD Hazine Bakanlığı, İran petrolünün sevkiyatını ve ticaretini sağlayan ağda yer alan 11 kişi, 22 kuruluş ve 2 geminin yaptırım listesine alındığını duyurdu.",
-      "link": "https://www.haber7.com/guncel/haber/3683289-abdnin-yeni-yaptirim-listesi-ortaya-cikti-iste-kara-listeye-alinanlar",
-      "tarih": "2026-12-08T15:52:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "ABD'den İran petrolü taşıyan nakliye ağına yaptırım",
       "ozet": "ABD, İran adına milyonlarca dolarlık petrol taşıdığı belirtilen nakliye ağına yaptırım uyguladı. Hazine Bakanlığı, Viktor Baranskiy ile bağlantılı ağın yanıltıcı nakliye yöntemleriyle ABD'nin Hürmüz Boğazı'ndaki abluk...",
       "link": "https://www.bloomberght.com/abd-den-iran-petrolu-tasiyan-nakliye-agina-yaptirim-3797072",
       "tarih": "2026-12-08T15:35:41.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Batman’da yolda obruk oluştu, bulvar trafiğe kapatıldı",
-      "ozet": "Batman’ın Belde Mahallesi’nde bulunan Türkiye Petrolleri Bulvarında obruk oluştu. Yolda meydana gelen göçük kazaya yol açmazken, bulvar trafiğe kapatıldı.",
-      "link": "https://www.haber7.com/guncel/haber/3683279-batmanda-yolda-obruk-olustu-bulvar-trafige-kapatildi",
-      "tarih": "2026-12-08T14:53:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Benzinli jeneratör patladı: 1 kişi ağır yaralandı!",
-      "ozet": "Hakkari'nin Yüksekova ilçesinde benzinli jeneratörün patlaması sonucunda 1 kişi ağır yaralandı.",
-      "link": "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
-      "tarih": "2026-12-08T14:44:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Satışa çıkar çıkmaz fiyat düşürdü: 1420 kilometre menzilli araç rekoru altüst etti",
@@ -207,20 +215,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
       "tarih": "2026-12-08T06:35:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında arz bolluğunun baskısı sürüyor",
-      "ozet": "Petrol fiyatları, Basra Körfezi'ndeki istikrarlı ham petrol ihracatının tankerlere yönelik artan saldırıların etkisini gölgede bırakırken, üç gündür düşüşünü sürdürdü.",
-      "link": "https://www.bloomberght.com/petrol-fiyatlarinda-arz-bollugunun-baskisi-suruyor-3797015",
-      "tarih": "2026-12-08T06:32:15.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Çin'in ithalatında petrol alımları ve çip fiyatlarıyla beş yılın en hızlı artışı",
-      "ozet": "Çin'in ithalatı, toparlanan petrol alımları ile yükselen çip ve metal fiyatlarının etkisiyle yıllık bazda yüzde 41,8 artarak Mayıs 2021'den bu yana en hızlı büyümesini gerçekleştirdi.",
-      "link": "https://www.bloomberght.com/cinin-ithalatinda-petrol-alimlari-ve-cip-fiyatlariyla-bes-yilin-en-hizli-artisi-3797012",
-      "tarih": "2026-12-08T06:19:24.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Petrolde düşüşler hızlandı: Akaryakıta indirim yolu göründü",
@@ -304,6 +298,13 @@
       "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
       "tarih": "2026-12-02T07:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
+      "tarih": "2026-12-02T06:51:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
