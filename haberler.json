@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-09T18:03:13.448Z",
+  "guncelleme": "2026-12-09T18:58:21.908Z",
   "kaynaklar": [
+    "HABER7",
     "ENSONHABER",
     "TRTHABER",
-    "HABER7",
     "YENISAFAK",
     "AA",
     "SABAH",
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı’nda petrol transferi yapan iki tankerde yangın",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nın doğusunda gemiden gemiye ham petrol aktarımı yapan iki tankerde yangın çıktığını bildirdi.",
+      "link": "https://www.haber7.com/dunya/haber/3683564-hurmuz-bogazinda-petrol-transferi-yapan-iki-tankerde-yangin",
+      "tarih": "2026-12-09T18:33:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Gabar’da bugüne kadar üretilen petrol miktarı 75 milyon varili aştı",
       "ozet": "Terörden arındırıldıktan sonra enerji üssüne dönüşen Şırnak Gabar’da toplam üretim 75 milyon varili aştı. 184 kuyuda günlük 84 bin varil üretimle Türkiye’nin petrol ihtiyacının yüzde 8’ini tek başına karşılayan bölge,...",
