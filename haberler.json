@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-09T04:15:56.723Z",
+  "guncelleme": "2026-12-09T05:11:05.405Z",
   "kaynaklar": [
-    "DUNYA",
     "EKONOMIM",
+    "SOZCU",
+    "DUNYA",
     "TRTHABER",
     "HABER7",
     "BLOOMBERGHT",
     "AA",
     "YENISAFAK",
     "STAR",
-    "SOZCU",
     "HABERTURK",
     "CUMHURIYET"
   ],
@@ -26,6 +26,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol fiyatları neden düşmüyor? Stoklar arttı, fiyatlar direniyor",
+      "ozet": "ABD'de petrol ve akaryakıt stoklarının beklentilerin üzerinde artması, küresel petrol fiyatlarında aşağı yönlü baskıyı artırdı. Ancak Orta Doğu'daki çatışmalar ve Hürmüz Boğazı'na ilişkin sevkiyat endişeleri, fiyatlar...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlari-neden-dusmuyor-stoklar-artti-fiyatlar-direniyor-haberi-936295",
+      "tarih": "2026-12-09T05:06:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol fiyatları stok artışlarına rağmen düşüşe karşı dirençli",
+      "ozet": "ABD'de haftalık ham petrol stokları, 1,3 milyon varillik beklentiye karşılık 2,23 milyon varil arttı. Stok verilerinin f...",
+      "link": "https://www.sozcu.com.tr/petrol-fiyatlari-stok-artislarina-ragmen-dususe-karsi-direncli-p387988",
+      "tarih": "2026-12-09T04:59:48.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 9 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-9-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-936291",
+      "tarih": "2026-12-09T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (9 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 9 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç ...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-9-aralik-2026-haberi-850352",
+      "tarih": "2026-12-09T04:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Rus petrolünde 500 bin varillik artış beklentisi: Türk boğazlarında yeni risk",
       "ozet": "Ukrayna'nın rafinerilere yönelik saldırıları Rusya'nın ham petrol ihracatını artırmasına yol açıyor. Aralık ayında günlük 500 bin varile ulaşabileceği belirtilen ihracat artışı, Türk boğazlarındaki tanker trafiği açıs...",
@@ -276,27 +304,6 @@
       "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
       "tarih": "2026-12-02T07:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta yeni zam geliyor! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 2 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-yeni-zam-geliyor-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-2-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561256",
-      "tarih": "2026-12-02T06:51:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: LPG'de beklenen indirim belli oldu",
-      "ozet": "Enerji fiyatlarındaki gerilemenin ardından LPG fiyatlarında indirim beklentisi gündeme geldi. Çarşamba günü pompaya yansıması beklenen indirimin ardından üç büyük ildeki akaryakıt fiyatlarının da değişmesi bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-lpg-de-beklenen-indirim-belli-oldu-2560987",
-      "tarih": "2026-12-01T08:57:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2560900",
-      "tarih": "2026-12-01T06:24:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
