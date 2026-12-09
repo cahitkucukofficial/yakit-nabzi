@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-09T12:32:17.070Z",
+  "guncelleme": "2026-12-09T13:27:20.536Z",
   "kaynaklar": [
+    "HABER7",
+    "ENSONHABER",
     "YENISAFAK",
     "AA",
     "SABAH",
-    "HABER7",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "SOZCU",
@@ -23,6 +24,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "47 yıl sonra ilk kez tehlikede! İran'ın en çok petrol sattığı ülkeler açıklandı!",
+      "ozet": "CIA direktörü John Ratcliffe, İran'ın 2027 yılında petrol satamayacağını iddia etmesinin ardından İran'dan en çok petrol satın alan ülkeler de merak konusu oldu.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683503-47-yil-sonra-ilk-kez-tehlikede-iranin-en-cok-petrol-sattigi-ulkeler-aciklandi",
+      "tarih": "2026-12-09T13:22:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Enerjide tam bağımsızlık hamlesi büyüyor: Gabar’da rekor rakamlar peş peşe geldi!",
+      "ozet": "T.C. İletişim Başkanlığı, resmi X hesabından yaptığı açıklamada, Cumhurbaşkanı Recep Tayyip Erdoğan’ın liderliğinde Gabar’da bugüne kadar üretilen petrolün 75 milyon varili aştığını ve günlük üretimin 84 bin varile ul...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683500-enerjide-tam-bagimsizlik-hamlesi-buyuyor-gabarda-rekor-rakamlar-pes-pese-geldi",
+      "tarih": "2026-12-09T13:11:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Gabar’da bugüne kadar üretilen petrol miktarı 75 milyon varili aştı",
+      "ozet": "Terörden arındırıldıktan sonra enerji üssüne dönüşen Şırnak Gabar’da toplam üretim 75 milyon varili aştı. 184 kuyuda günlük 84 bin varil üretimle Türkiye’nin petrol ihtiyacının yüzde 8’ini tek başına karşılayan bölge,...",
+      "link": "https://www.ensonhaber.com/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti-h1589649",
+      "tarih": "2026-12-09T13:00:09.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "700-800 bin TL bandında alınabilecek ikinci el araçlar sıralandı: 500 bin kilometreyi baş ağrıtmadan deviriyor",
       "ozet": "İkinci el otomobil piyasasında fiyatların yüksek seyretmesi, araç almak isteyen vatandaşları daha ekonomik seçeneklere yönlendiriyor. Yaklaşık 700 bin TL bütçeyle otomobil sahibi olmak isteyenler ise düşük bakım maliy...",
@@ -129,13 +151,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Motorine 5,60 TL indirim",
-      "ozet": "Motorinin litre fiyatında gece yarısından itibaren geçerli olmak üzere 5,60 lira indirim yapıldı. İndirimin ardından lit...",
-      "link": "https://www.sozcu.com.tr/motorine-560-lira-indirim-litresi-90-liranin-altina-indi-p387646",
-      "tarih": "2026-12-08T07:47:08.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Brent petrolün varili 89,69 dolara geriledi",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, bugün saat 09.20 itibarıyla kapanışa göre yaklaşık yüzde 0,22 azalarak 89,69 dolara geriledi. Batı Teksas türü (WTI) ham petrolün ocak vadeli varil fiyatı ise 81,31 dolar oldu.",
       "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varil-fiyati-8969-dolara-geriledi-4881062",
@@ -154,20 +169,6 @@
       "ozet": "Küresel petrol arzının artacağı beklentisi, Hürmüz Boğazı'ndaki tanker saldırıları ve sevkiyat risklerine ağır bastı. Br...",
       "link": "https://www.sozcu.com.tr/tanker-saldirilarina-ragmen-brent-petrol-90-dolarin-altina-indi-p387681",
       "tarih": "2026-12-08T05:39:54.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıtta dev indirim: İşte güncel motorin ve benzin fiyatları",
-      "ozet": "Akaryakıt ürünlerinden motorinin litre fiyatına gece yarısından itibaren 5,72 TL indirim yapıldı. İndirimin ardından motorinin litresi İstanbul'da 85,5 TL'ye, Ankara'da 86,92 TL'ye, İzmir'de 87,23 TL'ye, doğu illerind...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/son-dakika-akaryakitta-dev-indirim-iste-guncel-fiyatlar-4881017",
-      "tarih": "2026-12-08T05:18:21.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrol 90 doların altına indi",
-      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırılar sürmesine rağmen petrol fiyatları üst üste dördüncü işlem gününde gerile...",
-      "link": "https://www.sozcu.com.tr/hurmuzdeki-saldirilara-ragmen-brent-petrol-90-dolarin-altina-indi-p387658",
-      "tarih": "2026-12-08T03:43:46.000Z",
       "kaynak": "SOZCU"
     },
     {
