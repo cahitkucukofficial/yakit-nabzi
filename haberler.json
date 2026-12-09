@@ -1,17 +1,15 @@
 {
-  "guncelleme": "2026-12-09T07:56:30.750Z",
+  "guncelleme": "2026-12-09T08:51:38.220Z",
   "kaynaklar": [
+    "HABER7",
+    "EKONOMIM",
     "YENISAFAK",
     "BLOOMBERGHT",
     "TRTHABER",
     "CUMHURIYET",
-    "HABER7",
-    "ENSONHABER",
-    "EKONOMIM",
     "SOZCU",
     "AA",
-    "STAR",
-    "HABERTURK"
+    "STAR"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +24,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Fosil yakıtın tahtı sallanıyor: Avrupa’da elektrikli araçlar benzin ve dizeli geçti!",
+      "ozet": "IEA Başkanı Fatih Birol, Orta Doğu’daki savaş sonrası elektrifikasyonun enerji güvenliği politikasına dönüştüğünü ve COP31’de 80’i aşkın ülkenin desteğiyle payın yüzde 33,2’ye çıkacağını açıkladı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683426-fosil-yakitin-tahti-sallaniyor-avrupada-elektrikli-araclar-benzin-ve-dizeli-gecti",
+      "tarih": "2026-12-09T08:50:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Morgan Stanley ve EIA'dan petrol fiyatlarına aşağı yönlü revizyon",
+      "ozet": "Küresel petrol piyasasında arz fazlası beklentisi, 2027 yılına ilişkin fiyat tahminlerini aşağı çekti. Morgan Stanley ilk çeyrek için Brent petrol beklentisini 95 dolara, ABD Enerji Enformasyon İdaresi ise yıllık orta...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/morgan-stanley-ve-eiadan-petrol-fiyatlarina-asagi-yonlu-revizyon-haberi-936355",
+      "tarih": "2026-12-09T08:20:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
       "ozet": "Brent petrolün varil fiyatı 90,61 dolara gerilerken küresel piyasalarda arz fazlası endişesi güç kazandı. Fed'in faiz kararı ve Orta Doğu'daki petrol akışına ilişkin gelişmeler fiyatların seyrinde belirleyici olacak.",
@@ -62,20 +74,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Yeni Corolla elektrikli mi olacak: Toyota kararını açıkladı",
-      "ozet": "Toyota, yeni nesil Corolla'nın tamamen elektrikli olmayacağını, fiyatı erişilebilir tutmak için hibrit ve benzinli motor seçenekleriyle sunulacağını açıkladı.",
-      "link": "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
-      "tarih": "2026-12-09T06:29:32.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Hakan Güldağ ve Ali Ağaoğlu değerlendirdi: Ekonomide riskler ve yeni dengeler",
-      "ozet": "Nasıl Bir Ekonomi TV YouTube kanalında yayınlanan Şans Sohbetleri programında değerlendirmelerde bulunan Ekonomi Gazetesi Yönetim Kurulu Başkanı Hakan Güldağ ve Finansal Danışman Ali Ağaoğlu gündemdeki son gelişmeleri...",
-      "link": "https://www.ekonomim.com/ekonomi/hakan-guldag-ve-ali-agaoglu-degerlendirdi-ekonomide-riskler-ve-yeni-dengeler-haberi-936313",
-      "tarih": "2026-12-09T06:19:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzin fiyatlarının en çok yükseldiği ülkeler açıklandı! ilk sırada yüzde 105 arttı!",
       "ozet": "ABD-İran savaşından sonra petrol fiyatlarının en fazla yükseldiği ülkeler açıklandı. İlk sıradaki ülkede Yüzde 105 oranındaki artış yaşandı...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3683148-benzin-fiyatlarinin-en-cok-yukseldigi-ulkeler-aciklandi-ilk-sirada-yuzde-105-artti",
@@ -95,13 +93,6 @@
       "link": "https://www.bloomberght.com/petrolde-yeniden-90-dolar-testi-3797093",
       "tarih": "2026-12-09T05:57:53.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Bessent'ten İran'a sert mesaj: Ekonomi 100 günde çöktü, yüzde 25 daralma bekleniyor",
-      "ozet": "ABD Hazine Bakanı Scott Bessent, İran'a yönelik ekonomik baskı kampanyasının ilk 100 gününde ülkenin petrol gelirlerinin çöktüğünü bildirdi.",
-      "link": "https://www.ekonomim.com/dunya/bessentten-irana-sert-mesaj-ekonomi-100-gunde-coktu-yuzde-25-daralma-bekleniyor-haberi-936306",
-      "tarih": "2026-12-09T05:54:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol fiyatları stok artışlarına rağmen düşüşe karşı dirençli",
@@ -147,24 +138,10 @@
     },
     {
       "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
-      "ozet": "Rusya'da petrol rafinerilerinin devre dışı kalması nedeniyle akaryakıt tedarikinde yaşanan sorunlar devam ederken bazı bölgelerde benzin satışına yeniden kısıtlamalar getirildi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/rusya-kis-sezonuna-akaryakit-arzindaki-sikintilarla-girdi/4151524",
-      "tarih": "2026-12-08T08:51:58.000Z",
-      "kaynak": "AA"
-    },
-    {
-      "baslik": "Rusya kış sezonuna akaryakıt arzındaki sıkıntılarla girdi",
       "ozet": "Dünyanın en büyük petrol üreticilerinden Rusya'da Ukrayna'nın petrol rafinerilerine yönelik saldırılarının ardından orta...",
       "link": "https://www.sozcu.com.tr/rusya-kis-sezonuna-akaryakit-arzindaki-sikintilarla-girdi-p387773",
       "tarih": "2026-12-08T08:38:17.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Syngenta'da bin kişilik işten çıkarma planı",
-      "ozet": "Syngenta, mazot ve gübre maliyetlerindeki artışın çiftçi talebini zayıflatması üzerine dünya genelinde çalışan sayısını yaklaşık yüzde 2 azaltmayı planlıyor.",
-      "link": "https://www.bloomberght.com/syngentada-bin-kisilik-isten-cikarma-plani-3797032",
-      "tarih": "2026-12-08T07:49:47.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Motorine 5,60 TL indirim",
@@ -179,13 +156,6 @@
       "link": "https://www.yenisafak.com/ekonomi/brent-petrolun-varil-fiyati-8969-dolara-geriledi-4881062",
       "tarih": "2026-12-08T07:11:24.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Küresel piyasalarda karışık seyir",
-      "ozet": "Küresel piyasalar, teknoloji hisselerinde görülen satış baskısının hafiflemesinin yanı sıra tahvil faizleri ve petrol fiyatlarındaki gerilemenin etkisiyle karışık bir seyir izliyor",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-piyasalar-karisik-seyrediyor-3933186",
-      "tarih": "2026-12-08T06:58:51.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
