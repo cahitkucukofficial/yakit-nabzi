@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-10T01:24:24.961Z",
+  "guncelleme": "2026-12-10T02:19:33.599Z",
   "kaynaklar": [
+    "BIRGUN",
     "TRTHABER",
     "HABER7",
     "YENISAFAK",
@@ -23,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Trakya'da petrol kuşatması",
+      "ozet": "Çevre Bakanlığı, halkın tüm itirazlarına rağmen Opet’in Tekirdağ Marmaraereğlisi’ndeki depolama tesisini büyütme projesine \"ÇED olumlu\" kararı verdi. Toplam tank sayısını 306’ya, kapasiteyi ise 3,1 milyon metreküpe çı...",
+      "link": "https://www.birgun.net/haber/trakya-da-petrol-kusatmasi-751136",
+      "tarih": "2026-12-10T02:00:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda ham petrol transferi yapan 2 tankerde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin ham petrol transferi sırasında şiddetli patlama ve yangına maruz kaldığını duyurdu.",
