@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-10T21:37:39.986Z",
+  "guncelleme": "2026-12-10T22:32:47.454Z",
   "kaynaklar": [
+    "ENSONHABER",
     "EKONOMIM",
     "HABER7",
     "YENISAFAK",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzine 2,10 lira zam: Litresi 75 lirayı aştı",
+      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 2 lira 10 kuruş zam yapıldı. Benzin fiyatları birçok kentte 75 liranın üzerine çıktı.",
+      "link": "https://www.ensonhaber.com/benzine-210-lira-zam-litresi-75-lirayi-asti-h1590123",
+      "tarih": "2026-12-10T22:09:21.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Şişecam'da toplu sözleşme süreci başladı: Binlerce işçinin gözü görüşmede",
       "ozet": "Şişecam, Soda ve Kromsan fabrikaları ile Tuz İşletmesi'nde çalışan binlerce işçiyi ilgilendiren toplu iş sözleşmesi süreci başladı. Şirket, Petrol-İş Sendikası ile 22. Dönem Toplu İş Sözleşmesi görüşmelerinin 10 Aralı...",
@@ -177,13 +185,6 @@
       "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-24-milyon-varil-artti-4881708",
       "tarih": "2026-12-10T05:18:31.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Trakya'da petrol kuşatması",
-      "ozet": "Çevre Bakanlığı, halkın tüm itirazlarına rağmen Opet’in Tekirdağ Marmaraereğlisi’ndeki depolama tesisini büyütme projesine \"ÇED olumlu\" kararı verdi. Toplam tank sayısını 306’ya, kapasiteyi ise 3,1 milyon metreküpe çı...",
-      "link": "https://www.birgun.net/haber/trakya-da-petrol-kusatmasi-751136",
-      "tarih": "2026-12-10T02:00:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "700-800 bin TL bandında alınabilecek ikinci el araçlar sıralandı: 500 bin kilometreyi baş ağrıtmadan deviriyor",
