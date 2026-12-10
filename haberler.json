@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-10T08:45:39.252Z",
+  "guncelleme": "2026-12-10T09:40:44.180Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "DUNYA",
     "SOZCU",
     "ENSONHABER",
     "BIRGUN",
-    "DUNYA",
     "YENISAFAK",
     "CUMHURIYET",
     "BLOOMBERGHT",
-    "HABER7",
     "AA"
   ],
   "beklenti": {
@@ -20,21 +20,16 @@
       "direction": "artis",
       "amount": 2.1,
       "tarih": "2026-12-11",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-11"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
-          "tarih": "2026-12-11"
-        },
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
           "tarih": "2026-12-11"
         }
       ],
@@ -56,6 +51,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Vergi kaçırıldığı iddiasıyla kayyum atanan dev LPG tesisleri satıldı",
+      "ozet": "TMSF'nin, vergi kaçırıldığı gerekçesiyle el konulmasının ardından kayyum olarak atandığı Pet Gaz AŞ bünyesindeki dev \"Pet Gaz LPG Depolama Tesisleri\"nin satışı için açtığı ihalede teklifler alındı. Sektör kaynakları, ...",
+      "link": "https://www.ekonomim.com/ekonomi/vergi-kacirildigi-iddiasiyla-kayyum-atanan-dev-lpg-tesisleri-satildi-haberi-936660",
+      "tarih": "2026-12-10T09:19:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol piyasasında dengeler değişiyor: Çin'de tarihi düşüş beklentisi",
+      "ozet": "Dünyanın en büyük ham petrol ithalatçısı Çin'de talebin bu yıl yüzde 8 azalarak tarihi bir düşüş kaydetmesi bekleniyor. Çinli enerji devi Sinopec, elektrikli ulaşıma geçişin yakıt tüketimi üzerindeki etkilerine dikkat...",
+      "link": "https://www.dunya.com/ekonomi/petrol-piyasasinda-dengeler-degisiyor-cinde-tarihi-dusus-beklentisi-haberi-850540",
+      "tarih": "2026-12-10T09:16:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
       "ozet": "Benzin fiyatlarındaki artış elektrikli otomobillere olan ilgiyi artırırken, küresel pazarda yılın en iyi modelleri açıkl...",
@@ -153,13 +162,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin fiyatlarına zam bekleniyor! Sektör kaynakları duyurdu",
-      "ozet": "Sektör kaynaklarına göre benzinin litre fiyatına 11 Aralık Cuma günü 2,10 TL zam bekleniyor. Artış uygulanırsa İstanbul’da benzin 74,70–74,90 TL aralığına çıkacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
-      "tarih": "2026-12-10T06:00:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "ING'den 2027 tahmini: Altın, gümüş ve petrolde yön ne olacak?",
@@ -264,13 +266,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 3 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-zam-lpg-ye-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-3-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561559",
       "tarih": "2026-12-03T06:39:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında yeni zam beklentisi: ÖTV artışıyla başlayan yükseliş sürecek",
-      "ozet": "Hafta başında ÖTV düzenlemesiyle zamlanan motorinin litre fiyatına bu hafta ikinci kez zam yapılması bekleniyor. Yeni zammın gece yarısından itibaren pompaya yansımasıyla birlikte akaryakıt fiyatlarında yeniden yüksel...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-yeni-zam-beklentisi-otv-artisiyla-baslayan-yukselis-surecek-2561282",
-      "tarih": "2026-12-02T07:56:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
