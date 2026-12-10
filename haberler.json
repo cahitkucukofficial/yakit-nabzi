@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-10T15:11:42.462Z",
+  "guncelleme": "2026-12-10T16:06:47.451Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
-    "EKONOMIM",
     "AA",
     "HABERTURK",
     "BIRGUN",
-    "YENISAFAK",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -51,6 +51,20 @@
   },
   "haberler": [
     {
+      "baslik": "Barış Soydan: Altın fiyatları bu rakamı çok hızlı bir şekilde geçer",
+      "ozet": "Barış Soydan, altın fiyatlarındaki sert düşüşün ardından merkez bankalarının alımlarına, petrol fiyatlarına ve Fed'in faiz politikasına işaret ederek 2027 yılına ilişkin beklentilerini paylaştı.",
+      "link": "https://www.ekonomim.com/ekonomi/baris-soydan-altin-fiyatlari-bu-rakami-cok-hizli-bir-sekilde-gecer-haberi-936764",
+      "tarih": "2026-12-10T15:55:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
+      "ozet": "Akdeniz ve Karadeniz’in LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri’nin satış ihalesini Saytek Enerji kazandı. Geri dönüşüm, sağlık ve enerji sektörlerinde faaliyet gösteren Saytek, yeni yatırımıyla ulu...",
+      "link": "https://www.yenisafak.com/ekonomi/saytek-enerjiden-33-milyar-liralik-enerji-yatirimi-4881921",
+      "tarih": "2026-12-10T15:12:19.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
@@ -84,13 +98,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/ab-bu-yil-enerjiye-160-milyar-avro-fazladan-odeme-yapti/4154533",
       "tarih": "2026-12-10T12:47:45.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Sondajda sürpriz sonuç, petrol yerine doğal gaz bulundu",
-      "ozet": "Endonezya'da 18,9 milyon varillik petrol potansiyelini araştırmak amacıyla başlatılan sondaj çalışmalarında beklenenden daha yüksek miktarda doğal gaz tespit edildi. Batı Cava eyaletindeki Indramayu bölgesinde yürütül...",
-      "link": "https://www.ekonomim.com/dunya/sondajda-surpriz-sonuc-petrol-yerine-dogal-gaz-bulundu-haberi-936710",
-      "tarih": "2026-12-10T12:27:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Saytek Enerji, TMSF'nin Pet Gaz LPG Depolama Tesisleri ihalesini 3,3 milyar liralık teklifle kazandı",
