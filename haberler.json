@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-10T09:40:44.180Z",
+  "guncelleme": "2026-12-10T10:35:50.914Z",
   "kaynaklar": [
+    "SOZCU",
+    "HABERTURK",
     "EKONOMIM",
     "DUNYA",
-    "SOZCU",
-    "ENSONHABER",
     "BIRGUN",
     "YENISAFAK",
     "CUMHURIYET",
@@ -52,6 +52,27 @@
   },
   "haberler": [
     {
+      "baslik": "Türkiye'nin dev akaryakıt şirketi milyarlarca liraya satıldı",
+      "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış iha...",
+      "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
+      "tarih": "2026-12-10T10:18:38.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti",
+      "link": "https://www.haberturk.com/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-3933894",
+      "tarih": "2026-12-10T09:51:57.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Çin'de petrol talebindeki rekor düşüş yapısal kırılmaya mı işaret ediyor?",
+      "ozet": "Çin'de petrol talebi, savaşın yarattığı kesinti ile ikame etkisinin birleşmesiyle tarihin en sert daralmasına yöneldi. Sinopec'e bağlı araştırma enstitüsünün projeksiyonuna göre tüketim bu yıl yaklaşık yüzde 8 geriley...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/cinde-petrol-talebindeki-rekor-dusus-yapisal-kirilmaya-mi-isaret-ediyor-haberi-936670",
+      "tarih": "2026-12-10T09:47:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Vergi kaçırıldığı iddiasıyla kayyum atanan dev LPG tesisleri satıldı",
       "ozet": "TMSF'nin, vergi kaçırıldığı gerekçesiyle el konulmasının ardından kayyum olarak atandığı Pet Gaz AŞ bünyesindeki dev \"Pet Gaz LPG Depolama Tesisleri\"nin satışı için açtığı ihalede teklifler alındı. Sektör kaynakları, ...",
       "link": "https://www.ekonomim.com/ekonomi/vergi-kacirildigi-iddiasiyla-kayyum-atanan-dev-lpg-tesisleri-satildi-haberi-936660",
@@ -73,20 +94,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Benzine zam geliyor: Fiyatı 75 lirayı geçecek",
-      "ozet": "Petrol fiyatlarındaki dalgalanmayla birlikte akaryakıt ürünlerinden benzinin fiyatının bu gece yarısından itibaren 2 lira 10 kuruş artması bekleniyor. Fiyat güncellemesiyle birlikte benzin litresi, Ankara ve İzmir'de ...",
-      "link": "https://www.ensonhaber.com/benzine-zam-geliyor-fiyati-75-lirayi-gececek-h1589909",
-      "tarih": "2026-12-10T08:21:56.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Hürmüz endişesi petrol fiyatlarını yükseltti",
-      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırıların enerji ihracatını aksatabileceği endişeleriyle petrol fiyatları yükseldi. Uluslararası piyasalarda şubat vadeli Brent petrol, bugün saat 09.56 itibarıyla önceki kapanı...",
-      "link": "https://www.ensonhaber.com/hurmuz-endisesi-petrol-fiyatlarini-yukseltti-h1589900",
-      "tarih": "2026-12-10T07:57:17.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
       "baslik": "10 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
       "ozet": "10 Aralık 2026 Perşembe günü benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzine 2 lira 10 kuruş zam yapılmasının beklendiği günde İstanbul, Ankara ve İzmir'deki güncel akaryakı...",
       "link": "https://www.birgun.net/haber/10-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-751217",
@@ -99,13 +106,6 @@
       "link": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
       "tarih": "2026-12-10T07:50:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Japon şirketlerinin 2027 yılına ilişkin en büyük endişesi: Petrol fiyatları",
-      "ozet": "Japon şirketlerinin 2027 mali yılına ilişkin en büyük endişesi Orta Doğu'daki savaş ve petrol fiyatları oldu. Enerji maliyetlerindeki artış şirketlerin kârlılığını tehdit ederken faiz artışları ve döviz kuru ikinci pl...",
-      "link": "https://www.dunya.com/ekonomi/japon-sirketlerinin-2027-yilina-iliskin-en-buyuk-endisesi-petrol-fiyatlari-haberi-850518",
-      "tarih": "2026-12-10T07:34:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Vergi kaçırma iddiasıyla kayyum atanmıştı: Dev LPG tesisleri satıldı",
