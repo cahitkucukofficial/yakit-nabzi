@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-10T18:52:13.578Z",
+  "guncelleme": "2026-12-10T19:47:24.576Z",
   "kaynaklar": [
-    "HABER7",
     "EKONOMIM",
+    "HABER7",
     "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
@@ -52,6 +52,13 @@
   },
   "haberler": [
     {
+      "baslik": "Şişecam'da toplu sözleşme süreci başladı: Binlerce işçinin gözü görüşmede",
+      "ozet": "Şişecam, Soda ve Kromsan fabrikaları ile Tuz İşletmesi'nde çalışan binlerce işçiyi ilgilendiren toplu iş sözleşmesi süreci başladı. Şirket, Petrol-İş Sendikası ile 22. Dönem Toplu İş Sözleşmesi görüşmelerinin 10 Aralı...",
+      "link": "https://www.ekonomim.com/sirketler/sisecamda-toplu-sozlesme-sureci-basladi-binlerce-iscinin-gozu-gorusmede-haberi-936783",
+      "tarih": "2026-12-10T19:02:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Finans devinden 2027 emtia tahmini: Altın, gümüş ve petrol ne olacak?",
       "ozet": "ING Global, 2027'de altının 4.500 dolara, gümüşün 54 dolara yükselmesini, Brent petrolün ise yılın son çeyreğinde 70 dolara gerilemesini bekliyor.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak",
@@ -85,13 +92,6 @@
       "link": "https://www.sozcu.com.tr/akaryakitta-tabelalar-degisiyor-tarih-verildi-p388352",
       "tarih": "2026-12-10T14:13:55.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD'de enflasyon beklentilere paralel gerçekleşti",
-      "ozet": "ABD'de kasım ayında tüketici fiyatları, petrol fiyatlarındaki düşüşün etkisiyle aylık bazda yüzde 0,1 gerilerken yıllık enflasyon yüzde 3,7 oldu. Fed'in para politikası açısından yakından takip edilen çekirdek enflasy...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-enflasyon-beklentilere-paralel-gerceklesti-haberi-936733",
-      "tarih": "2026-12-10T13:41:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Türkiye'nin dev akaryakıt şirketi el değiştirdi! Satış rakamı dudak uçuklattı",
@@ -211,13 +211,6 @@
       "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-24-milyon-varil-artti-4881708",
       "tarih": "2026-12-10T05:18:31.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol arz fazlası beklentisiyle dengelendi",
-      "ozet": "Petrol fiyatları, çarşamba günkü düşüşün ardından yatay seyretti. Körfez'den ham petrol ihracatının sürmesi ve 2027'de arz fazlası beklentisi, Orta Doğu'da tankerlere yönelik saldırıların fiyatlar üzerindeki etkisini ...",
-      "link": "https://www.bloomberght.com/petrol-arz-fazlasi-beklentisiyle-dengelendi-3797222",
-      "tarih": "2026-12-10T04:58:01.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Trakya'da petrol kuşatması",
