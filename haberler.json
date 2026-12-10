@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T20:42:33.598Z",
+  "guncelleme": "2026-12-10T21:37:39.986Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABER7",
@@ -16,40 +16,13 @@
       "expected": false
     },
     "benzin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 2.1,
-      "tarih": "2026-12-11",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-11"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
-          "tarih": "2026-12-11"
-        }
-      ],
-      "kaynakBaslik": "Benzine zam geliyor: Bu gece bekleniyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214"
+      "expected": false
     },
     "lpg": {
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: Bu gece yarısından itibaren devreye girecek",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-depoyu-dolduracaklar-dikkat-bu-gece-yarisindan-itibaren-devreye-girecek-4881742",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-10T06:51:22.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
       "baslik": "Şişecam'da toplu sözleşme süreci başladı: Binlerce işçinin gözü görüşmede",
@@ -64,13 +37,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak",
       "tarih": "2026-12-10T16:47:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Barış Soydan: Altın fiyatları bu rakamı çok hızlı bir şekilde geçer",
-      "ozet": "Barış Soydan, altın fiyatlarındaki sert düşüşün ardından merkez bankalarının alımlarına, petrol fiyatlarına ve Fed'in faiz politikasına işaret ederek 2027 yılına ilişkin beklentilerini paylaştı.",
-      "link": "https://www.ekonomim.com/ekonomi/baris-soydan-altin-fiyatlari-bu-rakami-cok-hizli-bir-sekilde-gecer-haberi-936764",
-      "tarih": "2026-12-10T15:55:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
