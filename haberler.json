@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-10T22:32:47.454Z",
+  "guncelleme": "2026-12-10T23:27:55.104Z",
   "kaynaklar": [
-    "ENSONHABER",
     "EKONOMIM",
+    "ENSONHABER",
     "HABER7",
     "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
     "AA",
     "HABERTURK",
-    "BIRGUN",
-    "BLOOMBERGHT"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzine zam geldi: Litresi 75 TL'yi aştı",
+      "ozet": "Akaryakıt fiyatlarında tabela bir kez daha değişirken gece yarısından itibaren benzinin litre fiyatına 2 lira 10 kuruş zam yapıldı.",
+      "link": "https://www.ekonomim.com/ekonomi/benzine-zam-geldi-litresi-75-tlyi-asti-haberi-936827",
+      "tarih": "2026-12-10T22:55:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Benzine 2,10 lira zam: Litresi 75 lirayı aştı",
       "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 2 lira 10 kuruş zam yapıldı. Benzin fiyatları birçok kentte 75 liranın üzerine çıktı.",
@@ -150,13 +156,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-depoyu-dolduracaklar-dikkat-bu-gece-yarisindan-itibaren-devreye-girecek-4881742",
       "tarih": "2026-12-10T06:51:22.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti.",
-      "link": "https://www.bloomberght.com/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-3797236",
-      "tarih": "2026-12-10T06:30:08.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
