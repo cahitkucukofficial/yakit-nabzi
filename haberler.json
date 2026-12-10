@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-10T05:04:57.204Z",
+  "guncelleme": "2026-12-10T06:00:07.621Z",
   "kaynaklar": [
+    "SABAH",
+    "SOZCU",
     "EKONOMIM",
+    "AA",
+    "YENISAFAK",
+    "BLOOMBERGHT",
     "DUNYA",
     "BIRGUN",
     "TRTHABER",
     "HABER7",
-    "YENISAFAK",
-    "AA",
-    "SABAH",
-    "BLOOMBERGHT",
-    "CUMHURIYET",
-    "SOZCU"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +26,55 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD'nin ticari ham petrol stokları arttı",
+      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), ülkenin ha petrol stoklarına yönelik verileri paylaştı. Ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 2 milyon 400 bin varil arttı.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/abdnin-ticari-ham-petrol-stoklari-artti-7719190",
+      "tarih": "2026-12-10T05:50:51.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "ING'den 2027 tahmini: Altın, gümüş ve petrolde yön ne olacak?",
+      "ozet": "ING Global, 2027'nin son çeyreğinde altının ons fiyatının 4.500 dolara, gümüşün ise 54 dolara yükselmesini bekliyor. Ban...",
+      "link": "https://www.sozcu.com.tr/ingden-2027-tahmini-altin-gumus-ve-petrolde-yon-ne-olacak-p388330",
+      "tarih": "2026-12-10T05:48:23.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti.",
+      "link": "https://www.ekonomim.com/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-haberi-936559",
+      "tarih": "2026-12-10T05:47:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi/4153823",
+      "tarih": "2026-12-10T05:45:05.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "ABD'nin ticari ham petrol stokları 2,4 milyon varil arttı",
+      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 2 milyon 400 bin varil arttı.",
+      "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-24-milyon-varil-artti-4881708",
+      "tarih": "2026-12-10T05:18:31.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol fiyatlarında düşüş hızlandı: Fed kararı, stok artışı ve arz fazlası baskısı",
+      "ozet": "Petrol fiyatları, ABD'de ham petrol ve benzin stoklarının beklentilerin üzerinde artması, ABD Merkez Bankasının (Fed) faiz kararının ardından doların güçlenmesi ve 2027 yılında küresel arz fazlası yaşanacağına yönelik...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-dusus-hizlandi-fed-karari-stok-artisi-ve-arz-fazlasi-baskisi-haberi-936551",
+      "tarih": "2026-12-10T05:07:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol arz fazlası beklentisiyle dengelendi",
+      "ozet": "Petrol fiyatları, çarşamba günkü düşüşün ardından yatay seyretti. Körfez'den ham petrol ihracatının sürmesi ve 2027'de arz fazlası beklentisi, Orta Doğu'da tankerlere yönelik saldırıların fiyatlar üzerindeki etkisini ...",
+      "link": "https://www.bloomberght.com/petrol-arz-fazlasi-beklentisiyle-dengelendi-3797222",
+      "tarih": "2026-12-10T04:58:01.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Benzine zam ya da indirim var mı? İşte 10 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -109,13 +158,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
       "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrolde yeniden 90 dolar testi",
-      "ozet": "Tanker saldırılarıyla Brent petrol 90 dolar civarında seyrediyor.",
-      "link": "https://www.bloomberght.com/petrolde-yeniden-90-dolar-testi-3797093",
-      "tarih": "2026-12-09T05:57:53.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Petrol fiyatları stok artışlarına rağmen düşüşe karşı dirençli",
