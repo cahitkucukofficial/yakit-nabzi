@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-10T03:26:49.510Z",
+  "guncelleme": "2026-12-10T04:09:51.059Z",
   "kaynaklar": [
+    "DUNYA",
     "BIRGUN",
     "TRTHABER",
     "HABER7",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol iki haftanın dibinde: ABD'de stok artışı fiyatları aşağı çekti",
+      "ozet": "ABD'de ham petrol ve akaryakıt stoklarının beklentileri aşması, petrol fiyatlarında düşüşü hızlandırdı. Brent petrol 90 doların altına gerilerken Fed'in faiz artırımı ve 2027'de arz fazlası oluşacağı beklentisi piyasa...",
+      "link": "https://www.dunya.com/enerji/petrol-iki-haftanin-dibinde-abdde-stok-artisi-fiyatlari-asagi-cekti-haberi-850479",
+      "tarih": "2026-12-10T03:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Trakya'da petrol kuşatması",
       "ozet": "Çevre Bakanlığı, halkın tüm itirazlarına rağmen Opet’in Tekirdağ Marmaraereğlisi’ndeki depolama tesisini büyütme projesine \"ÇED olumlu\" kararı verdi. Toplam tank sayısını 306’ya, kapasiteyi ise 3,1 milyon metreküpe çı...",
