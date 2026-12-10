@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-10T12:26:09.854Z",
+  "guncelleme": "2026-12-10T13:21:25.168Z",
   "kaynaklar": [
+    "AA",
+    "EKONOMIM",
     "SOZCU",
     "HABERTURK",
-    "EKONOMIM",
     "BIRGUN",
     "YENISAFAK",
     "CUMHURIYET",
@@ -50,6 +51,20 @@
   },
   "haberler": [
     {
+      "baslik": "AB, bu yıl enerjiye 160 milyar avro fazladan ödeme yaptı",
+      "ozet": "Avrupa Birliği (AB) Komisyonunun Enerji ve Konuttan Sorumlu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerjiye 160 milyar avro fazladan ödeme yaptığını söyledi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/ab-bu-yil-enerjiye-160-milyar-avro-fazladan-odeme-yapti/4154533",
+      "tarih": "2026-12-10T12:47:45.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Sondajda sürpriz sonuç, petrol yerine doğal gaz bulundu",
+      "ozet": "Endonezya'da 18,9 milyon varillik petrol potansiyelini araştırmak amacıyla başlatılan sondaj çalışmalarında beklenenden daha yüksek miktarda doğal gaz tespit edildi. Batı Cava eyaletindeki Indramayu bölgesinde yürütül...",
+      "link": "https://www.ekonomim.com/dunya/sondajda-surpriz-sonuc-petrol-yerine-dogal-gaz-bulundu-haberi-936710",
+      "tarih": "2026-12-10T12:27:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Türkiye'nin dev akaryakıt şirketi milyarlarca liraya satıldı",
       "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış iha...",
       "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
@@ -62,20 +77,6 @@
       "link": "https://www.haberturk.com/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-3933894",
       "tarih": "2026-12-10T09:51:57.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Çin'de petrol talebindeki rekor düşüş yapısal kırılmaya mı işaret ediyor?",
-      "ozet": "Çin'de petrol talebi, savaşın yarattığı kesinti ile ikame etkisinin birleşmesiyle tarihin en sert daralmasına yöneldi. Sinopec'e bağlı araştırma enstitüsünün projeksiyonuna göre tüketim bu yıl yaklaşık yüzde 8 geriley...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/cinde-petrol-talebindeki-rekor-dusus-yapisal-kirilmaya-mi-isaret-ediyor-haberi-936670",
-      "tarih": "2026-12-10T09:47:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Vergi kaçırıldığı iddiasıyla kayyum atanan dev LPG tesisleri satıldı",
-      "ozet": "TMSF'nin, vergi kaçırıldığı gerekçesiyle el konulmasının ardından kayyum olarak atandığı Pet Gaz AŞ bünyesindeki dev \"Pet Gaz LPG Depolama Tesisleri\"nin satışı için açtığı ihalede teklifler alındı. Sektör kaynakları, ...",
-      "link": "https://www.ekonomim.com/ekonomi/vergi-kacirildigi-iddiasiyla-kayyum-atanan-dev-lpg-tesisleri-satildi-haberi-936660",
-      "tarih": "2026-12-10T09:19:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
