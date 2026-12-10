@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-10T10:35:50.914Z",
+  "guncelleme": "2026-12-10T11:31:01.829Z",
   "kaynaklar": [
     "SOZCU",
     "HABERTURK",
@@ -8,8 +8,7 @@
     "BIRGUN",
     "YENISAFAK",
     "CUMHURIYET",
-    "BLOOMBERGHT",
-    "AA"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -176,13 +175,6 @@
       "link": "https://www.birgun.net/haber/epdkden-lisans-duzenlemesi-resmi-gazete-de-751188",
       "tarih": "2026-12-10T05:48:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi/4153823",
-      "tarih": "2026-12-10T05:45:05.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "ABD'nin ticari ham petrol stokları 2,4 milyon varil arttı",
