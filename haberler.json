@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-10T13:21:25.168Z",
+  "guncelleme": "2026-12-10T14:16:28.684Z",
   "kaynaklar": [
-    "AA",
-    "EKONOMIM",
     "SOZCU",
+    "EKONOMIM",
+    "AA",
     "HABERTURK",
     "BIRGUN",
     "YENISAFAK",
@@ -51,6 +51,27 @@
   },
   "haberler": [
     {
+      "baslik": "Sürücüler depoları doldurmadan dikkat: Benzine 1 lira 95 kuruş zam geliyor, tarih belli oldu",
+      "ozet": "Petrol ve döviz kurlarındaki yükselişin etkisiyle, akaryakıt fiyatlarında hareketlilik yaşanıyor. Sektör kaynaklarının a...",
+      "link": "https://www.sozcu.com.tr/akaryakitta-tabelalar-degisiyor-tarih-verildi-p388352",
+      "tarih": "2026-12-10T14:13:55.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "ABD'de enflasyon beklentilere paralel gerçekleşti",
+      "ozet": "ABD'de kasım ayında tüketici fiyatları, petrol fiyatlarındaki düşüşün etkisiyle aylık bazda yüzde 0,1 gerilerken yıllık enflasyon yüzde 3,7 oldu. Fed'in para politikası açısından yakından takip edilen çekirdek enflasy...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-enflasyon-beklentilere-paralel-gerceklesti-haberi-936733",
+      "tarih": "2026-12-10T13:41:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Türkiye'nin dev akaryakıt şirketi el değiştirdi! Satış rakamı dudak uçuklattı",
+      "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış iha...",
+      "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
+      "tarih": "2026-12-10T13:37:45.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
       "baslik": "AB, bu yıl enerjiye 160 milyar avro fazladan ödeme yaptı",
       "ozet": "Avrupa Birliği (AB) Komisyonunun Enerji ve Konuttan Sorumlu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerjiye 160 milyar avro fazladan ödeme yaptığını söyledi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/ab-bu-yil-enerjiye-160-milyar-avro-fazladan-odeme-yapti/4154533",
@@ -65,11 +86,11 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Türkiye'nin dev akaryakıt şirketi milyarlarca liraya satıldı",
-      "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış iha...",
-      "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
-      "tarih": "2026-12-10T10:18:38.000Z",
-      "kaynak": "SOZCU"
+      "baslik": "Saytek Enerji, TMSF'nin Pet Gaz LPG Depolama Tesisleri ihalesini 3,3 milyar liralık teklifle kazandı",
+      "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış ihalesini 3,3 milyar liralık teklifle kazandı.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/saytek-enerji-tmsfnin-pet-gaz-lpg-depolama-tesisleri-ihalesini-3-3-milyar-liralik-teklifle-kazandi/4154247",
+      "tarih": "2026-12-10T10:02:17.000Z",
+      "kaynak": "AA"
     },
     {
       "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
@@ -135,13 +156,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Akaryakıtta tabelalar değişiyor: Tarih verildi",
-      "ozet": "Petrol ve döviz kurlarındaki yükselişin etkisiyle, akaryakıt fiyatlarında hareketlilik yaşanıyor. Sektör kaynaklarının a...",
-      "link": "https://www.sozcu.com.tr/akaryakitta-tabelalar-degisiyor-tarih-verildi-p388352",
-      "tarih": "2026-12-10T06:30:09.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti.",
       "link": "https://www.bloomberght.com/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-3797236",
@@ -195,13 +209,6 @@
       "ozet": "İkinci el otomobil piyasasında fiyatların yüksek seyretmesi, araç almak isteyen vatandaşları daha ekonomik seçeneklere yönlendiriyor. Yaklaşık 700 bin TL bütçeyle otomobil sahibi olmak isteyenler ise düşük bakım maliy...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/700-800-bin-tl-bandinda-alinabilecek-ikinci-el-araclar-siralandi-500-bin-kilometreyi-bas-agritmadan-deviriyor-4881525",
       "tarih": "2026-12-09T11:59:18.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
-      "ozet": "Brent petrolün varil fiyatı 90,61 dolara gerilerken küresel piyasalarda arz fazlası endişesi güç kazandı. Fed'in faiz kararı ve Orta Doğu'daki petrol akışına ilişkin gelişmeler fiyatların seyrinde belirleyici olacak.",
-      "link": "https://www.yenisafak.com/ekonomi/petrol-fiyatlarinda-dusus-beklentisi-gozler-fedin-kararinda-4881427",
-      "tarih": "2026-12-09T07:29:40.000Z",
       "kaynak": "YENISAFAK"
     },
     {
