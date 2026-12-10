@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-10T07:50:22.923Z",
+  "guncelleme": "2026-12-10T08:45:39.252Z",
   "kaynaklar": [
     "SOZCU",
+    "ENSONHABER",
+    "BIRGUN",
     "DUNYA",
     "YENISAFAK",
-    "BIRGUN",
     "CUMHURIYET",
     "BLOOMBERGHT",
-    "EKONOMIM",
-    "SABAH",
     "HABER7",
     "AA"
   ],
@@ -29,8 +28,8 @@
       "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
         {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-zam-geliyor-tarih-belli-oldu-haberi-936575",
+          "kaynak": "BIRGUN",
+          "kaynakLink": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
           "tarih": "2026-12-11"
         },
         {
@@ -39,9 +38,9 @@
           "tarih": "2026-12-11"
         }
       ],
-      "kaynakBaslik": "Benzine zam geliyor: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-zam-geliyor-tarih-belli-oldu-haberi-936575"
+      "kaynakBaslik": "Benzine zam geliyor: Bu gece bekleniyor",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214"
     },
     "lpg": {
       "expected": false
@@ -58,11 +57,39 @@
   },
   "haberler": [
     {
-      "baslik": "3 hafta sonra elektrik faturalarında yeni dönem başlıyor: 6,5 milyon aboneyi doğrudan etkileyecek",
-      "ozet": "Yeni yıla 3 hafta kala Enerji Piyasası Düzenleme Kurumu (EPDK) tarafından alınan kararın ayrıntıları netleşti. Düzenleme...",
-      "link": "https://www.sozcu.com.tr/3-hafta-sonra-elektrik-faturalarinda-yeni-donem-basliyor-6-5-milyon-aboneyi-dogrudan-etkileyecek-p388393",
-      "tarih": "2026-12-10T07:48:48.000Z",
+      "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
+      "ozet": "Benzin fiyatlarındaki artış elektrikli otomobillere olan ilgiyi artırırken, küresel pazarda yılın en iyi modelleri açıkl...",
+      "link": "https://www.sozcu.com.tr/dunyanin-en-iyi-5-elektrikli-otomobili-aciklandi-menzilleri-ve-fiyatlari-belli-oldu-p388410",
+      "tarih": "2026-12-10T08:39:10.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzine zam geliyor: Fiyatı 75 lirayı geçecek",
+      "ozet": "Petrol fiyatlarındaki dalgalanmayla birlikte akaryakıt ürünlerinden benzinin fiyatının bu gece yarısından itibaren 2 lira 10 kuruş artması bekleniyor. Fiyat güncellemesiyle birlikte benzin litresi, Ankara ve İzmir'de ...",
+      "link": "https://www.ensonhaber.com/benzine-zam-geliyor-fiyati-75-lirayi-gececek-h1589909",
+      "tarih": "2026-12-10T08:21:56.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Hürmüz endişesi petrol fiyatlarını yükseltti",
+      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırıların enerji ihracatını aksatabileceği endişeleriyle petrol fiyatları yükseldi. Uluslararası piyasalarda şubat vadeli Brent petrol, bugün saat 09.56 itibarıyla önceki kapanı...",
+      "link": "https://www.ensonhaber.com/hurmuz-endisesi-petrol-fiyatlarini-yukseltti-h1589900",
+      "tarih": "2026-12-10T07:57:17.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "10 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "10 Aralık 2026 Perşembe günü benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzine 2 lira 10 kuruş zam yapılmasının beklendiği günde İstanbul, Ankara ve İzmir'deki güncel akaryakı...",
+      "link": "https://www.birgun.net/haber/10-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-751217",
+      "tarih": "2026-12-10T07:53:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Benzine zam geliyor: Bu gece bekleniyor",
+      "ozet": "Bu geceden itibaren geçerli olmak üzere benzine 2 lira 10 kuruş zam yapılması bekleniyor. Söz konusu zammın ardından benzinin litre fiyatı 75 TL'yi geçecek.",
+      "link": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
+      "tarih": "2026-12-10T07:50:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Japon şirketlerinin 2027 yılına ilişkin en büyük endişesi: Petrol fiyatları",
@@ -70,6 +97,13 @@
       "link": "https://www.dunya.com/ekonomi/japon-sirketlerinin-2027-yilina-iliskin-en-buyuk-endisesi-petrol-fiyatlari-haberi-850518",
       "tarih": "2026-12-10T07:34:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Vergi kaçırma iddiasıyla kayyum atanmıştı: Dev LPG tesisleri satıldı",
+      "ozet": "Vergi kaçırıldığı iddiaları üzerine kayyumun atandığı Pet Gaz AŞ bünyesindeki LPG depolama tesisleri satıldı. İhalenin kazananı Saytek Enerji oldu. Muhammen bedeli 3 milyar 210 milyon TL olan tesisler için 3,3 milyar ...",
+      "link": "https://www.birgun.net/haber/vergi-kacirma-iddiasiyla-kayyum-atanmisti-dev-lpg-tesisleri-satildi-751206",
+      "tarih": "2026-12-10T07:28:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Elektrik faturalarında yeni dönem başlıyor: Milyonlarca abone etkilenecek",
@@ -114,20 +148,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Hindistan, düşük sigorta maliyetiyle petrol transferinde öne çıkıyor",
-      "ozet": "Hindistan, Orta Doğu açıklarında artan güvenlik risklerinin ardından gemiden gemiye petrol transferlerini kendi kıyılarına çekmeyi amaçlıyor. Batı kıyısının savaş riski taşıyan bölgelerin dışında kalması, sigorta mali...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/hindistan-dusuk-sigorta-maliyetiyle-petrol-transferinde-one-cikiyor-haberi-936581",
-      "tarih": "2026-12-10T06:28:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Benzine zam geliyor: Tarih belli oldu",
-      "ozet": "Akaryakıt fiyatlarında indirimlerin ardından yeniden zam beklentisi gündeme geldi. Benzinin litre fiyatına, cuma günü saat 00.01'den itibaren geçerli olmak üzere 2 lira 10 kuruş artış yapılması öngörülüyor.",
-      "link": "https://www.ekonomim.com/ekonomi/benzine-zam-geliyor-tarih-belli-oldu-haberi-936575",
-      "tarih": "2026-12-10T06:16:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
@@ -135,32 +155,11 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Dev bankadan altın, petrol ve gümüş tahmini! 2027'de emtia piyasasında dengeler değişiyor: Hangi ürün yükselecek, hangisi düşecek?",
-      "ozet": "ING Global, 2027 yılı emtia piyasalarına ilişkin beklentilerini açıkladı. Banka, değerli metallerde yükseliş, enerji ve tarım ürünlerinde ise ağırlıklı olarak düşüş öngördü. Tahminlere göre ons altın yılın son çeyreği...",
-      "link": "https://www.ekonomim.com/emtia/dev-bankadan-altin-petrol-ve-gumus-tahmini-2027de-emtia-piyasasinda-dengeler-degisiyor-hangi-urun-yukselecek-hangisi-dusecek-haberi-936569",
-      "tarih": "2026-12-10T06:02:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "EPDK 35 lisans verdi, 17 lisansı sona erdirdi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik ve petrol piyasalarında 35 lisans verirken, elektrik ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 17 lisansı sona erdirdi, 1 lisansı iptal etti...Devamı için ...",
-      "link": "https://www.sabah.com.tr/ekonomi/epdk-35-lisans-verdi-17-lisansi-sona-erdirdi-7719197",
-      "tarih": "2026-12-10T06:00:05.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Benzin fiyatlarına zam bekleniyor! Sektör kaynakları duyurdu",
       "ozet": "Sektör kaynaklarına göre benzinin litre fiyatına 11 Aralık Cuma günü 2,10 TL zam bekleniyor. Artış uygulanırsa İstanbul’da benzin 74,70–74,90 TL aralığına çıkacak.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
       "tarih": "2026-12-10T06:00:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları arttı",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), ülkenin ha petrol stoklarına yönelik verileri paylaştı. Ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 2 milyon 400 bin varil arttı.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/abdnin-ticari-ham-petrol-stoklari-artti-7719190",
-      "tarih": "2026-12-10T05:50:51.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "ING'den 2027 tahmini: Altın, gümüş ve petrolde yön ne olacak?",
@@ -210,13 +209,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/700-800-bin-tl-bandinda-alinabilecek-ikinci-el-araclar-siralandi-500-bin-kilometreyi-bas-agritmadan-deviriyor-4881525",
       "tarih": "2026-12-09T11:59:18.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "ABD Enerji Enformasyon İdaresi, petrol fiyatı tahminlerini aşağı yönlü revize etti",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), Orta Doğu'dan petrol ihracatının toparlanması ve küresel petrol stoklarındaki artışın gelecek yıl da süreceği beklentisiyle petrol fiyatı tahminlerinde aşağı yönlü revizyona gitti.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/abd-enerji-enformasyon-idaresi-petrol-fiyati-tahminlerini-asagi-yonlu-revize-etti/4152892",
-      "tarih": "2026-12-09T09:51:26.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Petrol fiyatlarında düşüş beklentisi: Gözler Fed'in kararında",
