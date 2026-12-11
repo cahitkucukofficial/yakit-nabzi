@@ -1,14 +1,15 @@
 {
-  "guncelleme": "2026-12-11T08:39:14.705Z",
+  "guncelleme": "2026-12-11T09:34:19.912Z",
   "kaynaklar": [
+    "SOZCU",
+    "AKSAM",
+    "TRTHABER",
+    "BLOOMBERGHT",
     "HABER7",
     "YENISAFAK",
     "DUNYA",
     "CUMHURIYET",
-    "TRTHABER",
     "BIRGUN",
-    "BLOOMBERGHT",
-    "SOZCU",
     "HABERTURK",
     "AA"
   ],
@@ -25,6 +26,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Brent petrolün varili 5 ayın dibinde!",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsr...",
+      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
+      "tarih": "2026-12-11T09:25:09.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrolde ağustostan bu yana bir ilk",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
+      "link": "https://www.aksam.com.tr/ekonomi/petrolde-agustostan-bu-yana-bir-ilk/haber-1721607",
+      "tarih": "2026-12-11T09:24:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi-966235.html",
+      "tarih": "2026-12-11T09:22:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "UEA küresel petrol arzı beklentilerini düşürdü",
+      "ozet": "Uluslararası Enerji Ajansı (UEA), Orta Doğu ve Rusya'da devam eden çatışmaların petrol üretimi üzerindeki olumsuz etkilerinin yeniden artması üzerine küresel petrol arzına ilişkin beklentilerini önemli ölçüde düşürdü.",
+      "link": "https://www.bloomberght.com/uea-kuresel-petrol-arzi-beklentilerini-dusurdu-3797469",
+      "tarih": "2026-12-11T09:21:06.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Küresel piyasalarda para akışının yönü değişebilir! Türkiye detayı dikkat çekti",
       "ozet": "FED'in faiz politikası ve ABD enflasyonunun küresel piyasalarda baskı oluşturduğunu belirten Dinçer Kurt, altın ve gümüş için uyarırken petrol fiyatlarındaki düşüşün Türkiye'ye sağlayacağı avantajlara dikkat çekti.",
@@ -61,13 +90,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Brent petrolün varili 87,46 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,46 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8746-dolardan-islem-goruyor-966185.html",
-      "tarih": "2026-12-11T06:20:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Akaryakıtta tabela değişti! İşte güncel fiyatlar...",
       "ozet": "Akaryakıt ürünlerinden benzinin litre fiyatında bu gece yarısı 2,10 TL artış gerçekleşti. Brent petrolün varil fiyatı 88 dolara kadar geriledi ve 2,5 haftanın en düşük seviyesini gördü.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3683912-akaryakitta-tabela-degisti-iste-guncel-fiyatlar",
@@ -89,8 +111,8 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Petrol haftayı düşüşle kapatmaya hazırlanıyor",
-      "ozet": "Orta Doğu'da tankerlere yönelik saldırılar artarken, güçlü arz beklentilerinin ağır basmasıyla Brent petrolün haftalık kaybı yaklaşık yüzde 3'e ulaştı.",
+      "baslik": "Petrol Ağustos'tan beri en düşük seviyesinde",
+      "ozet": "Orta Doğu'da tankerlere yönelik saldırıların artmasına rağmen, genel piyasalarda riskten kaçınma havasının yayılması ve güçlü arz beklentisinin yarattığı baskının da eklenmesiyle petrol fiyatları Ağustos ayından bu ya...",
       "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
       "tarih": "2026-12-11T05:48:27.000Z",
       "kaynak": "BLOOMBERGHT"
@@ -157,13 +179,6 @@
       "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
       "tarih": "2026-12-10T13:37:45.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "AB, bu yıl enerjiye 160 milyar avro fazladan ödeme yaptı",
-      "ozet": "Avrupa Birliği (AB) Komisyonunun Enerji ve Konuttan Sorumlu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerjiye 160 milyar avro fazladan ödeme yaptığını söyledi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/ab-bu-yil-enerjiye-160-milyar-avro-fazladan-odeme-yapti/4154533",
-      "tarih": "2026-12-10T12:47:45.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Saytek Enerji, TMSF'nin Pet Gaz LPG Depolama Tesisleri ihalesini 3,3 milyar liralık teklifle kazandı",
