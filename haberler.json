@@ -1,15 +1,17 @@
 {
-  "guncelleme": "2026-12-11T04:58:41.319Z",
+  "guncelleme": "2026-12-11T05:53:47.582Z",
   "kaynaklar": [
+    "EKONOMIM",
     "SOZCU",
+    "BLOOMBERGHT",
+    "DUNYA",
+    "BIRGUN",
+    "HABERTURK",
     "YENISAFAK",
     "ENSONHABER",
-    "EKONOMIM",
     "HABER7",
     "CUMHURIYET",
-    "AA",
-    "HABERTURK",
-    "BIRGUN"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -24,6 +26,55 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol fiyatlarında sert düşüş! Savaşın seyrini değiştirebilecek iki gelişme",
+      "ozet": "Petrol fiyatları, ABD ve İsrail'de İran'la yaşanan çatışmaya ilişkin siyasi gelişmelerin gerilimin azalabileceği beklentisini güçlendirmesiyle yüzde 2'nin üzerinde geriledi. Piyasalarda olası bir barış süreci fiyatlan...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-sert-dusus-savasin-seyrini-degistirebilecek-iki-gelisme-haberi-936839",
+      "tarih": "2026-12-11T05:44:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzine zam geldi, tabela değişti: İşte 11 Aralık 2026 güncel akaryakıt fiyatları",
+      "ozet": "Petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarına zam olarak yansıdı. Benzinin litre fiyatına gece yarısından itibaren 2 lira 10 kuruş zam gelirken, araç sahipleri 11 Aralık 2026 itibarıyla benzin...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-geldi-tabela-degisti-iste-11-aralik-2026-guncel-akaryakit-fiyatlari-galeri-936838",
+      "tarih": "2026-12-11T05:39:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
+      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
+      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
+      "tarih": "2026-12-11T05:33:43.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzine zam yapıldı",
+      "ozet": "Benzinin litre fiyatına 2 lira 10 kuruş zam geldi. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı.",
+      "link": "https://www.bloomberght.com/benzine-zam-yapildi-3797391",
+      "tarih": "2026-12-11T05:26:41.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Petrolde savaş primi eriyor: Washington ve İsrail'deki gelişmeler fiyatları vurdu",
+      "ozet": "ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de Netanyahu'nun başbakanlığı kaybetmesi petrol fiyatlarında satışları hızlandırdı. Brent petrol 88 dolara, ABD ham petrolü ise 80 dola...",
+      "link": "https://www.dunya.com/ekonomi/petrolde-savas-primi-eriyor-washington-ve-israildeki-gelismeler-fiyatlari-vurdu-haberi-850622",
+      "tarih": "2026-12-11T05:07:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Akaryakıtta gece yarısı zammı: Benzin fiyatları 75 lirayı aştı",
+      "ozet": "Benzinin litre fiyatına 2 lira 10 kuruş zam yapıldı. 11 Aralık itibarıyla geçerli olan artışla Ankara’da fiyat 75,90, İzmir’de 76,10 liraya yükseldi. Bitlis ve Hakkâri’de ise benzinin litresi 77,60 liraya ulaştı. 50 l...",
+      "link": "https://www.birgun.net/haber/akaryakitta-gece-yarisi-zammi-benzin-fiyatlari-75-lirayi-asti-751371",
+      "tarih": "2026-12-11T05:01:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Benzine zam geldi",
+      "ozet": "Benzinin litre fiyatına 2 lira 10 kuruş zam geldi. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/benzine-zam-geldi-3934091",
+      "tarih": "2026-12-11T04:57:47.000Z",
+      "kaynak": "HABERTURK"
+    },
     {
       "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
       "ozet": "Benzinin litresine gece yarısından itibaren 2 lira 10 kuruş zam yapıldı. Artışın ardından fiyat Ankara'da 75,90, İzmir'd...",
