@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-11T15:05:10.474Z",
+  "guncelleme": "2026-12-11T16:00:22.328Z",
   "kaynaklar": [
+    "DUNYA",
     "EKONOMIM",
     "AA",
-    "DUNYA",
     "YENISAFAK",
     "HABERTURK",
     "TRTHABER",
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Borsa İstanbul günü düşüşle kapattı",
+      "ozet": "BIST 100 endeksi günü 10.775,95 puanda tamamladı. İşlem hacminin 105,9 milyar lira olduğu seansta ulaştırma en çok kazandıran sektör olurken, en sert düşüş kimya, petrol ve plastik endeksinde görüldü.",
+      "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-kapatti-haberi-850704",
+      "tarih": "2026-12-11T15:39:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "ABD Hazine Bakanlığı Chevron'un Irak'taki Lukoil sahasını devralmasına izin verdi",
       "ozet": "Rus petrol şirketi Lukoil'in kurucusu Vagit Alekperov, ABD Hazine Bakanlığına bağlı Yabancı Varlıkları Kontrol Ofisinin Chevron'a Irak'taki Batı Kurna-2 petrol sahasını devralması için izin verdiğini açıklarken, satış...",
@@ -296,13 +303,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
       "tarih": "2026-12-05T07:36:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
-      "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
