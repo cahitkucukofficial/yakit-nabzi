@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-11T01:18:10.855Z",
+  "guncelleme": "2026-12-11T02:13:17.801Z",
   "kaynaklar": [
+    "SOZCU",
     "YENISAFAK",
     "ENSONHABER",
     "EKONOMIM",
     "HABER7",
     "CUMHURIYET",
-    "SOZCU",
     "AA",
     "HABERTURK",
     "BIRGUN"
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
+      "ozet": "Benzinin litresine gece yarısından itibaren 2 lira 10 kuruş zam yapıldı. Artışın ardından fiyat Ankara'da 75,90, İzmir'd...",
+      "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
+      "tarih": "2026-12-11T01:58:56.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Avrupa’nın enerji faturası kabardı",
       "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
