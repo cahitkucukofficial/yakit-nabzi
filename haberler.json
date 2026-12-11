@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-11T10:29:30.116Z",
+  "guncelleme": "2026-12-11T10:59:58.555Z",
   "kaynaklar": [
-    "CUMHURIYET",
-    "TRTHABER",
-    "DUNYA",
-    "HABERTURK",
     "EKONOMIM",
+    "HABERTURK",
+    "TRTHABER",
+    "AA",
+    "CUMHURIYET",
+    "DUNYA",
     "SOZCU",
     "AKSAM",
     "BLOOMBERGHT",
@@ -26,6 +27,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Türkiye'de yüzlerce şubesi olan akaryakıt devi Meksikalılara satıldı",
+      "ozet": "Rus petrol şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Carlos Slim'in kontrolündeki Grupo Carso'ya sattı. Satışın ardından Meksika Körfezi'ndeki Ichalkil ve Pokoch petr...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/turkiyede-yuzlerce-subesi-olan-akaryakit-devi-meksikalilara-satildi-haberi-936941",
+      "tarih": "2026-12-11T10:52:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Küresel petrol arzı günlük 2,3 milyon varil azaldı",
+      "ozet": "Uluslararası Enerji Ajansı (IEA), Orta Doğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasımda önceki aya göre günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varil...",
+      "link": "https://www.haberturk.com/ekonomi/kuresel-petrol-arzi-kasimda-gunluk-2-3-milyon-varil-azaldi-3934218",
+      "tarih": "2026-12-11T10:42:38.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda 2 tanker deniz mayınlarına çarparak alev aldı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda seyreden 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-tanker-deniz-mayinlarina-carparak-alev-aldi-966245.html",
+      "tarih": "2026-12-11T10:34:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi/4155607",
+      "tarih": "2026-12-11T10:32:26.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "CENTCOM: Hürmüz ablukası İran'ın 35 milyar dolarlık petrol gelirini engelledi",
+      "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM), ABD'nin Hürmüz Boğazı'nda uyguladığı abluka nedeniyle İran'ın 35 milyar dolarlık petrol gelirini kaybettiğini bildirdi.",
+      "link": "https://www.ekonomim.com/dunya/centcom-hurmuz-ablukasi-iranin-35-milyar-dolarlik-petrol-gelirini-engelledi-haberi-936938",
+      "tarih": "2026-12-11T10:31:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Ortadoğu ve Rusya'daki saldırılar üretimi vurdu: Küresel petrol arzı 103 milyon varile indi",
       "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
@@ -269,41 +305,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları 2,4 milyon varil arttı",
-      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 2 milyon 400 bin varil arttı.",
-      "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-24-milyon-varil-artti-4881708",
-      "tarih": "2026-12-10T05:18:31.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
-      "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
-      "tarih": "2026-12-07T13:41:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
-      "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
