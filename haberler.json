@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-11T18:45:46.533Z",
+  "guncelleme": "2026-12-11T19:40:55.724Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "DUNYA",
     "EKONOMIM",
     "AA",
@@ -9,7 +10,6 @@
     "TRTHABER",
     "CUMHURIYET",
     "SOZCU",
-    "BLOOMBERGHT",
     "BIRGUN"
   ],
   "beklenti": {
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
+      "ozet": "İngiltere'nin, Falkland Adaları açıklarında petrol arayacak şirketlere ceza tehdidinde bulunan Arjantin'e karşı misilleme hazırladığı bildirildi. Planlar arasında, cezalardan etkilenen şirketlerin zararlarını karşılam...",
+      "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
+      "tarih": "2026-12-11T19:11:58.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Borsa İstanbul günü düşüşle kapattı",
       "ozet": "BIST 100 endeksi günü 10.775,95 puanda tamamladı. İşlem hacminin 105,9 milyar lira olduğu seansta ulaştırma en çok kazandıran sektör olurken, en sert düşüş kimya, petrol ve plastik endeksinde görüldü.",
