@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-11T11:24:36.086Z",
+  "guncelleme": "2026-12-11T12:19:44.634Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "EKONOMIM",
     "ENSONHABER",
     "DUNYA",
-    "EKONOMIM",
     "HABERTURK",
     "TRTHABER",
     "AA",
@@ -11,7 +12,6 @@
     "SOZCU",
     "BLOOMBERGHT",
     "HABER7",
-    "YENISAFAK",
     "BIRGUN"
   ],
   "beklenti": {
@@ -27,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "En hızlı elden çıkarılan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
+      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. arabam.com tarafından paylaşılan verilere göre, ikinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault M...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-elden-cikarilan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
+      "tarih": "2026-12-11T12:10:02.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Küresel petrol arzı kasımda günlük 2,3 milyon varil azaldı",
+      "ozet": "Uluslararası Enerji Ajansı (IEA), Orta Doğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasımda önceki aya göre günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varil...",
+      "link": "https://www.ekonomim.com/emtia/kuresel-petrol-arzi-kasimda-gunluk-23-milyon-varil-azaldi-haberi-936955",
+      "tarih": "2026-12-11T11:23:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "CENTCOM: İran'ın petrol gelirlerindeki kayıp 35 milyar doları aştı",
       "ozet": "ABD Merkez Kuvvetler Komutanlığı, Hürmüz Boğazı'nda uygulanan abluka nedeniyle İran'ın petrol gelirlerinden 35 milyar doların üzerinde mahrum kaldığını öne sürdü.",
@@ -189,13 +203,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıtta tabela değişti! İşte güncel fiyatlar...",
-      "ozet": "Akaryakıt ürünlerinden benzinin litre fiyatında bu gece yarısı 2,10 TL artış gerçekleşti. Brent petrolün varil fiyatı 88 dolara kadar geriledi ve 2,5 haftanın en düşük seviyesini gördü.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683912-akaryakitta-tabela-degisti-iste-guncel-fiyatlar",
-      "tarih": "2026-12-11T06:07:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Akaryakıtta tabela değişti: Fark pompaya yansıdı işte son fiyatlar",
       "ozet": "Brent petrol fiyatlarındaki dalgalanma ve döviz kurundaki değişimler akaryakıt fiyatlarını etkilemeyi sürdürüyor. Gece yarısından itibaren geçerli olan yeni tarifeyle benzinin litre fiyatına 2,10 TL zam yapıldı. Motor...",
       "link": "https://www.yenisafak.com/ekonomi/akaryakitta-tabela-degisti-fark-pompaya-yansidi-iste-son-fiyatlar-4882037",
@@ -299,13 +306,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
       "tarih": "2026-12-10T07:02:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: Bu gece yarısından itibaren devreye girecek",
-      "ozet": "Araç sahiplerinin gözü bir kez daha akaryakıt istasyonlarındaki tabelalara çevrildi. Brent petrol fiyatlarındaki dalgalanmalar pompa fiyatlarını hareketlendirmeye devam ederken, salı günü motorine yapılan indirimin ar...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-depoyu-dolduracaklar-dikkat-bu-gece-yarisindan-itibaren-devreye-girecek-4881742",
-      "tarih": "2026-12-10T06:51:22.000Z",
-      "kaynak": "YENISAFAK"
     }
   ]
 }
