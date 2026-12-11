@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-11T07:44:04.588Z",
+  "guncelleme": "2026-12-11T08:39:14.705Z",
   "kaynaklar": [
+    "HABER7",
     "YENISAFAK",
     "DUNYA",
     "CUMHURIYET",
     "TRTHABER",
-    "HABER7",
     "BIRGUN",
     "BLOOMBERGHT",
-    "EKONOMIM",
     "SOZCU",
     "HABERTURK",
     "AA"
@@ -26,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Küresel piyasalarda para akışının yönü değişebilir! Türkiye detayı dikkat çekti",
+      "ozet": "FED'in faiz politikası ve ABD enflasyonunun küresel piyasalarda baskı oluşturduğunu belirten Dinçer Kurt, altın ve gümüş için uyarırken petrol fiyatlarındaki düşüşün Türkiye'ye sağlayacağı avantajlara dikkat çekti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683959-kuresel-piyasalarda-para-akisinin-yonu-degisebilir-turkiye-detayi-dikkat-cekti",
+      "tarih": "2026-12-11T08:04:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Petrol piyasasında tansiyon düştü: Brent 2,5 haftanın en düşük seviyesini gördü",
       "ozet": "ABD Kongresi'nin İran'a yönelik askerî operasyonları sınırlandırma adımı ve İsrail'deki yönetim değişikliği, küresel enerji piyasalarındaki jeopolitik risk primini aşağı çekti. Güçlü seyreden küresel arz ve gelecek yı...",
@@ -83,32 +89,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Goldman Sachs açıkladı: Petrol taşıma maliyetleri 2027'de ne olacak?",
-      "ozet": "Goldman Sachs, ham petrol tankerlerinin navlun ücretlerinde düşüşün sürmesini ancak 2027'de maliyetlerin tarihsel ortalamaların iki katından fazla olmasını bekliyor. İran'ın tanker filosuna yönelik kısıtlamalar ve Hür...",
-      "link": "https://www.dunya.com/enerji/goldman-sachs-acikladi-petrol-tasima-maliyetleri-2027de-ne-olacak-haberi-850630",
-      "tarih": "2026-12-11T05:50:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Petrol haftayı düşüşle kapatmaya hazırlanıyor",
       "ozet": "Orta Doğu'da tankerlere yönelik saldırılar artarken, güçlü arz beklentilerinin ağır basmasıyla Brent petrolün haftalık kaybı yaklaşık yüzde 3'e ulaştı.",
       "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
       "tarih": "2026-12-11T05:48:27.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatlarında sert düşüş! Savaşın seyrini değiştirebilecek iki gelişme",
-      "ozet": "Petrol fiyatları, ABD ve İsrail'de İran'la yaşanan çatışmaya ilişkin siyasi gelişmelerin gerilimin azalabileceği beklentisini güçlendirmesiyle yüzde 2'nin üzerinde geriledi. Piyasalarda olası bir barış süreci fiyatlan...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-sert-dusus-savasin-seyrini-degistirebilecek-iki-gelisme-haberi-936839",
-      "tarih": "2026-12-11T05:44:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Benzine zam geldi, tabela değişti: İşte 11 Aralık 2026 güncel akaryakıt fiyatları",
-      "ozet": "Petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarına zam olarak yansıdı. Benzinin litre fiyatına gece yarısından itibaren 2 lira 10 kuruş zam gelirken, araç sahipleri 11 Aralık 2026 itibarıyla benzin...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-geldi-tabela-degisti-iste-11-aralik-2026-guncel-akaryakit-fiyatlari-galeri-936838",
-      "tarih": "2026-12-11T05:39:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
@@ -123,13 +108,6 @@
       "link": "https://www.bloomberght.com/benzine-zam-yapildi-3797391",
       "tarih": "2026-12-11T05:26:41.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrolde savaş primi eriyor: Washington ve İsrail'deki gelişmeler fiyatları vurdu",
-      "ozet": "ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de Netanyahu'nun başbakanlığı kaybetmesi petrol fiyatlarında satışları hızlandırdı. Brent petrol 88 dolara, ABD ham petrolü ise 80 dola...",
-      "link": "https://www.dunya.com/ekonomi/petrolde-savas-primi-eriyor-washington-ve-israildeki-gelismeler-fiyatlari-vurdu-haberi-850622",
-      "tarih": "2026-12-11T05:07:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Akaryakıtta gece yarısı zammı: Benzin fiyatları 75 lirayı aştı",
@@ -160,13 +138,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Finans devinden 2027 emtia tahmini: Altın, gümüş ve petrol ne olacak?",
-      "ozet": "ING Global, 2027'de altının 4.500 dolara, gümüşün 54 dolara yükselmesini, Brent petrolün ise yılın son çeyreğinde 70 dolara gerilemesini bekliyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak",
-      "tarih": "2026-12-10T16:47:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
       "ozet": "Akdeniz ve Karadeniz’in LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri’nin satış ihalesini Saytek Enerji kazandı. Geri dönüşüm, sağlık ve enerji sektörlerinde faaliyet gösteren Saytek, yeni yatırımıyla ulu...",
       "link": "https://www.yenisafak.com/ekonomi/saytek-enerjiden-33-milyar-liralik-enerji-yatirimi-4881921",
@@ -179,13 +150,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Sürücüler depoları doldurmadan dikkat: Benzine 1 lira 95 kuruş zam geliyor, tarih belli oldu",
-      "ozet": "Petrol ve döviz kurlarındaki yükselişin etkisiyle, akaryakıt fiyatlarında hareketlilik yaşanıyor. Sektör kaynaklarının a...",
-      "link": "https://www.sozcu.com.tr/akaryakitta-tabelalar-degisiyor-tarih-verildi-p388352",
-      "tarih": "2026-12-10T14:13:55.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Türkiye'nin dev akaryakıt şirketi el değiştirdi! Satış rakamı dudak uçuklattı",
@@ -216,27 +180,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "10 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "10 Aralık 2026 Perşembe günü benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzine 2 lira 10 kuruş zam yapılmasının beklendiği günde İstanbul, Ankara ve İzmir'deki güncel akaryakı...",
-      "link": "https://www.birgun.net/haber/10-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-751217",
-      "tarih": "2026-12-10T07:53:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Benzine zam geliyor: Bu gece bekleniyor",
-      "ozet": "Bu geceden itibaren geçerli olmak üzere benzine 2 lira 10 kuruş zam yapılması bekleniyor. Söz konusu zammın ardından benzinin litre fiyatı 75 TL'yi geçecek.",
-      "link": "https://www.birgun.net/haber/benzine-zam-geliyor-bu-gece-bekleniyor-751214",
-      "tarih": "2026-12-10T07:50:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Vergi kaçırma iddiasıyla kayyum atanmıştı: Dev LPG tesisleri satıldı",
-      "ozet": "Vergi kaçırıldığı iddiaları üzerine kayyumun atandığı Pet Gaz AŞ bünyesindeki LPG depolama tesisleri satıldı. İhalenin kazananı Saytek Enerji oldu. Muhammen bedeli 3 milyar 210 milyon TL olan tesisler için 3,3 milyar ...",
-      "link": "https://www.birgun.net/haber/vergi-kacirma-iddiasiyla-kayyum-atanmisti-dev-lpg-tesisleri-satildi-751206",
-      "tarih": "2026-12-10T07:28:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Elektrik faturalarında yeni dönem başlıyor: Milyonlarca abone etkilenecek",
       "ozet": "Elektrik faturalarında milyonlarca haneyi ilgilendiren yeni dönem 1 Ocak 2027'de başlıyor. Enerji Piyasası Düzenleme Kurumu (EPDK) düzenlemesiyle devlet destekli elektrik tarifesi için yıllık tüketim sınırı 3 bin kilo...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/elektrik-faturalarinda-yeni-donem-basliyor-milyonlarca-abone-etkilenecek-4881751",
@@ -263,13 +206,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ING'den 2027 tahmini: Altın, gümüş ve petrolde yön ne olacak?",
-      "ozet": "ING Global, 2027'nin son çeyreğinde altının ons fiyatının 4.500 dolara, gümüşün ise 54 dolara yükselmesini bekliyor. Ban...",
-      "link": "https://www.sozcu.com.tr/ingden-2027-tahmini-altin-gumus-ve-petrolde-yon-ne-olacak-p388330",
-      "tarih": "2026-12-10T05:48:23.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "ABD'nin ticari ham petrol stokları 2,4 milyon varil arttı",
@@ -304,6 +240,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
       "tarih": "2026-12-05T07:36:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
+      "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
