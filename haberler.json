@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-11T14:10:05.585Z",
+  "guncelleme": "2026-12-11T15:05:10.474Z",
   "kaynaklar": [
+    "EKONOMIM",
     "AA",
     "DUNYA",
     "YENISAFAK",
-    "EKONOMIM",
     "HABERTURK",
     "TRTHABER",
     "CUMHURIYET",
@@ -26,6 +26,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "ABD Hazine Bakanlığı Chevron'un Irak'taki Lukoil sahasını devralmasına izin verdi",
+      "ozet": "Rus petrol şirketi Lukoil'in kurucusu Vagit Alekperov, ABD Hazine Bakanlığına bağlı Yabancı Varlıkları Kontrol Ofisinin Chevron'a Irak'taki Batı Kurna-2 petrol sahasını devralması için izin verdiğini açıklarken, satış...",
+      "link": "https://www.ekonomim.com/dunya/abd-hazine-bakanligi-chevronun-iraktaki-lukoil-sahasini-devralmasina-izin-verdi-haberi-937005",
+      "tarih": "2026-12-11T14:44:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine taşıyor",
       "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), enerjide dışa bağımlılığın azaltılması ve yerli üretimin artırılması hedefi doğrultusunda, yurt dışında deneyim kazanan akademisyen ve sektör uzmanlarının bilgi birikiminden...",
       "link": "https://www.aa.com.tr/tr/ekonomi/tpao-yurt-disinda-deneyim-kazanan-uzmanlarin-birikimini-projelerine-tasiyor/4155779",
@@ -45,13 +52,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-elden-cikarilan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
       "tarih": "2026-12-11T12:10:02.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Küresel petrol arzı kasımda günlük 2,3 milyon varil azaldı",
-      "ozet": "Uluslararası Enerji Ajansı (IEA), Orta Doğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasımda önceki aya göre günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varil...",
-      "link": "https://www.ekonomim.com/emtia/kuresel-petrol-arzi-kasimda-gunluk-23-milyon-varil-azaldi-haberi-936955",
-      "tarih": "2026-12-11T11:23:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Altın dipten döndü, petrol çakıldı! Piyasalarda hesaplar neden değişti?",
@@ -94,13 +94,6 @@
       "link": "https://www.trthaber.com/haber/dunya/centcom-abdnin-hurmuzdeki-ablukasi-iranin-35-milyar-dolarlik-petrol-gelirini-engelledi-966243.html",
       "tarih": "2026-12-11T10:01:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "ABD'den İran'a ilişkin açıklama: Petrol gelirlerindeki kayıp 35 milyar doları aştı",
-      "ozet": "ABD Merkez Kuvvetler Komutanlığı (CENTCOM) Komutanı Brad Cooper, Hürmüz Boğazı'nda uygulanan abluka nedeniyle İran'ın petrol gelirlerindeki kaybın 35 milyar doları aştığını bildirdi. İran'ın 2027 bütçesinde petrol gel...",
-      "link": "https://www.dunya.com/enerji/abdden-irana-iliskin-aciklama-petrol-gelirlerindeki-kayip-35-milyar-dolari-asti-haberi-850669",
-      "tarih": "2026-12-11T09:57:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Petrol ağustostan beri en düşük seviyesinde",
@@ -303,6 +296,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
       "tarih": "2026-12-05T07:36:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
+      "tarih": "2026-12-04T06:39:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
