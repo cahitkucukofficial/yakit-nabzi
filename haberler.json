@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-10T23:27:55.104Z",
+  "guncelleme": "2026-12-11T00:22:59.933Z",
   "kaynaklar": [
-    "EKONOMIM",
     "ENSONHABER",
+    "EKONOMIM",
     "HABER7",
     "YENISAFAK",
     "CUMHURIYET",
@@ -25,6 +25,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı",
+      "ozet": "İran, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını açıkladı.",
+      "link": "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi-h1590134",
+      "tarih": "2026-12-11T00:07:54.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
       "baslik": "Benzine zam geldi: Litresi 75 TL'yi aştı",
       "ozet": "Akaryakıt fiyatlarında tabela bir kez daha değişirken gece yarısından itibaren benzinin litre fiyatına 2 lira 10 kuruş zam yapıldı.",
       "link": "https://www.ekonomim.com/ekonomi/benzine-zam-geldi-litresi-75-tlyi-asti-haberi-936827",
@@ -33,7 +40,7 @@
     },
     {
       "baslik": "Benzine 2,10 lira zam: Litresi 75 lirayı aştı",
-      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren motorine 2 lira 10 kuruş zam yapıldı. Benzin fiyatları birçok kentte 75 liranın üzerine çıktı.",
+      "ozet": "Akaryakıtta fiyatlar bir kez daha değişti. Gece yarısından itibaren benzine 2 lira 10 kuruş zam yapıldı. Benzin fiyatları birçok kentte 75 liranın üzerine çıktı.",
       "link": "https://www.ensonhaber.com/benzine-210-lira-zam-litresi-75-lirayi-asti-h1590123",
       "tarih": "2026-12-10T22:09:21.000Z",
       "kaynak": "ENSONHABER"
