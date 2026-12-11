@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-11T00:22:59.933Z",
+  "guncelleme": "2026-12-11T01:18:10.855Z",
   "kaynaklar": [
+    "YENISAFAK",
     "ENSONHABER",
     "EKONOMIM",
     "HABER7",
-    "YENISAFAK",
     "CUMHURIYET",
     "SOZCU",
     "AA",
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Avrupa’nın enerji faturası kabardı",
+      "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
+      "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
+      "tarih": "2026-12-11T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı",
       "ozet": "İran, Hürmüz Boğazı'nın doğusunda izinsiz güzergahı kullanarak geçiş yapmaya çalışan bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını açıkladı.",
@@ -190,13 +197,6 @@
       "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 2 milyon 400 bin varil arttı.",
       "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-24-milyon-varil-artti-4881708",
       "tarih": "2026-12-10T05:18:31.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "700-800 bin TL bandında alınabilecek ikinci el araçlar sıralandı: 500 bin kilometreyi baş ağrıtmadan deviriyor",
-      "ozet": "İkinci el otomobil piyasasında fiyatların yüksek seyretmesi, araç almak isteyen vatandaşları daha ekonomik seçeneklere yönlendiriyor. Yaklaşık 700 bin TL bütçeyle otomobil sahibi olmak isteyenler ise düşük bakım maliy...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/700-800-bin-tl-bandinda-alinabilecek-ikinci-el-araclar-siralandi-500-bin-kilometreyi-bas-agritmadan-deviriyor-4881525",
-      "tarih": "2026-12-09T11:59:18.000Z",
       "kaynak": "YENISAFAK"
     },
     {
