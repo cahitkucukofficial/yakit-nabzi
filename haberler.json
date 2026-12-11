@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-11T12:19:44.634Z",
+  "guncelleme": "2026-12-11T13:14:54.040Z",
   "kaynaklar": [
+    "AA",
+    "DUNYA",
     "YENISAFAK",
     "EKONOMIM",
     "ENSONHABER",
-    "DUNYA",
     "HABERTURK",
     "TRTHABER",
-    "AA",
     "CUMHURIYET",
     "SOZCU",
     "BLOOMBERGHT",
@@ -27,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine taşıyor",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), enerjide dışa bağımlılığın azaltılması ve yerli üretimin artırılması hedefi doğrultusunda, yurt dışında deneyim kazanan akademisyen ve sektör uzmanlarının bilgi birikiminden...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tpao-yurt-disinda-deneyim-kazanan-uzmanlarin-birikimini-projelerine-tasiyor/4155779",
+      "tarih": "2026-12-11T12:44:19.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Savaşın enerji devlerine kazancı 1 trilyon dolar oldu",
+      "ozet": "İran'daki savaşın tetiklediği enerji fiyatlarındaki yükseliş, küresel petrol ve doğal gaz sektörüne 2026 yılında 1 trilyon dolarlık nakit kazancı sağladı. Dünyanın önde gelen enerji şirketlerinin kârları katlanırken u...",
+      "link": "https://www.dunya.com/ekonomi/savasin-enerji-devlerine-kazanci-1-trilyon-dolar-oldu-haberi-850689",
+      "tarih": "2026-12-11T12:44:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "En hızlı elden çıkarılan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
       "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. arabam.com tarafından paylaşılan verilere göre, ikinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault M...",
@@ -140,13 +154,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Petrol fiyatlarında sert düşüş! Brent ağustostan bu yana en düşük seviyede",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-sert-dusus-brent-agustostan-bu-yana-en-dusuk-seviyede-haberi-936927",
-      "tarih": "2026-12-11T09:33:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Brent petrolün varili 5 ayın dibinde!",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsr...",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
@@ -243,13 +250,6 @@
       "link": "https://www.birgun.net/haber/akaryakitta-gece-yarisi-zammi-benzin-fiyatlari-75-lirayi-asti-751371",
       "tarih": "2026-12-11T05:01:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Benzine zam geldi",
-      "ozet": "Benzinin litre fiyatına 2 lira 10 kuruş zam geldi. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı",
-      "link": "https://www.haberturk.com/ekonomi/benzine-zam-geldi-3934091",
-      "tarih": "2026-12-11T04:57:47.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
