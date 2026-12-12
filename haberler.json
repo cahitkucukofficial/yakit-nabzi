@@ -1,19 +1,21 @@
 {
-  "guncelleme": "2026-12-12T08:32:51.511Z",
+  "guncelleme": "2026-12-12T09:27:58.931Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "AKSAM",
+    "EKONOMIM",
+    "STAR",
+    "SOZCU",
+    "TRTHABER",
+    "AA",
+    "DUNYA",
+    "SABAH",
     "HABER7",
     "BLOOMBERGHT",
     "HABERTURK",
     "YENISAFAK",
     "CUMHURIYET",
-    "SABAH",
-    "DUNYA",
-    "ENSONHABER",
-    "EKONOMIM",
-    "BIRGUN",
-    "TRTHABER",
-    "AA",
-    "SOZCU"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -28,6 +30,76 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Alparslan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "link": "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485",
+      "tarih": "2026-12-12T09:25:17.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Gabar'dan ekonomiye 6,3 milyar dolarlık katkı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "link": "https://www.aksam.com.tr/ekonomi/gabardan-ekonomiye-63-milyar-dolarlik-katki/haber-1721824",
+      "tarih": "2026-12-12T09:20:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Nadir toprak elementleri ve yeşil enerji jeopolitiği: Yeni yüzyılın petrolü kimde?",
+      "ozet": "20. yüzyılın küresel siyasetini ve savaşlarını petrol yatakları şekillendirmişti. 21. yüzyılda ise güç dengelerini belirleyen yeni enerji denklemi; elektrikli araç bataryalarından savaş uçaklarına, rüzgar türbinlerind...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/nadir-toprak-elementleri-ve-yesil-enerji-jeopolitigi-yeni-yuzyilin-petrolu-kimde-haberi-937109",
+      "tarih": "2026-12-12T09:08:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Günlük hedef 170 bin varil! Gabar'dan ekonomiye 6,3 milyar dolarlık katkı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi. Öte yandan yeni keşiflerin de katkısı...",
+      "link": "https://www.star.com.tr/ekonomi/bir-zamanlar-terorle-aniliyordu-gabardan-ekonomiye-63-milyar-dolarlik-katki-haber-2059408/",
+      "tarih": "2026-12-12T09:02:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Fed sonrası küresel piyasalarda satış dalgası: Altın ve petrol düştü, gözler yeni faiz kararlarında",
+      "ozet": "Küresel piyasalar, Fed'in 25 baz puanlık faiz artışı ve yapay zeka yatırımlarına yönelik endişelerin teknoloji hisseleri...",
+      "link": "https://www.sozcu.com.tr/fed-sonrasi-kuresel-piyasalarda-satis-dalgasi-altin-ve-petrol-dustu-gozler-yeni-faiz-kararlarinda-p388974",
+      "tarih": "2026-12-12T09:01:57.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Bakan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/bakan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-966325.html",
+      "tarih": "2026-12-12T08:56:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
+      "tarih": "2026-12-12T08:55:09.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Küresel piyasalarda kritik hafta! Üç büyük merkez bankası faiz kararını açıklayacak",
+      "ozet": "Fed'in faiz artırımlarına devam edeceğine yönelik beklentiler ve yapay zeka yatırımlarına ilişkin endişeler küresel piyasalarda satış dalgasını derinleştirdi. Altın, petrol ve hisse senetlerinin değer kaybettiği hafta...",
+      "link": "https://www.dunya.com/ekonomi/kuresel-piyasalarda-kritik-hafta-uc-buyuk-merkez-bankasi-faiz-kararini-aciklayacak-haberi-850760",
+      "tarih": "2026-12-12T08:48:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Bakan Bayraktar açıkladı: Gabar'da petrol üretimi 85 bin varile ulaştı! Hedef 100 bin varilin üzerine çıkmak",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 85 bin varile ulaştığını ve bugüne kadarki üretimin ekonomiye 6,3 milyar dolar katkı sağladığını açıkladı. Gaziler...Devamı için ...",
+      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-gabarda-petrol-uretimi-85-bin-varile-ulasti-hedef-100-bin-varilin-uzerine-cikmak-7720640",
+      "tarih": "2026-12-12T08:43:16.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Gabar'dan yükselen ateş, Türkiye'yi aydınlatan meşaleye dönüştü!",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Gabar’da, 4 yıl önce milletimize müjdelediğimiz petrol keşfiyle yaktığımız ateş, bugün Türkiye’nin dört bir yanını aydınlatan dev bir meşaleye dönüştü.\" dedi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684221-gabardan-yukselen-ates-turkiyeyi-aydinlatan-mesaleye-donustu",
+      "tarih": "2026-12-12T08:39:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Petrol kavgası! İngiltere ve Arjantin birbirine girdi",
       "ozet": "İngiltere, Falkland açıklarındaki Sea Lion sahasında çalışacak petrol şirketlerini yaptırımla tehdit eden Arjantin'e misilleme hazırlığında. Londra, şirket zararlarını karşılamak için ülkedeki Arjantin varlıklarını do...",
@@ -148,20 +220,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Doğal gaz piyasasında sermaye şartları değiştirildi: 2027 yılı tutarları belli oldu",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösteren şirketlerin 2027 yılında tabi olacağı asgari sermaye tutarlarını yüzde 27,83'lük yeniden değerleme oranı doğrultusunda belirledi. Doğal ...",
-      "link": "https://www.dunya.com/enerji/dogal-gaz-piyasasinda-sermaye-sartlari-degistirildi-2027-yili-tutarlari-belli-oldu-haberi-850733",
-      "tarih": "2026-12-12T04:38:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "EPDK'dan şehit yakınları ve gazilerin elektrik aboneliklerine ilişkin yeni düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) şehit yakınları ve gazilerin elektrik tarifelerine ilişkin usul ve esaslarda değişikliğe gitti. İlgili abonelik hakkından yararlanmak isteyenlerin SGK tarafından düzenlenen hak ...",
-      "link": "https://www.dunya.com/enerji/epdkdan-sehit-yakinlari-ve-gazilerin-elektrik-aboneliklerine-iliskin-yeni-duzenleme-haberi-850732",
-      "tarih": "2026-12-12T04:36:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
       "ozet": "İngiltere'nin, Falkland Adaları açıklarında petrol arayacak şirketlere ceza tehdidinde bulunan Arjantin'e karşı misilleme hazırladığı bildirildi. Planlar arasında, cezalardan etkilenen şirketlerin zararlarını karşılam...",
       "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
@@ -251,62 +309,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişti: Fark pompaya yansıdı işte son fiyatlar",
-      "ozet": "Brent petrol fiyatlarındaki dalgalanma ve döviz kurundaki değişimler akaryakıt fiyatlarını etkilemeyi sürdürüyor. Gece yarısından itibaren geçerli olan yeni tarifeyle benzinin litre fiyatına 2,10 TL zam yapıldı. Motor...",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-tabela-degisti-fark-pompaya-yansidi-iste-son-fiyatlar-4882037",
-      "tarih": "2026-12-11T06:06:02.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol Ağustos'tan beri en düşük seviyesinde",
-      "ozet": "Orta Doğu'da tankerlere yönelik saldırıların artmasına rağmen, genel piyasalarda riskten kaçınma havasının yayılması ve güçlü arz beklentisinin yarattığı baskının da eklenmesiyle petrol fiyatları Ağustos ayından bu ya...",
-      "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
-      "tarih": "2026-12-11T05:48:27.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
-      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
-      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
-      "tarih": "2026-12-11T05:33:43.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
-      "ozet": "Benzinin litresine gece yarısından itibaren 2 lira 10 kuruş zam yapıldı. Artışın ardından fiyat Ankara'da 75,90, İzmir'd...",
-      "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
-      "tarih": "2026-12-11T01:58:56.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Avrupa’nın enerji faturası kabardı",
-      "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
-      "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
-      "tarih": "2026-12-11T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
-      "ozet": "Akdeniz ve Karadeniz’in LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri’nin satış ihalesini Saytek Enerji kazandı. Geri dönüşüm, sağlık ve enerji sektörlerinde faaliyet gösteren Saytek, yeni yatırımıyla ulu...",
-      "link": "https://www.yenisafak.com/ekonomi/saytek-enerjiden-33-milyar-liralik-enerji-yatirimi-4881921",
-      "tarih": "2026-12-10T15:12:19.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
-      "ozet": "Benzin fiyatlarındaki artış elektrikli otomobillere olan ilgiyi artırırken, küresel pazarda yılın en iyi modelleri açıkl...",
-      "link": "https://www.sozcu.com.tr/dunyanin-en-iyi-5-elektrikli-otomobili-aciklandi-menzilleri-ve-fiyatlari-belli-oldu-p388410",
-      "tarih": "2026-12-10T08:39:10.000Z",
-      "kaynak": "SOZCU"
     }
   ]
 }
