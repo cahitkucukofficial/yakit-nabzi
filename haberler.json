@@ -1,16 +1,14 @@
 {
-  "guncelleme": "2026-12-12T03:57:16.508Z",
+  "guncelleme": "2026-12-12T04:52:16.767Z",
   "kaynaklar": [
+    "DUNYA",
     "ENSONHABER",
     "BLOOMBERGHT",
-    "DUNYA",
-    "EKONOMIM",
     "AA",
     "YENISAFAK",
     "HABERTURK",
     "CUMHURIYET",
-    "SOZCU",
-    "BIRGUN"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +24,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Doğal gaz piyasasında sermaye şartları değiştirildi: 2027 yılı tutarları belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösteren şirketlerin 2027 yılında tabi olacağı asgari sermaye tutarlarını yüzde 27,83'lük yeniden değerleme oranı doğrultusunda belirledi. Doğal ...",
+      "link": "https://www.dunya.com/enerji/dogal-gaz-piyasasinda-sermaye-sartlari-degistirildi-2027-yili-tutarlari-belli-oldu-haberi-850733",
+      "tarih": "2026-12-12T04:38:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "EPDK'dan şehit yakınları ve gazilerin elektrik aboneliklerine ilişkin yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) şehit yakınları ve gazilerin elektrik tarifelerine ilişkin usul ve esaslarda değişikliğe gitti. İlgili abonelik hakkından yararlanmak isteyenlerin SGK tarafından düzenlenen hak ...",
+      "link": "https://www.dunya.com/enerji/epdkdan-sehit-yakinlari-ve-gazilerin-elektrik-aboneliklerine-iliskin-yeni-duzenleme-haberi-850732",
+      "tarih": "2026-12-12T04:36:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "İngiltere, Arjantin'e karşı misilleme planı hazırlıyor",
       "ozet": "İngiltere, Falkland Adaları açıklarında petrol arama faaliyetlerine katılacak şirketlere yönelik ceza tehdidinde bulunan Arjantin'e karşı misilleme planları hazırlıyor.",
       "link": "https://www.ensonhaber.com/ingiltere-arjantine-karsi-misilleme-plani-hazirliyor-h1590401",
@@ -38,20 +50,6 @@
       "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
       "tarih": "2026-12-11T19:11:58.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Borsa İstanbul günü düşüşle kapattı",
-      "ozet": "BIST 100 endeksi günü 10.775,95 puanda tamamladı. İşlem hacminin 105,9 milyar lira olduğu seansta ulaştırma en çok kazandıran sektör olurken, en sert düşüş kimya, petrol ve plastik endeksinde görüldü.",
-      "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-gunu-dususle-kapatti-haberi-850704",
-      "tarih": "2026-12-11T15:39:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "ABD Hazine Bakanlığı Chevron'un Irak'taki Lukoil sahasını devralmasına izin verdi",
-      "ozet": "Rus petrol şirketi Lukoil'in kurucusu Vagit Alekperov, ABD Hazine Bakanlığına bağlı Yabancı Varlıkları Kontrol Ofisinin Chevron'a Irak'taki Batı Kurna-2 petrol sahasını devralması için izin verdiğini açıklarken, satış...",
-      "link": "https://www.ekonomim.com/dunya/abd-hazine-bakanligi-chevronun-iraktaki-lukoil-sahasini-devralmasina-izin-verdi-haberi-937005",
-      "tarih": "2026-12-11T14:44:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine taşıyor",
@@ -152,13 +150,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Piyasalarda arz beklentisi baskısı: Brent petrol haftayı düşüşle kapatmaya hazırlanıyor",
-      "ozet": "Ortadoğu'da tankerlere yönelik saldırılar artarken güçlü arz beklentileri petrol fiyatlarını aşağı çekti. Brent petrolün haftalık kaybı yüzde 3'e yaklaşırken fiyatı 89 dolara geriledi. Goldman Sachs, Körfez'den ham pe...",
-      "link": "https://www.birgun.net/haber/piyasalarda-arz-beklentisi-baskisi-brent-petrol-haftayi-dususle-kapatmaya-hazirlaniyor-751379",
-      "tarih": "2026-12-11T05:59:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Petrol Ağustos'tan beri en düşük seviyesinde",
       "ozet": "Orta Doğu'da tankerlere yönelik saldırıların artmasına rağmen, genel piyasalarda riskten kaçınma havasının yayılması ve güçlü arz beklentisinin yarattığı baskının da eklenmesiyle petrol fiyatları Ağustos ayından bu ya...",
       "link": "https://www.bloomberght.com/petrol-haftayi-dususle-kapatmaya-hazirlaniyor-3797393",
@@ -206,13 +197,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Türkiye'nin dev akaryakıt şirketi el değiştirdi! Satış rakamı dudak uçuklattı",
-      "ozet": "Saytek Enerji, Akdeniz ve Karadeniz’in en büyük LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri'nin satış iha...",
-      "link": "https://www.sozcu.com.tr/turkiye-nin-dev-akaryakit-sirketi-milyarlarca-liraya-satildi-p388382",
-      "tarih": "2026-12-10T13:37:45.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Dünyanın en iyi 5 elektrikli otomobili açıklandı: Menzilleri ve fiyatları belli oldu",
