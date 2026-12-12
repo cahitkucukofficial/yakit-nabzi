@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-12T07:37:42.421Z",
+  "guncelleme": "2026-12-12T08:32:51.511Z",
   "kaynaklar": [
-    "BLOOMBERGHT",
     "HABER7",
+    "BLOOMBERGHT",
     "HABERTURK",
     "YENISAFAK",
     "CUMHURIYET",
@@ -28,6 +28,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol kavgası! İngiltere ve Arjantin birbirine girdi",
+      "ozet": "İngiltere, Falkland açıklarındaki Sea Lion sahasında çalışacak petrol şirketlerini yaptırımla tehdit eden Arjantin'e misilleme hazırlığında. Londra, şirket zararlarını karşılamak için ülkedeki Arjantin varlıklarını do...",
+      "link": "https://www.haber7.com/dunya/haber/3684211-petrol-kavgasi-ingiltere-ve-arjantin-birbirine-girdi",
+      "tarih": "2026-12-12T08:03:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
       "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
@@ -265,13 +272,6 @@
       "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
       "tarih": "2026-12-11T05:33:43.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzine zam yapıldı",
-      "ozet": "Benzinin litre fiyatına 2 lira 10 kuruş zam geldi. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı.",
-      "link": "https://www.bloomberght.com/benzine-zam-yapildi-3797391",
-      "tarih": "2026-12-11T05:26:41.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
