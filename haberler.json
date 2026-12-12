@@ -1,10 +1,9 @@
 {
-  "guncelleme": "2026-12-12T18:39:25.407Z",
+  "guncelleme": "2026-12-12T19:34:31.642Z",
   "kaynaklar": [
     "EKONOMIM",
     "BIRGUN",
     "TRTHABER",
-    "DUNYA",
     "HABERTURK",
     "BLOOMBERGHT",
     "STAR",
@@ -42,25 +41,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Falkland Adaları açıklarındaki petrol aramaları iki ülkeyi yeniden karşı karşıya getirdi",
-      "ozet": "İngiltere, Falkland (Malvinas) Adaları açıklarındaki Sea Lion petrol bölgesinde çalışacak şirketlere yönelik Arjantin ceza tehditlerinin ardından karşılık planları hazırlıyor; olası adımlar arasında İngiltere'deki Arj...",
-      "link": "https://www.ekonomim.com/dunya/falkland-adalari-aciklarindaki-petrol-aramalari-iki-ulkeyi-yeniden-karsi-karsiya-getirdi-haberi-937131",
-      "tarih": "2026-12-12T10:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir süper tanker deniz mayınına çarparak patladı",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-super-tanker-deniz-mayinina-carparak-patladi-966334.html",
       "tarih": "2026-12-12T10:25:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Gabar'da dört yılda 78 milyon varil petrol üretildi! Ekonomiye 6,3 milyar dolarlık katkı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretiminin Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını açıkladı. Günlük 85 bin varile ulaşan üretimin 1...",
-      "link": "https://www.dunya.com/enerji/gabarda-dort-yilda-78-milyon-varil-petrol-uretildi-ekonomiye-63-milyar-dolarlik-katki-haberi-850762",
-      "tarih": "2026-12-12T09:24:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "\"Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
@@ -305,6 +290,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
       "tarih": "2026-12-08T06:35:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
+      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
+      "tarih": "2026-12-07T13:41:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
+      "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
