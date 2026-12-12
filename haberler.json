@@ -1,19 +1,17 @@
 {
-  "guncelleme": "2026-12-12T12:13:25.830Z",
+  "guncelleme": "2026-12-12T13:08:33.654Z",
   "kaynaklar": [
     "BIRGUN",
     "EKONOMIM",
     "TRTHABER",
-    "AKSAM",
-    "ENSONHABER",
     "DUNYA",
+    "HABERTURK",
     "BLOOMBERGHT",
     "STAR",
     "SOZCU",
     "AA",
     "SABAH",
     "HABER7",
-    "HABERTURK",
     "YENISAFAK",
     "CUMHURIYET"
   ],
@@ -52,25 +50,18 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Hürmüz'de mayın kabusu: Süper tanker havaya uçtu",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.aksam.com.tr/guncel/hurmuzde-mayin-kabusu-super-tanker-havaya-uctu/haber-1721835",
-      "tarih": "2026-12-12T10:23:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
-      "baslik": "Alparslan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
-      "link": "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485",
-      "tarih": "2026-12-12T09:25:17.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
       "baslik": "Gabar'da dört yılda 78 milyon varil petrol üretildi! Ekonomiye 6,3 milyar dolarlık katkı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretiminin Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını açıkladı. Günlük 85 bin varile ulaşan üretimin 1...",
       "link": "https://www.dunya.com/enerji/gabarda-dort-yilda-78-milyon-varil-petrol-uretildi-ekonomiye-63-milyar-dolarlik-katki-haberi-850762",
       "tarih": "2026-12-12T09:24:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "\"Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
+      "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
+      "tarih": "2026-12-12T09:21:30.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
@@ -308,6 +299,13 @@
       "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
       "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
       "tarih": "2026-12-11T05:33:43.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
+      "ozet": "Benzinin litresine gece yarısından itibaren 2 lira 10 kuruş zam yapıldı. Artışın ardından fiyat Ankara'da 75,90, İzmir'd...",
+      "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
+      "tarih": "2026-12-11T01:58:56.000Z",
       "kaynak": "SOZCU"
     }
   ]
