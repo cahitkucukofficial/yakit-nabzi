@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-12T14:03:39.666Z",
+  "guncelleme": "2026-12-12T14:58:51.049Z",
   "kaynaklar": [
-    "BIRGUN",
     "EKONOMIM",
+    "BIRGUN",
     "TRTHABER",
     "DUNYA",
     "HABERTURK",
@@ -11,7 +11,6 @@
     "SOZCU",
     "AA",
     "SABAH",
-    "HABER7",
     "YENISAFAK",
     "CUMHURIYET"
   ],
@@ -28,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Türkiye ekonomisine Gabar'dan 6,3 milyar dolarlık katkı",
+      "ozet": "Türkiye'nin enerji üretiminde önemli merkezlerinden Gabar'da petrol üretimi ekonomiye milyarlarca dolarlık katkı sağladı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bölgedeki toplam üretimin 78 milyon varil...",
+      "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisine-gabardan-63-milyar-dolarlik-katki-haberi-937159",
+      "tarih": "2026-12-12T14:31:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "2 milyon varil ham petrol taşıyordu: Hürmüz Boğazı'nda deniz mayınına çarpan tanker patladı",
       "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını ve gemide yangın çıktığını açıkladı. ABD ve İsrail'in 28 Şubat'ta ...",
@@ -71,13 +77,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Nadir toprak elementleri ve yeşil enerji jeopolitiği: Yeni yüzyılın petrolü kimde?",
-      "ozet": "20. yüzyılın küresel siyasetini ve savaşlarını petrol yatakları şekillendirmişti. 21. yüzyılda ise güç dengelerini belirleyen yeni enerji denklemi; elektrikli araç bataryalarından savaş uçaklarına, rüzgar türbinlerind...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/nadir-toprak-elementleri-ve-yesil-enerji-jeopolitigi-yeni-yuzyilin-petrolu-kimde-haberi-937109",
-      "tarih": "2026-12-12T09:08:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Günlük hedef 170 bin varil! Gabar'dan ekonomiye 6,3 milyar dolarlık katkı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi. Öte yandan yeni keşiflerin de katkısı...",
       "link": "https://www.star.com.tr/ekonomi/bir-zamanlar-terorle-aniliyordu-gabardan-ekonomiye-63-milyar-dolarlik-katki-haber-2059408/",
@@ -118,20 +117,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-gabarda-petrol-uretimi-85-bin-varile-ulasti-hedef-100-bin-varilin-uzerine-cikmak-7720640",
       "tarih": "2026-12-12T08:43:16.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Gabar'dan yükselen ateş, Türkiye'yi aydınlatan meşaleye dönüştü!",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, \"Gabar’da, 4 yıl önce milletimize müjdelediğimiz petrol keşfiyle yaktığımız ateş, bugün Türkiye’nin dört bir yanını aydınlatan dev bir meşaleye dönüştü.\" dedi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684221-gabardan-yukselen-ates-turkiyeyi-aydinlatan-mesaleye-donustu",
-      "tarih": "2026-12-12T08:39:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Petrol kavgası! İngiltere ve Arjantin birbirine girdi",
-      "ozet": "İngiltere, Falkland açıklarındaki Sea Lion sahasında çalışacak petrol şirketlerini yaptırımla tehdit eden Arjantin'e misilleme hazırlığında. Londra, şirket zararlarını karşılamak için ülkedeki Arjantin varlıklarını do...",
-      "link": "https://www.haber7.com/dunya/haber/3684211-petrol-kavgasi-ingiltere-ve-arjantin-birbirine-girdi",
-      "tarih": "2026-12-12T08:03:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
@@ -183,13 +168,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
-      "link": "https://www.trthaber.com/haber/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-966305.html",
-      "tarih": "2026-12-12T06:05:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
       "ozet": "İngiltere'nin, Falkland Adaları açıklarında petrol arayacak şirketlere ceza tehdidinde bulunan Arjantin'e karşı misilleme hazırladığı bildirildi. Planlar arasında, cezalardan etkilenen şirketlerin zararlarını karşılam...",
       "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
@@ -223,13 +201,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
       "tarih": "2026-12-11T10:03:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol ağustostan beri en düşük seviyesinde",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
-      "link": "https://www.haberturk.com/ekonomi/petrol-agustostan-beri-en-dusuk-seviyesinde-3934199",
-      "tarih": "2026-12-11T09:46:16.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
@@ -307,6 +278,34 @@
       "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
       "tarih": "2026-12-11T01:00:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
+      "ozet": "Akdeniz ve Karadeniz’in LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri’nin satış ihalesini Saytek Enerji kazandı. Geri dönüşüm, sağlık ve enerji sektörlerinde faaliyet gösteren Saytek, yeni yatırımıyla ulu...",
+      "link": "https://www.yenisafak.com/ekonomi/saytek-enerjiden-33-milyar-liralik-enerji-yatirimi-4881921",
+      "tarih": "2026-12-10T15:12:19.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
+      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
+      "tarih": "2026-12-10T14:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
+      "tarih": "2026-12-10T07:02:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
+      "tarih": "2026-12-10T06:12:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
