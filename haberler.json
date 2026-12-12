@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-12T09:27:58.931Z",
+  "guncelleme": "2026-12-12T10:23:09.874Z",
   "kaynaklar": [
     "ENSONHABER",
+    "DUNYA",
+    "HABERTURK",
+    "BLOOMBERGHT",
     "AKSAM",
     "EKONOMIM",
     "STAR",
     "SOZCU",
     "TRTHABER",
     "AA",
-    "DUNYA",
     "SABAH",
     "HABER7",
-    "BLOOMBERGHT",
-    "HABERTURK",
     "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN"
@@ -36,6 +36,27 @@
       "link": "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485",
       "tarih": "2026-12-12T09:25:17.000Z",
       "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Gabar'da dört yılda 78 milyon varil petrol üretildi! Ekonomiye 6,3 milyar dolarlık katkı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretiminin Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını açıkladı. Günlük 85 bin varile ulaşan üretimin 1...",
+      "link": "https://www.dunya.com/enerji/gabarda-dort-yilda-78-milyon-varil-petrol-uretildi-ekonomiye-63-milyar-dolarlik-katki-haberi-850762",
+      "tarih": "2026-12-12T09:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "\"Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
+      "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
+      "tarih": "2026-12-12T09:21:30.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 85 bin varile ulaştığını ve bugüne kadarki üretimin ekonomiye 6,3 milyar dolar katkı sağladığını açıkladı. Bayraktar, bölgedeki g...",
+      "link": "https://www.bloomberght.com/bayraktar-gabar-daki-petrol-uretimi-ekonomiye-6-3-milyar-dolar-katki-sagladi-3797536",
+      "tarih": "2026-12-12T09:20:52.000Z",
+      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Gabar'dan ekonomiye 6,3 milyar dolarlık katkı",
@@ -157,27 +178,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Brent petrol sert düştü: Varili ağustostan bu yana en düşük seviyesine geriledi",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'deki hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla haftayı 84,77 do...",
-      "link": "https://www.ensonhaber.com/brent-petrol-sert-dustu-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi-h1590440",
-      "tarih": "2026-12-12T06:52:18.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Keo Energy, Venezuela petrolü için Nasdaq’ta borsaya açılmayı planlıyor",
-      "ozet": "Venezuela’da azınlık paylarla petrol sahalarında faaliyet gösteren Keo Energy, sermaye piyasasına açılmak için yatırım bankalarıyla görüşmelere başladı. Şirket, bu adımdan elde edeceği kaynağı sondaj, üretim ve boru h...",
-      "link": "https://www.ekonomim.com/sirketler/keo-energy-venezuela-petrolu-icin-nasdaqta-borsaya-acilmayi-planliyor-haberi-937078",
-      "tarih": "2026-12-12T06:38:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Bugün akaryakıt fiyatları ne kadar? 12 Aralık 2026 benzin, motorin ve LPG fiyatları",
-      "ozet": "12 Aralık 2026 Cumartesi günü itibarıyla benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzinin litre fiyatına gelen 2 lira 10 kuruşluk zammın ardından akaryakıt tabelalar...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/bugun-akaryakit-fiyatlari-ne-kadar-12-aralik-2026-benzin-motorin-ve-lpg-fiyatlari-galeri-937076",
-      "tarih": "2026-12-12T06:27:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684167-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme",
@@ -204,20 +204,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-966305.html",
       "tarih": "2026-12-12T06:05:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
-      "link": "https://www.ekonomim.com/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-haberi-937070",
-      "tarih": "2026-12-12T06:04:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Yücel Tonguç Erbaş dolar, TCMB ve BIST 100 beklentilerini değerlendirdi",
-      "ozet": "Küresel piyasalarda yüksek enflasyon ve düşük büyüme endişeleri derinleşirken, yatırımcılar güvenli liman olarak ABD doları ve Amerikan tahvillerine sığındı. Süheyla Yılmaz’ın sunumuyla Nasıl Bir Ekonomi TV YouTube ka...",
-      "link": "https://www.ekonomim.com/ekonomi/yucel-tonguc-erbas-dolar-tcmb-ve-bist-100-beklentilerini-degerlendirdi-haberi-937068",
-      "tarih": "2026-12-12T05:54:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
@@ -309,6 +295,20 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıtta tabela değişti: Fark pompaya yansıdı işte son fiyatlar",
+      "ozet": "Brent petrol fiyatlarındaki dalgalanma ve döviz kurundaki değişimler akaryakıt fiyatlarını etkilemeyi sürdürüyor. Gece yarısından itibaren geçerli olan yeni tarifeyle benzinin litre fiyatına 2,10 TL zam yapıldı. Motor...",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-tabela-degisti-fark-pompaya-yansidi-iste-son-fiyatlar-4882037",
+      "tarih": "2026-12-11T06:06:02.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
+      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
+      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
+      "tarih": "2026-12-11T05:33:43.000Z",
+      "kaynak": "SOZCU"
     }
   ]
 }
