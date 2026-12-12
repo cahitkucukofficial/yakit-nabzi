@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-12T13:08:33.654Z",
+  "guncelleme": "2026-12-12T14:03:39.666Z",
   "kaynaklar": [
     "BIRGUN",
     "EKONOMIM",
@@ -139,13 +139,6 @@
       "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
       "tarih": "2026-12-12T07:17:57.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "ABD'de dikkat çeken petrol hareketliliği",
-      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un verilerine göre, ABD'deki petrol sondaj kulesi sayısı 11 Aralık haftasında 2 artarak 472'ye yükseldi. Yıllık artış 58 olurken, brent petrolün varili cuma gününü 84,77 d...",
-      "link": "https://www.haber7.com/dunya/haber/3684191-abdde-dikkat-ceken-petrol-hareketliligi",
-      "tarih": "2026-12-12T07:14:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
@@ -307,6 +300,13 @@
       "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
       "tarih": "2026-12-11T01:58:56.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Avrupa’nın enerji faturası kabardı",
+      "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
+      "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
+      "tarih": "2026-12-11T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
     }
   ]
 }
