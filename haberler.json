@@ -1,12 +1,15 @@
 {
-  "guncelleme": "2026-12-12T06:00:08.446Z",
+  "guncelleme": "2026-12-12T06:42:32.306Z",
   "kaynaklar": [
     "EKONOMIM",
+    "HABER7",
+    "BIRGUN",
+    "YENISAFAK",
+    "TRTHABER",
     "DUNYA",
     "ENSONHABER",
     "BLOOMBERGHT",
     "AA",
-    "YENISAFAK",
     "HABERTURK",
     "CUMHURIYET",
     "SOZCU"
@@ -24,6 +27,48 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Bugün akaryakıt fiyatları ne kadar? 12 Aralık 2026 benzin, motorin ve LPG fiyatları",
+      "ozet": "12 Aralık 2026 Cumartesi günü itibarıyla benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzinin litre fiyatına gelen 2 lira 10 kuruşluk zammın ardından akaryakıt tabelalar...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/bugun-akaryakit-fiyatlari-ne-kadar-12-aralik-2026-benzin-motorin-ve-lpg-fiyatlari-galeri-937076",
+      "tarih": "2026-12-12T06:27:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684167-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme",
+      "tarih": "2026-12-12T06:12:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Resmi Gazete yayımlad: Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını genişletti. Yeni düzenlemeyle dul ve yetim aylığı bağlanan kişiler de mesken alt abone grubuna dahil edildi. Hak sah...",
+      "link": "https://www.birgun.net/haber/resmi-gazete-yayimlad-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-751607",
+      "tarih": "2026-12-12T06:06:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
+      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
+      "tarih": "2026-12-12T06:06:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-966305.html",
+      "tarih": "2026-12-12T06:05:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını ve hak sahipliği koşullarını yeniden düzenledi.",
+      "link": "https://www.ekonomim.com/ekonomi/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-haberi-937070",
+      "tarih": "2026-12-12T06:04:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Yücel Tonguç Erbaş dolar, TCMB ve BIST 100 beklentilerini değerlendirdi",
       "ozet": "Küresel piyasalarda yüksek enflasyon ve düşük büyüme endişeleri derinleşirken, yatırımcılar güvenli liman olarak ABD doları ve Amerikan tahvillerine sığındı. Süheyla Yılmaz’ın sunumuyla Nasıl Bir Ekonomi TV YouTube ka...",
@@ -65,13 +110,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/tpao-yurt-disinda-deneyim-kazanan-uzmanlarin-birikimini-projelerine-tasiyor/4155779",
       "tarih": "2026-12-11T12:44:19.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "En hızlı elden çıkarılan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
-      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. arabam.com tarafından paylaşılan verilere göre, ikinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault M...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-elden-cikarilan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
-      "tarih": "2026-12-11T12:10:02.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Küresel petrol arzı günlük 2,3 milyon varil azaldı",
