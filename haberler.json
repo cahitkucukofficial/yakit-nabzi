@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-12T06:42:32.306Z",
+  "guncelleme": "2026-12-12T07:37:42.421Z",
   "kaynaklar": [
-    "EKONOMIM",
+    "BLOOMBERGHT",
     "HABER7",
-    "BIRGUN",
+    "HABERTURK",
     "YENISAFAK",
-    "TRTHABER",
+    "CUMHURIYET",
+    "SABAH",
     "DUNYA",
     "ENSONHABER",
-    "BLOOMBERGHT",
+    "EKONOMIM",
+    "BIRGUN",
+    "TRTHABER",
     "AA",
-    "HABERTURK",
-    "CUMHURIYET",
     "SOZCU"
   ],
   "beklenti": {
@@ -27,6 +28,69 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
+      "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
+      "tarih": "2026-12-12T07:17:57.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "ABD'de dikkat çeken petrol hareketliliği",
+      "ozet": "Petrol sahası hizmetleri şirketi Baker Hughes'un verilerine göre, ABD'deki petrol sondaj kulesi sayısı 11 Aralık haftasında 2 artarak 472'ye yükseldi. Yıllık artış 58 olurken, brent petrolün varili cuma gününü 84,77 d...",
+      "link": "https://www.haber7.com/dunya/haber/3684191-abdde-dikkat-ceken-petrol-hareketliligi",
+      "tarih": "2026-12-12T07:14:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
+      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
+      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
+      "tarih": "2026-12-12T07:04:43.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
+      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
+      "tarih": "2026-12-12T07:03:23.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
+      "tarih": "2026-12-12T07:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "EPDK'dan doğal gaz piyasası kararı! 2027 yılı için asgari sermaye tutarları değişti",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösterecek şirketlerin 2027 yılında sağlaması gereken asgari sermaye tutarlarını yeniden belirledi. Resmi Gazete'de yayımlanan kararla...Devamı i...",
+      "link": "https://www.sabah.com.tr/ekonomi/epdkdan-dogal-gaz-piyasasi-karari-2027-yili-icin-asgari-sermaye-tutarlari-degisti-7720589",
+      "tarih": "2026-12-12T06:54:37.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "ABD borsalarında karışık kapanış: Teknoloji hisseleri toparlandı, Fed endişesi dinmedi",
+      "ozet": "ABD borsalarında haftanın son işlem gününde teknoloji hisselerindeki satış baskısının hafiflemesi ve petrol fiyatlarının gerilemesiyle Nasdaq yüzde 1,09, S&P 500 yüzde 0,28 değer kazandı. Dow Jones ise yüzde 0,31 geri...",
+      "link": "https://www.dunya.com/finans/haberler/abd-borsalarinda-karisik-kapanis-teknoloji-hisseleri-toparlandi-fed-endisesi-dinmedi-haberi-850747",
+      "tarih": "2026-12-12T06:54:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Brent petrol sert düştü: Varili ağustostan bu yana en düşük seviyesine geriledi",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'deki hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla haftayı 84,77 do...",
+      "link": "https://www.ensonhaber.com/brent-petrol-sert-dustu-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi-h1590440",
+      "tarih": "2026-12-12T06:52:18.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Keo Energy, Venezuela petrolü için Nasdaq’ta borsaya açılmayı planlıyor",
+      "ozet": "Venezuela’da azınlık paylarla petrol sahalarında faaliyet gösteren Keo Energy, sermaye piyasasına açılmak için yatırım bankalarıyla görüşmelere başladı. Şirket, bu adımdan elde edeceği kaynağı sondaj, üretim ve boru h...",
+      "link": "https://www.ekonomim.com/sirketler/keo-energy-venezuela-petrolu-icin-nasdaqta-borsaya-acilmayi-planliyor-haberi-937078",
+      "tarih": "2026-12-12T06:38:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Bugün akaryakıt fiyatları ne kadar? 12 Aralık 2026 benzin, motorin ve LPG fiyatları",
       "ozet": "12 Aralık 2026 Cumartesi günü itibarıyla benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Benzinin litre fiyatına gelen 2 lira 10 kuruşluk zammın ardından akaryakıt tabelalar...",
@@ -89,13 +153,6 @@
       "link": "https://www.dunya.com/enerji/epdkdan-sehit-yakinlari-ve-gazilerin-elektrik-aboneliklerine-iliskin-yeni-duzenleme-haberi-850732",
       "tarih": "2026-12-12T04:36:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İngiltere, Arjantin'e karşı misilleme planı hazırlıyor",
-      "ozet": "İngiltere, Falkland Adaları açıklarında petrol arama faaliyetlerine katılacak şirketlere yönelik ceza tehdidinde bulunan Arjantin'e karşı misilleme planları hazırlıyor.",
-      "link": "https://www.ensonhaber.com/ingiltere-arjantine-karsi-misilleme-plani-hazirliyor-h1590401",
-      "tarih": "2026-12-12T03:06:39.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
@@ -250,55 +307,6 @@
       "link": "https://www.sozcu.com.tr/dunyanin-en-iyi-5-elektrikli-otomobili-aciklandi-menzilleri-ve-fiyatlari-belli-oldu-p388410",
       "tarih": "2026-12-10T08:39:10.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
-      "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
-      "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
-      "tarih": "2026-12-07T13:41:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
-      "tarih": "2026-12-05T07:36:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine büyük zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 4 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-buyuk-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-4-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2561857",
-      "tarih": "2026-12-04T06:39:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
