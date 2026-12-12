@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-12T10:23:09.874Z",
+  "guncelleme": "2026-12-12T11:18:17.441Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "TRTHABER",
+    "AKSAM",
     "ENSONHABER",
     "DUNYA",
     "HABERTURK",
     "BLOOMBERGHT",
-    "AKSAM",
-    "EKONOMIM",
     "STAR",
     "SOZCU",
-    "TRTHABER",
     "AA",
     "SABAH",
     "HABER7",
@@ -30,6 +30,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Falkland Adaları açıklarındaki petrol aramaları iki ülkeyi yeniden karşı karşıya getirdi",
+      "ozet": "İngiltere, Falkland (Malvinas) Adaları açıklarındaki Sea Lion petrol bölgesinde çalışacak şirketlere yönelik Arjantin ceza tehditlerinin ardından karşılık planları hazırlıyor; olası adımlar arasında İngiltere'deki Arj...",
+      "link": "https://www.ekonomim.com/dunya/falkland-adalari-aciklarindaki-petrol-aramalari-iki-ulkeyi-yeniden-karsi-karsiya-getirdi-haberi-937131",
+      "tarih": "2026-12-12T10:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir süper tanker deniz mayınına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-super-tanker-deniz-mayinina-carparak-patladi-966334.html",
+      "tarih": "2026-12-12T10:25:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Hürmüz'de mayın kabusu: Süper tanker havaya uçtu",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.aksam.com.tr/guncel/hurmuzde-mayin-kabusu-super-tanker-havaya-uctu/haber-1721835",
+      "tarih": "2026-12-12T10:23:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Alparslan Bayraktar: Gabar'dan ekonomiye 6,3 milyar dolarlık katkı sağlandı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
@@ -288,27 +309,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
       "tarih": "2026-12-11T06:54:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişti: Fark pompaya yansıdı işte son fiyatlar",
-      "ozet": "Brent petrol fiyatlarındaki dalgalanma ve döviz kurundaki değişimler akaryakıt fiyatlarını etkilemeyi sürdürüyor. Gece yarısından itibaren geçerli olan yeni tarifeyle benzinin litre fiyatına 2,10 TL zam yapıldı. Motor...",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-tabela-degisti-fark-pompaya-yansidi-iste-son-fiyatlar-4882037",
-      "tarih": "2026-12-11T06:06:02.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
-      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
-      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
-      "tarih": "2026-12-11T05:33:43.000Z",
-      "kaynak": "SOZCU"
     }
   ]
 }
