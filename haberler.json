@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-12T21:24:44.168Z",
+  "guncelleme": "2026-12-12T22:19:53.588Z",
   "kaynaklar": [
+    "HABERTURK",
     "EKONOMIM",
     "BIRGUN",
     "TRTHABER",
-    "HABERTURK",
     "BLOOMBERGHT",
     "STAR",
     "SOZCU",
@@ -27,6 +27,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
+      "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
+      "tarih": "2026-12-12T21:15:19.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "Türkiye ekonomisine Gabar'dan 6,3 milyar dolarlık katkı",
       "ozet": "Türkiye'nin enerji üretiminde önemli merkezlerinden Gabar'da petrol üretimi ekonomiye milyarlarca dolarlık katkı sağladı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bölgedeki toplam üretimin 78 milyon varil...",
       "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisine-gabardan-63-milyar-dolarlik-katki-haberi-937159",
@@ -46,13 +53,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-super-tanker-deniz-mayinina-carparak-patladi-966334.html",
       "tarih": "2026-12-12T10:25:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "\"Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
-      "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
-      "tarih": "2026-12-12T09:21:30.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
@@ -195,13 +195,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "UEA küresel petrol arzı beklentilerini düşürdü",
-      "ozet": "Uluslararası Enerji Ajansı (UEA), Orta Doğu ve Rusya'da devam eden çatışmaların petrol üretimi üzerindeki olumsuz etkilerinin yeniden artması üzerine küresel petrol arzına ilişkin beklentilerini önemli ölçüde düşürdü.",
-      "link": "https://www.bloomberght.com/uea-kuresel-petrol-arzi-beklentilerini-dusurdu-3797469",
-      "tarih": "2026-12-11T09:21:06.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
       "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
@@ -304,6 +297,13 @@
       "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
       "tarih": "2026-12-07T13:41:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
+      "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
