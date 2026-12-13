@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-13T00:10:13.604Z",
+  "guncelleme": "2026-12-13T01:05:18.192Z",
   "kaynaklar": [
+    "YENISAFAK",
     "HABERTURK",
     "EKONOMIM",
     "BIRGUN",
@@ -10,7 +11,6 @@
     "SOZCU",
     "AA",
     "SABAH",
-    "YENISAFAK",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrolde yüzde altılık düşüş",
+      "ozet": "Brent petrolün varili %6 gerileyerek 85 doların altına indi. Orta Doğu'da savaşın sona erebileceği sernaryoları, küresel talep endişeleri ve arz fazlası tahminleri petroldeki sert düşüşü tetikledi. ABD'de petrol stokl...",
+      "link": "https://www.yenisafak.com/ekonomi/petrolde-yuzde-altilik-dusus-4882460",
+      "tarih": "2026-12-13T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
@@ -241,13 +248,6 @@
       "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
       "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
       "tarih": "2026-12-11T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Saytek Enerji’den 3,3 milyar liralık enerji yatırımı",
-      "ozet": "Akdeniz ve Karadeniz’in LPG terminallerini kapsayan Pet Gaz LPG Depolama Tesisleri’nin satış ihalesini Saytek Enerji kazandı. Geri dönüşüm, sağlık ve enerji sektörlerinde faaliyet gösteren Saytek, yeni yatırımıyla ulu...",
-      "link": "https://www.yenisafak.com/ekonomi/saytek-enerjiden-33-milyar-liralik-enerji-yatirimi-4881921",
-      "tarih": "2026-12-10T15:12:19.000Z",
       "kaynak": "YENISAFAK"
     },
     {
