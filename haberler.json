@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-13T09:21:29.663Z",
+  "guncelleme": "2026-12-13T10:16:40.463Z",
   "kaynaklar": [
-    "HABER7",
-    "AA",
+    "BIRGUN",
     "DUNYA",
+    "HABERTURK",
+    "HABER7",
+    "BLOOMBERGHT",
+    "AA",
+    "TRTHABER",
     "EKONOMIM",
     "ENSONHABER",
-    "HABERTURK",
     "SOZCU",
-    "AKSAM",
-    "TRTHABER",
     "SABAH",
     "YENISAFAK",
-    "BIRGUN",
-    "BLOOMBERGHT",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -45,6 +44,41 @@
   },
   "haberler": [
     {
+      "baslik": "İran duyurdu: Hürmüz Boğazı'nda 3 petrol tankerinde patlama",
+      "ozet": "İran, Hürmüz Boğazı'nda deniz mayınlarına çarpan üç petrol tankerinde patlama meydana geldiğini ve yangın çıktığını açıkladı. Tankerlerin ABD savaş uçaklarının refakatinde izinsiz rotadan geçmeye çalıştığı öne sürüldü.",
+      "link": "https://www.birgun.net/haber/iran-duyurdu-hurmuz-bogazi-nda-3-petrol-tankerinde-patlama-751806",
+      "tarih": "2026-12-13T09:52:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda üç petrol tankerinde patlama: İran'dan dikkat çeken açıklama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda üç petrol tankerinin deniz mayınlarına çarpması sonucu patlama meydana geldiğini ve gemilerde yangın çıktığını duyurdu. Yapılan açıklamada tankerlerin ABD'ye ait savaş...",
+      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-uc-petrol-tankerinde-patlama-irandan-dikkat-ceken-aciklama-haberi-850829",
+      "tarih": "2026-12-13T09:49:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Türkiye'nin LPG ithalatı ekimde arttı",
+      "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu",
+      "link": "https://www.haberturk.com/ekonomi/turkiye-nin-lpg-ithalati-ekimde-yillik-bazda-yuzde-27-81-artti-3934608",
+      "tarih": "2026-12-13T09:33:45.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Çin altın alımında hız kesmiyor: Emtia piyasalarında dengeler değişti",
+      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatla...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti",
+      "tarih": "2026-12-13T09:25:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Türkiye'nin petrol ve doğalgaz ithalatı Ekim'de azaldı",
+      "ozet": "Türkiye'nin petrol ve petrol ürünleri ithalatı, Ekim'de yıllık bazda yüzde 3,70 azalarak 4 milyon 284 bin 275 tona geriledi. Aynı dönemde doğalgaz ithalatı yüzde 0,32 düşüşle 4 milyar 92 milyon metreküp oldu.",
+      "link": "https://www.bloomberght.com/turkiye-nin-petrol-ve-dogalgaz-ithalati-ekim-de-azaldi-3797552",
+      "tarih": "2026-12-13T09:20:27.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
       "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti",
@@ -57,6 +91,13 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-27-81-artti/4157302",
       "tarih": "2026-12-13T09:15:07.000Z",
       "kaynak": "AA"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-3-petrol-tankerinde-patlama-meydana-geldi-966403.html",
+      "tarih": "2026-12-13T09:14:00.000Z",
+      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Türkiye'nin LPG ithalatı ekimde yüzde 27,81 arttı",
@@ -78,6 +119,13 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684444-turkiyenin-petrol-ithalati-ekimde-yuzde-370-azaldi",
       "tarih": "2026-12-13T09:05:00.000Z",
       "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Türkiye'nin petrol ithalatı azaldı: İşte en fazla ithalat yapılan ülkeler",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu'nun (EPDK) ekim ayı verilerine göre Türkiye'nin petrol ve petrol ürünleri ithalatı yıllık bazda yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu. En fazla ithalat Irak'tan yapılırken ...",
+      "link": "https://www.dunya.com/ekonomi/turkiyenin-petrol-ithalati-azaldi-iste-en-fazla-ithalat-yapilan-ulkeler-haberi-850825",
+      "tarih": "2026-12-13T08:59:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
@@ -136,13 +184,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Hürmüz'de tansiyon yükseldi! 3 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzde-tansiyon-yukseldi-3-petrol-tankerinde-patlama/haber-1722024",
-      "tarih": "2026-12-13T08:32:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Emtia piyasaları karışık seyrediyor",
       "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının Fed faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatları...",
       "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
@@ -197,13 +238,6 @@
       "link": "https://www.ekonomim.com/ekonomi/motorine-indirim-bekleniyor-tarih-belli-oldu-haberi-937209",
       "tarih": "2026-12-13T06:40:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Brent petrol, ağustos ayından bu yana en düşük seviyeyi gördü",
-      "ozet": "Orta Doğu'da savaşın sona erebileceği senaryoları, küresel talep endişeleri ve arz fazlası tahminlerinin ardından brent petrol cuma günü yüzde 6 değer kaybederek varil başına 84,77 dolardan kapandı. Her iki göstergeni...",
-      "link": "https://www.ensonhaber.com/brent-petrol-agustos-ayindan-bu-yana-en-dusuk-seviyeyi-gordu-h1590709",
-      "tarih": "2026-12-13T06:24:21.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
@@ -288,41 +322,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
       "tarih": "2026-12-12T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
-      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
-      "tarih": "2026-12-12T06:06:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
-      "ozet": "İngiltere'nin, Falkland Adaları açıklarında petrol arayacak şirketlere ceza tehdidinde bulunan Arjantin'e karşı misilleme hazırladığı bildirildi. Planlar arasında, cezalardan etkilenen şirketlerin zararlarını karşılam...",
-      "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
-      "tarih": "2026-12-11T19:11:58.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Ortadoğu ve Rusya'daki saldırılar üretimi vurdu: Küresel petrol arzı 103 milyon varile indi",
-      "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
-      "tarih": "2026-12-11T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
-      "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
-      "tarih": "2026-12-11T09:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 5 ayın dibinde!",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsr...",
-      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
-      "tarih": "2026-12-11T09:25:09.000Z",
-      "kaynak": "SOZCU"
     }
   ]
 }
