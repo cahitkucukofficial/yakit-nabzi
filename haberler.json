@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-13T20:23:09.958Z",
+  "guncelleme": "2026-12-13T21:18:16.034Z",
   "kaynaklar": [
+    "SABAH",
     "YENISAFAK",
     "DUNYA",
     "BIRGUN",
-    "EKONOMIM",
     "HABER7",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
     "TRTHABER",
     "SOZCU",
-    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -43,6 +42,20 @@
   },
   "haberler": [
     {
+      "baslik": "T.C. SÖKE 2. ASLİYE HUKUK MAHKEMESİNDEN",
+      "ozet": "T.C. SÖKE 2. ASLİYE HUKUK MAHKEMESİNDEN ESAS NO : 2026/426 Esas KAMULAŞTIRMA İLANI Davacı BOTAŞ BORU HATLARI İLE PETROL TAŞIMA ANONİM ŞİRKETİ ile davalılar HÜSEYİN KAHRAMAN,...Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/resmi-ilan/2026/12/13/tc-soke-2-asliye-hukuk-mahkemesinden",
+      "tarih": "2026-12-13T21:00:08.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "1 milyon 200 bin aracı ilgilendiriyor: 1 Ocak’tan itibaren zorunlu olacak",
+      "ozet": "Türkiye’de yaklaşık 1 milyon 200 bin aracı ilgilendiren motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027’de başlıyor. 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikl...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/1-milyon-200-bin-araci-ilgilendiriyor-1-ocaktan-itibaren-zorunlu-olacak-4882683",
+      "tarih": "2026-12-13T20:35:54.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "Altın yükselip geri çekildi, petrol sert düştü: Küresel piyasalarda fiyatlamaları değiştiren iki kritik gelişme",
       "ozet": "ABD Merkez Bankasının (Fed) 2027 yılına yönelik şahin faiz projeksiyonları değerli metaller ile endüstriyel ham maddeler üzerinde satış baskısı yaratırken, Orta Doğu'da tansiyonu düşüren diplomatik adımlar petrol fiya...",
       "link": "https://www.yenisafak.com/ekonomi/altin-yukselip-geri-cekildi-petrol-sert-dustu-kuresel-piyasalarda-fiyatlamalari-degistiren-iki-kritik-gelisme-4882656",
@@ -64,25 +77,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama",
-      "ozet": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi,",
-      "link": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-haberi-937265",
-      "tarih": "2026-12-13T15:32:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Hürmüz Boğazı'nda sıcak gelişme! 2 petrol tankerinde patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, \"Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi.\" diye açıklamada bulundu.",
       "link": "https://www.haber7.com/dunya/haber/3684543-hurmuz-bogazinda-sicak-gelisme-2-petrol-tankerinde-patlama",
       "tarih": "2026-12-13T15:29:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.ekonomim.com/dunya/iran-hurmuz-bogazinda-3-petrol-tankerinde-patlama-meydana-geldi-haberi-937254",
-      "tarih": "2026-12-13T14:00:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Ümraniyespor-Batman Petrol maçı saat kaçta, hangi kanalda?",
@@ -99,25 +98,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "İran'ın petrol ihracatına abluka darbesi: Türkiye nasıl etkilenecek?",
-      "ozet": "Washington, deniz ablukasının İran'ın en büyük petrol müşterisi olan Çin'e yönelik ihracatını fiilen durdurduğunu öne sürdü. Tahran ise savaşta zarar gören doğal gaz üretim kapasitesini yeniden artırmaya çalışırken bö...",
-      "link": "https://www.dunya.com/ekonomi/iranin-petrol-ihracatina-abluka-darbesi-turkiye-nasil-etkilenecek-haberi-850830",
-      "tarih": "2026-12-13T10:11:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran duyurdu: Hürmüz Boğazı'nda 3 petrol tankerinde patlama",
       "ozet": "İran, Hürmüz Boğazı'nda deniz mayınlarına çarpan üç petrol tankerinde patlama meydana geldiğini ve yangın çıktığını açıkladı. Tankerlerin ABD savaş uçaklarının refakatinde izinsiz rotadan geçmeye çalıştığı öne sürüldü.",
       "link": "https://www.birgun.net/haber/iran-duyurdu-hurmuz-bogazi-nda-3-petrol-tankerinde-patlama-751806",
       "tarih": "2026-12-13T09:52:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda üç petrol tankerinde patlama: İran'dan dikkat çeken açıklama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda üç petrol tankerinin deniz mayınlarına çarpması sonucu patlama meydana geldiğini ve gemilerde yangın çıktığını duyurdu. Yapılan açıklamada tankerlerin ABD'ye ait savaş...",
-      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-uc-petrol-tankerinde-patlama-irandan-dikkat-ceken-aciklama-haberi-850829",
-      "tarih": "2026-12-13T09:49:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Türkiye'nin LPG ithalatı ekimde arttı",
@@ -176,13 +161,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Değerli metaller FED kararı ile baskı altında kaldı: Brent petrol yüzde yüzde 7,8 geriledi",
-      "ozet": "Emtia piyasaları bu hafta ABD Merkez Bankası FED kararlarına göre şekillendi. Değerli metaller baskı altında kalırken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatlarını düşürdü.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde-yuzde-78-geriledi-7721233",
-      "tarih": "2026-12-13T08:31:17.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
       "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
       "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basliyor-966394.html",
@@ -230,13 +208,6 @@
       "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
       "tarih": "2026-12-12T21:15:19.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "2 milyon varil ham petrol taşıyordu: Hürmüz Boğazı'nda deniz mayınına çarpan tanker patladı",
-      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını ve gemide yangın çıktığını açıkladı. ABD ve İsrail'in 28 Şubat'ta ...",
-      "link": "https://www.birgun.net/haber/2-milyon-varil-ham-petrol-tasiyordu-hurmuz-bogazi-nda-deniz-mayinina-carpan-tanker-patladi-751674",
-      "tarih": "2026-12-12T10:48:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
@@ -320,6 +291,34 @@
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsr...",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
       "tarih": "2026-12-11T09:25:09.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
+      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
+      "tarih": "2026-12-11T09:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
+      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
+      "tarih": "2026-12-11T06:54:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
+      "tarih": "2026-12-11T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
+      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
+      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
+      "tarih": "2026-12-11T05:33:43.000Z",
       "kaynak": "SOZCU"
     }
   ]
