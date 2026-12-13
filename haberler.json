@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-13T13:57:10.348Z",
+  "guncelleme": "2026-12-13T14:52:18.416Z",
   "kaynaklar": [
+    "EKONOMIM",
     "ENSONHABER",
     "HABER7",
     "BIRGUN",
@@ -10,7 +11,6 @@
     "BLOOMBERGHT",
     "AA",
     "TRTHABER",
-    "EKONOMIM",
     "SOZCU",
     "SABAH"
   ],
@@ -43,6 +43,13 @@
   },
   "haberler": [
     {
+      "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.ekonomim.com/dunya/iran-hurmuz-bogazinda-3-petrol-tankerinde-patlama-meydana-geldi-haberi-937254",
+      "tarih": "2026-12-13T14:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası 1 Ocak'ta",
       "ozet": "Türkiye'de 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli iki veya üç tekerlekli araçlar, 1 Ocak 2027'den itibaren zorunlu trafik sigortası kapsamına girecek. Düzenlemeden yaklaşık 1,2...",
       "link": "https://www.ensonhaber.com/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-1-ocakta-h1590857",
@@ -54,13 +61,6 @@
       "ozet": "EPDK verilerine göre Türkiye'nin LPG ithalatı ekimde, geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 tona ulaştı. Aynı dönemde ihracat yüzde 152 artışla 71 bin 155 tona çıkarken, üretim yüzde 21,65 yüksel...",
       "link": "https://www.ensonhaber.com/lpg-ithalati-ekimde-321-bin-tonu-asti-h1590851",
       "tarih": "2026-12-13T13:34:26.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "Ekimde doğalgaz ithalatı geriledi",
-      "ozet": "EPDK verilerine göre Türkiye, ekimde 4 milyar 92 milyon metreküp doğalgaz ithal etti. İthalatın 3 milyar 615 milyon metreküpü boru hatlarıyla, 476 milyon metreküpü LNG tesisleri aracılığıyla yapılırken en fazla boru g...",
-      "link": "https://www.ensonhaber.com/ekimde-dogalgaz-ithalati-geriledi-h1590819",
-      "tarih": "2026-12-13T12:10:38.000Z",
       "kaynak": "ENSONHABER"
     },
     {
@@ -120,25 +120,11 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Çin altın alımında hız kesmiyor: Emtia piyasalarında dengeler değişti",
-      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatla...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti",
-      "tarih": "2026-12-13T09:25:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Türkiye'nin petrol ve doğalgaz ithalatı Ekim'de azaldı",
       "ozet": "Türkiye'nin petrol ve petrol ürünleri ithalatı, Ekim'de yıllık bazda yüzde 3,70 azalarak 4 milyon 284 bin 275 tona geriledi. Aynı dönemde doğalgaz ithalatı yüzde 0,32 düşüşle 4 milyar 92 milyon metreküp oldu.",
       "link": "https://www.bloomberght.com/turkiye-nin-petrol-ve-dogalgaz-ithalati-ekim-de-azaldi-3797552",
       "tarih": "2026-12-13T09:20:27.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
-      "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti",
-      "tarih": "2026-12-13T09:19:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
@@ -167,13 +153,6 @@
       "link": "https://www.ekonomim.com/ekonomi/turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti-haberi-937226",
       "tarih": "2026-12-13T09:07:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
-      "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684444-turkiyenin-petrol-ithalati-ekimde-yuzde-370-azaldi",
-      "tarih": "2026-12-13T09:05:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Türkiye'nin petrol ithalatı azaldı: İşte en fazla ithalat yapılan ülkeler",
@@ -274,13 +253,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Motorine indirim bekleniyor: Tarih belli oldu",
-      "ozet": "Akaryakıt fiyatlarında indirim beklentisi oluştu. Sektör kaynaklarından edinilen bilgilere göre motorinin litre fiyatında salı gününden itibaren geçerli olacak indirim öngörülüyor.",
-      "link": "https://www.ekonomim.com/ekonomi/motorine-indirim-bekleniyor-tarih-belli-oldu-haberi-937209",
-      "tarih": "2026-12-13T06:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
       "ozet": "Akaryakıtta indirim yolu göründü. Motorinin litre fiyatına salı gününden itibaren geçerli olmak üzere indirim gelmesi be...",
       "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
@@ -321,6 +293,34 @@
       "link": "https://www.sozcu.com.tr/fed-sonrasi-kuresel-piyasalarda-satis-dalgasi-altin-ve-petrol-dustu-gozler-yeni-faiz-kararlarinda-p388974",
       "tarih": "2026-12-12T09:01:57.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
+      "tarih": "2026-12-12T08:55:09.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
+      "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
+      "tarih": "2026-12-12T07:17:57.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
+      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
+      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
+      "tarih": "2026-12-12T07:04:43.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
+      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
+      "tarih": "2026-12-12T07:03:23.000Z",
+      "kaynak": "YENISAFAK"
     }
   ]
 }
