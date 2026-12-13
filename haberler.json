@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-13T05:40:59.804Z",
+  "guncelleme": "2026-12-13T06:36:11.852Z",
   "kaynaklar": [
+    "ENSONHABER",
+    "SOZCU",
     "EKONOMIM",
     "DUNYA",
     "YENISAFAK",
     "SABAH",
     "HABERTURK",
     "BIRGUN",
-    "TRTHABER",
     "BLOOMBERGHT",
     "STAR",
-    "SOZCU",
     "AA",
     "CUMHURIYET"
   ],
@@ -25,8 +25,30 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
+      "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-13T06:08:25.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Brent petrol, ağustos ayından bu yana en düşük seviyeyi gördü",
+      "ozet": "Orta Doğu'da savaşın sona erebileceği senaryoları, küresel talep endişeleri ve arz fazlası tahminlerinin ardından brent petrol cuma günü yüzde 6 değer kaybederek varil başına 84,77 dolardan kapandı. Her iki göstergeni...",
+      "link": "https://www.ensonhaber.com/brent-petrol-agustos-ayindan-bu-yana-en-dusuk-seviyeyi-gordu-h1590709",
+      "tarih": "2026-12-13T06:24:21.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
+      "ozet": "Akaryakıtta indirim yolu göründü. Motorinin litre fiyatına salı gününden itibaren geçerli olmak üzere indirim gelmesi be...",
+      "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
+      "tarih": "2026-12-13T06:08:25.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum: İşte 13 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -56,13 +78,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Gabar’dan ekonomiye 6.3 milyar dolarlık katkı",
-      "ozet": "Gabar'daki petrol keşfinin 4. yıl dönümü dolayısıyla sosyal medya hesabından paylaşımda bulunan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/gabardan-ekonomiye-63-milyar-dolarlik-katki-7721053",
-      "tarih": "2026-12-12T23:09:27.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
       "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
@@ -82,13 +97,6 @@
       "link": "https://www.birgun.net/haber/2-milyon-varil-ham-petrol-tasiyordu-hurmuz-bogazi-nda-deniz-mayinina-carpan-tanker-patladi-751674",
       "tarih": "2026-12-12T10:48:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın güneyinde bir süper tanker deniz mayınına çarparak patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın güneyinde 2 milyon varilden fazla ham petrol taşıyan bir süper tankerin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-guneyinde-bir-super-tanker-deniz-mayinina-carparak-patladi-966334.html",
-      "tarih": "2026-12-12T10:25:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
