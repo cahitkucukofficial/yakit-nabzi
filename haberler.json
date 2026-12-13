@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-13T11:11:47.227Z",
+  "guncelleme": "2026-12-13T12:06:54.870Z",
   "kaynaklar": [
+    "HABER7",
+    "BIRGUN",
     "YENISAFAK",
     "ENSONHABER",
-    "HABER7",
     "DUNYA",
-    "BIRGUN",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
@@ -42,6 +42,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684430-motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor",
+      "tarih": "2026-12-13T11:45:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Ümraniyespor-Batman Petrol maçı saat kaçta, hangi kanalda?",
+      "ozet": "Ümraniyespor-Batman Petrol maçı ne zaman, saat kaçta başlayacak? Trendyol 1. Lig karşılaşması hangi kanalda yayınlanacak, şifresiz izlenebilecek mi? Yayın ayrıntıları haberimizde.",
+      "link": "https://www.birgun.net/haber/umraniyespor-batman-petrol-maci-saat-kacta-hangi-kanalda-751705",
+      "tarih": "2026-12-13T11:30:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu? İşte 13 Aralık 2026 güncel akaryakıt fiyatları",
       "ozet": "Uluslararası piyasalarda akaryakıt ürün fiyatlarının gerilemesiyle birlikte motorinde yeni bir indirim beklentisi oluştu. 15 Aralık Salı gecesinden itibaren geçerli olmak üzere motorinin litre fiyatında 3,5 liranın üz...",
@@ -234,13 +248,6 @@
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
       "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684430-motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor",
-      "tarih": "2026-12-13T08:09:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
-      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
       "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor/4157233",
       "tarih": "2026-12-13T08:06:09.000Z",
       "kaynak": "AA"
@@ -314,13 +321,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
       "tarih": "2026-12-12T08:55:09.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
-      "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
-      "tarih": "2026-12-12T07:17:57.000Z",
-      "kaynak": "BLOOMBERGHT"
     }
   ]
 }
