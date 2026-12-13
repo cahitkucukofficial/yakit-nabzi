@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T13:42:03.733Z",
+  "guncelleme": "2026-12-13T13:57:10.348Z",
   "kaynaklar": [
     "ENSONHABER",
     "HABER7",
@@ -42,6 +42,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası 1 Ocak'ta",
+      "ozet": "Türkiye'de 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli iki veya üç tekerlekli araçlar, 1 Ocak 2027'den itibaren zorunlu trafik sigortası kapsamına girecek. Düzenlemeden yaklaşık 1,2...",
+      "link": "https://www.ensonhaber.com/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-1-ocakta-h1590857",
+      "tarih": "2026-12-13T13:49:23.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "LPG ithalatı ekimde 321 bin tonu aştı",
       "ozet": "EPDK verilerine göre Türkiye'nin LPG ithalatı ekimde, geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 tona ulaştı. Aynı dönemde ihracat yüzde 152 artışla 71 bin 155 tona çıkarken, üretim yüzde 21,65 yüksel...",
@@ -314,13 +321,6 @@
       "link": "https://www.sozcu.com.tr/fed-sonrasi-kuresel-piyasalarda-satis-dalgasi-altin-ve-petrol-dustu-gozler-yeni-faiz-kararlarinda-p388974",
       "tarih": "2026-12-12T09:01:57.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
-      "tarih": "2026-12-12T08:55:09.000Z",
-      "kaynak": "AA"
     }
   ]
 }
