@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-13T10:16:40.463Z",
+  "guncelleme": "2026-12-13T11:11:47.227Z",
   "kaynaklar": [
-    "BIRGUN",
-    "DUNYA",
-    "HABERTURK",
+    "YENISAFAK",
+    "ENSONHABER",
     "HABER7",
+    "DUNYA",
+    "BIRGUN",
+    "HABERTURK",
     "BLOOMBERGHT",
     "AA",
     "TRTHABER",
     "EKONOMIM",
-    "ENSONHABER",
     "SOZCU",
-    "SABAH",
-    "YENISAFAK",
-    "CUMHURIYET"
+    "SABAH"
   ],
   "beklenti": {
     "motorin": {
@@ -43,6 +42,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu? İşte 13 Aralık 2026 güncel akaryakıt fiyatları",
+      "ozet": "Uluslararası piyasalarda akaryakıt ürün fiyatlarının gerilemesiyle birlikte motorinde yeni bir indirim beklentisi oluştu. 15 Aralık Salı gecesinden itibaren geçerli olmak üzere motorinin litre fiyatında 3,5 liranın üz...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-iste-13-aralik-2026-guncel-akaryakit-fiyatlari-4882587",
+      "tarih": "2026-12-13T11:05:46.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Elektrik üretiminde ekim lideri hidroelektrik",
+      "ozet": "EPDK verilerine göre Türkiye'de lisanslı elektrik üretimi, ekimde geçen yılın aynı ayına göre yüzde 4,7 artarak 26 milyon 632 bin 448 megavatsaate ulaştı.",
+      "link": "https://www.ensonhaber.com/elektrik-uretiminde-ekim-lideri-hidroelektrik-h1590796",
+      "tarih": "2026-12-13T11:03:24.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Devrim Muhafızları duyurdu: Hürmüz Boğazı'nda patlama!",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.haber7.com/dunya/haber/3684471-devrim-muhafizlari-duyurdu-hurmuz-bogazinda-patlama",
+      "tarih": "2026-12-13T10:49:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "İran'ın petrol ihracatına abluka darbesi: Türkiye nasıl etkilenecek?",
+      "ozet": "Washington, deniz ablukasının İran'ın en büyük petrol müşterisi olan Çin'e yönelik ihracatını fiilen durdurduğunu öne sürdü. Tahran ise savaşta zarar gören doğal gaz üretim kapasitesini yeniden artırmaya çalışırken bö...",
+      "link": "https://www.dunya.com/ekonomi/iranin-petrol-ihracatina-abluka-darbesi-turkiye-nasil-etkilenecek-haberi-850830",
+      "tarih": "2026-12-13T10:11:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran duyurdu: Hürmüz Boğazı'nda 3 petrol tankerinde patlama",
       "ozet": "İran, Hürmüz Boğazı'nda deniz mayınlarına çarpan üç petrol tankerinde patlama meydana geldiğini ve yangın çıktığını açıkladı. Tankerlerin ABD savaş uçaklarının refakatinde izinsiz rotadan geçmeye çalıştığı öne sürüldü.",
@@ -140,13 +167,6 @@
       "link": "https://www.ekonomim.com/sektorler/enerji/turkiyenin-petrol-ithalatinda-ekim-ayinda-dusus-en-fazla-alim-3-ulkeden-yapild-haberi-937224",
       "tarih": "2026-12-13T08:58:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
-      "ozet": "Fed'in gelecek yıl faiz artırımlarını sürdürebileceği beklentisi değerli metalleri baskılarken Orta Doğu'da gerilimin azalacağı öngörüsü petrol fiyatlarını düşürdü. Çin Merkez Bankası ise altın alımlarını üst üste 25'...",
-      "link": "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750",
-      "tarih": "2026-12-13T08:50:44.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Fed'in faiz sinyalleri metalleri, Orta Doğu beklentisi petrolü vurdu",
@@ -301,27 +321,6 @@
       "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
       "tarih": "2026-12-12T07:17:57.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
-      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
-      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
-      "tarih": "2026-12-12T07:04:43.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
-      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
-      "tarih": "2026-12-12T07:03:23.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
-      "tarih": "2026-12-12T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
