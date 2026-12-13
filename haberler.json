@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-13T14:52:18.416Z",
+  "guncelleme": "2026-12-13T15:47:25.001Z",
   "kaynaklar": [
+    "AKSAM",
     "EKONOMIM",
-    "ENSONHABER",
     "HABER7",
+    "ENSONHABER",
     "BIRGUN",
     "YENISAFAK",
     "DUNYA",
@@ -42,6 +43,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "MAÇ SONUCU: Eminevim Ümraniyespor 2-0 Batman Petrolspor",
+      "ozet": "Trendyol 1. Lig'in 18. haftasında Eminevim Ümraniyespor, sahasında ağırladığı Batman Petrolspor'u 2-0 mağlup etti.",
+      "link": "https://www.aksam.com.tr/spor/mac-sonucu-eminevim-umraniyespor-2-0-batman-petrolspor/haber-1722119",
+      "tarih": "2026-12-13T15:42:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama",
+      "ozet": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi,",
+      "link": "https://www.ekonomim.com/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-haberi-937265",
+      "tarih": "2026-12-13T15:32:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda sıcak gelişme! 2 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, \"Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi.\" diye açıklamada bulundu.",
+      "link": "https://www.haber7.com/dunya/haber/3684543-hurmuz-bogazinda-sicak-gelisme-2-petrol-tankerinde-patlama",
+      "tarih": "2026-12-13T15:29:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Ümraniyespor, Batman Petrolspor'u iki golle geçti",
+      "ozet": "Ümraniyespor, 1. Lig'in 18. haftasında evinde Batman Petrolspor'u 2-0'lık skorla mağlup etti.",
+      "link": "https://www.ensonhaber.com/umraniyespor-batman-petrolsporu-iki-golle-gecti-h1590888",
+      "tarih": "2026-12-13T15:10:41.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
@@ -197,13 +226,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Çin altın alımında hız kesmiyor: Emtia piyasalarında dengeler değişti",
-      "ozet": "Fed'in gelecek yıl da faiz artırımlarını sürdürebileceğine ilişkin sinyalleri değerli metalleri baskılarken Çin Merkez Bankası kesintisiz altın alımlarını 25'inci aya taşıdı. Orta Doğu'da gerilimin azalabileceği bekle...",
-      "link": "https://www.dunya.com/ekonomi/cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti-haberi-850819",
-      "tarih": "2026-12-13T08:36:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Motorlu bisikletlerde sigorta zorunluluğu başlıyor: Sigorta primi ne kadar olacak?",
       "ozet": "Ekonomik ulaşım aracı olarak öne çıkan 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak 2027'de yürürlüğe girecek.",
       "link": "https://www.ekonomim.com/ekonomi/motorlu-bisikletlerde-sigorta-zorunlulugu-basliyor-sigorta-primi-ne-kadar-olacak-haberi-937222",
@@ -300,27 +322,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
       "tarih": "2026-12-12T08:55:09.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
-      "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
-      "tarih": "2026-12-12T07:17:57.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
-      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
-      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
-      "tarih": "2026-12-12T07:04:43.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
-      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
-      "tarih": "2026-12-12T07:03:23.000Z",
-      "kaynak": "YENISAFAK"
     }
   ]
 }
