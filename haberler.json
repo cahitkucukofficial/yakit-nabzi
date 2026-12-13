@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-12-13T19:28:00.240Z",
+  "guncelleme": "2026-12-13T20:23:09.958Z",
   "kaynaklar": [
     "YENISAFAK",
     "DUNYA",
     "BIRGUN",
     "EKONOMIM",
     "HABER7",
-    "ENSONHABER",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
@@ -77,13 +76,6 @@
       "link": "https://www.haber7.com/dunya/haber/3684543-hurmuz-bogazinda-sicak-gelisme-2-petrol-tankerinde-patlama",
       "tarih": "2026-12-13T15:29:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Ümraniyespor, Batman Petrolspor'u iki golle geçti",
-      "ozet": "Ümraniyespor, 1. Lig'in 18. haftasında evinde Batman Petrolspor'u 2-0'lık skorla mağlup etti.",
-      "link": "https://www.ensonhaber.com/umraniyespor-batman-petrolsporu-iki-golle-gecti-h1590888",
-      "tarih": "2026-12-13T15:10:41.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
@@ -322,6 +314,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
       "tarih": "2026-12-11T09:46:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 5 ayın dibinde!",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsr...",
+      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
+      "tarih": "2026-12-11T09:25:09.000Z",
+      "kaynak": "SOZCU"
     }
   ]
 }
