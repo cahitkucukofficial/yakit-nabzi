@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-13T13:02:02.492Z",
+  "guncelleme": "2026-12-13T13:42:03.733Z",
   "kaynaklar": [
     "ENSONHABER",
     "HABER7",
@@ -43,6 +43,13 @@
   },
   "haberler": [
     {
+      "baslik": "LPG ithalatı ekimde 321 bin tonu aştı",
+      "ozet": "EPDK verilerine göre Türkiye'nin LPG ithalatı ekimde, geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 tona ulaştı. Aynı dönemde ihracat yüzde 152 artışla 71 bin 155 tona çıkarken, üretim yüzde 21,65 yüksel...",
+      "link": "https://www.ensonhaber.com/lpg-ithalati-ekimde-321-bin-tonu-asti-h1590851",
+      "tarih": "2026-12-13T13:34:26.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
       "baslik": "Ekimde doğalgaz ithalatı geriledi",
       "ozet": "EPDK verilerine göre Türkiye, ekimde 4 milyar 92 milyon metreküp doğalgaz ithal etti. İthalatın 3 milyar 615 milyon metreküpü boru hatlarıyla, 476 milyon metreküpü LNG tesisleri aracılığıyla yapılırken en fazla boru g...",
       "link": "https://www.ensonhaber.com/ekimde-dogalgaz-ithalati-geriledi-h1590819",
@@ -69,13 +76,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-iste-13-aralik-2026-guncel-akaryakit-fiyatlari-4882587",
       "tarih": "2026-12-13T11:05:46.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Elektrik üretiminde ekim lideri hidroelektrik",
-      "ozet": "EPDK verilerine göre Türkiye'de lisanslı elektrik üretimi, ekimde geçen yılın aynı ayına göre yüzde 4,7 artarak 26 milyon 632 bin 448 megavatsaate ulaştı.",
-      "link": "https://www.ensonhaber.com/elektrik-uretiminde-ekim-lideri-hidroelektrik-h1590796",
-      "tarih": "2026-12-13T11:03:24.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Devrim Muhafızları duyurdu: Hürmüz Boğazı'nda patlama!",
