@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-13T06:36:11.852Z",
+  "guncelleme": "2026-12-13T07:31:18.092Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "EKONOMIM",
     "ENSONHABER",
     "SOZCU",
-    "EKONOMIM",
     "DUNYA",
-    "YENISAFAK",
     "SABAH",
     "HABERTURK",
     "BIRGUN",
@@ -28,13 +28,34 @@
   "gundem": {
     "motorin": {
       "yon": "dusus",
-      "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
-      "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-13T06:08:25.000Z"
+      "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
+      "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-etmeyin-benzin-ve-motorine-her-an-indirim-gelebilir-4882535",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-13T07:25:07.000Z"
+    },
+    "benzin": {
+      "yon": "dusus",
+      "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
+      "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-etmeyin-benzin-ve-motorine-her-an-indirim-gelebilir-4882535",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-13T07:25:07.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
+      "ozet": "Orta Doğu’da ateşkes ve savaşın sona erebileceğine dair senaryolar, küresel talep daralması ve ABD’deki stok artışı petrol fiyatlarını adeta çökertti. Brent petrol yüzde 6 değer kaybederek 84,77 dolara gerilerken, aka...",
+      "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-etmeyin-benzin-ve-motorine-her-an-indirim-gelebilir-4882535",
+      "tarih": "2026-12-13T07:25:07.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Motorine indirim bekleniyor: Tarih belli oldu",
+      "ozet": "Akaryakıt fiyatlarında indirim beklentisi oluştu. Sektör kaynaklarından edinilen bilgilere göre motorinin litre fiyatında salı gününden itibaren geçerli olacak indirim öngörülüyor.",
+      "link": "https://www.ekonomim.com/ekonomi/motorine-indirim-bekleniyor-tarih-belli-oldu-haberi-937209",
+      "tarih": "2026-12-13T06:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Brent petrol, ağustos ayından bu yana en düşük seviyeyi gördü",
       "ozet": "Orta Doğu'da savaşın sona erebileceği senaryoları, küresel talep endişeleri ve arz fazlası tahminlerinin ardından brent petrol cuma günü yüzde 6 değer kaybederek varil başına 84,77 dolardan kapandı. Her iki göstergeni...",
@@ -83,13 +104,6 @@
       "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
       "tarih": "2026-12-12T21:15:19.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Türkiye ekonomisine Gabar'dan 6,3 milyar dolarlık katkı",
-      "ozet": "Türkiye'nin enerji üretiminde önemli merkezlerinden Gabar'da petrol üretimi ekonomiye milyarlarca dolarlık katkı sağladı. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, bölgedeki toplam üretimin 78 milyon varil...",
-      "link": "https://www.ekonomim.com/ekonomi/turkiye-ekonomisine-gabardan-63-milyar-dolarlik-katki-haberi-937159",
-      "tarih": "2026-12-12T14:31:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "2 milyon varil ham petrol taşıyordu: Hürmüz Boğazı'nda deniz mayınına çarpan tanker patladı",
@@ -306,13 +320,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
       "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
-      "tarih": "2026-12-07T13:41:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
