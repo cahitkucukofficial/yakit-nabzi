@@ -1,7 +1,6 @@
 {
-  "guncelleme": "2026-12-13T21:18:16.034Z",
+  "guncelleme": "2026-12-13T22:13:24.512Z",
   "kaynaklar": [
-    "SABAH",
     "YENISAFAK",
     "DUNYA",
     "BIRGUN",
@@ -11,6 +10,7 @@
     "AA",
     "TRTHABER",
     "SOZCU",
+    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -41,13 +41,6 @@
     }
   },
   "haberler": [
-    {
-      "baslik": "T.C. SÖKE 2. ASLİYE HUKUK MAHKEMESİNDEN",
-      "ozet": "T.C. SÖKE 2. ASLİYE HUKUK MAHKEMESİNDEN ESAS NO : 2026/426 Esas KAMULAŞTIRMA İLANI Davacı BOTAŞ BORU HATLARI İLE PETROL TAŞIMA ANONİM ŞİRKETİ ile davalılar HÜSEYİN KAHRAMAN,...Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/resmi-ilan/2026/12/13/tc-soke-2-asliye-hukuk-mahkemesinden",
-      "tarih": "2026-12-13T21:00:08.000Z",
-      "kaynak": "SABAH"
-    },
     {
       "baslik": "1 milyon 200 bin aracı ilgilendiriyor: 1 Ocak’tan itibaren zorunlu olacak",
       "ozet": "Türkiye’de yaklaşık 1 milyon 200 bin aracı ilgilendiren motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027’de başlıyor. 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikl...",
@@ -159,6 +152,13 @@
       "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
       "tarih": "2026-12-13T08:32:00.000Z",
       "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Değerli metaller FED kararı ile baskı altında kaldı: Brent petrol yüzde yüzde 7,8 geriledi",
+      "ozet": "Emtia piyasaları bu hafta ABD Merkez Bankası FED kararlarına göre şekillendi. Değerli metaller baskı altında kalırken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatlarını düşürdü.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde-yuzde-78-geriledi-7721233",
+      "tarih": "2026-12-13T08:31:17.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
