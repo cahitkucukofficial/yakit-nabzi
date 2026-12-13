@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-13T12:06:54.870Z",
+  "guncelleme": "2026-12-13T13:02:02.492Z",
   "kaynaklar": [
+    "ENSONHABER",
     "HABER7",
     "BIRGUN",
     "YENISAFAK",
-    "ENSONHABER",
     "DUNYA",
     "HABERTURK",
     "BLOOMBERGHT",
@@ -42,6 +42,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Ekimde doğalgaz ithalatı geriledi",
+      "ozet": "EPDK verilerine göre Türkiye, ekimde 4 milyar 92 milyon metreküp doğalgaz ithal etti. İthalatın 3 milyar 615 milyon metreküpü boru hatlarıyla, 476 milyon metreküpü LNG tesisleri aracılığıyla yapılırken en fazla boru g...",
+      "link": "https://www.ensonhaber.com/ekimde-dogalgaz-ithalati-geriledi-h1590819",
+      "tarih": "2026-12-13T12:10:38.000Z",
+      "kaynak": "ENSONHABER"
+    },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
       "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
@@ -272,13 +279,6 @@
       "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
       "tarih": "2026-12-13T06:08:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum: İşte 13 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-13-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937197",
-      "tarih": "2026-12-13T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrolde yüzde altılık düşüş",
