@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-13T07:31:18.092Z",
+  "guncelleme": "2026-12-13T08:26:22.583Z",
   "kaynaklar": [
+    "HABER7",
+    "AA",
+    "AKSAM",
     "YENISAFAK",
     "EKONOMIM",
     "ENSONHABER",
     "SOZCU",
     "DUNYA",
-    "SABAH",
     "HABERTURK",
     "BIRGUN",
     "BLOOMBERGHT",
     "STAR",
-    "AA",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -42,6 +43,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684430-motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor",
+      "tarih": "2026-12-13T08:09:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor/4157233",
+      "tarih": "2026-12-13T08:06:09.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "1,2 milyon aracı ilgilendiriyor... Trafik sigortasında yeni dönem başlıyor",
+      "ozet": "50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için 1 Ocak 2027'de zorunlu trafik sigortası dönemi başlayacak. Trafiğe kayıtlı yaklaşık 1,2 milyon aracı etkilemesi ...",
+      "link": "https://www.aksam.com.tr/ekonomi/12-milyon-araci-ilgilendiriyor-trafik-sigortasinda-yeni-donem-basliyor/haber-1722012",
+      "tarih": "2026-12-13T08:06:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
       "ozet": "Orta Doğu’da ateşkes ve savaşın sona erebileceğine dair senaryolar, küresel talep daralması ve ABD’deki stok artışı petrol fiyatlarını adeta çökertti. Brent petrol yüzde 6 değer kaybederek 84,77 dolara gerilerken, aka...",
@@ -90,13 +112,6 @@
       "link": "https://www.yenisafak.com/ekonomi/petrolde-yuzde-altilik-dusus-4882460",
       "tarih": "2026-12-13T01:00:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Şehit ve gazi yakınlarına elektrik desteği",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını genişletti. Resmi Gazete'de yayımlanan düzenlemeyle, şehit yakınları olarak tanımlanan eş, çocuk,...Devamı iç...",
-      "link": "https://www.sabah.com.tr/ekonomi/sehit-ve-gazi-yakinlarina-elektrik-destegi-7721055",
-      "tarih": "2026-12-12T23:13:41.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
@@ -204,13 +219,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi/4155607",
-      "tarih": "2026-12-11T10:32:26.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "Ortadoğu ve Rusya'daki saldırılar üretimi vurdu: Küresel petrol arzı 103 milyon varile indi",
       "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
@@ -279,13 +287,6 @@
       "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
       "tarih": "2026-12-11T01:58:56.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Avrupa’nın enerji faturası kabardı",
-      "ozet": "AB Komisyonu Üyesi Dan Jorgensen, petrol ve doğal gaz fiyatlarındaki artış nedeniyle AB'nin bu yıl enerji için 160 milyar avro daha fazla ödeme yaptığını belirtti.",
-      "link": "https://www.yenisafak.com/ekonomi/avrupanin-enerji-faturasi-kabardi-4881998",
-      "tarih": "2026-12-11T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
