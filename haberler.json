@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-13T15:47:25.001Z",
+  "guncelleme": "2026-12-13T16:42:33.102Z",
   "kaynaklar": [
+    "DUNYA",
     "AKSAM",
+    "BIRGUN",
     "EKONOMIM",
     "HABER7",
     "ENSONHABER",
-    "BIRGUN",
     "YENISAFAK",
-    "DUNYA",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
@@ -43,6 +43,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-haberi-850855",
+      "tarih": "2026-12-13T15:59:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İran'dan Hürmüz Boğazı açıklaması! Deniz mayınları 5 tankerde patlamaya yol açtı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda iki petrol tankerinin daha deniz mayınına çarparak patladığını duyurdu. Böylece sabah saatlerinden bu yana boğazda mayına çarpan tanker sayısı beşe yükseldi.",
+      "link": "https://www.aksam.com.tr/dunya/irandan-hurmuz-bogazi-aciklamasi-deniz-mayinlari-5-tankerde-patlamaya-yol-acti/haber-1722122",
+      "tarih": "2026-12-13T15:54:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.birgun.net/haber/iran-hurmuz-bogazi-nda-2-petrol-tankerinde-patlama-meydana-geldi-751843",
+      "tarih": "2026-12-13T15:42:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "MAÇ SONUCU: Eminevim Ümraniyespor 2-0 Batman Petrolspor",
       "ozet": "Trendyol 1. Lig'in 18. haftasında Eminevim Ümraniyespor, sahasında ağırladığı Batman Petrolspor'u 2-0 mağlup etti.",
@@ -83,13 +104,6 @@
       "ozet": "Türkiye'de 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli iki veya üç tekerlekli araçlar, 1 Ocak 2027'den itibaren zorunlu trafik sigortası kapsamına girecek. Düzenlemeden yaklaşık 1,2...",
       "link": "https://www.ensonhaber.com/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-1-ocakta-h1590857",
       "tarih": "2026-12-13T13:49:23.000Z",
-      "kaynak": "ENSONHABER"
-    },
-    {
-      "baslik": "LPG ithalatı ekimde 321 bin tonu aştı",
-      "ozet": "EPDK verilerine göre Türkiye'nin LPG ithalatı ekimde, geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 tona ulaştı. Aynı dönemde ihracat yüzde 152 artışla 71 bin 155 tona çıkarken, üretim yüzde 21,65 yüksel...",
-      "link": "https://www.ensonhaber.com/lpg-ithalati-ekimde-321-bin-tonu-asti-h1590851",
-      "tarih": "2026-12-13T13:34:26.000Z",
       "kaynak": "ENSONHABER"
     },
     {
@@ -308,20 +322,6 @@
       "link": "https://www.bloomberght.com/bayraktar-gabar-daki-petrol-uretimi-ekonomiye-6-3-milyar-dolar-katki-sagladi-3797536",
       "tarih": "2026-12-12T09:20:52.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Fed sonrası küresel piyasalarda satış dalgası: Altın ve petrol düştü, gözler yeni faiz kararlarında",
-      "ozet": "Küresel piyasalar, Fed'in 25 baz puanlık faiz artışı ve yapay zeka yatırımlarına yönelik endişelerin teknoloji hisseleri...",
-      "link": "https://www.sozcu.com.tr/fed-sonrasi-kuresel-piyasalarda-satis-dalgasi-altin-ve-petrol-dustu-gozler-yeni-faiz-kararlarinda-p388974",
-      "tarih": "2026-12-12T09:01:57.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
-      "tarih": "2026-12-12T08:55:09.000Z",
-      "kaynak": "AA"
     }
   ]
 }
