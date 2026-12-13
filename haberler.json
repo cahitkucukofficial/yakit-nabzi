@@ -1,18 +1,19 @@
 {
-  "guncelleme": "2026-12-13T08:26:22.583Z",
+  "guncelleme": "2026-12-13T09:21:29.663Z",
   "kaynaklar": [
     "HABER7",
     "AA",
-    "AKSAM",
-    "YENISAFAK",
+    "DUNYA",
     "EKONOMIM",
     "ENSONHABER",
-    "SOZCU",
-    "DUNYA",
     "HABERTURK",
+    "SOZCU",
+    "AKSAM",
+    "TRTHABER",
+    "SABAH",
+    "YENISAFAK",
     "BIRGUN",
     "BLOOMBERGHT",
-    "STAR",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -44,6 +45,132 @@
   },
   "haberler": [
     {
+      "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
+      "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti",
+      "tarih": "2026-12-13T09:19:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
+      "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-27-81-artti/4157302",
+      "tarih": "2026-12-13T09:15:07.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Türkiye'nin LPG ithalatı ekimde yüzde 27,81 arttı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) verilerine göre, Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 artarak 321 bin 145 tona ulaştı. Aynı dönemde LPG ihracatı yüzde 152, üretimi ise yüzde 21,65 artarken ...",
+      "link": "https://www.dunya.com/enerji/turkiyenin-lpg-ithalati-ekimde-yuzde-2781-artti-haberi-850824",
+      "tarih": "2026-12-13T09:13:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Türkiye'nin LPG ithalatı ekimde yıllık bazda yüzde 27,81 arttı",
+      "ozet": "Türkiye'nin LPG ithalatı ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 tona yükseldi. Aynı dönemde LPG ihracatı yüzde 152 artarken, yurt içi satışlarda yüzde 82,72'lik payla otogaz ilk sırada yer ...",
+      "link": "https://www.ekonomim.com/ekonomi/turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti-haberi-937226",
+      "tarih": "2026-12-13T09:07:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
+      "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684444-turkiyenin-petrol-ithalati-ekimde-yuzde-370-azaldi",
+      "tarih": "2026-12-13T09:05:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
+      "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-petrol-ithalati-ekimde-yuzde-3-70-azaldi/4157293",
+      "tarih": "2026-12-13T08:58:57.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Türkiye'nin petrol ithalatında ekim ayında düşüş: En fazla alım 3 ülkeden yapıldı",
+      "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
+      "link": "https://www.ekonomim.com/sektorler/enerji/turkiyenin-petrol-ithalatinda-ekim-ayinda-dusus-en-fazla-alim-3-ulkeden-yapild-haberi-937224",
+      "tarih": "2026-12-13T08:58:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
+      "ozet": "Fed'in gelecek yıl faiz artırımlarını sürdürebileceği beklentisi değerli metalleri baskılarken Orta Doğu'da gerilimin azalacağı öngörüsü petrol fiyatlarını düşürdü. Çin Merkez Bankası ise altın alımlarını üst üste 25'...",
+      "link": "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750",
+      "tarih": "2026-12-13T08:50:44.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Fed'in faiz sinyalleri metalleri, Orta Doğu beklentisi petrolü vurdu",
+      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatla...",
+      "link": "https://www.ekonomim.com/emtia/fedin-faiz-sinyalleri-metalleri-orta-dogu-beklentisi-petrolu-vurdu-haberi-937221",
+      "tarih": "2026-12-13T08:47:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Elektrikli bisikletlere zorunlu trafik sigortası geliyor",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
+      "link": "https://www.haberturk.com/ekonomi/elektrikli-bisikletlere-zorunlu-trafik-sigortasi-geliyor-3934594",
+      "tarih": "2026-12-13T08:42:46.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Emtia piyasaları Fed ve petrol düşüşüyle dalgalandı",
+      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişk...",
+      "link": "https://www.sozcu.com.tr/emtia-piyasalari-fed-ve-petrol-dususuyle-dalgalandi-p389199",
+      "tarih": "2026-12-13T08:37:14.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Çin altın alımında hız kesmiyor: Emtia piyasalarında dengeler değişti",
+      "ozet": "Fed'in gelecek yıl da faiz artırımlarını sürdürebileceğine ilişkin sinyalleri değerli metalleri baskılarken Çin Merkez Bankası kesintisiz altın alımlarını 25'inci aya taşıdı. Orta Doğu'da gerilimin azalabileceği bekle...",
+      "link": "https://www.dunya.com/ekonomi/cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti-haberi-850819",
+      "tarih": "2026-12-13T08:36:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Motorlu bisikletlerde sigorta zorunluluğu başlıyor: Sigorta primi ne kadar olacak?",
+      "ozet": "Ekonomik ulaşım aracı olarak öne çıkan 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak 2027'de yürürlüğe girecek.",
+      "link": "https://www.ekonomim.com/ekonomi/motorlu-bisikletlerde-sigorta-zorunlulugu-basliyor-sigorta-primi-ne-kadar-olacak-haberi-937222",
+      "tarih": "2026-12-13T08:34:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Hürmüz'de tansiyon yükseldi! 3 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzde-tansiyon-yukseldi-3-petrol-tankerinde-patlama/haber-1722024",
+      "tarih": "2026-12-13T08:32:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Emtia piyasaları karışık seyrediyor",
+      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının Fed faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatları...",
+      "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
+      "tarih": "2026-12-13T08:32:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Değerli metaller FED kararı ile baskı altında kaldı: Brent petrol yüzde yüzde 7,8 geriledi",
+      "ozet": "Emtia piyasaları bu hafta ABD Merkez Bankası FED kararlarına göre şekillendi. Değerli metaller baskı altında kalırken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatlarını düşürdü.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde-yuzde-78-geriledi-7721233",
+      "tarih": "2026-12-13T08:31:17.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
+      "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basliyor-966394.html",
+      "tarih": "2026-12-13T08:24:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Emtia piyasalarında Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
+      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatla...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi/4157244",
+      "tarih": "2026-12-13T08:13:15.000Z",
+      "kaynak": "AA"
+    },
+    {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak'ta başlıyor",
       "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684430-motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor",
@@ -56,13 +183,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-1-ocakta-basliyor/4157233",
       "tarih": "2026-12-13T08:06:09.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "1,2 milyon aracı ilgilendiriyor... Trafik sigortasında yeni dönem başlıyor",
-      "ozet": "50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için 1 Ocak 2027'de zorunlu trafik sigortası dönemi başlayacak. Trafiğe kayıtlı yaklaşık 1,2 milyon aracı etkilemesi ...",
-      "link": "https://www.aksam.com.tr/ekonomi/12-milyon-araci-ilgilendiriyor-trafik-sigortasinda-yeni-donem-basliyor/haber-1722012",
-      "tarih": "2026-12-13T08:06:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
@@ -100,13 +220,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (13 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 13 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-13-aralik-2026-haberi-850795",
-      "tarih": "2026-12-13T04:22:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Petrolde yüzde altılık düşüş",
       "ozet": "Brent petrolün varili %6 gerileyerek 85 doların altına indi. Orta Doğu'da savaşın sona erebileceği sernaryoları, küresel talep endişeleri ve arz fazlası tahminleri petroldeki sert düşüşü tetikledi. ABD'de petrol stokl...",
       "link": "https://www.yenisafak.com/ekonomi/petrolde-yuzde-altilik-dusus-4882460",
@@ -133,13 +246,6 @@
       "link": "https://www.bloomberght.com/bayraktar-gabar-daki-petrol-uretimi-ekonomiye-6-3-milyar-dolar-katki-sagladi-3797536",
       "tarih": "2026-12-12T09:20:52.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Günlük hedef 170 bin varil! Gabar'dan ekonomiye 6,3 milyar dolarlık katkı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi. Öte yandan yeni keşiflerin de katkısı...",
-      "link": "https://www.star.com.tr/ekonomi/bir-zamanlar-terorle-aniliyordu-gabardan-ekonomiye-63-milyar-dolarlik-katki-haber-2059408/",
-      "tarih": "2026-12-12T09:02:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Fed sonrası küresel piyasalarda satış dalgası: Altın ve petrol düştü, gözler yeni faiz kararlarında",
@@ -184,13 +290,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Resmi Gazete yayımlad: Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinden yararlanabilecek kişilerin kapsamını genişletti. Yeni düzenlemeyle dul ve yetim aylığı bağlanan kişiler de mesken alt abone grubuna dahil edildi. Hak sah...",
-      "link": "https://www.birgun.net/haber/resmi-gazete-yayimlad-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-751607",
-      "tarih": "2026-12-12T06:06:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
       "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
@@ -203,20 +302,6 @@
       "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
       "tarih": "2026-12-11T19:11:58.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine taşıyor",
-      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), enerjide dışa bağımlılığın azaltılması ve yerli üretimin artırılması hedefi doğrultusunda, yurt dışında deneyim kazanan akademisyen ve sektör uzmanlarının bilgi birikiminden...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/tpao-yurt-disinda-deneyim-kazanan-uzmanlarin-birikimini-projelerine-tasiyor/4155779",
-      "tarih": "2026-12-11T12:44:19.000Z",
-      "kaynak": "AA"
-    },
-    {
-      "baslik": "Küresel petrol arzı günlük 2,3 milyon varil azaldı",
-      "ozet": "Uluslararası Enerji Ajansı (IEA), Orta Doğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasımda önceki aya göre günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varil...",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-petrol-arzi-kasimda-gunluk-2-3-milyon-varil-azaldi-3934218",
-      "tarih": "2026-12-11T10:42:38.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Ortadoğu ve Rusya'daki saldırılar üretimi vurdu: Küresel petrol arzı 103 milyon varile indi",
@@ -238,90 +323,6 @@
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-5-ayin-dibinde-p388759",
       "tarih": "2026-12-11T09:25:09.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
-      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
-      "tarih": "2026-12-11T09:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol piyasasında tansiyon düştü: Brent 2,5 haftanın en düşük seviyesini gördü",
-      "ozet": "ABD Kongresi'nin İran'a yönelik askerî operasyonları sınırlandırma adımı ve İsrail'deki yönetim değişikliği, küresel enerji piyasalarındaki jeopolitik risk primini aşağı çekti. Güçlü seyreden küresel arz ve gelecek yı...",
-      "link": "https://www.yenisafak.com/ekonomi/petrol-piyasasinda-tansiyon-dustu-brent-25-haftanin-en-dusuk-seviyesini-gordu-4882066",
-      "tarih": "2026-12-11T07:17:06.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
-      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
-      "tarih": "2026-12-11T06:54:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişti: Fark pompaya yansıdı işte son fiyatlar",
-      "ozet": "Brent petrol fiyatlarındaki dalgalanma ve döviz kurundaki değişimler akaryakıt fiyatlarını etkilemeyi sürdürüyor. Gece yarısından itibaren geçerli olan yeni tarifeyle benzinin litre fiyatına 2,10 TL zam yapıldı. Motor...",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-tabela-degisti-fark-pompaya-yansidi-iste-son-fiyatlar-4882037",
-      "tarih": "2026-12-11T06:06:02.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
-      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
-      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
-      "tarih": "2026-12-11T05:33:43.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin zammı pompaya yansıdı: İşte güncel fiyatlar",
-      "ozet": "Benzinin litresine gece yarısından itibaren 2 lira 10 kuruş zam yapıldı. Artışın ardından fiyat Ankara'da 75,90, İzmir'd...",
-      "link": "https://www.sozcu.com.tr/benzin-zammi-pompaya-yansidi-iste-guncel-fiyatlar-p388615",
-      "tarih": "2026-12-11T01:58:56.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
-      "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
-      "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
