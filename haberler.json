@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-13T03:50:50.542Z",
+  "guncelleme": "2026-12-13T04:45:50.997Z",
   "kaynaklar": [
-    "YENISAFAK",
-    "HABERTURK",
     "EKONOMIM",
+    "DUNYA",
+    "YENISAFAK",
+    "SABAH",
+    "HABERTURK",
     "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "STAR",
     "SOZCU",
     "AA",
-    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -27,11 +28,39 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 13 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-13-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937197",
+      "tarih": "2026-12-13T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (13 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 13 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-13-aralik-2026-haberi-850795",
+      "tarih": "2026-12-13T04:22:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Petrolde yüzde altılık düşüş",
       "ozet": "Brent petrolün varili %6 gerileyerek 85 doların altına indi. Orta Doğu'da savaşın sona erebileceği sernaryoları, küresel talep endişeleri ve arz fazlası tahminleri petroldeki sert düşüşü tetikledi. ABD'de petrol stokl...",
       "link": "https://www.yenisafak.com/ekonomi/petrolde-yuzde-altilik-dusus-4882460",
       "tarih": "2026-12-13T01:00:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Şehit ve gazi yakınlarına elektrik desteği",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını genişletti. Resmi Gazete'de yayımlanan düzenlemeyle, şehit yakınları olarak tanımlanan eş, çocuk,...Devamı iç...",
+      "link": "https://www.sabah.com.tr/ekonomi/sehit-ve-gazi-yakinlarina-elektrik-destegi-7721055",
+      "tarih": "2026-12-12T23:13:41.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Gabar’dan ekonomiye 6.3 milyar dolarlık katkı",
+      "ozet": "Gabar'daki petrol keşfinin 4. yıl dönümü dolayısıyla sosyal medya hesabından paylaşımda bulunan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle...Devamı i...",
+      "link": "https://www.sabah.com.tr/ekonomi/gabardan-ekonomiye-63-milyar-dolarlik-katki-7721053",
+      "tarih": "2026-12-12T23:09:27.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
@@ -90,13 +119,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Bakan Bayraktar açıkladı: Gabar'da petrol üretimi 85 bin varile ulaştı! Hedef 100 bin varilin üzerine çıkmak",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 85 bin varile ulaştığını ve bugüne kadarki üretimin ekonomiye 6,3 milyar dolar katkı sağladığını açıkladı. Gaziler...Devamı için ...",
-      "link": "https://www.sabah.com.tr/ekonomi/bakan-bayraktar-acikladi-gabarda-petrol-uretimi-85-bin-varile-ulasti-hedef-100-bin-varilin-uzerine-cikmak-7720640",
-      "tarih": "2026-12-12T08:43:16.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
       "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
       "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
@@ -123,13 +145,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
       "tarih": "2026-12-12T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "EPDK'dan doğal gaz piyasası kararı! 2027 yılı için asgari sermaye tutarları değişti",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösterecek şirketlerin 2027 yılında sağlaması gereken asgari sermaye tutarlarını yeniden belirledi. Resmi Gazete'de yayımlanan kararla...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/epdkdan-dogal-gaz-piyasasi-karari-2027-yili-icin-asgari-sermaye-tutarlari-degisti-7720589",
-      "tarih": "2026-12-12T06:54:37.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Resmi Gazete yayımlad: Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
@@ -290,13 +305,6 @@
       "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
       "tarih": "2026-12-07T13:41:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 5 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-5-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562154",
-      "tarih": "2026-12-05T07:36:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
