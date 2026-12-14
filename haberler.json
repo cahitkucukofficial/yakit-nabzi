@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-14T05:49:01.226Z",
+  "guncelleme": "2026-12-14T06:29:35.736Z",
   "kaynaklar": [
+    "DUNYA",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "TRTHABER",
     "SOZCU",
-    "DUNYA",
     "YENISAFAK",
     "SABAH",
     "BIRGUN",
     "HABERTURK",
-    "BLOOMBERGHT",
     "AA",
     "CUMHURIYET"
   ],
@@ -41,6 +41,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Dünya ekonomisini sarsabilecek 8 senaryo: 2027'de neler olabilir?",
+      "ozet": "Yapay zeka balonunun patlamasından petrol fiyatlarının 50 dolara gerilemesine, Tayvan'da olası bir savaştan ABD'de borç krizine kadar küresel ekonominin yönünü değiştirebilecek sekiz senaryo belirlendi. Bazı gelişmele...",
+      "link": "https://www.dunya.com/ekonomi/dunya-ekonomisini-sarsabilecek-8-senaryo-2027de-neler-olabilir-haberi-850897",
+      "tarih": "2026-12-14T05:40:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrolde arz fazlası gündemi",
+      "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
+      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
+      "tarih": "2026-12-14T05:38:16.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Altında yön arayışı: Piyasaların gözü ABD verilerinde",
       "ozet": "Altın fiyatları, önceki işlem gününde son bir haftanın en düşük seviyesine gerilemesinin ardından yeni haftaya sınırlı düşüşle yatay bir seyirle başladı. Piyasalarda gözler, Fed’in faiz kararlarına yönelik beklentiler...",
@@ -306,20 +320,6 @@
       "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
       "tarih": "2026-12-11T19:11:58.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Ortadoğu ve Rusya'daki saldırılar üretimi vurdu: Küresel petrol arzı 103 milyon varile indi",
-      "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
-      "tarih": "2026-12-11T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
-      "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
-      "tarih": "2026-12-11T09:46:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
