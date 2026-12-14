@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2026-12-14T13:50:41.857Z",
+  "guncelleme": "2026-12-14T14:45:48.979Z",
   "kaynaklar": [
-    "AA",
     "HABER7",
+    "SABAH",
+    "YENISAFAK",
+    "AA",
     "EKONOMIM",
     "BLOOMBERGHT",
     "DUNYA",
-    "ENSONHABER",
     "TRTHABER",
     "SOZCU",
     "BIRGUN",
-    "SABAH",
     "CUMHURIYET",
-    "YENISAFAK",
     "HABERTURK"
   ],
   "beklenti": {
@@ -56,6 +55,27 @@
   },
   "haberler": [
     {
+      "baslik": "İran'dan Hürmüz açıklaması: Deniz mayınına çarptı!",
+      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda konum belirleme sistemlerini kapatarak \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
+      "link": "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
+      "tarih": "2026-12-14T14:24:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrol piyasasında dikkat çeken artış! OPEC+ üretimi günlük 441 bin varil arttı",
+      "ozet": "OPEC'in günlük ham petrol üretimi kasımda 27 milyon 663 bin varile yükseldi. Örgüt, 2026 yılı küresel petrol talebi artış tahminini aşağı çekerken 2027 beklentisini değiştirmedi.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-piyasasinda-dikkat-ceken-artis-opec-uretimi-gunluk-441-bin-varil-artti-7722018",
+      "tarih": "2026-12-14T14:09:02.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "TOGG sonrası yeni yerli otomobil müjdesi geldi: Benzin ve hibrit fırsatı sunulacak",
+      "ozet": "Türkiye'nin otomotiv sektöründe yerli üretim hedefleri kapsamında yeni bir model daha gündeme geldi. Togg'un ardından HABAŞ tarafından geliştirilen yerli otomobil projesinde çalışmalar devam ederken, aracın tanıtım ta...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-mujdesi-geldi-benzin-ve-hibrit-firsati-sunulacak-4882877",
+      "tarih": "2026-12-14T13:50:33.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
       "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457",
@@ -96,13 +116,6 @@
       "link": "https://www.dunya.com/enerji/opec-2026-tahminini-asagi-cekti-petrol-talebinde-2027-beklentisi-ne-haberi-850955",
       "tarih": "2026-12-14T13:04:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Antalya'da kuyumcuyu benzin dökerek soymaya çalıştı",
-      "ozet": "Antalya'da bir kuyumcu dükkanını soymaya kalkışan kişi, dükkana girip kuyumcunun üzerine benzin döktü. Dükkan sahibinin müdahalesi üzerine kaçan saldırgan olay yerinde bulunan bir sivil polis tarafından yakalandı.",
-      "link": "https://www.ensonhaber.com/antalyada-kuyumcuyu-benzin-dokerek-soymaya-calisti-h1591131",
-      "tarih": "2026-12-14T11:39:52.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "İran: Hürmüz Boğazının doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı",
@@ -182,13 +195,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Brent petrolün varili 85,64 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8564-dolardan-islem-goruyor-966472.html",
-      "tarih": "2026-12-14T06:24:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Petrolde arz fazlası gündemi",
       "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
       "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
@@ -228,13 +234,6 @@
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.birgun.net/haber/iran-hurmuz-bogazi-nda-2-petrol-tankerinde-patlama-meydana-geldi-751843",
       "tarih": "2026-12-13T15:42:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Ümraniyespor-Batman Petrol maçı saat kaçta, hangi kanalda?",
-      "ozet": "Ümraniyespor-Batman Petrol maçı ne zaman, saat kaçta başlayacak? Trendyol 1. Lig karşılaşması hangi kanalda yayınlanacak, şifresiz izlenebilecek mi? Yayın ayrıntıları haberimizde.",
-      "link": "https://www.birgun.net/haber/umraniyespor-batman-petrol-maci-saat-kacta-hangi-kanalda-751705",
-      "tarih": "2026-12-13T11:30:00.000Z",
       "kaynak": "BIRGUN"
     },
     {
@@ -278,13 +277,6 @@
       "link": "https://www.sozcu.com.tr/emtia-piyasalari-fed-ve-petrol-dususuyle-dalgalandi-p389199",
       "tarih": "2026-12-13T08:37:14.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Emtia piyasalarında Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
-      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatla...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/emtia-piyasalarinda-cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi/4157244",
-      "tarih": "2026-12-13T08:13:15.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
@@ -333,6 +325,13 @@
       "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
       "tarih": "2026-12-11T09:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
+      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
+      "tarih": "2026-12-11T06:54:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
