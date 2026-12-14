@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-14T20:16:46.303Z",
+  "guncelleme": "2026-12-14T21:11:54.962Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "TRTHABER",
     "DUNYA",
@@ -8,7 +9,6 @@
     "SABAH",
     "YENISAFAK",
     "AA",
-    "EKONOMIM",
     "SOZCU",
     "BIRGUN",
     "CUMHURIYET",
@@ -44,16 +44,15 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıta çifte indirim beklentisi: Gözler salı sabahında",
-      "link": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957",
-      "kaynak": "BIRGUN",
-      "tarih": "2026-12-14T09:14:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "2027'de petrolün rotası aşağı",
+      "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken aylık kayıp yüzde 9'a yaklaştı. Basra Körfezi'nden arzın toparlanmasıyla 2027'de günlük 3 milyon varili aşan fazla beklenirken, fiyat tahminleri 70-88 dolar bandın...",
+      "link": "https://www.ekonomim.com/ekonomi/2027de-petrolun-rotasi-asagi-haberi-937523",
+      "tarih": "2026-12-14T21:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı, yangın çıktı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
@@ -125,13 +124,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
-      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
-      "link": "https://www.ekonomim.com/sektorler/enerji/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti-haberi-937467",
-      "tarih": "2026-12-14T13:10:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
       "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
       "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
@@ -158,13 +150,6 @@
       "link": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957",
       "tarih": "2026-12-14T09:14:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Petrol, doğal gaz ve yenilenebilir enerji... Bakan Bayrak'tar'dan Endonezya ile güçlü iş birliği mesajı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın Endonezya Cumhurbaşkanı Prabowo Subianto ile Miami'de gerçekleştirdiği görüşmeye katılan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, petrol, doğal gaz ve...Devamı için t...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrol-dogal-gaz-ve-yenilenebilir-enerji-bakan-bayraktardan-endonezya-ile-guclu-is-birligi-mesaji-7721880",
-      "tarih": "2026-12-14T08:44:20.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -235,13 +220,6 @@
       "link": "https://www.yenisafak.com/ekonomi/altin-yukselip-geri-cekildi-petrol-sert-dustu-kuresel-piyasalarda-fiyatlamalari-degistiren-iki-kritik-gelisme-4882656",
       "tarih": "2026-12-13T17:09:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.birgun.net/haber/iran-hurmuz-bogazi-nda-2-petrol-tankerinde-patlama-meydana-geldi-751843",
-      "tarih": "2026-12-13T15:42:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Emtia piyasaları Fed ve petrol düşüşüyle dalgalandı",
@@ -332,6 +310,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
+      "tarih": "2026-12-09T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
+      "tarih": "2026-12-08T06:35:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
