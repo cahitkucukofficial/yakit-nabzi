@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-14T18:26:22.736Z",
+  "guncelleme": "2026-12-14T19:21:34.880Z",
   "kaynaklar": [
+    "HABER7",
+    "TRTHABER",
     "DUNYA",
     "BLOOMBERGHT",
     "AKSAM",
-    "HABER7",
     "SABAH",
     "YENISAFAK",
     "AA",
     "EKONOMIM",
-    "TRTHABER",
     "SOZCU",
     "BIRGUN",
     "CUMHURIYET",
@@ -55,6 +55,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı, yangın çıktı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
+      "link": "https://www.haber7.com/dunya/haber/3684875-hurmuz-bogazinda-petrol-tankeri-deniz-mayinina-carpti-yangin-cikti",
+      "tarih": "2026-12-14T18:30:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 6'ncı petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html",
+      "tarih": "2026-12-14T18:23:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Trump G20'de duyurdu: ABD petrolü Çin'de rafine edilebilir",
       "ozet": "ABD Başkanı Donald Trump, ABD petrolünün rafine edilmek üzere Çin'e gönderilmesi konusunda Pekin yönetimiyle anlaşma yapmayı hedeflediklerini açıkladı. G20 Liderler Zirvesi'nde konuşan Trump, İran'ın nükleer programı ...",
@@ -319,20 +333,6 @@
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
-      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
