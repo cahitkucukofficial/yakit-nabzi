@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-14T03:44:07.208Z",
+  "guncelleme": "2026-12-14T04:39:19.213Z",
   "kaynaklar": [
-    "TRTHABER",
+    "SOZCU",
     "DUNYA",
+    "TRTHABER",
     "YENISAFAK",
+    "SABAH",
     "BIRGUN",
     "HABER7",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
-    "SOZCU",
-    "SABAH",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -42,6 +42,27 @@
   },
   "haberler": [
     {
+      "baslik": "Gerilim beklentisi petrolü yükseltti",
+      "ozet": "ABD ile İran arasındaki gerilimin tırmanabileceği beklentisiyle Brent petrol 85,52 dolara, WTI 77,75 dolara yükseldi. Co...",
+      "link": "https://www.sozcu.com.tr/petrol-yukseldi-gerilim-tirmanirsa-brent-100115-dolara-cikabilir-p389371",
+      "tarih": "2026-12-14T04:35:28.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (14 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 14 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-14-aralik-2026-haberi-850880",
+      "tarih": "2026-12-14T04:17:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Hürmüz'de beş tanker iddiası: Petrol sevkiyatında yeni güvenlik endişesi",
+      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nda beş petrol tankerinin deniz mayınlarına çarparak alev aldığını ileri sürdü. ABD iddiaları reddederken karşılıklı açıklamalar, küresel enerji sevkiyatının güvenliğine ilişkin ...",
+      "link": "https://www.dunya.com/gundem/hurmuzde-bes-tanker-iddiasi-petrol-sevkiyatinda-yeni-guvenlik-endisesi-haberi-850878",
+      "tarih": "2026-12-14T04:05:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-966446.html",
@@ -63,18 +84,18 @@
       "kaynak": "YENISAFAK"
     },
     {
+      "baslik": "Petrol ülkeleri de elektrikli otoya yöneldi",
+      "ozet": "Elektrikli otomobiller petrol ülkesi Ortadoğu ülkelerinde de yaygınlaşıyor. Birleşik Arap Emirlikleri ve Suudi Arabistan'da elektrikli oto satışları artıyor.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/yazarlar/sandik/2026/12/14/petrol-ulkeleri-de-elektrikli-otoya-yoneldi",
+      "tarih": "2026-12-13T17:25:12.000Z",
+      "kaynak": "SABAH"
+    },
+    {
       "baslik": "Altın yükselip geri çekildi, petrol sert düştü: Küresel piyasalarda fiyatlamaları değiştiren iki kritik gelişme",
       "ozet": "ABD Merkez Bankasının (Fed) 2027 yılına yönelik şahin faiz projeksiyonları değerli metaller ile endüstriyel ham maddeler üzerinde satış baskısı yaratırken, Orta Doğu'da tansiyonu düşüren diplomatik adımlar petrol fiya...",
       "link": "https://www.yenisafak.com/ekonomi/altin-yukselip-geri-cekildi-petrol-sert-dustu-kuresel-piyasalarda-fiyatlamalari-degistiren-iki-kritik-gelisme-4882656",
       "tarih": "2026-12-13T17:09:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-haberi-850855",
-      "tarih": "2026-12-13T15:59:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
@@ -133,13 +154,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "İran: Hürmüz Boğazı'nda 3 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-3-petrol-tankerinde-patlama-meydana-geldi-966403.html",
-      "tarih": "2026-12-13T09:14:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Türkiye'nin petrol ithalatı ekimde yüzde 3,70 azaldı",
       "ozet": "Türkiye'nin toplam petrol ve petrol ürünleri ithalatı, ekimde geçen yılın aynı ayına göre yüzde 3,70 azalarak 4 milyon 284 bin 275 ton oldu.",
       "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-petrol-ithalati-ekimde-yuzde-3-70-azaldi/4157293",
@@ -159,20 +173,6 @@
       "link": "https://www.sozcu.com.tr/emtia-piyasalari-fed-ve-petrol-dususuyle-dalgalandi-p389199",
       "tarih": "2026-12-13T08:37:14.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Emtia piyasaları karışık seyrediyor",
-      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının Fed faiz artırımlarını gelecek yıl da sürdüreceğine ilişkin sinyaller metalleri baskılarken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatları...",
-      "link": "https://www.trthaber.com/haber/ekonomi/emtia-piyasalari-karisik-seyrediyor-966396.html",
-      "tarih": "2026-12-13T08:32:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Değerli metaller FED kararı ile baskı altında kaldı: Brent petrol yüzde yüzde 7,8 geriledi",
-      "ozet": "Emtia piyasaları bu hafta ABD Merkez Bankası FED kararlarına göre şekillendi. Değerli metaller baskı altında kalırken Orta Doğu'da gerilimin azalabileceği beklentisi petrol fiyatlarını düşürdü.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde-yuzde-78-geriledi-7721233",
-      "tarih": "2026-12-13T08:31:17.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Emtia piyasalarında Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
