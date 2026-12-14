@@ -1,19 +1,17 @@
 {
-  "guncelleme": "2026-12-14T07:24:40.010Z",
+  "guncelleme": "2026-12-14T08:19:51.103Z",
   "kaynaklar": [
-    "CUMHURIYET",
-    "AKSAM",
-    "HABER7",
-    "HABERTURK",
+    "YENISAFAK",
     "ENSONHABER",
+    "HABER7",
     "DUNYA",
+    "BIRGUN",
+    "CUMHURIYET",
+    "HABERTURK",
     "TRTHABER",
     "BLOOMBERGHT",
-    "EKONOMIM",
     "SOZCU",
-    "YENISAFAK",
     "SABAH",
-    "BIRGUN",
     "AA"
   ],
   "beklenti": {
@@ -57,18 +55,46 @@
   },
   "haberler": [
     {
+      "baslik": "Akaryakıta indirim kapıda: Tarih belli oldu tabelalar değişiyor",
+      "ozet": "Küresel petrol fiyatlarındaki düşüşün ardından araç sahiplerini sevindirecek yeni bir gelişme yaşandı. Motorinin litre fiyatında 15 Aralık Salı gece yarısından itibaren geçerli olması beklenen indirim için gözler pomp...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-indirim-kapida-tarih-belli-oldu-tabelalar-degisiyor-4882784",
+      "tarih": "2026-12-14T08:09:58.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Hürmüz Boğazı’nda 3 tanker mayına çarptı",
+      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyreden 3 petrol tankerinin deniz mayınına çarparak alev aldığını ve hareket kabiliyetlerini kaybettiğini duyurdu.",
+      "link": "https://www.ensonhaber.com/hurmuz-bogazinda-3-tanker-mayina-carpti-h1591051",
+      "tarih": "2026-12-14T08:07:51.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Altın, dolar, petrol... 2027'de yatırımcıyı neler bekliyor?",
+      "ozet": "Ekonomist Hikmet Baydar, 2027 yılında piyasaları bekleyen risklere dikkat çekerek petrol fiyatlarında 60 doların altının görülebileceğini, Fed'in faiz artırımlarına devam edebileceğini ve sert dalgalanmaların yaşanabi...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684685-altin-dolar-petrol-2027de-yatirimciyi-neler-bekliyor",
+      "tarih": "2026-12-14T07:52:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Enerji devi bp Kuzey Denizi'nden çekiliyor: 3,6 milyar dolarlık anlaşma",
+      "ozet": "İngiliz petrol ve doğal gaz devi bp, Kuzey Denizi'ndeki dört üretim sahasının devri için Serica Energy ile anlaşmaya vardı. Toplam değeri 3,6 milyar dolara ulaşabilecek işlemin 2027 sonuna kadar tamamlanması beklenirk...",
+      "link": "https://www.dunya.com/ekonomi/enerji-devi-bp-kuzey-denizinden-cekiliyor-36-milyar-dolarlik-anlasma-haberi-850911",
+      "tarih": "2026-12-14T07:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "14 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "14 Aralık 2026 Pazartesi günü güncel akaryakıt fiyatları araç sahiplerinin gündeminde. İstanbul, Ankara ve İzmir'de benzin, motorin ve LPG litre fiyatları belli olurken motorine 3 lira 50 kuruşu aşan yeni bir indirim ...",
+      "link": "https://www.birgun.net/haber/14-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-751918",
+      "tarih": "2026-12-14T07:20:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Motorine indirim için tarih verildi: Akaryakıt fiyatlarında yeni beklenti",
       "ozet": "Motorin fiyatlarında yeni bir indirim beklentisi oluştu. Sektör kaynaklarına göre pompa fiyatlarına salı gecesinden itibaren yansıması beklenen indirim, sürücülerin akaryakıt maliyetini aşağı çekecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
       "tarih": "2026-12-14T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda sıcak gelişme! İran 3 petrol tankerinin alev aldığını duyurdu",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahta\" seyreden 3 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-sicak-gelisme-iran-3-petrol-tankerinin-alev-aldigini-duyurdu/haber-1722247",
-      "tarih": "2026-12-14T06:59:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Depoları doldurmak için salı gecesini bekleyin: Motorine 3,5 TL’yi aşan indirim geliyor!",
@@ -90,13 +116,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684646-brent-petrolde-4-ayin-en-dusuk-seviyesi-goruldu-piyasalari-hareketlendiren-gelisme",
       "tarih": "2026-12-14T06:38:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Brent petrol fiyatları yeni haftaya yükselerek başladı",
-      "ozet": "Geçtiğimiz cuma günü ağustos ayından bu yana en düşük seviyesini gören Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor.",
-      "link": "https://www.ensonhaber.com/brent-petrol-fiyatlari-yeni-haftaya-yukselerek-basladi-h1590998",
-      "tarih": "2026-12-14T06:30:17.000Z",
-      "kaynak": "ENSONHABER"
     },
     {
       "baslik": "Petrol piyasasında iki zıt senaryo: Önce yükseliş, sonra sert düşüş",
@@ -127,13 +146,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Altında yön arayışı: Piyasaların gözü ABD verilerinde",
-      "ozet": "Altın fiyatları, önceki işlem gününde son bir haftanın en düşük seviyesine gerilemesinin ardından yeni haftaya sınırlı düşüşle yatay bir seyirle başladı. Piyasalarda gözler, Fed’in faiz kararlarına yönelik beklentiler...",
-      "link": "https://www.ekonomim.com/ekonomi/altinda-yon-arayisi-piyasalarin-gozu-abd-verilerinde-haberi-937337",
-      "tarih": "2026-12-14T05:12:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İngiltere Deniz Ticaret Operasyonları: Umman açıklarında bir tanker tanımlanamayan cisimle vuruldu",
       "ozet": "İngiltere Deniz Ticaret Operasyonları UKMTO, Umman açıklarında Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerinin tanımlanamayan bir cisimle vurulduğunu ve gemide yangın çıktığını bildirdi.",
       "link": "https://www.trthaber.com/haber/dunya/ingiltere-deniz-ticaret-operasyonlari-umman-aciklarinda-bir-tanker-tanimlanamayan-cisimle-vuruldu-966463.html",
@@ -141,25 +153,11 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Petrol fiyatları ABD-İran gerilimiyle yükselişe geçti",
-      "ozet": "Petrol fiyatları, ABD ve İran arasındaki gerilimin daha da artabileceğine yönelik endişelerin etkisiyle haftanın ilk işlem gününde yükseliş kaydetti. Commonwealth Bank of Australia, bölgedeki çatışmaların sınırlı şeki...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlari-abd-iran-gerilimiyle-yukselise-gecti-haberi-937335",
-      "tarih": "2026-12-14T04:55:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Akaryakıta indirimin geleceği tarih belli oldu",
       "ozet": "Akaryakıtta indirim yolu göründü. Motorin ve benzinde fiyatlarında salı gününden itibaren geçerli olmak üzere indirim ge...",
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-indirim-beklentisi-p389377",
       "tarih": "2026-12-14T04:45:04.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıta indirim bekleniyor: İşte 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-14-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937333",
-      "tarih": "2026-12-14T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Gerilim beklentisi petrolü yükseltti",
@@ -302,13 +300,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "\"Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolarlık katkı sağladı\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi",
-      "link": "https://www.haberturk.com/ekonomi/bakan-bayraktar-gabar-daki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi-3934421",
-      "tarih": "2026-12-12T21:15:19.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "Bayraktar: Gabar'daki petrol üretimi ekonomiye 6,3 milyar dolar katkı sağladı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 85 bin varile ulaştığını ve bugüne kadarki üretimin ekonomiye 6,3 milyar dolar katkı sağladığını açıkladı. Bayraktar, bölgedeki g...",
       "link": "https://www.bloomberght.com/bayraktar-gabar-daki-petrol-uretimi-ekonomiye-6-3-milyar-dolar-katki-sagladi-3797536",
@@ -323,18 +314,25 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Bakan Bayraktar, Gabar'daki petrol üretiminin ekonomiye 6,3 milyar dolarlık katkı sağladığını bildirdi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da bugüne kadar gerçekleştirilen petrol üretimiyle Türkiye ekonomisine 6,3 milyar dolarlık katkı sağlandığını bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabardaki-petrol-uretiminin-ekonomiye-6-3-milyar-dolarlik-katki-sagladigini-bildirdi/4156583",
-      "tarih": "2026-12-12T08:55:09.000Z",
-      "kaynak": "AA"
+      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
+      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
+      "tarih": "2026-12-12T07:03:23.000Z",
+      "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
-      "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
-      "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
-      "tarih": "2026-12-12T07:17:57.000Z",
-      "kaynak": "BLOOMBERGHT"
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
+      "tarih": "2026-12-12T07:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
+      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
+      "tarih": "2026-12-12T06:06:00.000Z",
+      "kaynak": "YENISAFAK"
     }
   ]
 }
