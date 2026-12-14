@@ -1,18 +1,16 @@
 {
-  "guncelleme": "2026-12-14T16:36:07.105Z",
+  "guncelleme": "2026-12-14T17:31:31.836Z",
   "kaynaklar": [
-    "HABER7",
+    "AKSAM",
     "SABAH",
     "YENISAFAK",
     "AA",
     "EKONOMIM",
-    "BLOOMBERGHT",
     "DUNYA",
     "TRTHABER",
     "SOZCU",
     "BIRGUN",
-    "CUMHURIYET",
-    "HABERTURK"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -55,11 +53,11 @@
   },
   "haberler": [
     {
-      "baslik": "İran'dan Hürmüz açıklaması: Deniz mayınına çarptı!",
-      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda konum belirleme sistemlerini kapatarak \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
-      "link": "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
-      "tarih": "2026-12-14T14:24:00.000Z",
-      "kaynak": "HABER7"
+      "baslik": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı... Seyrini durduran tanker sayısı 6'ya yükseldi",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Sabahtan bu yana aynı bölgede mayına çarpan tanker sayısı 5'e ulaştı.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi-seyrini-durduran-tanker-sayisi-6ya-yukseldi/haber-1722414",
+      "tarih": "2026-12-14T17:10:00.000Z",
+      "kaynak": "AKSAM"
     },
     {
       "baslik": "Petrol piyasasında dikkat çeken artış! OPEC+ üretimi günlük 441 bin varil arttı",
@@ -83,32 +81,11 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Antalya'da kuyumcuya benzinli saldırı! Soygun girişimi kamerada",
-      "ozet": "Antalya'da benzin bidonuyla kuyumcuya giren maskeli şüpheli, iş yeri sahibinin yüzüne benzin döküp başına sert cisimle vurdu. Soygun girişimi sivil polisin müdahalesiyle sonuçsuz kaldı.",
-      "link": "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
-      "tarih": "2026-12-14T13:32:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
-      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
-      "tarih": "2026-12-14T13:16:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
       "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
       "link": "https://www.ekonomim.com/sektorler/enerji/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti-haberi-937467",
       "tarih": "2026-12-14T13:10:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
-      "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
-      "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
-      "tarih": "2026-12-14T13:07:30.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "OPEC 2026 tahminini aşağı çekti: Petrol talebinde 2027 beklentisi ne?",
@@ -174,20 +151,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrol fiyatlarında son durum ne?",
-      "ozet": "Brent petrolün varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-son-durum-ne-3934749",
-      "tarih": "2026-12-14T06:42:26.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Petrolde arz fazlası gündemi",
-      "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
-      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
-      "tarih": "2026-12-14T05:38:16.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Akaryakıta indirimin geleceği tarih belli oldu",
       "ozet": "Akaryakıtta indirim yolu göründü. Motorin ve benzinde fiyatlarında salı gününden itibaren geçerli olmak üzere indirim ge...",
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-indirim-beklentisi-p389377",
@@ -221,13 +184,6 @@
       "link": "https://www.birgun.net/haber/iran-hurmuz-bogazi-nda-2-petrol-tankerinde-patlama-meydana-geldi-751843",
       "tarih": "2026-12-13T15:42:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Türkiye'nin LPG ithalatı ekimde arttı",
-      "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu",
-      "link": "https://www.haberturk.com/ekonomi/turkiye-nin-lpg-ithalati-ekimde-yillik-bazda-yuzde-27-81-artti-3934608",
-      "tarih": "2026-12-13T09:33:45.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Emtia piyasaları Fed ve petrol düşüşüyle dalgalandı",
@@ -332,6 +288,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
       "tarih": "2026-12-08T06:35:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
+      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
+      "tarih": "2026-12-07T13:41:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
