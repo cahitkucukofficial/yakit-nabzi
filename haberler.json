@@ -1,24 +1,28 @@
 {
-  "guncelleme": "2026-12-14T12:55:32.799Z",
+  "guncelleme": "2026-12-14T13:50:41.857Z",
   "kaynaklar": [
+    "AA",
+    "HABER7",
+    "EKONOMIM",
+    "BLOOMBERGHT",
+    "DUNYA",
     "ENSONHABER",
     "TRTHABER",
-    "HABER7",
     "SOZCU",
-    "EKONOMIM",
     "BIRGUN",
     "SABAH",
     "CUMHURIYET",
     "YENISAFAK",
-    "HABERTURK",
-    "BLOOMBERGHT",
-    "AA"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
+      "expected": false
+    },
+    "benzin": {
       "expected": true,
       "direction": "dusus",
-      "amount": 3,
+      "amount": 2,
       "tarih": "2026-12-16",
       "tarihDurumu": "tek-kaynak",
       "tarihDogrulayanSayisi": 1,
@@ -28,48 +32,71 @@
       "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/benzin-ve-motorine-dev-indirim-bekleniyor-tarih-belli-oldu-haberi-937416",
-          "tarih": "2026-12-16"
-        }
-      ],
-      "kaynakBaslik": "Benzin ve motorine dev indirim bekleniyor: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/benzin-ve-motorine-dev-indirim-bekleniyor-tarih-belli-oldu-haberi-937416"
-    },
-    "benzin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 2,
-      "tarih": "2026-12-16",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
-      "tarihAdaylari": [
-        "2026-12-16"
-      ],
-      "dogrulayanKaynakSayisi": 2,
-      "kaynaklar": [
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/benzin-ve-motorine-dev-indirim-bekleniyor-tarih-belli-oldu-haberi-937416",
-          "tarih": "2026-12-16"
-        },
-        {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957",
           "tarih": "2026-12-16"
         }
       ],
-      "kaynakBaslik": "Benzin ve motorine dev indirim bekleniyor: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/benzin-ve-motorine-dev-indirim-bekleniyor-tarih-belli-oldu-haberi-937416"
+      "kaynakBaslik": "Akaryakıta çifte indirim beklentisi: Gözler salı sabahında",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957"
     },
     "lpg": {
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Akaryakıta çifte indirim beklentisi: Gözler salı sabahında",
+      "link": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957",
+      "kaynak": "BIRGUN",
+      "tarih": "2026-12-14T09:14:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457",
+      "tarih": "2026-12-14T13:44:07.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Antalya'da kuyumcuya benzinli saldırı! Soygun girişimi kamerada",
+      "ozet": "Antalya'da benzin bidonuyla kuyumcuya giren maskeli şüpheli, iş yeri sahibinin yüzüne benzin döküp başına sert cisimle vurdu. Soygun girişimi sivil polisin müdahalesiyle sonuçsuz kaldı.",
+      "link": "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
+      "tarih": "2026-12-14T13:32:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
+      "tarih": "2026-12-14T13:16:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://www.ekonomim.com/sektorler/enerji/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti-haberi-937467",
+      "tarih": "2026-12-14T13:10:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
+      "tarih": "2026-12-14T13:07:30.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "OPEC 2026 tahminini aşağı çekti: Petrol talebinde 2027 beklentisi ne?",
+      "ozet": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil artarak 27 milyon 663 bin varile ulaştı. Artışa Suudi Arabistan öncülük ederken, Rusya ve Kazakistan’daki düşüşler OPEC+ grubundaki üretim artışını sınırladı. Ör...",
+      "link": "https://www.dunya.com/enerji/opec-2026-tahminini-asagi-cekti-petrol-talebinde-2027-beklentisi-ne-haberi-850955",
+      "tarih": "2026-12-14T13:04:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Antalya'da kuyumcuyu benzin dökerek soymaya çalıştı",
       "ozet": "Antalya'da bir kuyumcu dükkanını soymaya kalkışan kişi, dükkana girip kuyumcunun üzerine benzin döktü. Dükkan sahibinin müdahalesi üzerine kaçan saldırgan olay yerinde bulunan bir sivil polis tarafından yakalandı.",
@@ -104,13 +131,6 @@
       "link": "https://www.sozcu.com.tr/ozbekistan-da-akaryakit-alarmi-benzin-ihracati-durduruldu-gumruk-sartlari-kaldirildi-p389500",
       "tarih": "2026-12-14T09:51:14.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin ve motorine dev indirim bekleniyor: Tarih belli oldu",
-      "ozet": "Küresel piyasalarda akaryakıt fiyatlarının gerilemesi, pompa fiyatlarında indirim beklentisini gündeme getirdi. Sektör kaynakları, çarşambadan itibaren motorine yaklaşık 3 TL, benzine ise 2 TL indirim yapılabileceğini...",
-      "link": "https://www.ekonomim.com/ekonomi/benzin-ve-motorine-dev-indirim-bekleniyor-tarih-belli-oldu-haberi-937416",
-      "tarih": "2026-12-14T09:25:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Akaryakıta çifte indirim beklentisi: Gözler salı sabahında",
@@ -218,13 +238,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu? İşte 13 Aralık 2026 güncel akaryakıt fiyatları",
-      "ozet": "Uluslararası piyasalarda akaryakıt ürün fiyatlarının gerilemesiyle birlikte motorinde yeni bir indirim beklentisi oluştu. 15 Aralık Salı gecesinden itibaren geçerli olmak üzere motorinin litre fiyatında 3,5 liranın üz...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-iste-13-aralik-2026-guncel-akaryakit-fiyatlari-4882587",
-      "tarih": "2026-12-13T11:05:46.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Türkiye'nin LPG ithalatı ekimde arttı",
       "ozet": "Türkiye'nin LPG ithalatı, ekimde geçen yılın aynı ayına göre yüzde 27,81 artarak 321 bin 145 ton oldu",
       "link": "https://www.haberturk.com/ekonomi/turkiye-nin-lpg-ithalati-ekimde-yillik-bazda-yuzde-27-81-artti-3934608",
@@ -320,34 +333,6 @@
       "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
       "tarih": "2026-12-11T09:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
-      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
-      "tarih": "2026-12-11T06:54:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
