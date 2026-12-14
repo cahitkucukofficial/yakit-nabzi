@@ -1,16 +1,19 @@
 {
-  "guncelleme": "2026-12-14T17:31:31.836Z",
+  "guncelleme": "2026-12-14T18:26:22.736Z",
   "kaynaklar": [
+    "DUNYA",
+    "BLOOMBERGHT",
     "AKSAM",
+    "HABER7",
     "SABAH",
     "YENISAFAK",
     "AA",
     "EKONOMIM",
-    "DUNYA",
     "TRTHABER",
     "SOZCU",
     "BIRGUN",
-    "CUMHURIYET"
+    "CUMHURIYET",
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -53,11 +56,32 @@
   },
   "haberler": [
     {
+      "baslik": "Trump G20'de duyurdu: ABD petrolü Çin'de rafine edilebilir",
+      "ozet": "ABD Başkanı Donald Trump, ABD petrolünün rafine edilmek üzere Çin'e gönderilmesi konusunda Pekin yönetimiyle anlaşma yapmayı hedeflediklerini açıkladı. G20 Liderler Zirvesi'nde konuşan Trump, İran'ın nükleer programı ...",
+      "link": "https://www.dunya.com/dunya/trump-g20de-duyurdu-abd-petrolu-cinde-rafine-edilebilir-haberi-850982",
+      "tarih": "2026-12-14T17:42:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Trump: G20'de ticareti, savaşı ve barışı tartışacağız",
+      "ozet": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi'nde ticareti, savaşı ve barışı ele alacaklarını söyledi. Trump, Çin ile petrolün rafine edilmesine yönelik bir anlaşma üzerinde çalıştıklarını ve Rusya-Ukrayna savaşında ...",
+      "link": "https://www.bloomberght.com/trump-g20-de-ticareti-savasi-ve-barisi-tartisacagiz-3797669",
+      "tarih": "2026-12-14T17:21:47.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı... Seyrini durduran tanker sayısı 6'ya yükseldi",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Sabahtan bu yana aynı bölgede mayına çarpan tanker sayısı 5'e ulaştı.",
       "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi-seyrini-durduran-tanker-sayisi-6ya-yukseldi/haber-1722414",
       "tarih": "2026-12-14T17:10:00.000Z",
       "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran'dan Hürmüz açıklaması: Deniz mayınına çarptı!",
+      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda konum belirleme sistemlerini kapatarak \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
+      "link": "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
+      "tarih": "2026-12-14T14:24:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrol piyasasında dikkat çeken artış! OPEC+ üretimi günlük 441 bin varil arttı",
@@ -81,11 +105,32 @@
       "kaynak": "AA"
     },
     {
+      "baslik": "Antalya'da kuyumcuya benzinli saldırı! Soygun girişimi kamerada",
+      "ozet": "Antalya'da benzin bidonuyla kuyumcuya giren maskeli şüpheli, iş yeri sahibinin yüzüne benzin döküp başına sert cisimle vurdu. Soygun girişimi sivil polisin müdahalesiyle sonuçsuz kaldı.",
+      "link": "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
+      "tarih": "2026-12-14T13:32:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
+      "tarih": "2026-12-14T13:16:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
       "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
       "link": "https://www.ekonomim.com/sektorler/enerji/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti-haberi-937467",
       "tarih": "2026-12-14T13:10:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
+      "tarih": "2026-12-14T13:07:30.000Z",
+      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "OPEC 2026 tahminini aşağı çekti: Petrol talebinde 2027 beklentisi ne?",
@@ -149,6 +194,20 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
       "tarih": "2026-12-14T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol fiyatlarında son durum ne?",
+      "ozet": "Brent petrolün varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-son-durum-ne-3934749",
+      "tarih": "2026-12-14T06:42:26.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Petrolde arz fazlası gündemi",
+      "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
+      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
+      "tarih": "2026-12-14T05:38:16.000Z",
+      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıta indirimin geleceği tarih belli oldu",
@@ -274,27 +333,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
-      "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
-      "tarih": "2026-12-07T13:41:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
