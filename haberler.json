@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-14T08:19:51.103Z",
+  "guncelleme": "2026-12-14T09:14:56.864Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "SABAH",
+    "CUMHURIYET",
     "YENISAFAK",
     "ENSONHABER",
     "HABER7",
     "DUNYA",
     "BIRGUN",
-    "CUMHURIYET",
     "HABERTURK",
     "TRTHABER",
     "BLOOMBERGHT",
     "SOZCU",
-    "SABAH",
     "AA"
   ],
   "beklenti": {
@@ -54,6 +55,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "ING'den petrol ve doğal gaz tahmini: Fiyatları 2027'de neler bekliyor?",
+      "ozet": "ING, 2027 yılına ilişkin enerji görünümü raporunda, küresel petrol piyasasında günlük 3 milyon varili aşan arz fazlası oluşmasını beklediğini açıkladı. Brent petrolün gelecek yılı 70 dolar civarında tamamlayacağını ön...",
+      "link": "https://www.ekonomim.com/ekonomi/ingden-petrol-ve-dogal-gaz-tahmini-fiyatlari-2027de-neler-bekliyor-haberi-937404",
+      "tarih": "2026-12-14T08:47:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol, doğal gaz ve yenilenebilir enerji... Bakan Bayrak'tar'dan Endonezya ile güçlü iş birliği mesajı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın Endonezya Cumhurbaşkanı Prabowo Subianto ile Miami'de gerçekleştirdiği görüşmeye katılan Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, petrol, doğal gaz ve...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-dogal-gaz-ve-yenilenebilir-enerji-bakan-bayraktardan-endonezya-ile-guclu-is-birligi-mesaji-7721880",
+      "tarih": "2026-12-14T08:44:20.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Araç sahipleri, benzin, motorin ve LPG fiyatlarındaki son durumu yakından takip ediyor. Brent petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarını etkilemeye devam ederken 14 Aralık 2026 Pazartesi gü...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-14-aralik-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564763",
+      "tarih": "2026-12-14T08:22:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Akaryakıta indirim kapıda: Tarih belli oldu tabelalar değişiyor",
       "ozet": "Küresel petrol fiyatlarındaki düşüşün ardından araç sahiplerini sevindirecek yeni bir gelişme yaşandı. Motorinin litre fiyatında 15 Aralık Salı gece yarısından itibaren geçerli olması beklenen indirim için gözler pomp...",
@@ -132,13 +154,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Dünya ekonomisini sarsabilecek 8 senaryo: 2027'de neler olabilir?",
-      "ozet": "Yapay zeka balonunun patlamasından petrol fiyatlarının 50 dolara gerilemesine, Tayvan'da olası bir savaştan ABD'de borç krizine kadar küresel ekonominin yönünü değiştirebilecek sekiz senaryo belirlendi. Bazı gelişmele...",
-      "link": "https://www.dunya.com/ekonomi/dunya-ekonomisini-sarsabilecek-8-senaryo-2027de-neler-olabilir-haberi-850897",
-      "tarih": "2026-12-14T05:40:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Petrolde arz fazlası gündemi",
       "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
       "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
@@ -179,13 +194,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/1-milyon-200-bin-araci-ilgilendiriyor-1-ocaktan-itibaren-zorunlu-olacak-4882683",
       "tarih": "2026-12-13T20:35:54.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol ülkeleri de elektrikli otoya yöneldi",
-      "ozet": "Elektrikli otomobiller petrol ülkesi Ortadoğu ülkelerinde de yaygınlaşıyor. Birleşik Arap Emirlikleri ve Suudi Arabistan'da elektrikli oto satışları artıyor.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/yazarlar/sandik/2026/12/14/petrol-ulkeleri-de-elektrikli-otoya-yoneldi",
-      "tarih": "2026-12-13T17:25:12.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Altın yükselip geri çekildi, petrol sert düştü: Küresel piyasalarda fiyatlamaları değiştiren iki kritik gelişme",
@@ -314,24 +322,17 @@
       "kaynak": "SOZCU"
     },
     {
+      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
+      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
+      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
+      "tarih": "2026-12-12T07:04:43.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
       "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
       "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
       "tarih": "2026-12-12T07:03:23.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
-      "tarih": "2026-12-12T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
-      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
-      "tarih": "2026-12-12T06:06:00.000Z",
       "kaynak": "YENISAFAK"
     }
   ]
