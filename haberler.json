@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-14T19:21:34.880Z",
+  "guncelleme": "2026-12-14T20:16:46.303Z",
   "kaynaklar": [
     "HABER7",
     "TRTHABER",
     "DUNYA",
     "BLOOMBERGHT",
-    "AKSAM",
     "SABAH",
     "YENISAFAK",
     "AA",
@@ -84,13 +83,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı... Seyrini durduran tanker sayısı 6'ya yükseldi",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Sabahtan bu yana aynı bölgede mayına çarpan tanker sayısı 5'e ulaştı.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi-seyrini-durduran-tanker-sayisi-6ya-yukseldi/haber-1722414",
-      "tarih": "2026-12-14T17:10:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "İran'dan Hürmüz açıklaması: Deniz mayınına çarptı!",
       "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda konum belirleme sistemlerini kapatarak \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
       "link": "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
@@ -145,13 +137,6 @@
       "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
       "tarih": "2026-12-14T13:07:30.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "OPEC 2026 tahminini aşağı çekti: Petrol talebinde 2027 beklentisi ne?",
-      "ozet": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil artarak 27 milyon 663 bin varile ulaştı. Artışa Suudi Arabistan öncülük ederken, Rusya ve Kazakistan’daki düşüşler OPEC+ grubundaki üretim artışını sınırladı. Ör...",
-      "link": "https://www.dunya.com/enerji/opec-2026-tahminini-asagi-cekti-petrol-talebinde-2027-beklentisi-ne-haberi-850955",
-      "tarih": "2026-12-14T13:04:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran: Hürmüz Boğazının doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı",
@@ -333,6 +318,20 @@
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
+      "tarih": "2026-12-10T07:02:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
+      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
