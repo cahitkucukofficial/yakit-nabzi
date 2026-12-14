@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-14T02:48:57.668Z",
+  "guncelleme": "2026-12-14T03:44:07.208Z",
   "kaynaklar": [
-    "YENISAFAK",
+    "TRTHABER",
     "DUNYA",
+    "YENISAFAK",
     "BIRGUN",
     "HABER7",
     "HABERTURK",
     "BLOOMBERGHT",
     "AA",
-    "TRTHABER",
     "SOZCU",
     "SABAH",
     "CUMHURIYET"
@@ -41,6 +41,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-966446.html",
+      "tarih": "2026-12-14T03:27:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol dört ayın dibinden toparlandı: Orta Doğu'da arz endişesi büyüyor",
+      "ozet": "Cuma günü yüzde 6 değer kaybederek dört ayın en düşük seviyesine gerileyen petrol, yeni haftaya yükselişle başladı. Husilerin Suudi Arabistan'a yönelik saldırıları arz endişelerini artırırken Çin'deki talep daralması ...",
+      "link": "https://www.dunya.com/gundem/petrol-dort-ayin-dibinden-toparlandi-orta-doguda-arz-endisesi-buyuyor-haberi-850874",
+      "tarih": "2026-12-14T03:17:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "1 milyon 200 bin aracı ilgilendiriyor: 1 Ocak’tan itibaren zorunlu olacak",
       "ozet": "Türkiye’de yaklaşık 1 milyon 200 bin aracı ilgilendiren motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027’de başlıyor. 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikl...",
@@ -159,13 +173,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/degerli-metaller-fed-karari-ile-baski-altinda-kaldi-brent-petrol-yuzde-yuzde-78-geriledi-7721233",
       "tarih": "2026-12-13T08:31:17.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başlıyor",
-      "ozet": "Ekonomik olması dolayısıyla çok sayıda vatandaşın tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027 iti...",
-      "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basliyor-966394.html",
-      "tarih": "2026-12-13T08:24:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Emtia piyasalarında Çin altın alımlarını 25'inci aya taşırken Brent petrol 85 doların altına indi",
@@ -313,13 +320,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrolde barış beklentisi düşüş getirdi: Brent 88 dolara indi",
-      "ozet": "ABD ve İsrail'deki siyasi gelişmelerin İran ile çatışmada gerilimin azalabileceği beklentisini güçlendirmesiyle petrol f...",
-      "link": "https://www.sozcu.com.tr/petrolde-baris-beklentisi-dusus-getirdi-brent-88-dolara-indi-p388644",
-      "tarih": "2026-12-11T05:33:43.000Z",
-      "kaynak": "SOZCU"
     }
   ]
 }
