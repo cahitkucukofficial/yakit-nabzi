@@ -1,21 +1,43 @@
 {
-  "guncelleme": "2026-12-14T06:29:35.736Z",
+  "guncelleme": "2026-12-14T07:24:40.010Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "AKSAM",
+    "HABER7",
+    "HABERTURK",
+    "ENSONHABER",
     "DUNYA",
+    "TRTHABER",
     "BLOOMBERGHT",
     "EKONOMIM",
-    "TRTHABER",
     "SOZCU",
     "YENISAFAK",
     "SABAH",
     "BIRGUN",
-    "HABERTURK",
-    "AA",
-    "CUMHURIYET"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "dusus",
+      "amount": 3.5,
+      "tarih": "2026-12-15",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-15"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor",
+          "tarih": "2026-12-15"
+        }
+      ],
+      "kaynakBaslik": "Depoları doldurmak için salı gecesini bekleyin: Motorine 3,5 TL’yi aşan indirim geliyor!",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor"
     },
     "benzin": {
       "expected": false
@@ -25,13 +47,6 @@
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
-      "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-etmeyin-benzin-ve-motorine-her-an-indirim-gelebilir-4882535",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-13T07:25:07.000Z"
-    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
@@ -41,6 +56,62 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine indirim için tarih verildi: Akaryakıt fiyatlarında yeni beklenti",
+      "ozet": "Motorin fiyatlarında yeni bir indirim beklentisi oluştu. Sektör kaynaklarına göre pompa fiyatlarına salı gecesinden itibaren yansıması beklenen indirim, sürücülerin akaryakıt maliyetini aşağı çekecek.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
+      "tarih": "2026-12-14T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda sıcak gelişme! İran 3 petrol tankerinin alev aldığını duyurdu",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda \"izinsiz güzergahta\" seyreden 3 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-sicak-gelisme-iran-3-petrol-tankerinin-alev-aldigini-duyurdu/haber-1722247",
+      "tarih": "2026-12-14T06:59:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Depoları doldurmak için salı gecesini bekleyin: Motorine 3,5 TL’yi aşan indirim geliyor!",
+      "ozet": "Petrol fiyatlarının geçtiğimiz hafta ağustos ayından bu yana ilk kez 85 doların altına gerilemesi akaryakıt piyasasında indirim beklentisi oluşturdu. Motorinin litresinde salı gecesinden itibaren 3,5 TL’nin üzerinde i...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor",
+      "tarih": "2026-12-14T06:51:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrol fiyatlarında son durum ne?",
+      "ozet": "Brent petrolün varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-son-durum-ne-3934749",
+      "tarih": "2026-12-14T06:42:26.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Brent petrolde 4 ayın en düşük seviyesi görüldü! Piyasaları hareketlendiren gelişme",
+      "ozet": "Merkez bankalarının faiz beklentileri ve Orta Doğu’daki gelişmelerle son 4 ayın en düşük seviyelerini gören Brent petrol, yüzde 5’lik kaybın ardından pazartesi günü varil başına 85 doların üzerinde istikrar kazandı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684646-brent-petrolde-4-ayin-en-dusuk-seviyesi-goruldu-piyasalari-hareketlendiren-gelisme",
+      "tarih": "2026-12-14T06:38:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Brent petrol fiyatları yeni haftaya yükselerek başladı",
+      "ozet": "Geçtiğimiz cuma günü ağustos ayından bu yana en düşük seviyesini gören Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor.",
+      "link": "https://www.ensonhaber.com/brent-petrol-fiyatlari-yeni-haftaya-yukselerek-basladi-h1590998",
+      "tarih": "2026-12-14T06:30:17.000Z",
+      "kaynak": "ENSONHABER"
+    },
+    {
+      "baslik": "Petrol piyasasında iki zıt senaryo: Önce yükseliş, sonra sert düşüş",
+      "ozet": "Küresel petrol piyasasında arz fazlası beklentileri güçlenirken Körfez ülkeleri pazar paylarını korumak için fiyat indirimine gidiyor. Commonwealth Bank of Australia ise jeopolitik gerilimin tırmanması halinde Brent p...",
+      "link": "https://www.dunya.com/finans/haberler/petrol-piyasasinda-iki-zit-senaryo-once-yukselis-sonra-sert-dusus-haberi-850899",
+      "tarih": "2026-12-14T06:25:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Brent petrolün varili 85,64 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8564-dolardan-islem-goruyor-966472.html",
+      "tarih": "2026-12-14T06:24:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Dünya ekonomisini sarsabilecek 8 senaryo: 2027'de neler olabilir?",
       "ozet": "Yapay zeka balonunun patlamasından petrol fiyatlarının 50 dolara gerilemesine, Tayvan'da olası bir savaştan ABD'de borç krizine kadar küresel ekonominin yönünü değiştirebilecek sekiz senaryo belirlendi. Bazı gelişmele...",
@@ -98,32 +169,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (14 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 14 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-14-aralik-2026-haberi-850880",
-      "tarih": "2026-12-14T04:17:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Hürmüz'de beş tanker iddiası: Petrol sevkiyatında yeni güvenlik endişesi",
-      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nda beş petrol tankerinin deniz mayınlarına çarparak alev aldığını ileri sürdü. ABD iddiaları reddederken karşılıklı açıklamalar, küresel enerji sevkiyatının güvenliğine ilişkin ...",
-      "link": "https://www.dunya.com/gundem/hurmuzde-bes-tanker-iddiasi-petrol-sevkiyatinda-yeni-guvenlik-endisesi-haberi-850878",
-      "tarih": "2026-12-14T04:05:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-966446.html",
       "tarih": "2026-12-14T03:27:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Petrol dört ayın dibinden toparlandı: Orta Doğu'da arz endişesi büyüyor",
-      "ozet": "Cuma günü yüzde 6 değer kaybederek dört ayın en düşük seviyesine gerileyen petrol, yeni haftaya yükselişle başladı. Husilerin Suudi Arabistan'a yönelik saldırıları arz endişelerini artırırken Çin'deki talep daralması ...",
-      "link": "https://www.dunya.com/gundem/petrol-dort-ayin-dibinden-toparlandi-orta-doguda-arz-endisesi-buyuyor-haberi-850874",
-      "tarih": "2026-12-14T03:17:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "1 milyon 200 bin aracı ilgilendiriyor: 1 Ocak’tan itibaren zorunlu olacak",
@@ -284,41 +334,6 @@
       "ozet": "EPDK, şehit yakınları ve gazilere yönelik elektrik tarifesinin kapsamını ve yararlanma koşullarını yeniden düzenledi. Hak sahipleri, SGK belgesini sunarak sürekli ikamet ettikleri yalnızca bir mesken için bu abonelik ...",
       "link": "https://www.bloomberght.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-3797529",
       "tarih": "2026-12-12T07:17:57.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "ABD'nin petrol sondaj kulesi sayısı 2 arttı",
-      "ozet": "ABD'de petrol sondaj kulesi sayısı bu hafta 2 arttı",
-      "link": "https://www.haberturk.com/ekonomi/abd-nin-petrol-sondaj-kulesi-sayisi-2-artti-3934379",
-      "tarih": "2026-12-12T07:04:43.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Akaryakıt devi Meksikalılara satıldı: Türkiye'de 600'e yakın şubesi var",
-      "ozet": "Türkiye'de 600'e yakın istasyonu bulunan Rus enerji şirketi Lukoil, Meksika'daki petrol iştiraki Fieldwood Mexico'nun tamamını 600 milyon dolara Meksikalı milyarder Carlos Slim'in kontrolündeki Grupo Carso'ya sattı.",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakit-devi-meksikalilara-satildi-turkiyede-600e-yakin-subesi-var-4882329",
-      "tarih": "2026-12-12T07:03:23.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
-      "tarih": "2026-12-12T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "En hızlı alıcı bulan arabalar belli oldu: İkinci el piyasasında peynir ekmek gibi satılıyor",
-      "ozet": "Türkiye ikinci el otomobil pazarında kasım ayına ilişkin ilan verileri açıklandı. İkinci el araç ilanlarında en fazla yer alan model Renault Clio oldu. Clio'yu Renault Megane ve Fiat Egea takip ederken Toyota Corolla,...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/en-hizli-alici-bulan-arabalar-belli-oldu-ikinci-el-piyasasinda-peynir-ekmek-gibi-satiliyor-4882159",
-      "tarih": "2026-12-12T06:06:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İngiltere, petrol geriliminde Arjantin'e misilleme hazırlığında",
-      "ozet": "İngiltere'nin, Falkland Adaları açıklarında petrol arayacak şirketlere ceza tehdidinde bulunan Arjantin'e karşı misilleme hazırladığı bildirildi. Planlar arasında, cezalardan etkilenen şirketlerin zararlarını karşılam...",
-      "link": "https://www.bloomberght.com/ingiltere-petrol-geriliminde-arjantin-e-misilleme-hazirliginda-3797515",
-      "tarih": "2026-12-11T19:11:58.000Z",
       "kaynak": "BLOOMBERGHT"
     }
   ]
