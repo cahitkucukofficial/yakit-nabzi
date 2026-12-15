@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2026-12-15T04:33:04.087Z",
+  "guncelleme": "2026-12-15T05:28:17.892Z",
   "kaynaklar": [
-    "DUNYA",
+    "SOZCU",
     "EKONOMIM",
     "HABER7",
+    "DUNYA",
     "TRTHABER",
     "BLOOMBERGHT",
     "SABAH",
     "YENISAFAK",
     "AA",
-    "SOZCU",
     "BIRGUN",
-    "CUMHURIYET",
-    "HABERTURK"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -44,8 +43,44 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Akaryakıta tarihi indirim geliyor",
+      "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-15T05:07:15.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Akaryakıta tarihi indirim geliyor",
+      "ozet": "Akaryakıt fiyatlarında tarihi indirim bekleniyor. Sektör kaynaklarının aktardığına göre motorinin litre fiyatına 5 liray...",
+      "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
+      "tarih": "2026-12-15T05:07:15.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrol fiyatlarında çelişkili tablo! Savaş ve üretim kesintileri yetmedi, arz fazlası baskısı öne çıktı",
+      "ozet": "Petrol piyasalarında jeopolitik riskler ile küresel arz fazlası beklentileri fiyatlar üzerinde çift yönlü etki yaratıyor. Suudi Arabistan'ın petrol üretimini yüzde 10'dan fazla azaltmasına ve Hürmüz Boğazı çevresindek...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-celiskili-tablo-savas-ve-uretim-kesintileri-yetmedi-arz-fazlasi-baskisi-one-cikti-haberi-937573",
+      "tarih": "2026-12-15T04:59:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Altın güne hareketli başladı! Fiyatlar bir anda değişti! Petrolde sert düşüş!",
+      "ozet": "Altın fiyatlarında gün içinde dikkat çeken bir hareketlilik yaşandı. Güne 6 bin 31 liradan başlayan gram altın bir anda yükselişe geçti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti-petrolde-sert-dusus",
+      "tarih": "2026-12-15T04:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Benzine zam ya da indirim var mı? İşte 15 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-ya-da-indirim-var-mi-iste-15-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937570",
+      "tarih": "2026-12-15T04:43:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (15 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 15 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
@@ -164,20 +199,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
       "tarih": "2026-12-14T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında son durum ne?",
-      "ozet": "Brent petrolün varil fiyatı, uluslararası piyasalarda 85,64 dolar seviyesinde bulunuyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-son-durum-ne-3934749",
-      "tarih": "2026-12-14T06:42:26.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Petrolde arz fazlası gündemi",
-      "ozet": "Petrol fiyatları, yaklaşan arz fazlasına dair artan endişelerin Hürmüz Boğazı'ndaki saldırılara ağır basmasıyla Cuma günkü sert düşüşün ardından hafifçe yükseldi.",
-      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemi-3797569",
-      "tarih": "2026-12-14T05:38:16.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıta indirimin geleceği tarih belli oldu",
