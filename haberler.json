@@ -1,26 +1,23 @@
 {
-  "guncelleme": "2026-12-15T05:28:17.892Z",
+  "guncelleme": "2026-12-15T06:23:25.298Z",
   "kaynaklar": [
-    "SOZCU",
-    "EKONOMIM",
     "HABER7",
     "DUNYA",
-    "TRTHABER",
-    "BLOOMBERGHT",
-    "SABAH",
     "YENISAFAK",
+    "BLOOMBERGHT",
+    "SOZCU",
+    "EKONOMIM",
+    "TRTHABER",
+    "SABAH",
     "AA",
     "BIRGUN",
     "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
-    },
-    "benzin": {
       "expected": true,
       "direction": "dusus",
-      "amount": 2,
+      "amount": 3.71,
       "tarih": "2026-12-16",
       "tarihDurumu": "tek-kaynak",
       "tarihDogrulayanSayisi": 1,
@@ -30,29 +27,76 @@
       "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek",
+          "tarih": "2026-12-16"
+        }
+      ],
+      "kaynakBaslik": "Akaryakıta çifte indirim geliyor! Motorin ve benzinde tabela değişecek",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek"
+    },
+    "benzin": {
+      "expected": true,
+      "direction": "dusus",
+      "amount": 2,
+      "tarih": "2026-12-16",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
+      "tarihAdaylari": [
+        "2026-12-16"
+      ],
+      "dogrulayanKaynakSayisi": 2,
+      "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek",
+          "tarih": "2026-12-16"
+        },
+        {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957",
           "tarih": "2026-12-16"
         }
       ],
-      "kaynakBaslik": "Akaryakıta çifte indirim beklentisi: Gözler salı sabahında",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/akaryakita-cifte-indirim-beklentisi-gozler-sali-sabahinda-751957"
+      "kaynakBaslik": "Akaryakıta çifte indirim geliyor! Motorin ve benzinde tabela değişecek",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek"
     },
     "lpg": {
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıta tarihi indirim geliyor",
-      "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-15T05:07:15.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıta çifte indirim geliyor! Motorin ve benzinde tabela değişecek",
+      "ozet": "Brent petrol fiyatlarındaki dalgalanma sonrası uluslararası ürün fiyatları geriledi. Salı gece yarısından itibaren motorinde 3,71 TL, benzinde yaklaşık 2 TL indirim bekleniyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek",
+      "tarih": "2026-12-15T06:19:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıta çifte indirim geliyor: Benzin ve motorin fiyatları düşecek",
+      "ozet": "Küresel petrol fiyatlarında yaşanan sert düşüşün akaryakıt fiyatlarına indirim olarak yansıması bekleniyor. 16 Aralık Çarşamba gününden itibaren geçerli olmak üzere benzinin litre fiyatına 1,74 lira, motorinin litre f...",
+      "link": "https://www.dunya.com/ekonomi/akaryakita-cifte-indirim-geliyor-benzin-ve-motorin-fiyatlari-dusecek-haberi-851013",
+      "tarih": "2026-12-15T06:02:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Motorine büyük indirim! Yarın pompaya yansıyacak",
+      "ozet": "Araç sahiplerini yakından ilgilendiren akaryakıt fiyatlarında yeni indirim beklentisi gündeme geldi. Uluslararası piyasalarda petrol ürünlerinin fiyatlarında yaşanan gerilemenin ardından motorinin litre fiyatında indi...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-ve-motorine-buyuk-indirim-yarin-pompaya-yansiyacak-4882993",
+      "tarih": "2026-12-15T05:59:57.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrolde arz fazlası gündemden düşmüyor",
+      "ozet": "Petrol fiyatları, Hürmüz Boğazı'nda devam eden saldırıların öngörülen arz fazlasının boyutuna dair belirsizliği artırmasına rağmen dört ayın en düşük seviyelerine tutundu.",
+      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemden-dusmuyor-3797704",
+      "tarih": "2026-12-15T05:53:16.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Akaryakıta tarihi indirim geliyor",
       "ozet": "Akaryakıt fiyatlarında tarihi indirim bekleniyor. Sektör kaynaklarının aktardığına göre motorinin litre fiyatına 5 liray...",
@@ -75,9 +119,9 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Benzine zam ya da indirim var mı? İşte 15 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "baslik": "Akaryakıta çifte indirim bekleniyor: İşte 15 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-ya-da-indirim-var-mi-iste-15-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937570",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-cifte-indirim-bekleniyor-iste-15-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937570",
       "tarih": "2026-12-15T04:43:00.000Z",
       "kaynak": "EKONOMIM"
     },
@@ -87,13 +131,6 @@
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-15-aralik-2026-haberi-851003",
       "tarih": "2026-12-15T04:20:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "2027'de petrolün rotası aşağı",
-      "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken aylık kayıp yüzde 9'a yaklaştı. Basra Körfezi'nden arzın toparlanmasıyla 2027'de günlük 3 milyon varili aşan fazla beklenirken, fiyat tahminleri 70-88 dolar bandın...",
-      "link": "https://www.ekonomim.com/ekonomi/2027de-petrolun-rotasi-asagi-haberi-937523",
-      "tarih": "2026-12-14T21:00:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı, yangın çıktı",
@@ -115,13 +152,6 @@
       "link": "https://www.bloomberght.com/trump-g20-de-ticareti-savasi-ve-barisi-tartisacagiz-3797669",
       "tarih": "2026-12-14T17:21:47.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "İran'dan Hürmüz açıklaması: Deniz mayınına çarptı!",
-      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda konum belirleme sistemlerini kapatarak \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını bildirdi.",
-      "link": "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
-      "tarih": "2026-12-14T14:24:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrol piyasasında dikkat çeken artış! OPEC+ üretimi günlük 441 bin varil arttı",
@@ -227,13 +257,6 @@
       "link": "https://www.yenisafak.com/ekonomi/altin-yukselip-geri-cekildi-petrol-sert-dustu-kuresel-piyasalarda-fiyatlamalari-degistiren-iki-kritik-gelisme-4882656",
       "tarih": "2026-12-13T17:09:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Emtia piyasaları Fed ve petrol düşüşüyle dalgalandı",
-      "ozet": "Emtia piyasalarında tamamlanan haftada ABD Merkez Bankasının (Fed) faiz artırımlarını gelecek yıl da sürdüreceğine ilişk...",
-      "link": "https://www.sozcu.com.tr/emtia-piyasalari-fed-ve-petrol-dususuyle-dalgalandi-p389199",
-      "tarih": "2026-12-13T08:37:14.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Brent petrol dibi gördü: Benzin ve motorine indirim beklentisi",
