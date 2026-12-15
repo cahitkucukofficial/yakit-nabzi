@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-15T16:30:05.226Z",
+  "guncelleme": "2026-12-15T17:25:10.565Z",
   "kaynaklar": [
+    "TRTHABER",
+    "BLOOMBERGHT",
     "STAR",
     "DUNYA",
     "EKONOMIM",
-    "BLOOMBERGHT",
     "BIRGUN",
-    "TRTHABER",
     "HABER7",
     "CUMHURIYET",
     "YENISAFAK",
@@ -40,6 +40,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Azerbaycan Cumhurbaşkanı İlham Aliyev: Gelecekte petrol ve doğal gaz boru hatları da geçebilir",
+      "ozet": "Azerbaycan Cumhurbaşkanı İlham Aliyev, Uluslararası Barış ve Refah için Trump Yolu'nun TRIPP sadece demir yolu ve kara yolundan değil, fiber optik ve elektrik hatlarından da oluşacağını, gelecekte buradan petrol ve do...",
+      "link": "https://www.trthaber.com/haber/dunya/azerbaycan-cumhurbaskani-ilham-aliyev-gelecekte-petrol-ve-dogal-gaz-boru-hatlari-da-gecebilir-966674.html",
+      "tarih": "2026-12-15T16:37:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Irak ile ExxonMobil petrol sahaları için anlaşmaya hazırlanıyor",
+      "ozet": "Irak ile ExxonMobil, petrol sahalarının geliştirilmesi ve üretimin artırılmasına yönelik sözleşme imzalamaya hazırlanıyor. Irak Başbakanı Ali ez-Zeydi, ülkesinin günlük petrol üretim kapasitesini beş yılda 10 milyon v...",
+      "link": "https://www.bloomberght.com/irak-ile-exxonmobil-petrol-sahalari-icin-anlasmaya-hazirlaniyor-3797787",
+      "tarih": "2026-12-15T16:30:35.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "ABD ve Irak'tan petrol için yeni adım: 5 yıl için hedef 10 milyon varil",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, ABD merkezli enerji şirketi ExxonMobil heyetiyle petrol sahalarının geliştirilmesi ve üretim kapasitesinin artırılması konularında işbirliğini görüştü.",
