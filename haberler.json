@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-15T07:18:29.058Z",
+  "guncelleme": "2026-12-15T08:13:36.079Z",
   "kaynaklar": [
+    "BIRGUN",
     "HABER7",
     "CUMHURIYET",
     "YENISAFAK",
@@ -8,7 +9,6 @@
     "TRTHABER",
     "SOZCU",
     "EKONOMIM",
-    "BIRGUN",
     "DUNYA",
     "BLOOMBERGHT",
     "SABAH",
@@ -66,6 +66,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz gerilimi petrol fiyatlarını 85 doların üzerine taşıdı",
+      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar ve arz güvenliği endişeleri Brent petrol fiyatlarını yukarı taşıdı. Brent petrolün varil fiyatı 85 doların üzerine çıkarken, küresel arz fazlası beklentisi yüks...",
+      "link": "https://www.birgun.net/haber/hurmuz-gerilimi-petrol-fiyatlarini-85-dolarin-uzerine-tasidi-752102",
+      "tarih": "2026-12-15T07:04:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Katar'ın petrol gemisine \"bilinmeyen bir cisim\" isabet etti",
       "ozet": "Katar Gaz Taşımacılık Şirketi (Nakilat), Hürmüz Boğazı'ndan geçişi sırasında el-Harsa adlı sıvılaştırılmış doğal gaz (LNG) tankerine \"bilinmeyen bir cismin\" isabet ettiğini duyurdu.",
       "link": "https://www.haber7.com/dunya/haber/3684947-katarin-petrol-gemisine-bilinmeyen-bir-cisim-isabet-etti",
@@ -73,9 +80,9 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında çifte indirim yolda: Tabelalar ne zaman değişecek?",
+      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
       "ozet": "Akaryakıt fiyatlarında yeni indirim beklentisi oluştu. Uluslararası piyasalardaki gerilemenin ardından benzin ve motorin fiyatlarının birlikte düşmesi beklenirken, yeni tarifenin pompaya yansımasıyla sürücülerin maliy...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
       "tarih": "2026-12-15T06:46:00.000Z",
       "kaynak": "CUMHURIYET"
     },
@@ -178,31 +185,10 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Petrol fiyatlarında çelişkili tablo! Savaş ve üretim kesintileri yetmedi, arz fazlası baskısı öne çıktı",
-      "ozet": "Petrol piyasalarında jeopolitik riskler ile küresel arz fazlası beklentileri fiyatlar üzerinde çift yönlü etki yaratıyor. Suudi Arabistan'ın petrol üretimini yüzde 10'dan fazla azaltmasına ve Hürmüz Boğazı çevresindek...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-celiskili-tablo-savas-ve-uretim-kesintileri-yetmedi-arz-fazlasi-baskisi-one-cikti-haberi-937573",
-      "tarih": "2026-12-15T04:59:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Altın güne hareketli başladı! Fiyatlar bir anda değişti! Petrolde sert düşüş!",
       "ozet": "Altın fiyatlarında gün içinde dikkat çeken bir hareketlilik yaşandı. Güne 6 bin 31 liradan başlayan gram altın bir anda yükselişe geçti.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti-petrolde-sert-dusus",
       "tarih": "2026-12-15T04:53:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Akaryakıta çifte indirim bekleniyor: İşte 15 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-cifte-indirim-bekleniyor-iste-15-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937570",
-      "tarih": "2026-12-15T04:43:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda petrol tankeri deniz mayınına çarptı, yangın çıktı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı bölgede seyreden bir petrol tankerinin deniz mayınına çarpması sonucu alev aldığını bildirdi.",
-      "link": "https://www.haber7.com/dunya/haber/3684875-hurmuz-bogazinda-petrol-tankeri-deniz-mayinina-carpti-yangin-cikti",
-      "tarih": "2026-12-14T18:30:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -269,13 +255,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "14 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "14 Aralık 2026 Pazartesi günü güncel akaryakıt fiyatları araç sahiplerinin gündeminde. İstanbul, Ankara ve İzmir'de benzin, motorin ve LPG litre fiyatları belli olurken motorine 3 lira 50 kuruşu aşan yeni bir indirim ...",
-      "link": "https://www.birgun.net/haber/14-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-751918",
-      "tarih": "2026-12-14T07:20:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Motorine indirim için tarih verildi: Akaryakıt fiyatlarında yeni beklenti",
       "ozet": "Motorin fiyatlarında yeni bir indirim beklentisi oluştu. Sektör kaynaklarına göre pompa fiyatlarına salı gecesinden itibaren yansıması beklenen indirim, sürücülerin akaryakıt maliyetini aşağı çekecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
@@ -287,13 +266,6 @@
       "ozet": "Akaryakıtta indirim yolu göründü. Motorin ve benzinde fiyatlarında salı gününden itibaren geçerli olmak üzere indirim ge...",
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-indirim-beklentisi-p389377",
       "tarih": "2026-12-14T04:45:04.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Gerilim beklentisi petrolü yükseltti",
-      "ozet": "ABD ile İran arasındaki gerilimin tırmanabileceği beklentisiyle Brent petrol 85,52 dolara, WTI 77,75 dolara yükseldi. Co...",
-      "link": "https://www.sozcu.com.tr/petrol-yukseldi-gerilim-tirmanirsa-brent-100115-dolara-cikabilir-p389371",
-      "tarih": "2026-12-14T04:35:28.000Z",
       "kaynak": "SOZCU"
     },
     {
@@ -343,6 +315,34 @@
       "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
       "tarih": "2026-12-11T06:54:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
+      "tarih": "2026-12-11T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
+      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
+      "tarih": "2026-12-10T14:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
+      "tarih": "2026-12-10T07:02:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
+      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
