@@ -1,12 +1,11 @@
 {
-  "guncelleme": "2026-12-15T20:10:33.551Z",
+  "guncelleme": "2026-12-15T21:09:43.046Z",
   "kaynaklar": [
+    "EKONOMIM",
     "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "STAR",
-    "DUNYA",
-    "EKONOMIM",
     "CUMHURIYET",
     "YENISAFAK",
     "SOZCU"
@@ -40,6 +39,13 @@
   },
   "haberler": [
     {
+      "baslik": "Benzin ve motorinin ÖTV tutarları artırıldı",
+      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile benzin ve motorinden alınan Özel Tüketim Vergisi (ÖTV) tutarları artırıldı.",
+      "link": "https://www.ekonomim.com/ekonomi/benzin-ve-motorinin-otv-tutarlari-artirildi-haberi-937777",
+      "tarih": "2026-12-15T21:04:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
       "ozet": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nde Venezuela'nın petrol rezervlerini ABD'ninkilere eklediklerinde dünya petrol rezervlerinin yüzde 52'sinden fazlasına sahip olduklarını ileri sürdü....",
       "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
@@ -66,20 +72,6 @@
       "link": "https://www.star.com.tr/ekonomi/abd-ve-iraktan-petrol-icin-yeni-adim-5-yil-icin-hedef-10-milyon-varil-haber-2060146/",
       "tarih": "2026-12-15T14:39:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "Rusya'nın OPEC+ anlaşmasından 10 yıllık kazancı 482 milyar doları aştı",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, OPEC+ anlaşmasının son 10 yılda ülkesine yaklaşık 482 milyar doların üzerinde ek gelir sağladığını açıkladı. Rusya Merkez Bankası Başkanı Elvira Nabiullina ise petrol gelirle...",
-      "link": "https://www.dunya.com/enerji/rusyanin-opec-anlasmasindan-10-yillik-kazanci-482-milyar-dolari-asti-haberi-851082",
-      "tarih": "2026-12-15T13:20:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "TPAO 172 daimi işçi alacak",
-      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), İŞKUR üzerinden 97'si mühendis olmak üzere 172 daimi işçi alacak.Başvuruların tamamlanmasının ardından KPSS puan sıralamasıyla sözlü sınava katılacak adaylar belirlenecek.",
-      "link": "https://www.ekonomim.com/ekonomi/tpao-172-daimi-isci-alacak-haberi-937701",
-      "tarih": "2026-12-15T13:00:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İran'dan ABD'ye yanıt: Petrolümüz var ve satıyoruz",
