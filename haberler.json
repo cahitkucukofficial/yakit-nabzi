@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T00:52:32.253Z",
+  "guncelleme": "2026-12-15T01:47:44.696Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABER7",
@@ -110,18 +110,25 @@
       "kaynak": "AA"
     },
     {
+      "baslik": "Antalya'da kuyumcuya benzinli saldırı! Soygun girişimi kamerada",
+      "ozet": "Antalya'da benzin bidonuyla kuyumcuya giren maskeli şüpheli, iş yeri sahibinin yüzüne benzin döküp başına sert cisimle vurdu. Soygun girişimi sivil polisin müdahalesiyle sonuçsuz kaldı.",
+      "link": "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
+      "tarih": "2026-12-14T13:32:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
+      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
+      "tarih": "2026-12-14T13:16:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
       "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
       "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
       "tarih": "2026-12-14T13:07:30.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazının doğusunda bir petrol tankeri deniz mayınına çarparak alev aldı",
-      "ozet": "İran Ordusu, Hürmüz Boğazının doğusunda \"izin verilmeyen\" güzergahı kullanan bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-966506.html",
-      "tarih": "2026-12-14T10:53:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Özbekistan’da akaryakıt alarmı: Benzin ihracatı durduruldu, gümrük şartları kaldırıldı",
@@ -234,13 +241,6 @@
       "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
       "tarih": "2026-12-13T06:08:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrolde yüzde altılık düşüş",
-      "ozet": "Brent petrolün varili %6 gerileyerek 85 doların altına indi. Orta Doğu'da savaşın sona erebileceği sernaryoları, küresel talep endişeleri ve arz fazlası tahminleri petroldeki sert düşüşü tetikledi. ABD'de petrol stokl...",
-      "link": "https://www.yenisafak.com/ekonomi/petrolde-yuzde-altilik-dusus-4882460",
-      "tarih": "2026-12-13T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
