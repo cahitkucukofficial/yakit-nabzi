@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-15T03:37:58.583Z",
+  "guncelleme": "2026-12-15T04:33:04.087Z",
   "kaynaklar": [
+    "DUNYA",
     "EKONOMIM",
     "HABER7",
     "TRTHABER",
-    "DUNYA",
     "BLOOMBERGHT",
     "SABAH",
     "YENISAFAK",
@@ -47,6 +47,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (15 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 15 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-15-aralik-2026-haberi-851003",
+      "tarih": "2026-12-15T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "2027'de petrolün rotası aşağı",
       "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken aylık kayıp yüzde 9'a yaklaştı. Basra Körfezi'nden arzın toparlanmasıyla 2027'de günlük 3 milyon varili aşan fazla beklenirken, fiyat tahminleri 70-88 dolar bandın...",
       "link": "https://www.ekonomim.com/ekonomi/2027de-petrolun-rotasi-asagi-haberi-937523",
@@ -66,13 +73,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html",
       "tarih": "2026-12-14T18:23:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Trump G20'de duyurdu: ABD petrolü Çin'de rafine edilebilir",
-      "ozet": "ABD Başkanı Donald Trump, ABD petrolünün rafine edilmek üzere Çin'e gönderilmesi konusunda Pekin yönetimiyle anlaşma yapmayı hedeflediklerini açıkladı. G20 Liderler Zirvesi'nde konuşan Trump, İran'ın nükleer programı ...",
-      "link": "https://www.dunya.com/dunya/trump-g20de-duyurdu-abd-petrolu-cinde-rafine-edilebilir-haberi-850982",
-      "tarih": "2026-12-14T17:42:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Trump: G20'de ticareti, savaşı ve barışı tartışacağız",
@@ -220,13 +220,6 @@
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-etmeyin-benzin-ve-motorine-her-an-indirim-gelebilir-4882535",
       "tarih": "2026-12-13T07:25:07.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Araç sahiplerini ilgilendiriyor: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıtta indirim yolu göründü. Motorinin litre fiyatına salı gününden itibaren geçerli olmak üzere indirim gelmesi be...",
-      "link": "https://www.sozcu.com.tr/arac-sahiplerini-ilgilendiriyor-akaryakitta-tabelalar-degisiyor-p389142",
-      "tarih": "2026-12-13T06:08:25.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
