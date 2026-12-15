@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-15T19:15:26.958Z",
+  "guncelleme": "2026-12-15T20:10:33.551Z",
   "kaynaklar": [
+    "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "STAR",
     "DUNYA",
     "EKONOMIM",
-    "BIRGUN",
     "CUMHURIYET",
     "YENISAFAK",
     "SOZCU"
@@ -39,6 +39,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
+      "ozet": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nde Venezuela'nın petrol rezervlerini ABD'ninkilere eklediklerinde dünya petrol rezervlerinin yüzde 52'sinden fazlasına sahip olduklarını ileri sürdü....",
+      "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
+      "tarih": "2026-12-15T20:01:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Azerbaycan Cumhurbaşkanı İlham Aliyev: Gelecekte petrol ve doğal gaz boru hatları da geçebilir",
       "ozet": "Azerbaycan Cumhurbaşkanı İlham Aliyev, Uluslararası Barış ve Refah için Trump Yolu'nun TRIPP sadece demir yolu ve kara yolundan değil, fiber optik ve elektrik hatlarından da oluşacağını, gelecekte buradan petrol ve do...",
