@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-15T22:04:52.469Z",
+  "guncelleme": "2026-12-15T23:00:11.033Z",
   "kaynaklar": [
+    "SABAH",
+    "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
     "DUNYA",
@@ -10,7 +12,6 @@
     "BLOOMBERGHT",
     "EKONOMIM",
     "BIRGUN",
-    "TRTHABER",
     "STAR"
   ],
   "beklenti": {
@@ -41,6 +42,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
+      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi. Cumhurbaşkanı Kararı ile motorinde ÖTV tutarı 16,0166 lira, 95 oktan...Devamı iç...",
+      "link": "https://www.sabah.com.tr/ekonomi/akaryakitta-otv-duzenlemesi-resmi-gazetede-7722967",
+      "tarih": "2026-12-15T21:59:50.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi ÖTV tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi-966692.html",
+      "tarih": "2026-12-15T21:54:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
       "ozet": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
@@ -305,20 +320,6 @@
       "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
       "tarih": "2026-12-10T07:02:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
-      "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
