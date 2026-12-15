@@ -1,14 +1,17 @@
 {
-  "guncelleme": "2026-12-15T21:09:43.046Z",
+  "guncelleme": "2026-12-15T22:04:52.469Z",
   "kaynaklar": [
+    "HABERTURK",
+    "CUMHURIYET",
+    "DUNYA",
+    "YENISAFAK",
+    "SOZCU",
+    "AA",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "BIRGUN",
     "TRTHABER",
-    "BLOOMBERGHT",
-    "STAR",
-    "CUMHURIYET",
-    "YENISAFAK",
-    "SOZCU"
+    "STAR"
   ],
   "beklenti": {
     "motorin": {
@@ -39,8 +42,57 @@
   },
   "haberler": [
     {
-      "baslik": "Benzin ve motorinin ÖTV tutarları artırıldı",
-      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile benzin ve motorinden alınan Özel Tüketim Vergisi (ÖTV) tutarları artırıldı.",
+      "baslik": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
+      "ozet": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
+      "link": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
+      "tarih": "2026-12-15T21:48:28.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
+      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
+      "tarih": "2026-12-15T21:46:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin ve motorinde ÖTV tutarları yeniden belirlendi",
+      "ozet": "Benzin ve motorinin litre başına alınan özel tüketim vergisi (ÖTV) tutarları yeniden düzenlendi. Cumhurbaşkanı Kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira ...",
+      "link": "https://www.dunya.com/ekonomi/benzin-ve-motorinde-otv-tutarlari-yeniden-belirlendi-haberi-851122",
+      "tarih": "2026-12-15T21:27:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi: Pompa fiyatlarına zam yansımayacak",
+      "ozet": "Benzin ve motorinden alınan ÖTV tutarları yeniden düzenlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemede, ÖTV tutarları akaryakıtın pompa fiyatlarında artışa neden olmayacak şekilde belirlendi. Yeni tuta...",
+      "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
+      "tarih": "2026-12-15T21:25:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
+      "ozet": "Cumhurbaşkanlığı kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira o...",
+      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
+      "tarih": "2026-12-15T21:15:56.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
+      "tarih": "2026-12-15T21:09:24.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
+      "ozet": "Resmi Gazete'de yayımlanan kararla motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira oldu.",
+      "link": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
+      "tarih": "2026-12-15T21:08:03.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Akaryakıtta indirim beklenirken ÖTV artırıldı: Benzin ve motorin fiyatları ne kadar olacak?",
+      "ozet": "Benzin ve motorinde indirim beklentisi oluşurken Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile ÖTV tutarları artırıldı.",
       "link": "https://www.ekonomim.com/ekonomi/benzin-ve-motorinin-otv-tutarlari-artirildi-haberi-937777",
       "tarih": "2026-12-15T21:04:00.000Z",
       "kaynak": "EKONOMIM"
@@ -165,13 +217,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Petrolde arz fazlası gündemden düşmüyor",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı'nda devam eden saldırıların öngörülen arz fazlasının boyutuna dair belirsizliği artırmasına rağmen dört ayın en düşük seviyelerine tutundu.",
-      "link": "https://www.bloomberght.com/petrolde-arz-fazlasi-gundemden-dusmuyor-3797704",
-      "tarih": "2026-12-15T05:53:16.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Akaryakıta tarihi indirim geliyor",
       "ozet": "Akaryakıt fiyatlarında tarihi indirim bekleniyor. Sektör kaynaklarının aktardığına göre motorinin litre fiyatına 5 liray...",
       "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
@@ -274,20 +319,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
       "tarih": "2026-12-09T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
-      "tarih": "2026-12-08T06:35:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarında büyük indirim yolda: Akaryakıtta tabelalar değişiyor",
-      "ozet": "Akaryakıt fiyatlarında beklenen yeni indirim, motorin kullanan araç sahiplerini yakından ilgilendiriyor. Gece yarısından itibaren pompaya yansıması beklenen indirimle motorin fiyatlarında düşüş yaşanacak.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarinda-buyuk-indirim-yolda-akaryakitta-tabelalar-degisiyor-2562828",
-      "tarih": "2026-12-07T13:41:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
