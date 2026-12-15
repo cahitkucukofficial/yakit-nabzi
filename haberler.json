@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-15T10:03:59.938Z",
+  "guncelleme": "2026-12-15T10:59:05.374Z",
   "kaynaklar": [
     "HABER7",
     "BLOOMBERGHT",
@@ -39,6 +39,13 @@
   },
   "haberler": [
     {
+      "baslik": "Bakan Bayraktar'dan Gabar petrolü açıklaması",
+      "ozet": "Bakan Alparslan Bayraktar, Gabar'da bugüne kadar 78 milyon varil petrol üretildiğini ve bunun Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını bildirdi. Bölgede günlük üretimin 100 bin varilin üzerine çıkarıl...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685041-bakan-bayraktardan-gabar-petrolu-aciklamasi",
+      "tarih": "2026-12-15T10:06:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Petrol piyasasında dengeler değişiyor! 2027'de ibre tersine dönebilir...",
       "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken 2027 yılına ilişkin fiyat tahminleri 70-88 dolar bandında şekillendi. Arz fazlası beklentisi petrol fiyatlarında düşüş sinyali verdi.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3685016-petrol-piyasasinda-dengeler-degisiyor-2027de-ibre-tersine-donebilir",
@@ -65,13 +72,6 @@
       "link": "https://www.birgun.net/haber/hurmuz-gerilimi-petrol-fiyatlarini-85-dolarin-uzerine-tasidi-752102",
       "tarih": "2026-12-15T07:04:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Katar'ın petrol gemisine \"bilinmeyen bir cisim\" isabet etti",
-      "ozet": "Katar Gaz Taşımacılık Şirketi (Nakilat), Hürmüz Boğazı'ndan geçişi sırasında el-Harsa adlı sıvılaştırılmış doğal gaz (LNG) tankerine \"bilinmeyen bir cismin\" isabet ettiğini duyurdu.",
-      "link": "https://www.haber7.com/dunya/haber/3684947-katarin-petrol-gemisine-bilinmeyen-bir-cisim-isabet-etti",
-      "tarih": "2026-12-15T06:51:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
@@ -156,13 +156,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457",
       "tarih": "2026-12-14T13:44:07.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "OPEC talep artışı tahminini 2026 için düşürdü, 2027 için sabit tuttu",
-      "ozet": "Petrol İhraç Eden Ülkeler Örgütü'nün (OPEC) günlük ham petrol üretimi, Kasım'da önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
-      "link": "https://www.bloomberght.com/opec-talep-artisi-tahminini-2026-icin-dusurdu-2027-icin-sabit-tuttu-3797615",
-      "tarih": "2026-12-14T13:07:30.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Özbekistan’da akaryakıt alarmı: Benzin ihracatı durduruldu, gümrük şartları kaldırıldı",
