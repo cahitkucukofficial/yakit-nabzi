@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-15T11:54:15.866Z",
+  "guncelleme": "2026-12-15T12:49:20.381Z",
   "kaynaklar": [
     "HABER7",
+    "TRTHABER",
     "BLOOMBERGHT",
     "BIRGUN",
     "CUMHURIYET",
     "YENISAFAK",
-    "SOZCU",
-    "AA"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -45,6 +45,13 @@
       "kaynak": "HABER7"
     },
     {
+      "baslik": "İran: Hürmüz Boğazı'nda dün gece 2 petrol tankeri mayınlara çarparak alev aldı",
+      "ozet": "İran Devrim Muhafızları Ordusu, dün gece Hürmüz Boğazı'nın doğusunda ve Umman'ın Hasab Limanı'nın kuzeyinde 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-dun-gece-2-petrol-tankeri-mayinlara-carparak-alev-aldi-966647.html",
+      "tarih": "2026-12-15T09:33:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "Petrol piyasasında dengeler değişiyor! 2027'de ibre tersine dönebilir...",
       "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken 2027 yılına ilişkin fiyat tahminleri 70-88 dolar bandında şekillendi. Arz fazlası beklentisi petrol fiyatlarında düşüş sinyali verdi.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3685016-petrol-piyasasinda-dengeler-degisiyor-2027de-ibre-tersine-donebilir",
@@ -57,13 +64,6 @@
       "link": "https://www.bloomberght.com/altin-petroldeki-gerilemeyle-yukseldi-3797739",
       "tarih": "2026-12-15T08:23:09.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatlarında 2027 beklentisi açıklandı! İşte Brent için yeni tahmin",
-      "ozet": "ING, Basra Körfezi’nden ihracatın toparlanmasıyla 2027’de küresel petrol arzının talebi günlük 3 milyon varilden fazla aşacağını öngördü. Banka, Brent petrolün yılı 77 dolar ortalamayla geçirip 70 dolar civarında kapa...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684994-petrol-fiyatlarinda-2027-beklentisi-aciklandi-iste-brent-icin-yeni-tahmin",
-      "tarih": "2026-12-15T08:17:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Hürmüz gerilimi petrol fiyatlarını 85 doların üzerine taşıdı",
@@ -141,13 +141,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-mujdesi-geldi-benzin-ve-hibrit-firsati-sunulacak-4882877",
       "tarih": "2026-12-14T13:50:33.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "OPEC'in günlük ham petrol üretimi kasımda 447 bin varil arttı",
-      "ozet": "Petrol İhraç Eden Ülkeler Örgütünün (OPEC) günlük ham petrol üretimi, kasımda önceki aya göre 447 bin varil artarak 27 milyon 663 bin varile yükseldi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti/4158457",
-      "tarih": "2026-12-14T13:44:07.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Özbekistan’da akaryakıt alarmı: Benzin ihracatı durduruldu, gümrük şartları kaldırıldı",
