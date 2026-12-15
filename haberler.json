@@ -1,10 +1,13 @@
 {
-  "guncelleme": "2026-12-15T12:49:20.381Z",
+  "guncelleme": "2026-12-15T13:44:28.467Z",
   "kaynaklar": [
-    "HABER7",
-    "TRTHABER",
+    "AKSAM",
+    "DUNYA",
+    "EKONOMIM",
     "BLOOMBERGHT",
     "BIRGUN",
+    "TRTHABER",
+    "HABER7",
     "CUMHURIYET",
     "YENISAFAK",
     "SOZCU"
@@ -38,6 +41,69 @@
   },
   "haberler": [
     {
+      "baslik": "Kuyumcunun yüzüne benzin döktü! Soyguncu tutuklandı",
+      "ozet": "Antalya'nın Kumluca ilçesinde kar maskesi takarak girdiği kuyumcuda benzin ve tabancayla soygun girişiminde bulunan ve iş yeri sahibiyle yaşadığı arbede sonucu kaçarken sivil polis ekiplerince yakalanan zanlı, çıkarıl...",
+      "link": "https://www.aksam.com.tr/yasam/kuyumcunun-yuzune-benzin-doktu-soyguncu-tutuklandi/haber-1722718",
+      "tarih": "2026-12-15T13:27:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Rusya'nın OPEC+ anlaşmasından 10 yıllık kazancı 482 milyar doları aştı",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, OPEC+ anlaşmasının son 10 yılda ülkesine yaklaşık 482 milyar doların üzerinde ek gelir sağladığını açıkladı. Rusya Merkez Bankası Başkanı Elvira Nabiullina ise petrol gelirle...",
+      "link": "https://www.dunya.com/enerji/rusyanin-opec-anlasmasindan-10-yillik-kazanci-482-milyar-dolari-asti-haberi-851082",
+      "tarih": "2026-12-15T13:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "TPAO 172 daimi işçi alacak",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), İŞKUR üzerinden 97'si mühendis olmak üzere 172 daimi işçi alacak.Başvuruların tamamlanmasının ardından KPSS puan sıralamasıyla sözlü sınava katılacak adaylar belirlenecek.",
+      "link": "https://www.ekonomim.com/ekonomi/tpao-172-daimi-isci-alacak-haberi-937701",
+      "tarih": "2026-12-15T13:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran'dan ABD'ye yanıt: Petrolümüz var ve satıyoruz",
+      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz\" dedi.",
+      "link": "https://www.bloomberght.com/iran-dan-abd-ye-yanit-petrolumuz-var-ve-satiyoruz-3797759",
+      "tarih": "2026-12-15T12:57:33.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "İran'dan ABD'nin açıklamalarına yanıt: \"Petrolümüz var ve satıyoruz\"",
+      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
+      "link": "https://www.birgun.net/haber/iran-dan-abd-nin-aciklamalarina-yanit-petrolumuz-var-ve-satiyoruz-752214",
+      "tarih": "2026-12-15T12:54:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "İran'dan ABD'ye petrol yanıtı: Petrolümüz var, satıyoruz",
+      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
+      "link": "https://www.trthaber.com/haber/dunya/irandan-abdye-petrol-yaniti-petrolumuz-var-satiyoruz-966656.html",
+      "tarih": "2026-12-15T12:54:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Rusya'dan 482 milyar dolarlık itiraf! Petrol anlaşması ülkeye servet kazandırdı",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, ülkesinin OPEC+ anlaşması sayesinde son 10 yılda 40 trilyon rubleden (yaklaşık 482 milyar dolar) fazla ek gelir elde ettiğini açıkladı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685103-rusyadan-482-milyar-dolarlik-itiraf-petrol-anlasmasi-ulkeye-servet-kazandirdi",
+      "tarih": "2026-12-15T12:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "TPAO kadrolu personel alımı başladı: Yılda 4 maaş ikramiye veriliyor: İşte başvuru tarihleri",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), petrol ve doğal gaz faaliyetlerinde görevlendirilmek üzere toplam 172 kadrolu personel alımı için İŞKUR üzerinden başvuruları kabul etmeye başladı. 15 Aralık 2026'da açılan ...",
+      "link": "https://www.haber7.com/memur/haber/3685100-tpao-kadrolu-personel-alimi-basladi-yilda-4-maas-ikramiye-veriliyor-iste-basvuru-tarihleri",
+      "tarih": "2026-12-15T12:47:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Gabar’da petrol müjdelenmişti: Çevre suçuna jet hızıyla takipsizlik",
+      "ozet": "Gabar’da petrol faaliyetlerinin çevreye ve insan sağlığına etkilerine ilişkin suç duyurusunu altı günde sonuçlandıran Şırnak Cumhuriyet Başsavcılığı takipsizlik kararı verdi. ÖHD, somut delillere rağmen etkili soruştu...",
+      "link": "https://www.birgun.net/haber/gabarda-petrol-mujdelenmisti-cevre-sucuna-jet-hiziyla-takipsizlik-752208",
+      "tarih": "2026-12-15T12:01:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Bakan Bayraktar'dan Gabar petrolü açıklaması",
       "ozet": "Bakan Alparslan Bayraktar, Gabar'da bugüne kadar 78 milyon varil petrol üretildiğini ve bunun Türkiye ekonomisine 6,3 milyar dolarlık katkı sağladığını bildirdi. Bölgede günlük üretimin 100 bin varilin üzerine çıkarıl...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3685041-bakan-bayraktardan-gabar-petrolu-aciklamasi",
@@ -50,13 +116,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-dun-gece-2-petrol-tankeri-mayinlara-carparak-alev-aldi-966647.html",
       "tarih": "2026-12-15T09:33:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Petrol piyasasında dengeler değişiyor! 2027'de ibre tersine dönebilir...",
-      "ozet": "Brent petrol 85 doların üzerinde tutunmaya çalışırken 2027 yılına ilişkin fiyat tahminleri 70-88 dolar bandında şekillendi. Arz fazlası beklentisi petrol fiyatlarında düşüş sinyali verdi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685016-petrol-piyasasinda-dengeler-degisiyor-2027de-ibre-tersine-donebilir",
-      "tarih": "2026-12-15T09:10:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Altın, petroldeki gerilemeyle yükseldi",
@@ -127,13 +186,6 @@
       "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
       "tarih": "2026-12-15T05:07:15.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Trump: G20'de ticareti, savaşı ve barışı tartışacağız",
-      "ozet": "ABD Başkanı Donald Trump, G20 Liderler Zirvesi'nde ticareti, savaşı ve barışı ele alacaklarını söyledi. Trump, Çin ile petrolün rafine edilmesine yönelik bir anlaşma üzerinde çalıştıklarını ve Rusya-Ukrayna savaşında ...",
-      "link": "https://www.bloomberght.com/trump-g20-de-ticareti-savasi-ve-barisi-tartisacagiz-3797669",
-      "tarih": "2026-12-14T17:21:47.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "TOGG sonrası yeni yerli otomobil müjdesi geldi: Benzin ve hibrit fırsatı sunulacak",
