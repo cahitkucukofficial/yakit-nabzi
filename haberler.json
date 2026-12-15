@@ -1,16 +1,14 @@
 {
-  "guncelleme": "2026-12-15T08:13:36.079Z",
+  "guncelleme": "2026-12-15T09:08:47.127Z",
   "kaynaklar": [
-    "BIRGUN",
+    "BLOOMBERGHT",
     "HABER7",
+    "BIRGUN",
     "CUMHURIYET",
     "YENISAFAK",
-    "STAR",
     "TRTHABER",
     "SOZCU",
     "EKONOMIM",
-    "DUNYA",
-    "BLOOMBERGHT",
     "SABAH",
     "AA"
   ],
@@ -66,6 +64,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Altın, petroldeki gerilemeyle yükseldi",
+      "ozet": "Petrol fiyatlarındaki gerilemenin enflasyonda aşağı yönlü baskı oluşturma ihtimali, altının fiyatını yukarı çekti.",
+      "link": "https://www.bloomberght.com/altin-petroldeki-gerilemeyle-yukseldi-3797739",
+      "tarih": "2026-12-15T08:23:09.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Petrol fiyatlarında 2027 beklentisi açıklandı! İşte Brent için yeni tahmin",
+      "ozet": "ING, Basra Körfezi’nden ihracatın toparlanmasıyla 2027’de küresel petrol arzının talebi günlük 3 milyon varilden fazla aşacağını öngördü. Banka, Brent petrolün yılı 77 dolar ortalamayla geçirip 70 dolar civarında kapa...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3684994-petrol-fiyatlarinda-2027-beklentisi-aciklandi-iste-brent-icin-yeni-tahmin",
+      "tarih": "2026-12-15T08:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Hürmüz gerilimi petrol fiyatlarını 85 doların üzerine taşıdı",
       "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar ve arz güvenliği endişeleri Brent petrol fiyatlarını yukarı taşıdı. Brent petrolün varil fiyatı 85 doların üzerine çıkarken, küresel arz fazlası beklentisi yüks...",
       "link": "https://www.birgun.net/haber/hurmuz-gerilimi-petrol-fiyatlarini-85-dolarin-uzerine-tasidi-752102",
@@ -92,13 +104,6 @@
       "link": "https://www.yenisafak.com/ekonomi/brent-petrolde-tansiyon-yukseldi-85-dolar-sinirini-asti-4883004",
       "tarih": "2026-12-15T06:45:18.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Rusya'dan LPG ihracatına yasak",
-      "ozet": "Rus hükümeti, sıvılaştırılmış petrol gazı (LPG) ihracatına yönelik yeni karar aldı. Üretici olmayan şirketlerin LPG ihracatı 30 Nisan 2027'ye kadar yasaklandı.",
-      "link": "https://www.star.com.tr/ekonomi/rusyadan-lpg-ihracatina-yasak-haber-2060002/",
-      "tarih": "2026-12-15T06:38:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Brent petrolün varili 85,05 dolardan işlem görüyor",
@@ -148,20 +153,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek",
       "tarih": "2026-12-15T06:19:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Petrolde dengeler değişebilir: ING 2027 beklentisini açıkladı",
-      "ozet": "ING, Basra Körfezi'nden ihracatın toparlanmasıyla 2027'de küresel petrol arzının talebi günde 3 milyon varilden fazla aşmasını bekliyor. Bankaya göre Brent petrol yıl boyunca ortalama 77 dolardan işlem görebilir ve yı...",
-      "link": "https://www.dunya.com/enerji/petrolde-dengeler-degisebilir-ing-2027-beklentisini-acikladi-haberi-851017",
-      "tarih": "2026-12-15T06:16:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Akaryakıta çifte indirim geliyor: Benzin ve motorin fiyatları düşecek",
-      "ozet": "Küresel petrol fiyatlarında yaşanan sert düşüşün akaryakıt fiyatlarına indirim olarak yansıması bekleniyor. 16 Aralık Çarşamba gününden itibaren geçerli olmak üzere benzinin litre fiyatına 1,74 lira, motorinin litre f...",
-      "link": "https://www.dunya.com/ekonomi/akaryakita-cifte-indirim-geliyor-benzin-ve-motorin-fiyatlari-dusecek-haberi-851013",
-      "tarih": "2026-12-15T06:02:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Motorine büyük indirim! Yarın pompaya yansıyacak",
@@ -262,13 +253,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıta indirimin geleceği tarih belli oldu",
-      "ozet": "Akaryakıtta indirim yolu göründü. Motorin ve benzinde fiyatlarında salı gününden itibaren geçerli olmak üzere indirim ge...",
-      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-indirim-beklentisi-p389377",
-      "tarih": "2026-12-14T04:45:04.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "1 milyon 200 bin aracı ilgilendiriyor: 1 Ocak’tan itibaren zorunlu olacak",
       "ozet": "Türkiye’de yaklaşık 1 milyon 200 bin aracı ilgilendiren motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 Ocak 2027’de başlıyor. 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikl...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/1-milyon-200-bin-araci-ilgilendiriyor-1-ocaktan-itibaren-zorunlu-olacak-4882683",
@@ -343,6 +327,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
+      "tarih": "2026-12-09T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Mazota büyük indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 8 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/mazota-buyuk-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-8-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2562954",
+      "tarih": "2026-12-08T06:35:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
