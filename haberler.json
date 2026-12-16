@@ -1,13 +1,12 @@
 {
-  "guncelleme": "2026-12-16T20:08:33.538Z",
+  "guncelleme": "2026-12-16T21:07:40.907Z",
   "kaynaklar": [
-    "AKSAM",
+    "HABER7",
+    "DUNYA",
     "TRTHABER",
-    "EKONOMIM",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
-    "SABAH",
     "AA",
     "BIRGUN",
     "YENISAFAK",
@@ -24,29 +23,21 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-16T06:09:21.000Z"
-    },
-    "benzin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-16T06:09:21.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
-      "baslik": "Hürmüz Boğazı'nda sıcak saatler: 4 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda ve batısında izinsiz güzergah kullanan dört petrol tankerinde patlama meydana geldiğini duyurdu. Tankerlerden ikisinin süper tanker olduğu ve ABD hava koruma...",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-sicak-saatler-4-petrol-tankerinde-patlama/haber-1723073",
-      "tarih": "2026-12-16T17:35:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
+      "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
+      "link": "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
+      "tarih": "2026-12-16T20:45:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Bağdat ile Erbil anlaştı: Petrol gelirleri merkezi hükümete devredilecek",
+      "ozet": "Irak Hükümet Sözcüsü Haydar Abbudi, Irak Kürt Bölgesel Yönetimi'ndeki (IKBY) petrol üretiminin tamamı ile gümrük gelirlerinin merkezi hükümete devredilmesi konusunda mutabakata varıldığını açıkladı. Anlaşma kapsamında...",
+      "link": "https://www.dunya.com/dunya/bagdat-ile-erbil-anlasti-petrol-gelirleri-merkezi-hukumete-devredilecek-haberi-851264",
+      "tarih": "2026-12-16T20:11:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran: Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldi",
@@ -54,13 +45,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-ve-batisinda-4-petrol-tankerinde-patlama-meydana-geldi-966828.html",
       "tarih": "2026-12-16T17:31:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "2035'te yasaklanacaktı, Avrupa benzinli dizel otomobiller için kararını değiştirdi",
-      "ozet": "Avrupa Parlamentosu, 2035 yılından itibaren yeni benzinli ve dizel otomobillerin satışını fiilen sona erdirmesi planlanan emisyon düzenlemesinin gevşetilmesi yönünde oy kullandı. Yeni öneride otomobil üreticilerinin k...",
-      "link": "https://www.ekonomim.com/ekonomi/2035te-yasaklanacakti-avrupa-benzinli-dizel-otomobiller-icin-kararini-degistirdi-haberi-937981",
-      "tarih": "2026-12-16T15:00:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Putin'den ExxonMobil'e ek süre",
@@ -89,13 +73,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
-      "ozet": "Küresel petrol piyasalarında fiyatlar üzerindeki belirsizliğin sürmesine rağmen Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak...Devamı için t...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrol-devleri-karina-kar-ekledi-en-yuksek-kar-saudi-aramconun-7723172",
-      "tarih": "2026-12-16T08:21:20.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
@@ -175,13 +152,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Benzin ve motorinin ÖTV tutarları yeniden belirlendi",
-      "ozet": "Benzin ve motorine uygulanan özel tüketim vergisi (ÖTV) tutarları yeniden belirlendi. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile motorinin litre başına ÖTV tutarı 16,0166 lira, 95 oktan benzinin 16,2777 lira,...",
-      "link": "https://www.birgun.net/haber/benzin-ve-motorinin-otv-tutarlari-yeniden-belirlendi-752262",
-      "tarih": "2026-12-15T21:55:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
       "ozet": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
       "link": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
@@ -201,13 +171,6 @@
       "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
       "tarih": "2026-12-15T21:25:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
-      "ozet": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nde Venezuela'nın petrol rezervlerini ABD'ninkilere eklediklerinde dünya petrol rezervlerinin yüzde 52'sinden fazlasına sahip olduklarını ileri sürdü....",
-      "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
-      "tarih": "2026-12-15T20:01:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
