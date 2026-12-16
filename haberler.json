@@ -1,12 +1,10 @@
 {
-  "guncelleme": "2026-12-16T13:42:28.786Z",
+  "guncelleme": "2026-12-16T14:37:37.081Z",
   "kaynaklar": [
-    "AKSAM",
     "HABER7",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
-    "TRTHABER",
     "SABAH",
     "AA",
     "BIRGUN",
@@ -42,13 +40,6 @@
   },
   "haberler": [
     {
-      "baslik": "Irak'ta 2 petrol tankeri vuruldu",
-      "ozet": "Irak Başbakanlığı Askeri Ofisi'ne bağlı Güvenlik Medya Ağı, Irak kara sularında iki yabancı petrol tankerinin insansız hava aracıyla hedef alındığını bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/irakta-2-petrol-tankeri-vuruldu/haber-1722995",
-      "tarih": "2026-12-16T12:55:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Riyad'dan Şam'a dev enerji çıkarması: 4 Suudi dev sahada!",
       "ozet": "Suriye enerji sektöründe yeniden yapılanma ve bölgesel iş birliği adımları hız kazanırken, Şam yönetimi ile Suudi Arabistan enerji şirketleri arasında kritik imzalar atıldı. Suriye Petrol Şirketi (SPC), ABD merkezli H...",
       "link": "https://www.haber7.com/dunya/haber/3685407-riyaddan-sama-dev-enerji-cikarmasi-4-suudi-dev-sahada",
@@ -82,13 +73,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
-      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam karını geçen yılın ...",
-      "link": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
-      "tarih": "2026-12-16T08:26:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
@@ -145,13 +129,6 @@
       "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
       "tarih": "2026-12-16T04:54:48.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV düzenlemesi",
-      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi",
-      "link": "https://www.haberturk.com/ekonomi/akaryakitta-otv-duzenlemesi-benzin-ve-motorin-fiyatlari-degisecek-mi-3935280",
-      "tarih": "2026-12-16T04:33:53.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
@@ -214,20 +191,6 @@
       "ozet": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nde Venezuela'nın petrol rezervlerini ABD'ninkilere eklediklerinde dünya petrol rezervlerinin yüzde 52'sinden fazlasına sahip olduklarını ileri sürdü....",
       "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
       "tarih": "2026-12-15T20:01:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran'dan ABD'nin açıklamalarına yanıt: \"Petrolümüz var ve satıyoruz\"",
-      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
-      "link": "https://www.birgun.net/haber/iran-dan-abd-nin-aciklamalarina-yanit-petrolumuz-var-ve-satiyoruz-752214",
-      "tarih": "2026-12-15T12:54:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Gabar’da petrol müjdelenmişti: Çevre suçuna jet hızıyla takipsizlik",
-      "ozet": "Gabar’da petrol faaliyetlerinin çevreye ve insan sağlığına etkilerine ilişkin suç duyurusunu altı günde sonuçlandıran Şırnak Cumhuriyet Başsavcılığı takipsizlik kararı verdi. ÖHD, somut delillere rağmen etkili soruştu...",
-      "link": "https://www.birgun.net/haber/gabarda-petrol-mujdelenmisti-cevre-sucuna-jet-hiziyla-takipsizlik-752208",
-      "tarih": "2026-12-15T12:01:00.000Z",
       "kaynak": "BIRGUN"
     },
     {
@@ -319,6 +282,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
+      "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
