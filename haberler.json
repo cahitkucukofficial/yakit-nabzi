@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-16T16:27:55.473Z",
+  "guncelleme": "2026-12-16T17:23:01.811Z",
   "kaynaklar": [
     "EKONOMIM",
     "HABER7",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
+    "SABAH",
     "AA",
     "BIRGUN",
     "YENISAFAK",
@@ -80,6 +81,13 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
+      "ozet": "Küresel petrol piyasalarında fiyatlar üzerindeki belirsizliğin sürmesine rağmen Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-devleri-karina-kar-ekledi-en-yuksek-kar-saudi-aramconun-7723172",
+      "tarih": "2026-12-16T08:21:20.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
