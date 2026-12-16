@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-16T12:47:09.464Z",
+  "guncelleme": "2026-12-16T13:42:28.786Z",
   "kaynaklar": [
+    "AKSAM",
+    "HABER7",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
-    "HABER7",
     "TRTHABER",
     "SABAH",
     "AA",
@@ -41,6 +42,27 @@
   },
   "haberler": [
     {
+      "baslik": "Irak'ta 2 petrol tankeri vuruldu",
+      "ozet": "Irak Başbakanlığı Askeri Ofisi'ne bağlı Güvenlik Medya Ağı, Irak kara sularında iki yabancı petrol tankerinin insansız hava aracıyla hedef alındığını bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/irakta-2-petrol-tankeri-vuruldu/haber-1722995",
+      "tarih": "2026-12-16T12:55:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Riyad'dan Şam'a dev enerji çıkarması: 4 Suudi dev sahada!",
+      "ozet": "Suriye enerji sektöründe yeniden yapılanma ve bölgesel iş birliği adımları hız kazanırken, Şam yönetimi ile Suudi Arabistan enerji şirketleri arasında kritik imzalar atıldı. Suriye Petrol Şirketi (SPC), ABD merkezli H...",
+      "link": "https://www.haber7.com/dunya/haber/3685407-riyaddan-sama-dev-enerji-cikarmasi-4-suudi-dev-sahada",
+      "tarih": "2026-12-16T12:49:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Putin'den ExxonMobil'e ek süre",
+      "ozet": "Rusya Devlet Başkanı Vladimir Putin, ABD'li enerji şirketi ExxonMobil'in Sakhalin-1 petrol ve doğalgaz projesindeki payının satışı için tanınan süreyi bir yıl uzattı.",
+      "link": "https://www.bloomberght.com/putin-den-exxonmobil-e-sure-uzatimi-3797898",
+      "tarih": "2026-12-16T12:39:24.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Küresel petrol devlerinden kâr yarışı",
       "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
       "link": "https://www.bloomberght.com/kuresel-petrol-devlerinden-kr-yarisi-3797889",
@@ -60,13 +82,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Çatışmalar petrol devlerine yaradı: Kârları yüzde 54 arttı",
-      "ozet": "Orta Doğu'daki çatışmalar petrol devlerinin karına kar kattı. Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam kârı yılın dokuz ayında yüzde 54,3 artarak 281 milyar dolara ulaştı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685333-catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti",
-      "tarih": "2026-12-16T08:56:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
@@ -188,13 +203,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
-      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
-      "tarih": "2026-12-15T21:09:24.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
       "ozet": "Resmi Gazete'de yayımlanan kararla motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira oldu.",
       "link": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
@@ -311,13 +319,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
-      "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
