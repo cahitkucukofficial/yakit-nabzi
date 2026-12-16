@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-16T01:45:26.611Z",
+  "guncelleme": "2026-12-16T02:40:38.362Z",
   "kaynaklar": [
-    "SABAH",
     "BIRGUN",
+    "SABAH",
     "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
@@ -42,6 +42,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü",
+      "ozet": "Artan mazot, gübre ve işçilik maliyetleri karşısında kış sebzesi üreticileri de zarar ederken bazı çiftçiler hasat masrafını karşılayamadığı için ürününü tarlada bıraktı. İktidarın 2027 bütçesinde tarıma ayırdığı kayn...",
+      "link": "https://www.birgun.net/haber/ciftcinin-gelecegi-de-karartildi-destek-yerine-vergi-yuku-752270",
+      "tarih": "2026-12-16T00:55:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
       "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi. Cumhurbaşkanı Kararı ile motorinde ÖTV tutarı 16,0166 lira, 95 oktan...Devamı iç...",
@@ -174,13 +181,6 @@
       "link": "https://www.birgun.net/haber/gabarda-petrol-mujdelenmisti-cevre-sucuna-jet-hiziyla-takipsizlik-752208",
       "tarih": "2026-12-15T12:01:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda dün gece 2 petrol tankeri mayınlara çarparak alev aldı",
-      "ozet": "İran Devrim Muhafızları Ordusu, dün gece Hürmüz Boğazı'nın doğusunda ve Umman'ın Hasab Limanı'nın kuzeyinde 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-dun-gece-2-petrol-tankeri-mayinlara-carparak-alev-aldi-966647.html",
-      "tarih": "2026-12-15T09:33:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Altın, petroldeki gerilemeyle yükseldi",
