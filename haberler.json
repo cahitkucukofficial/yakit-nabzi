@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T11:52:20.546Z",
+  "guncelleme": "2026-12-16T12:47:09.464Z",
   "kaynaklar": [
     "BLOOMBERGHT",
     "CUMHURIYET",
@@ -9,6 +9,7 @@
     "SABAH",
     "AA",
     "BIRGUN",
+    "YENISAFAK",
     "SOZCU"
   ],
   "beklenti": {
@@ -24,18 +25,18 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "belirsiz",
-      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-12-15T06:46:00.000Z"
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-16T06:09:21.000Z"
     },
     "benzin": {
-      "yon": "belirsiz",
-      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-12-15T06:46:00.000Z"
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-16T06:09:21.000Z"
     }
   },
   "haberler": [
@@ -117,6 +118,13 @@
       "kaynak": "CUMHURIYET"
     },
     {
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "ozet": "Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararı ile akaryakıt ürünlerinde Özel Tüketim Vergisi tutarları yeniden belirlendi. Beklenen indirim tutarlarının ÖTV'ye yansıtılmasıyla birlikte benzin ve motorinde yeni vergi...",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "tarih": "2026-12-16T06:09:21.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "ABD stokları sürpriz yaptı: Petrol dört ayın dibinden döndü",
       "ozet": "ABD'de ham petrol stoklarının artış beklentisine karşın 1,43 milyon varil azalması petrol fiyatlarına destek verdi. Bren...",
       "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
@@ -173,6 +181,13 @@
       "kaynak": "CUMHURIYET"
     },
     {
+      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi: Pompa fiyatlarına zam yansımayacak",
+      "ozet": "Benzin ve motorinden alınan ÖTV tutarları yeniden düzenlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemede, ÖTV tutarları akaryakıtın pompa fiyatlarında artışa neden olmayacak şekilde belirlendi. Yeni tuta...",
+      "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
+      "tarih": "2026-12-15T21:25:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
       "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
@@ -192,13 +207,6 @@
       "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
       "tarih": "2026-12-15T20:01:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Irak ile ExxonMobil petrol sahaları için anlaşmaya hazırlanıyor",
-      "ozet": "Irak ile ExxonMobil, petrol sahalarının geliştirilmesi ve üretimin artırılmasına yönelik sözleşme imzalamaya hazırlanıyor. Irak Başbakanı Ali ez-Zeydi, ülkesinin günlük petrol üretim kapasitesini beş yılda 10 milyon v...",
-      "link": "https://www.bloomberght.com/irak-ile-exxonmobil-petrol-sahalari-icin-anlasmaya-hazirlaniyor-3797787",
-      "tarih": "2026-12-15T16:30:35.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "İran'dan ABD'nin açıklamalarına yanıt: \"Petrolümüz var ve satıyoruz\"",
