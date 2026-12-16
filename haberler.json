@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-16T06:21:05.978Z",
+  "guncelleme": "2026-12-16T07:16:14.429Z",
   "kaynaklar": [
+    "AKSAM",
+    "TRTHABER",
+    "BIRGUN",
+    "HABER7",
+    "DUNYA",
     "EKONOMIM",
     "CUMHURIYET",
     "YENISAFAK",
-    "DUNYA",
     "SOZCU",
     "HABERTURK",
-    "BIRGUN",
-    "SABAH",
-    "TRTHABER",
     "AA",
     "BLOOMBERGHT",
     "STAR"
@@ -42,6 +43,48 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran ordusundan Hürmüz açıklaması! Tankerde patlama meydana geldi",
+      "ozet": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankerinde patlama meydana geldi",
+      "link": "https://www.aksam.com.tr/dunya/iran-ordusundan-hurmuz-aciklamasi-tankerde-patlama-meydana-geldi/haber-1722873",
+      "tarih": "2026-12-16T07:04:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan tankerde patlama meydana geldi",
+      "ozet": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankerinde patlama meydana geldi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-tankerde-patlama-meydana-geldi-966736.html",
+      "tarih": "2026-12-16T07:00:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "16 Aralık 2026 benzin, motorin, LPG fiyatları: İndirim veya zam var mı? Güncel akaryakıt fiyatları",
+      "ozet": "16 Aralık 2026 Çarşamba günü benzin, motorin ve LPG fiyatlarını takip eden araç sahipleri, beklenen indirimlerin pompaya yansıyıp yansımadığını araştırıyor. Motorinde 4,82 TL, benzinde ise 1,74 TL indirim beklentisi b...",
+      "link": "https://www.birgun.net/haber/16-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-752304",
+      "tarih": "2026-12-16T06:52:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Brent petrolün varili 83,73 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 83,73 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685265-brent-petrolun-varili-8373-dolardan-islem-goruyor",
+      "tarih": "2026-12-16T06:39:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Brent petrolün varili 83,73 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 83,73 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8373-dolardan-islem-goruyor-966732.html",
+      "tarih": "2026-12-16T06:39:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Rus petrolünde düşüş beklentisi: S&P Global yeni tahminini açıkladı",
+      "ozet": "S&P Global Energy CERA, Rusya'nın günlük ham petrol üretiminin 2027'de 8,5 milyon varile gerileyeceğini tahmin ediyor. Yaptırımlar, yüksek vergiler, çıkarılması güç rezervler ve enerji altyapısına yönelik saldırılar ü...",
+      "link": "https://www.dunya.com/enerji/rus-petrolunde-dusus-beklentisi-sp-global-yeni-tahminini-acikladi-haberi-851157",
+      "tarih": "2026-12-16T06:18:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "S&P Global: Rusya'nın ham petrol arzı 2027'de 8,5 milyon varile gerileyecek",
       "ozet": "Altyapı saldırıları ve lojistik kısıtlar nedeniyle Rusya'da devre dışı kalan rafineri kapasitesi kasım sonunda günlük 4,35 milyon varile çıkarken, S&P Global Energy CERA ülke ham petrol üretiminin 2026'daki 8,8 milyon...",
@@ -106,13 +149,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (16 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 16 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-16-aralik-2026-haberi-851136",
-      "tarih": "2026-12-16T04:20:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
       "ozet": "Cumhurbaşkanlığı kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira o...",
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
@@ -132,13 +168,6 @@
       "link": "https://www.birgun.net/haber/ciftcinin-gelecegi-de-karartildi-destek-yerine-vergi-yuku-752270",
       "tarih": "2026-12-16T00:55:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
-      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi. Cumhurbaşkanı Kararı ile motorinde ÖTV tutarı 16,0166 lira, 95 oktan...Devamı iç...",
-      "link": "https://www.sabah.com.tr/ekonomi/akaryakitta-otv-duzenlemesi-resmi-gazetede-7722967",
-      "tarih": "2026-12-15T21:59:50.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Benzin ve motorinin ÖTV tutarları yeniden belirlendi",
@@ -190,13 +219,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Akaryakıtta indirim beklenirken ÖTV artırıldı: Benzin ve motorin fiyatları ne kadar olacak?",
-      "ozet": "Benzin ve motorinde indirim beklentisi oluşurken Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile ÖTV tutarları artırıldı.",
-      "link": "https://www.ekonomim.com/ekonomi/benzin-ve-motorinin-otv-tutarlari-artirildi-haberi-937777",
-      "tarih": "2026-12-15T21:04:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
       "ozet": "ABD Başkanı Donald Trump, Miami'de düzenlenen G20 Liderler Zirvesi'nde Venezuela'nın petrol rezervlerini ABD'ninkilere eklediklerinde dünya petrol rezervlerinin yüzde 52'sinden fazlasına sahip olduklarını ileri sürdü....",
       "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
@@ -239,20 +261,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Altın, petroldeki gerilemeyle yükseldi",
-      "ozet": "Petrol fiyatlarındaki gerilemenin enflasyonda aşağı yönlü baskı oluşturma ihtimali, altının fiyatını yukarı çekti.",
-      "link": "https://www.bloomberght.com/altin-petroldeki-gerilemeyle-yukseldi-3797739",
-      "tarih": "2026-12-15T08:23:09.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Hürmüz gerilimi petrol fiyatlarını 85 doların üzerine taşıdı",
-      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar ve arz güvenliği endişeleri Brent petrol fiyatlarını yukarı taşıdı. Brent petrolün varil fiyatı 85 doların üzerine çıkarken, küresel arz fazlası beklentisi yüks...",
-      "link": "https://www.birgun.net/haber/hurmuz-gerilimi-petrol-fiyatlarini-85-dolarin-uzerine-tasidi-752102",
-      "tarih": "2026-12-15T07:04:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
       "ozet": "Akaryakıt fiyatlarında yeni indirim beklentisi oluştu. Uluslararası piyasalardaki gerilemenin ardından benzin ve motorin fiyatlarının birlikte düşmesi beklenirken, yeni tarifenin pompaya yansımasıyla sürücülerin maliy...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
@@ -265,13 +273,6 @@
       "link": "https://www.yenisafak.com/ekonomi/brent-petrolde-tansiyon-yukseldi-85-dolar-sinirini-asti-4883004",
       "tarih": "2026-12-15T06:45:18.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrolün varili 85 dolarda tutunuyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 85,05 dolar seviyesinde bulunuyor.",
-      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-85-dolarda-tutunuyor-p389713",
-      "tarih": "2026-12-15T06:34:45.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, mazot fiyatlarına indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 15 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
