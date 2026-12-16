@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-16T21:17:42.012Z",
+  "guncelleme": "2026-12-16T22:02:51.521Z",
   "kaynaklar": [
-    "AKSAM",
-    "HABER7",
     "DUNYA",
+    "HABER7",
+    "AKSAM",
+    "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
     "SABAH",
     "AA",
-    "BIRGUN",
     "YENISAFAK",
     "SOZCU"
   ],
@@ -28,6 +28,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Irak Başbakanı'ndan orduya kritik talimat: Curf en-Nasr'a ilerleyin",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarının bulunduğu tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi. Zeydi, 9. Zırhlı Tümen'in Babil vilayetine bağlı b...",
+      "link": "https://www.dunya.com/dunya/irak-basbakanindan-orduya-kritik-talimat-curf-en-nasra-ilerleyin-haberi-851269",
+      "tarih": "2026-12-16T21:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
+      "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
+      "link": "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
+      "tarih": "2026-12-16T21:15:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Başbakan Zeydi talimat verdi: Irak'ta Hizbullah'a askeri harekat",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, Ketaib Hizbullah'ın faaliyet gösterdiği petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine orduya ilerleme talimatı verdi. 9. Zırhlı Tümen'in Babil'deki Curf es-Sahar'a hareket etme...",
       "link": "https://www.aksam.com.tr/dunya/basbakan-zeydi-talimat-verdi-irakta-hizbullaha-askeri-harekat/haber-1723098",
@@ -35,11 +49,11 @@
       "kaynak": "AKSAM"
     },
     {
-      "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
-      "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
-      "link": "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
+      "baslik": "Irak Başbakanı Zeydi'den orduya Curf en-Nasr bölgesine ilerleme talimatı",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi, Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine yönelik olarak orduya ilerleme talimatı verdi.",
+      "link": "https://www.birgun.net/haber/irak-basbakani-zeydi-den-orduya-curf-en-nasr-bolgesine-ilerleme-talimati-752478",
       "tarih": "2026-12-16T20:45:00.000Z",
-      "kaynak": "HABER7"
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Bağdat ile Erbil anlaştı: Petrol gelirleri merkezi hükümete devredilecek",
@@ -158,13 +172,6 @@
       "ozet": "Resmî Gazete'de yayımlanan kararla motorinin litre başına ÖTV tutarı 16,0166 liraya, 95 oktan benzinin ise 16,2777 liraya yükseltildi. Petrol fiyatlarındaki gerilemeyle dengelenecek vergi artışlarının pompa fiyatların...",
       "link": "https://www.birgun.net/haber/benzin-ve-motorinde-otv-yeniden-belirlendi-752281",
       "tarih": "2026-12-16T02:30:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü",
-      "ozet": "Artan mazot, gübre ve işçilik maliyetleri karşısında kış sebzesi üreticileri de zarar ederken bazı çiftçiler hasat masrafını karşılayamadığı için ürününü tarlada bıraktı. İktidarın 2027 bütçesinde tarıma ayırdığı kayn...",
-      "link": "https://www.birgun.net/haber/ciftcinin-gelecegi-de-karartildi-destek-yerine-vergi-yuku-752270",
-      "tarih": "2026-12-16T00:55:00.000Z",
       "kaynak": "BIRGUN"
     },
     {
