@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-16T08:11:23.841Z",
+  "guncelleme": "2026-12-16T09:06:43.047Z",
   "kaynaklar": [
+    "HABER7",
+    "TRTHABER",
+    "DUNYA",
+    "SABAH",
+    "AA",
     "CUMHURIYET",
     "BLOOMBERGHT",
-    "TRTHABER",
     "BIRGUN",
-    "HABER7",
-    "DUNYA",
-    "EKONOMIM",
     "YENISAFAK",
     "SOZCU",
-    "HABERTURK",
-    "AA"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -41,6 +41,41 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Çatışmalar petrol devlerine yaradı: Kârları yüzde 54 arttı",
+      "ozet": "Orta Doğu'daki çatışmalar petrol devlerinin karına kar kattı. Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam kârı yılın dokuz ayında yüzde 54,3 artarak 281 milyar dolara ulaştı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685333-catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti",
+      "tarih": "2026-12-16T08:56:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
+      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam karını geçen yılın ...",
+      "link": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
+      "tarih": "2026-12-16T08:26:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Çatışmalar petrol devlerine yaradı: Kârları yüzde 54 arttı",
+      "ozet": "Orta Doğu'daki çatışmaların yol açtığı arz kesintileri ve yükselen enerji fiyatları, küresel petrol devlerinin bilançolarına olumlu yansıdı. Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam ...",
+      "link": "https://www.dunya.com/ekonomi/catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti-haberi-851183",
+      "tarih": "2026-12-16T08:23:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
+      "ozet": "Küresel petrol piyasalarında fiyatlar üzerindeki belirsizliğin sürmesine rağmen Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-devleri-karina-kar-ekledi-en-yuksek-kar-saudi-aramconun-7723172",
+      "tarih": "2026-12-16T08:21:20.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
+      "ozet": "Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak 281 milyar dolar oldu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-petrol-devlerinin-kari-9-ayda-yuzde-54-3-artti/4160892",
+      "tarih": "2026-12-16T08:02:22.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "Dolar ve Euro ne kadar oldu? İşte 16 Aralık 2026 güncel döviz kurları",
       "ozet": "Küresel piyasalarda ABD ÜFE verileri ve merkez bankalarının faiz kararları beklenirken döviz kurlarında hareketlilik sürüyor. Dolar endeksi 106 seviyesine yükselirken Brent petrol son 4 ayın en düşük seviyesine indi.",
@@ -82,20 +117,6 @@
       "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8373-dolardan-islem-goruyor-966732.html",
       "tarih": "2026-12-16T06:39:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Rus petrolünde düşüş beklentisi: S&P Global yeni tahminini açıkladı",
-      "ozet": "S&P Global Energy CERA, Rusya'nın günlük ham petrol üretiminin 2027'de 8,5 milyon varile gerileyeceğini tahmin ediyor. Yaptırımlar, yüksek vergiler, çıkarılması güç rezervler ve enerji altyapısına yönelik saldırılar ü...",
-      "link": "https://www.dunya.com/enerji/rus-petrolunde-dusus-beklentisi-sp-global-yeni-tahminini-acikladi-haberi-851157",
-      "tarih": "2026-12-16T06:18:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "S&P Global: Rusya'nın ham petrol arzı 2027'de 8,5 milyon varile gerileyecek",
-      "ozet": "Altyapı saldırıları ve lojistik kısıtlar nedeniyle Rusya'da devre dışı kalan rafineri kapasitesi kasım sonunda günlük 4,35 milyon varile çıkarken, S&P Global Energy CERA ülke ham petrol üretiminin 2026'daki 8,8 milyon...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/sp-global-rusyanin-ham-petrol-arzi-2027de-85-milyon-varile-gerileyecek-haberi-937826",
-      "tarih": "2026-12-16T06:15:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 16 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -203,13 +224,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "İran'dan ABD'ye yanıt: Petrolümüz var ve satıyoruz",
-      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz\" dedi.",
-      "link": "https://www.bloomberght.com/iran-dan-abd-ye-yanit-petrolumuz-var-ve-satiyoruz-3797759",
-      "tarih": "2026-12-15T12:57:33.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "İran'dan ABD'nin açıklamalarına yanıt: \"Petrolümüz var ve satıyoruz\"",
       "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
       "link": "https://www.birgun.net/haber/iran-dan-abd-nin-aciklamalarina-yanit-petrolumuz-var-ve-satiyoruz-752214",
@@ -305,20 +319,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
