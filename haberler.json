@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-16T04:30:47.307Z",
+  "guncelleme": "2026-12-16T05:25:57.751Z",
   "kaynaklar": [
     "EKONOMIM",
-    "DUNYA",
     "SOZCU",
+    "HABERTURK",
+    "DUNYA",
     "BIRGUN",
     "SABAH",
     "TRTHABER",
-    "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
     "AA",
@@ -42,6 +42,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol fiyatları dört ayın dibinden döndü",
+      "ozet": "Petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin aksine azalmasının ardından dört ayın en düşük seviyelerinden toparlandı. Ancak küresel petrol arzında fazlalık oluşacağı beklentisi ve özellikle Çin'den g...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlari-dort-ayin-dibinden-dondu-haberi-937809",
+      "tarih": "2026-12-16T05:09:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "ABD stokları sürpriz yaptı: Petrol dört ayın dibinden döndü",
+      "ozet": "ABD'de ham petrol stoklarının artış beklentisine karşın 1,43 milyon varil azalması petrol fiyatlarına destek verdi. Bren...",
+      "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
+      "tarih": "2026-12-16T04:54:48.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıta indirim gelecek mi? İşte 16 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-gelecek-mi-iste-16-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-937804",
+      "tarih": "2026-12-16T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıtta ÖTV düzenlemesi",
+      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi",
+      "link": "https://www.haberturk.com/ekonomi/akaryakitta-otv-duzenlemesi-benzin-ve-motorin-fiyatlari-degisecek-mi-3935280",
+      "tarih": "2026-12-16T04:33:53.000Z",
+      "kaynak": "HABERTURK"
+    },
     {
       "baslik": "ABD'de benzin fiyatları mart ayından bu yana en düşük seviyede",
       "ozet": "ABD'de akaryakıt fiyatları, petrol piyasasında yaşanan sert düşüşün etkisiyle geriledi. Amerikan Otomobil Birliği (AAA) verilerine göre, ülke genelinde benzinin ortalama galon fiyatı 3,40 dolara kadar indi. Böylece be...",
@@ -292,34 +320,6 @@
       "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
       "tarih": "2026-12-11T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
-      "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
-      "tarih": "2026-12-11T09:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
-      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
-      "tarih": "2026-12-11T09:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
-      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
-      "tarih": "2026-12-11T06:54:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
