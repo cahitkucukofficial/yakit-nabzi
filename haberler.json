@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-16T17:23:01.811Z",
+  "guncelleme": "2026-12-16T18:18:12.578Z",
   "kaynaklar": [
+    "AKSAM",
+    "TRTHABER",
     "EKONOMIM",
     "HABER7",
     "BLOOMBERGHT",
@@ -40,6 +42,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda sıcak saatler: 4 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda ve batısında izinsiz güzergah kullanan dört petrol tankerinde patlama meydana geldiğini duyurdu. Tankerlerden ikisinin süper tanker olduğu ve ABD hava koruma...",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-sicak-saatler-4-petrol-tankerinde-patlama/haber-1723073",
+      "tarih": "2026-12-16T17:35:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-ve-batisinda-4-petrol-tankerinde-patlama-meydana-geldi-966828.html",
+      "tarih": "2026-12-16T17:31:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "2035'te yasaklanacaktı, Avrupa benzinli dizel otomobiller için kararını değiştirdi",
       "ozet": "Avrupa Parlamentosu, 2035 yılından itibaren yeni benzinli ve dizel otomobillerin satışını fiilen sona erdirmesi planlanan emisyon düzenlemesinin gevşetilmesi yönünde oy kullandı. Yeni öneride otomobil üreticilerinin k...",
