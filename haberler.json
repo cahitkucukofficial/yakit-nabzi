@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-16T03:35:40.644Z",
+  "guncelleme": "2026-12-16T04:30:47.307Z",
   "kaynaklar": [
+    "EKONOMIM",
     "DUNYA",
+    "SOZCU",
     "BIRGUN",
     "SABAH",
     "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
-    "SOZCU",
     "AA",
     "BLOOMBERGHT",
-    "EKONOMIM",
     "STAR"
   ],
   "beklenti": {
@@ -42,6 +42,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "ABD'de benzin fiyatları mart ayından bu yana en düşük seviyede",
+      "ozet": "ABD'de akaryakıt fiyatları, petrol piyasasında yaşanan sert düşüşün etkisiyle geriledi. Amerikan Otomobil Birliği (AAA) verilerine göre, ülke genelinde benzinin ortalama galon fiyatı 3,40 dolara kadar indi. Böylece be...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-benzin-fiyatlari-mart-ayindan-bu-yana-en-dusuk-seviyede-haberi-937801",
+      "tarih": "2026-12-16T04:28:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (16 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 16 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-16-aralik-2026-haberi-851136",
+      "tarih": "2026-12-16T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
+      "ozet": "Cumhurbaşkanlığı kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira o...",
+      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
+      "tarih": "2026-12-16T04:14:13.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Petrol dört ayın dibinden döndü: Piyasaları şaşırtan veri ABD'den geldi",
       "ozet": "Küresel talebe ilişkin endişelerle dört ayın en düşük seviyesine gerileyen petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin aksine azalmasıyla yeniden yükselişe geçti. Piyasaların gözü bugün açıklanacak r...",
@@ -111,13 +132,6 @@
       "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
       "tarih": "2026-12-15T21:25:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
-      "ozet": "Cumhurbaşkanlığı kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira o...",
-      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
-      "tarih": "2026-12-15T21:15:56.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
@@ -232,13 +246,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Benzin ve motorine indirim geliyor",
-      "ozet": "Petrol fiyatlarındaki düşüşün ardından benzin ve motorin fiyatlarında indirim beklentisi oluştu. Yarından itibaren geçerli olması beklenen düzenlemeyle benzinin litre fiyatı 1,74 TL, motorinin litre fiyatı ise 4,82 TL...",
-      "link": "https://www.birgun.net/haber/benzin-ve-motorine-indirim-geliyor-752088",
-      "tarih": "2026-12-15T06:20:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Motorine büyük indirim! Yarın pompaya yansıyacak",
       "ozet": "Araç sahiplerini yakından ilgilendiren akaryakıt fiyatlarında yeni indirim beklentisi gündeme geldi. Uluslararası piyasalarda petrol ürünlerinin fiyatlarında yaşanan gerilemenin ardından motorinin litre fiyatında indi...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-ve-motorine-buyuk-indirim-yarin-pompaya-yansiyacak-4882993",
@@ -258,13 +265,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-mujdesi-geldi-benzin-ve-hibrit-firsati-sunulacak-4882877",
       "tarih": "2026-12-14T13:50:33.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Özbekistan’da akaryakıt alarmı: Benzin ihracatı durduruldu, gümrük şartları kaldırıldı",
-      "ozet": "İç piyasadaki yakıt arzını güvence altına almak isteyen Özbekistan, 1 Nisan 2027 tarihine kadar motor benzini ihracatını...",
-      "link": "https://www.sozcu.com.tr/ozbekistan-da-akaryakit-alarmi-benzin-ihracati-durduruldu-gumruk-sartlari-kaldirildi-p389500",
-      "tarih": "2026-12-14T09:51:14.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
