@@ -1,12 +1,14 @@
 {
-  "guncelleme": "2026-12-16T21:07:40.907Z",
+  "guncelleme": "2026-12-16T21:17:42.012Z",
   "kaynaklar": [
+    "AKSAM",
     "HABER7",
     "DUNYA",
     "TRTHABER",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
+    "SABAH",
     "AA",
     "BIRGUN",
     "YENISAFAK",
@@ -25,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Başbakan Zeydi talimat verdi: Irak'ta Hizbullah'a askeri harekat",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi, Ketaib Hizbullah'ın faaliyet gösterdiği petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine orduya ilerleme talimatı verdi. 9. Zırhlı Tümen'in Babil'deki Curf es-Sahar'a hareket etme...",
+      "link": "https://www.aksam.com.tr/dunya/basbakan-zeydi-talimat-verdi-irakta-hizbullaha-askeri-harekat/haber-1723098",
+      "tarih": "2026-12-16T21:04:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
       "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
@@ -73,6 +82,13 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
+      "ozet": "Küresel petrol piyasalarında fiyatlar üzerindeki belirsizliğin sürmesine rağmen Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-devleri-karina-kar-ekledi-en-yuksek-kar-saudi-aramconun-7723172",
+      "tarih": "2026-12-16T08:21:20.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
