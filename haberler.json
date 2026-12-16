@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-16T14:37:37.081Z",
+  "guncelleme": "2026-12-16T15:33:06.026Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
     "SABAH",
-    "AA",
     "BIRGUN",
     "YENISAFAK",
     "SOZCU"
@@ -39,6 +39,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "2035'te yasaklanacaktı, Avrupa benzinli dizel otomobiller için kararını değiştirdi",
+      "ozet": "Avrupa Parlamentosu, 2035 yılından itibaren yeni benzinli ve dizel otomobillerin satışını fiilen sona erdirmesi planlanan emisyon düzenlemesinin gevşetilmesi yönünde oy kullandı. Yeni öneride otomobil üreticilerinin k...",
+      "link": "https://www.ekonomim.com/ekonomi/2035te-yasaklanacakti-avrupa-benzinli-dizel-otomobiller-icin-kararini-degistirdi-haberi-937981",
+      "tarih": "2026-12-16T15:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Riyad'dan Şam'a dev enerji çıkarması: 4 Suudi dev sahada!",
       "ozet": "Suriye enerji sektöründe yeniden yapılanma ve bölgesel iş birliği adımları hız kazanırken, Şam yönetimi ile Suudi Arabistan enerji şirketleri arasında kritik imzalar atıldı. Suriye Petrol Şirketi (SPC), ABD merkezli H...",
@@ -82,13 +89,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
-      "ozet": "Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak 281 milyar dolar oldu.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-petrol-devlerinin-kari-9-ayda-yuzde-54-3-artti/4160892",
-      "tarih": "2026-12-16T08:02:22.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "Dolar ve Euro ne kadar oldu? İşte 16 Aralık 2026 güncel döviz kurları",
       "ozet": "Küresel piyasalarda ABD ÜFE verileri ve merkez bankalarının faiz kararları beklenirken döviz kurlarında hareketlilik sürüyor. Dolar endeksi 106 seviyesine yükselirken Brent petrol son 4 ayın en düşük seviyesine indi.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-euro-ne-kadar-oldu-iste-16-aralik-2026-guncel-doviz-kurlari-2565354",
@@ -129,6 +129,13 @@
       "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
       "tarih": "2026-12-16T04:54:48.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıtta ÖTV düzenlemesi",
+      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi",
+      "link": "https://www.haberturk.com/ekonomi/akaryakitta-otv-duzenlemesi-benzin-ve-motorin-fiyatlari-degisecek-mi-3935280",
+      "tarih": "2026-12-16T04:33:53.000Z",
+      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
@@ -178,13 +185,6 @@
       "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
       "tarih": "2026-12-15T21:25:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
-      "ozet": "Resmi Gazete'de yayımlanan kararla motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira oldu.",
-      "link": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
-      "tarih": "2026-12-15T21:08:03.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Maduro esir alınmıştı: Trump, Venezuela'nın petrol rezervlerini de ABD'nin saydı",
