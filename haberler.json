@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-16T10:56:54.677Z",
+  "guncelleme": "2026-12-16T11:50:55.779Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
     "HABER7",
     "TRTHABER",
-    "DUNYA",
     "SABAH",
     "AA",
-    "BLOOMBERGHT",
     "BIRGUN",
     "YENISAFAK",
     "SOZCU"
@@ -42,6 +41,13 @@
   },
   "haberler": [
     {
+      "baslik": "Küresel petrol devlerinden kâr yarışı",
+      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
+      "link": "https://www.bloomberght.com/kuresel-petrol-devlerinden-kr-yarisi-3797889",
+      "tarih": "2026-12-16T11:18:01.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "Ortadoğu'daki çatışmalar petrol şirketlerinin kârını katladı: 9 ayda 281 milyar dolar",
       "ozet": "Ortadoğu'daki çatışmaların küresel petrol arzını baskılamasıyla yükselen enerji fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın ilk 9 ayındaki toplam kârını yüzde 54,3 artırarak 2...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-daki-catismalar-petrol-sirketlerinin-karini-katladi-9-ayda-281-milyar-dolar-2565397",
@@ -68,13 +74,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
       "tarih": "2026-12-16T08:26:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Çatışmalar petrol devlerine yaradı: Kârları yüzde 54 arttı",
-      "ozet": "Orta Doğu'daki çatışmaların yol açtığı arz kesintileri ve yükselen enerji fiyatları, küresel petrol devlerinin bilançolarına olumlu yansıdı. Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam ...",
-      "link": "https://www.dunya.com/ekonomi/catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti-haberi-851183",
-      "tarih": "2026-12-16T08:23:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
@@ -105,25 +104,11 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan tankerde patlama meydana geldi",
-      "ozet": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankerinde patlama meydana geldi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-tankerde-patlama-meydana-geldi-966736.html",
-      "tarih": "2026-12-16T07:00:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "16 Aralık 2026 benzin, motorin, LPG fiyatları: İndirim veya zam var mı? Güncel akaryakıt fiyatları",
       "ozet": "16 Aralık 2026 Çarşamba günü benzin, motorin ve LPG fiyatlarını takip eden araç sahipleri, beklenen indirimlerin pompaya yansıyıp yansımadığını araştırıyor. Motorinde 4,82 TL, benzinde ise 1,74 TL indirim beklentisi b...",
       "link": "https://www.birgun.net/haber/16-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-752304",
       "tarih": "2026-12-16T06:52:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Brent petrolün varili 83,73 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 83,73 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8373-dolardan-islem-goruyor-966732.html",
-      "tarih": "2026-12-16T06:39:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 16 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -319,6 +304,20 @@
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
+      "tarih": "2026-12-10T07:02:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
+      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
