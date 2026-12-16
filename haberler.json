@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-16T11:50:55.779Z",
+  "guncelleme": "2026-12-16T11:52:20.546Z",
   "kaynaklar": [
     "BLOOMBERGHT",
     "CUMHURIYET",
@@ -9,7 +9,6 @@
     "SABAH",
     "AA",
     "BIRGUN",
-    "YENISAFAK",
     "SOZCU"
   ],
   "beklenti": {
@@ -25,18 +24,18 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-16T06:09:21.000Z"
+      "yon": "belirsiz",
+      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
+      "kaynak": "CUMHURIYET",
+      "tarih": "2026-12-15T06:46:00.000Z"
     },
     "benzin": {
-      "yon": "dusus",
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-16T06:09:21.000Z"
+      "yon": "belirsiz",
+      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
+      "kaynak": "CUMHURIYET",
+      "tarih": "2026-12-15T06:46:00.000Z"
     }
   },
   "haberler": [
@@ -118,13 +117,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "ozet": "Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararı ile akaryakıt ürünlerinde Özel Tüketim Vergisi tutarları yeniden belirlendi. Beklenen indirim tutarlarının ÖTV'ye yansıtılmasıyla birlikte benzin ve motorinde yeni vergi...",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "tarih": "2026-12-16T06:09:21.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "ABD stokları sürpriz yaptı: Petrol dört ayın dibinden döndü",
       "ozet": "ABD'de ham petrol stoklarının artış beklentisine karşın 1,43 milyon varil azalması petrol fiyatlarına destek verdi. Bren...",
       "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
@@ -179,13 +171,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
       "tarih": "2026-12-15T21:46:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi: Pompa fiyatlarına zam yansımayacak",
-      "ozet": "Benzin ve motorinden alınan ÖTV tutarları yeniden düzenlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemede, ÖTV tutarları akaryakıtın pompa fiyatlarında artışa neden olmayacak şekilde belirlendi. Yeni tuta...",
-      "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
-      "tarih": "2026-12-15T21:25:00.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
@@ -318,6 +303,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
       "tarih": "2026-12-10T06:12:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 9 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-9-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563317",
+      "tarih": "2026-12-09T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
