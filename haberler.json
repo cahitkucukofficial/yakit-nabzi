@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2026-12-15T23:55:09.748Z",
+  "guncelleme": "2026-12-16T00:50:18.057Z",
   "kaynaklar": [
     "SABAH",
+    "BIRGUN",
     "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
@@ -11,7 +12,6 @@
     "AA",
     "BLOOMBERGHT",
     "EKONOMIM",
-    "BIRGUN",
     "STAR"
   ],
   "beklenti": {
@@ -48,6 +48,13 @@
       "link": "https://www.sabah.com.tr/ekonomi/akaryakitta-otv-duzenlemesi-resmi-gazetede-7722967",
       "tarih": "2026-12-15T21:59:50.000Z",
       "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Benzin ve motorinin ÖTV tutarları yeniden belirlendi",
+      "ozet": "Benzin ve motorine uygulanan özel tüketim vergisi (ÖTV) tutarları yeniden belirlendi. Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile motorinin litre başına ÖTV tutarı 16,0166 lira, 95 oktan benzinin 16,2777 lira,...",
+      "link": "https://www.birgun.net/haber/benzin-ve-motorinin-otv-tutarlari-yeniden-belirlendi-752262",
+      "tarih": "2026-12-15T21:55:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
@@ -313,13 +320,6 @@
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
