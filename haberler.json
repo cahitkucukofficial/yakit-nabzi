@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-16T02:40:38.362Z",
+  "guncelleme": "2026-12-16T03:35:40.644Z",
   "kaynaklar": [
+    "DUNYA",
     "BIRGUN",
     "SABAH",
     "TRTHABER",
     "HABERTURK",
     "CUMHURIYET",
-    "DUNYA",
     "YENISAFAK",
     "SOZCU",
     "AA",
@@ -42,6 +42,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol dört ayın dibinden döndü: Piyasaları şaşırtan veri ABD'den geldi",
+      "ozet": "Küresel talebe ilişkin endişelerle dört ayın en düşük seviyesine gerileyen petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin aksine azalmasıyla yeniden yükselişe geçti. Piyasaların gözü bugün açıklanacak r...",
+      "link": "https://www.dunya.com/ekonomi/petrol-dort-ayin-dibinden-dondu-piyasalari-sasirtan-veri-abdden-geldi-haberi-851128",
+      "tarih": "2026-12-16T02:56:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi",
+      "ozet": "Resmî Gazete'de yayımlanan kararla motorinin litre başına ÖTV tutarı 16,0166 liraya, 95 oktan benzinin ise 16,2777 liraya yükseltildi. Petrol fiyatlarındaki gerilemeyle dengelenecek vergi artışlarının pompa fiyatların...",
+      "link": "https://www.birgun.net/haber/benzin-ve-motorinde-otv-yeniden-belirlendi-752281",
+      "tarih": "2026-12-16T02:30:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Çiftçinin geleceği de karartıldı: Destek yerine vergi yükü",
       "ozet": "Artan mazot, gübre ve işçilik maliyetleri karşısında kış sebzesi üreticileri de zarar ederken bazı çiftçiler hasat masrafını karşılayamadığı için ürününü tarlada bıraktı. İktidarın 2027 bütçesinde tarıma ayırdığı kayn...",
@@ -167,13 +181,6 @@
       "link": "https://www.birgun.net/haber/iran-dan-abd-nin-aciklamalarina-yanit-petrolumuz-var-ve-satiyoruz-752214",
       "tarih": "2026-12-15T12:54:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran'dan ABD'ye petrol yanıtı: Petrolümüz var, satıyoruz",
-      "ozet": "İran Petrol Bakan Vekili Hamid Boverd, ABD'li yetkililerin Tahran'ın petrol satışı yapamadığı yönündeki açıklamalarına tepki göstererek, \"Petrolümüz var ve satıyoruz.\" dedi.",
-      "link": "https://www.trthaber.com/haber/dunya/irandan-abdye-petrol-yaniti-petrolumuz-var-satiyoruz-966656.html",
-      "tarih": "2026-12-15T12:54:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Gabar’da petrol müjdelenmişti: Çevre suçuna jet hızıyla takipsizlik",
@@ -313,13 +320,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
