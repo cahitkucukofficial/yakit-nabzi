@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-16T05:25:57.751Z",
+  "guncelleme": "2026-12-16T06:21:05.978Z",
   "kaynaklar": [
     "EKONOMIM",
+    "CUMHURIYET",
+    "YENISAFAK",
+    "DUNYA",
     "SOZCU",
     "HABERTURK",
-    "DUNYA",
     "BIRGUN",
     "SABAH",
     "TRTHABER",
-    "CUMHURIYET",
-    "YENISAFAK",
     "AA",
     "BLOOMBERGHT",
     "STAR"
@@ -27,21 +27,49 @@
   },
   "gundem": {
     "motorin": {
-      "yon": "belirsiz",
-      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-12-15T06:46:00.000Z"
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-16T06:09:21.000Z"
     },
     "benzin": {
-      "yon": "belirsiz",
-      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-12-15T06:46:00.000Z"
+      "yon": "dusus",
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "kaynak": "YENISAFAK",
+      "tarih": "2026-12-16T06:09:21.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "S&P Global: Rusya'nın ham petrol arzı 2027'de 8,5 milyon varile gerileyecek",
+      "ozet": "Altyapı saldırıları ve lojistik kısıtlar nedeniyle Rusya'da devre dışı kalan rafineri kapasitesi kasım sonunda günlük 4,35 milyon varile çıkarken, S&P Global Energy CERA ülke ham petrol üretiminin 2026'daki 8,8 milyon...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/sp-global-rusyanin-ham-petrol-arzi-2027de-85-milyon-varile-gerileyecek-haberi-937826",
+      "tarih": "2026-12-16T06:15:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 16 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 16 Aralık 2026 Çarşamba günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-16-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565322",
+      "tarih": "2026-12-16T06:14:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
+      "ozet": "Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararı ile akaryakıt ürünlerinde Özel Tüketim Vergisi tutarları yeniden belirlendi. Beklenen indirim tutarlarının ÖTV'ye yansıtılmasıyla birlikte benzin ve motorinde yeni vergi...",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
+      "tarih": "2026-12-16T06:09:21.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Japonya'da sanayi hızlandı ancak enerji faturası rekor kırdı",
+      "ozet": "Japonya'da imalat sanayisi son dört ayın en güçlü büyümesini kaydederken yükselen enerji maliyetleri ekonomiyi zorluyor. Ham petrolün ithalat fiyatı yen bazında rekor kırarken ülkenin aylık dış ticaret açığı 7,54 mily...",
+      "link": "https://www.dunya.com/ekonomi/japonyada-sanayi-hizlandi-ancak-enerji-faturasi-rekor-kirdi-haberi-851144",
+      "tarih": "2026-12-16T05:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol fiyatları dört ayın dibinden döndü",
       "ozet": "Petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin aksine azalmasının ardından dört ayın en düşük seviyelerinden toparlandı. Ancak küresel petrol arzında fazlalık oluşacağı beklentisi ve özellikle Çin'den g...",
@@ -90,13 +118,6 @@
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
       "tarih": "2026-12-16T04:14:13.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol dört ayın dibinden döndü: Piyasaları şaşırtan veri ABD'den geldi",
-      "ozet": "Küresel talebe ilişkin endişelerle dört ayın en düşük seviyesine gerileyen petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin aksine azalmasıyla yeniden yükselişe geçti. Piyasaların gözü bugün açıklanacak r...",
-      "link": "https://www.dunya.com/ekonomi/petrol-dort-ayin-dibinden-dondu-piyasalari-sasirtan-veri-abdden-geldi-haberi-851128",
-      "tarih": "2026-12-16T02:56:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi",
@@ -148,13 +169,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Benzin ve motorinde ÖTV tutarları yeniden belirlendi",
-      "ozet": "Benzin ve motorinin litre başına alınan özel tüketim vergisi (ÖTV) tutarları yeniden düzenlendi. Cumhurbaşkanı Kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira ...",
-      "link": "https://www.dunya.com/ekonomi/benzin-ve-motorinde-otv-tutarlari-yeniden-belirlendi-haberi-851122",
-      "tarih": "2026-12-15T21:27:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi: Pompa fiyatlarına zam yansımayacak",
       "ozet": "Benzin ve motorinden alınan ÖTV tutarları yeniden düzenlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemede, ÖTV tutarları akaryakıtın pompa fiyatlarında artışa neden olmayacak şekilde belirlendi. Yeni tuta...",
       "link": "https://www.yenisafak.com/ekonomi/benzin-ve-motorinde-otv-yeniden-belirlendi-pompa-fiyatlarina-zam-yansimayacak-4883238",
@@ -188,13 +202,6 @@
       "link": "https://www.birgun.net/haber/maduro-esir-alinmisti-trump-venezuela-nin-petrol-rezervlerini-de-abd-nin-saydi-752255",
       "tarih": "2026-12-15T20:01:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Azerbaycan Cumhurbaşkanı İlham Aliyev: Gelecekte petrol ve doğal gaz boru hatları da geçebilir",
-      "ozet": "Azerbaycan Cumhurbaşkanı İlham Aliyev, Uluslararası Barış ve Refah için Trump Yolu'nun TRIPP sadece demir yolu ve kara yolundan değil, fiber optik ve elektrik hatlarından da oluşacağını, gelecekte buradan petrol ve do...",
-      "link": "https://www.trthaber.com/haber/dunya/azerbaycan-cumhurbaskani-ilham-aliyev-gelecekte-petrol-ve-dogal-gaz-boru-hatlari-da-gecebilir-966674.html",
-      "tarih": "2026-12-15T16:37:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Irak ile ExxonMobil petrol sahaları için anlaşmaya hazırlanıyor",
@@ -281,20 +288,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Akaryakıta tarihi indirim geliyor",
-      "ozet": "Akaryakıt fiyatlarında tarihi indirim bekleniyor. Sektör kaynaklarının aktardığına göre motorinin litre fiyatına 5 liray...",
-      "link": "https://www.sozcu.com.tr/akaryakita-tarihi-indirim-geliyor-p389675",
-      "tarih": "2026-12-15T05:07:15.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "TOGG sonrası yeni yerli otomobil müjdesi geldi: Benzin ve hibrit fırsatı sunulacak",
-      "ozet": "Türkiye'nin otomotiv sektöründe yerli üretim hedefleri kapsamında yeni bir model daha gündeme geldi. Togg'un ardından HABAŞ tarafından geliştirilen yerli otomobil projesinde çalışmalar devam ederken, aracın tanıtım ta...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-mujdesi-geldi-benzin-ve-hibrit-firsati-sunulacak-4882877",
-      "tarih": "2026-12-14T13:50:33.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Araç sahipleri, benzin, motorin ve LPG fiyatlarındaki son durumu yakından takip ediyor. Brent petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarını etkilemeye devam ederken 14 Aralık 2026 Pazartesi gü...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-14-aralik-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564763",
@@ -320,6 +313,13 @@
       "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
       "tarih": "2026-12-11T10:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
+      "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
+      "tarih": "2026-12-11T09:46:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
