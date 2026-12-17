@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-17T09:04:27.420Z",
+  "guncelleme": "2026-12-17T09:59:34.488Z",
   "kaynaklar": [
+    "TRTHABER",
     "DUNYA",
     "HABER7",
     "SABAH",
     "STAR",
     "AA",
     "EKONOMIM",
-    "TRTHABER",
     "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN",
@@ -42,6 +42,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir tanker alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinin alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-tanker-alev-aldi-966926.html",
+      "tarih": "2026-12-17T09:10:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Hürmüz'de saldırılar arttı: Petrol tankerlerinin sefer süresi yüzde 30 uzadı",
       "ozet": "Hürmüz Boğazı ve çevresinde ticari gemileri hedef alan saldırıların yoğunlaşması, küresel petrol taşımacılığında maliyetleri yukarı çekti. Körfez'den Asya'ya mekik sistemiyle yapılan seferlerin süresi ortalama 72 güne...",
@@ -169,13 +176,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Akaryakıtta ÖTV düzenlemesi resmileşti! Benzin ve motorine indirim gelecek mi?",
-      "ozet": "İran’ın Orta Doğu’da ticari gemilere yönelik saldırılarını artırması küresel petrol arzı endişelerini yükseltti; Brent petrol çarşamba günü yüzde 3,6 değer kazanmasının ardından 88 doların üzerine çıkarken WTI 80 dola...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685571-akaryakitta-otv-duzenlemesi-resmilesti-benzin-ve-motorine-indirim-gelecek-mi",
-      "tarih": "2026-12-17T06:30:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Beklenti artış yönündeydi: ABD'nin petrol stoklarında dikkat çeken gerileme",
       "ozet": "ABD'nin ticari ham petrol stoklarında piyasa beklentilerinin aksine düşüş yaşandı. Geçen hafta 2,1 milyon varil azalan stoklar 422,5 milyon varile geriledi.",
       "link": "https://www.yenisafak.com/ekonomi/beklenti-artis-yonundeydi-abdnin-petrol-stoklarinda-dikkat-ceken-gerileme-4883584",
@@ -260,13 +260,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıtta indirim bekleyen sürücülere gece yarısı sürprizi: Tabelalar değişmedi ama yeni tarife devreye alındı",
-      "ozet": "Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararı ile akaryakıt ürünlerinde Özel Tüketim Vergisi tutarları yeniden belirlendi. Beklenen indirim tutarlarının ÖTV'ye yansıtılmasıyla birlikte benzin ve motorinde yeni vergi...",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
-      "tarih": "2026-12-16T06:09:21.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
       "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
       "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
@@ -320,6 +313,13 @@
       "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
       "tarih": "2026-12-11T09:46:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
+      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
+      "tarih": "2026-12-11T09:00:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
