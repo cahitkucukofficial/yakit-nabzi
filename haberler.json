@@ -1,14 +1,11 @@
 {
-  "guncelleme": "2026-12-17T10:54:45.652Z",
+  "guncelleme": "2026-12-17T11:49:53.078Z",
   "kaynaklar": [
-    "AKSAM",
+    "YENISAFAK",
     "TRTHABER",
     "DUNYA",
     "HABER7",
-    "SABAH",
-    "STAR",
     "AA",
-    "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN",
     "SOZCU",
@@ -43,18 +40,25 @@
   },
   "haberler": [
     {
-      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama/haber-1723281",
-      "tarih": "2026-12-17T10:22:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Altında yeni yıl beklentisi belli oldu: 2027'de altın ne kadar olacak?",
+      "ozet": "2026 yılına yükselişle başlayan altın fiyatları, ABD ve İsrail’in İran’la savaşı, petrol fiyatlarındaki artış ve Fed’in faiz artırımı nedeniyle baskı altında kaldı. Mart ayından bu yana yatırımcısının yüzünü pek güldü...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/altin-2027de-ne-kadar-olacak-altin-fiyatlari-dusecek-mi-yukselecek-mi-2027-gram-ve-ons-altin-tahmini-aciklandi-4883675",
+      "tarih": "2026-12-17T11:24:00.000Z",
+      "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Kürtçe hikâye anlatıcılığı yapay zekâyla dijitale taşındı. Projeye UNESCO'dan ödül aldı",
-      "ozet": "Türkiye Petrolleri Fatıma Zehra Kız Anadolu İmam Hatip Lisesi öğrencileri, Kürtçe hikâye anlatıcılığının yapay zekâyla dijital ortama taşındığı \"Bin Yıllık Bir Fısıltı: Çırok Projesi\" ile UNESCO İlişkili Okullar Ağı U...",
-      "link": "https://www.aksam.com.tr/kultur-sanat/kurtce-hikaye-anlaticiligi-yapay-zekayla-dijitale-tasindi-projeye-unescodan-odul-aldi/haber-1723274",
-      "tarih": "2026-12-17T10:07:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-2-petrol-tankerinde-patlama-meydana-geldi-966946.html",
+      "tarih": "2026-12-17T10:48:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Kiralar, maaşlar, market fiyatları ve krediler: 2027'de vatandaşın cebini neler bekliyor?",
+      "ozet": "Gelecek yıla ilişkin 139 farklı tahmin kaynağı incelendi, dünya ekonomisini tehdit eden 20 büyük risk belirlendi. En büyük endişe borçlanma maliyetleri olurken petrolün 105 dolara kadar çıkabileceği, gıdanın daha da p...",
+      "link": "https://www.dunya.com/foto-galeri/ekonomi/kiralar-maaslar-market-fiyatlari-ve-krediler-2027de-vatandasin-cebini-neler-bekliyor-galeri-851355",
+      "tarih": "2026-12-17T10:39:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir tanker alev aldı",
@@ -64,25 +68,11 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Hürmüz'de saldırılar arttı: Petrol tankerlerinin sefer süresi yüzde 30 uzadı",
-      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemileri hedef alan saldırıların yoğunlaşması, küresel petrol taşımacılığında maliyetleri yukarı çekti. Körfez'den Asya'ya mekik sistemiyle yapılan seferlerin süresi ortalama 72 güne...",
-      "link": "https://www.dunya.com/dunya/hurmuzde-saldirilar-artti-petrol-tankerlerinin-sefer-suresi-yuzde-30-uzadi-haberi-851334",
-      "tarih": "2026-12-17T08:49:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Petrol Ofisi ve Medline Sağlık Grubu'ndan İstasyonlarda Acil Sağlık Desteği için İş Birliği",
       "ozet": "Türkiye'nin enerji altyapı grubu Petrol Ofisi ile Medline arasında gerçekleştirilen iş birliği kapsamında, Petrol Ofisi'nin İstanbul'daki 64 istasyonunda, çalışanlara ve müşterilere ücretsiz acil sağlık hizmeti sunulm...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3685639-petrol-ofisi-ve-medline-saglik-grubundan-istasyonlarda-acil-saglik-destegi-icin-is-birligi",
       "tarih": "2026-12-17T08:31:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Hürmüz'de 167 teyit edilmiş saldırı! Güvenlik endişe petrol fiyatlarını artırıyor",
-      "ozet": "Petrol fiyatları, Orta Doğu'da yaşanan gelişmelere bağlı olarak sürekli olarak değişti. Fiyatlardaki gelişmelerde arz endişeleri, jeopolitik risklerin artması etkili oldu. Uzmanlar, tanker saldırılarının...Devamı için...",
-      "link": "https://www.sabah.com.tr/ekonomi/hurmuzde-167-teyit-edilmis-saldiri-guvenlik-endise-petrol-fiyatlarini-artiriyor-7723883",
-      "tarih": "2026-12-17T08:28:31.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
@@ -99,32 +89,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Hürmüz'de saldırılar petrolün faturasını kabarttı",
-      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırdı. Sefer süreleri uzarken navlun ve güvenlik maliyetlerinde de artış yaşandı.",
-      "link": "https://www.star.com.tr/ekonomi/hurmuzde-saldirilar-petrolun-faturasini-kabartti-haber-2060522/",
-      "tarih": "2026-12-17T08:11:00.000Z",
-      "kaynak": "STAR"
-    },
-    {
       "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
       "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini artırdı.",
       "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
       "tarih": "2026-12-17T08:09:10.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Bakanlıktan yeni karar: Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-karar-silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-7723858",
-      "tarih": "2026-12-17T07:54:38.000Z",
-      "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü MAPEG, İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.",
-      "link": "https://www.trthaber.com/haber/turkiye/silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-966901.html",
-      "tarih": "2026-12-17T07:52:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "2035'te benzinli ve dizel otomobil yasaklanacaktı: Yeni karar geldi",
@@ -209,13 +178,6 @@
       "link": "https://www.birgun.net/haber/irak-basbakani-zeydi-den-orduya-curf-en-nasr-bolgesine-ilerleme-talimati-752478",
       "tarih": "2026-12-16T20:45:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Putin'den ExxonMobil'e ek süre",
-      "ozet": "Rusya Devlet Başkanı Vladimir Putin, ABD'li enerji şirketi ExxonMobil'in Sakhalin-1 petrol ve doğalgaz projesindeki payının satışı için tanınan süreyi bir yıl uzattı.",
-      "link": "https://www.bloomberght.com/putin-den-exxonmobil-e-sure-uzatimi-3797898",
-      "tarih": "2026-12-16T12:39:24.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Ortadoğu'daki çatışmalar petrol şirketlerinin kârını katladı: 9 ayda 281 milyar dolar",
@@ -320,6 +282,20 @@
       "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
       "tarih": "2026-12-10T14:19:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
+      "tarih": "2026-12-10T07:02:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
+      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
