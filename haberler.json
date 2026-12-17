@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-17T04:28:45.428Z",
+  "guncelleme": "2026-12-17T05:23:51.058Z",
   "kaynaklar": [
+    "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "YENISAFAK",
     "HABER7",
-    "TRTHABER",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
@@ -25,6 +25,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrolde sert yükseliş: Hürmüz Boğazı'nda yeni saldırılar fiyatları ateşledi",
+      "ozet": "Ortadoğu'da petrol tankerlerini hedef alan saldırıların yeniden gündeme gelmesi, küresel petrol arzına ilişkin endişeleri artırdı. ABD ham petrol stoklarının beklentilerin aksine gerilemesi de fiyatlardaki yükselişi d...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-sert-yukselis-hurmuz-bogazinda-yeni-saldirilar-fiyatlari-atesledi-haberi-938057",
+      "tarih": "2026-12-17T05:08:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 17 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-17-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938049",
+      "tarih": "2026-12-17T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol fiyatlarında sert dönüş: Hürmüz'de gerilim yeniden tırmanıyor",
+      "ozet": "Dört ayın en düşük seviyesinden toparlanan petrol fiyatlarında yükseliş ikinci güne taşındı. Orta Doğu'da petrol tankerlerine yönelik yeni saldırılar ve ABD'nin ham petrol stoklarının beklentilerin aksine azalması fiy...",
+      "link": "https://www.dunya.com/gundem/petrol-fiyatlarinda-sert-donus-hurmuzde-gerilim-yeniden-tirmaniyor-haberi-851278",
+      "tarih": "2026-12-17T04:21:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (17 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 17 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
@@ -66,20 +87,6 @@
       "link": "https://www.birgun.net/haber/irak-basbakani-zeydi-den-orduya-curf-en-nasr-bolgesine-ilerleme-talimati-752478",
       "tarih": "2026-12-16T20:45:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Bağdat ile Erbil anlaştı: Petrol gelirleri merkezi hükümete devredilecek",
-      "ozet": "Irak Hükümet Sözcüsü Haydar Abbudi, Irak Kürt Bölgesel Yönetimi'ndeki (IKBY) petrol üretiminin tamamı ile gümrük gelirlerinin merkezi hükümete devredilmesi konusunda mutabakata varıldığını açıkladı. Anlaşma kapsamında...",
-      "link": "https://www.dunya.com/dunya/bagdat-ile-erbil-anlasti-petrol-gelirleri-merkezi-hukumete-devredilecek-haberi-851264",
-      "tarih": "2026-12-16T20:11:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ve batısında 4 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-ve-batisinda-4-petrol-tankerinde-patlama-meydana-geldi-966828.html",
-      "tarih": "2026-12-16T17:31:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Putin'den ExxonMobil'e ek süre",
@@ -156,20 +163,6 @@
       "ozet": "ABD'de ham petrol stoklarının artış beklentisine karşın 1,43 milyon varil azalması petrol fiyatlarına destek verdi. Bren...",
       "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
       "tarih": "2026-12-16T04:54:48.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV düzenlemesi",
-      "ozet": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi",
-      "link": "https://www.haberturk.com/ekonomi/akaryakitta-otv-duzenlemesi-benzin-ve-motorin-fiyatlari-degisecek-mi-3935280",
-      "tarih": "2026-12-16T04:33:53.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Benzin ve motorinde ÖTV kararı: Pompaya artış yansımayacak",
-      "ozet": "Cumhurbaşkanlığı kararı ile motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira o...",
-      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
-      "tarih": "2026-12-16T04:14:13.000Z",
       "kaynak": "SOZCU"
     },
     {
