@@ -1,16 +1,18 @@
 {
-  "guncelleme": "2026-12-17T07:14:22.437Z",
+  "guncelleme": "2026-12-17T08:10:48.276Z",
   "kaynaklar": [
-    "CUMHURIYET",
-    "TRTHABER",
-    "HABER7",
-    "SOZCU",
-    "YENISAFAK",
+    "AA",
+    "AKSAM",
     "EKONOMIM",
     "DUNYA",
     "SABAH",
-    "BLOOMBERGHT",
+    "TRTHABER",
+    "YENISAFAK",
+    "CUMHURIYET",
     "BIRGUN",
+    "HABER7",
+    "SOZCU",
+    "BLOOMBERGHT",
     "HABERTURK"
   ],
   "beklenti": {
@@ -42,6 +44,62 @@
   },
   "haberler": [
     {
+      "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
+      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini artırdı.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
+      "tarih": "2026-12-17T08:09:10.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Irak Başbakanı orduya talimat verdi: Petrole çıkan yollar kapatıldı",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi'nin orduya verdiği talimatın ardından, Ketaib Hizbullah'ın (Hizbullah Tugayları) faaliyet gösterdiği ve petrol sahalarının bulunduğu tartışmalı Curf es-Sahar bölgesine giden yol Irak polisi...",
+      "link": "https://www.aksam.com.tr/dunya/irak-basbakani-orduya-talimat-verdi-petrole-cikan-yollar-kapatildi/haber-1723210",
+      "tarih": "2026-12-17T08:01:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti. Konuya ilişkin ilan, Resmi Gazete'de yayımlandı.",
+      "link": "https://www.ekonomim.com/ekonomi/silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-haberi-938119",
+      "tarih": "2026-12-17T07:58:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Resmi Gazete'de yayımlandı: İstanbul'da yeni maden bölgesi ilan edildi",
+      "ozet": "Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki 64,87 hektarlık alanı maden bölgesi ilan etti. Resmi Gazete'de yayımlanan ilana göre, ruhsatsız alanların ihale taban bedeli 22,5 milyon ...",
+      "link": "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-istanbulda-yeni-maden-bolgesi-ilan-edildi-haberi-851322",
+      "tarih": "2026-12-17T07:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Bakanlıktan yeni karar: Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-karar-silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-7723858",
+      "tarih": "2026-12-17T07:54:38.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü MAPEG, İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.",
+      "link": "https://www.trthaber.com/haber/turkiye/silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-966901.html",
+      "tarih": "2026-12-17T07:52:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Resmi Gazete'de yayımlandı: Silivri'de yeni maden bölgesi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.",
+      "link": "https://www.aksam.com.tr/ekonomi/resmi-gazetede-yayimlandi-silivride-yeni-maden-bolgesi/haber-1723202",
+      "tarih": "2026-12-17T07:48:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "2035'te benzinli ve dizel otomobil yasaklanacaktı: Yeni karar geldi",
+      "ozet": "Avrupa Birliği'nin otomotiv sektöründe köklü değişikliklere yol açması beklenen 2035 yılı içten yanmalı motor yasağı planında yeni bir gelişme yaşandı. AB, benzinli ve dizel otomobil satışlarının tamamen sona erdirilm...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/2035te-benzinli-ve-dizel-otomobil-yasaklanacakti-yeni-karar-geldi-4883620",
+      "tarih": "2026-12-17T07:47:19.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
       "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
@@ -54,6 +112,13 @@
       "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8813-dolardan-islem-goruyor-966889.html",
       "tarih": "2026-12-17T06:58:00.000Z",
       "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol fiyatlarında Hürmüz etkisi",
+      "ozet": "Hürmüz Boğazı'nda artan tanker saldırıları ve ABD petrol stoklarındaki beklenmedik düşüş, petrol fiyatlarını yukarı taşıdı. Brent petrolün varil fiyatı yüzde 2,26 artışla 88,13 dolara yükselirken, gözler arz güvenliği...",
+      "link": "https://www.birgun.net/haber/petrol-fiyatlarinda-hurmuz-etkisi-752504",
+      "tarih": "2026-12-17T06:48:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Brent petrolün varili 88,13 dolardan işlem görüyor",
@@ -98,25 +163,11 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "ABD'nin petrol stoklarında beklenmedik düşüş: EIA son verileri açıkladı",
-      "ozet": "ABD'nin ticari ham petrol stokları, piyasalardaki artış beklentisinin aksine geçen hafta 2 milyon 100 bin varil azalarak 422 milyon 500 bin varile geriledi. Stratejik petrol rezervlerinde de 4 milyon varillik düşüş ya...",
-      "link": "https://www.dunya.com/enerji/abdnin-petrol-stoklarinda-beklenmedik-dusus-eia-son-verileri-acikladi-haberi-851298",
-      "tarih": "2026-12-17T06:12:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 17 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatlarında 17 Aralık 2026 Perşembe günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
       "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD petrol stokları belli oldu: 2,1 milyon varil azaldı",
-      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), verilerine göre, ABD'nin ticari ham petrol stokları 2,1 milyon varil azaldı.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/abd-petrol-stoklari-belli-oldu-21-milyon-varil-azaldi-7723755",
-      "tarih": "2026-12-17T05:58:44.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Hürmüz'de gerilim tırmandı: Petrol fiyatları hızla yükseldi",
@@ -131,13 +182,6 @@
       "link": "https://www.bloomberght.com/iranin-tanker-saldirilari-petrol-fiyatlarini-yukseltti-3797966",
       "tarih": "2026-12-17T05:20:15.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrolde sert yükseliş: Hürmüz Boğazı'nda yeni saldırılar fiyatları ateşledi",
-      "ozet": "Ortadoğu'da petrol tankerlerini hedef alan saldırıların yeniden gündeme gelmesi, küresel petrol arzına ilişkin endişeleri artırdı. ABD ham petrol stoklarının beklentilerin aksine gerilemesi de fiyatlardaki yükselişi d...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-sert-yukselis-hurmuz-bogazinda-yeni-saldirilar-fiyatlari-atesledi-haberi-938057",
-      "tarih": "2026-12-17T05:08:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İktidar ÖTV'yi yine artırdı: Akaryakıtta indirim yurttaşa gelmeden vergiye gitti",
@@ -203,20 +247,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrolde Hürmüz gerilimi gölgede kalıyor",
-      "ozet": "Basra Körfezi'nde tankerlere yapılan saldırılar halen devam etmesine rağmen petrol fiyatları son dört ayın düşük seviyesinde sabit kalmaya devam etti.",
-      "link": "https://www.bloomberght.com/petrolde-hurmuz-gerilimi-golgede-kaliyor-3797862",
-      "tarih": "2026-12-16T07:08:54.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "16 Aralık 2026 benzin, motorin, LPG fiyatları: İndirim veya zam var mı? Güncel akaryakıt fiyatları",
-      "ozet": "16 Aralık 2026 Çarşamba günü benzin, motorin ve LPG fiyatlarını takip eden araç sahipleri, beklenen indirimlerin pompaya yansıyıp yansımadığını araştırıyor. Motorinde 4,82 TL, benzinde ise 1,74 TL indirim beklentisi b...",
-      "link": "https://www.birgun.net/haber/16-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-752304",
-      "tarih": "2026-12-16T06:52:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 16 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatlarında 16 Aralık 2026 Çarşamba günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-16-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565322",
@@ -229,13 +259,6 @@
       "link": "https://www.yenisafak.com/ekonomi/akaryakitta-indirim-bekleyen-suruculere-gece-yarisi-surprizi-tabelalar-degismedi-ama-yeni-tarife-devreye-alindi-4883287",
       "tarih": "2026-12-16T06:09:21.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "ABD stokları sürpriz yaptı: Petrol dört ayın dibinden döndü",
-      "ozet": "ABD'de ham petrol stoklarının artış beklentisine karşın 1,43 milyon varil azalması petrol fiyatlarına destek verdi. Bren...",
-      "link": "https://www.sozcu.com.tr/abd-stoklari-surpriz-yapti-petrol-dort-ayin-dibinden-dondu-p389991",
-      "tarih": "2026-12-16T04:54:48.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
@@ -298,27 +321,6 @@
       "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
       "tarih": "2026-12-11T09:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
-      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
-      "tarih": "2026-12-11T06:54:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
