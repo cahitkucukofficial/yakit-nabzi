@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-17T09:59:34.488Z",
+  "guncelleme": "2026-12-17T10:15:31.973Z",
   "kaynaklar": [
+    "AKSAM",
     "TRTHABER",
     "DUNYA",
     "HABER7",
@@ -42,6 +43,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Kürtçe hikâye anlatıcılığı yapay zekâyla dijitale taşındı. Projeye UNESCO'dan ödül aldı",
+      "ozet": "Türkiye Petrolleri Fatıma Zehra Kız Anadolu İmam Hatip Lisesi öğrencileri, Kürtçe hikâye anlatıcılığının yapay zekâyla dijital ortama taşındığı \"Bin Yıllık Bir Fısıltı: Çırok Projesi\" ile UNESCO İlişkili Okullar Ağı U...",
+      "link": "https://www.aksam.com.tr/kultur-sanat/kurtce-hikaye-anlaticiligi-yapay-zekayla-dijitale-tasindi-projeye-unescodan-odul-aldi/haber-1723274",
+      "tarih": "2026-12-17T10:07:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir tanker alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinin alev aldığını duyurdu.",
@@ -106,13 +114,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Resmi Gazete'de yayımlandı: İstanbul'da yeni maden bölgesi ilan edildi",
-      "ozet": "Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki 64,87 hektarlık alanı maden bölgesi ilan etti. Resmi Gazete'de yayımlanan ilana göre, ruhsatsız alanların ihale taban bedeli 22,5 milyon ...",
-      "link": "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-istanbulda-yeni-maden-bolgesi-ilan-edildi-haberi-851322",
-      "tarih": "2026-12-17T07:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Bakanlıktan yeni karar: Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.Devamı için tıklayınız",
       "link": "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-karar-silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-7723858",
@@ -153,13 +154,6 @@
       "link": "https://www.birgun.net/haber/petrol-fiyatlarinda-hurmuz-etkisi-752504",
       "tarih": "2026-12-17T06:48:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Brent petrolün varili 88,13 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,13 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685582-brent-petrolun-varili-8813-dolardan-islem-goruyor",
-      "tarih": "2026-12-17T06:44:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Benzinli ve dizel araç yasağı değişiyor: Yeni formül masada",
@@ -320,6 +314,13 @@
       "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
       "tarih": "2026-12-11T09:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine gece yarısı zammı: Tabelalardaki yeni fiyatlar belli oldu",
+      "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
+      "tarih": "2026-12-11T06:54:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
