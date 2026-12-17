@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-17T16:25:43.752Z",
+  "guncelleme": "2026-12-17T17:20:47.074Z",
   "kaynaklar": [
     "EKONOMIM",
+    "BIRGUN",
     "DUNYA",
     "YENISAFAK",
     "TRTHABER",
     "AA",
     "CUMHURIYET",
-    "BIRGUN",
     "SOZCU",
     "BLOOMBERGHT"
   ],
@@ -39,6 +39,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Fitch'ten 2027 petrol tahmini: Brent 55 dolara düşebilir",
+      "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, küresel petrol arz fazlasının 2027'de büyümesini ve Brent petrolün varil fiyatının 80 dolara gerilemesini bekliyor. İran ile yaşanan çatışmaların sona ermesi h...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/fitchten-petrol-piyasasi-icin-carpici-tahmin-brent-55-dolara-dusebilir-galeri-938265",
+      "tarih": "2026-12-17T17:09:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "YENİ Partili Ağbaba'dan iktidara bütçe tepkisi: \"Batsın sizin bütçeniz, batsın sizin düzeniniz\"",
+      "ozet": "YENİ Parti Malatya Milletvekili Veli Ağbaba, Türkiye'nin dünyanın en soğuk ülkelerinden \"daha yüksek enerji yoksulluğu\" çektiğini öne sürerek, \"Ancak hakkınızı yemeyelim, rekor kırdığınız konular da var. Enflasyon. OI...",
+      "link": "https://www.birgun.net/haber/yeni-partili-agbaba-dan-iktidara-butce-tepkisi-batsin-sizin-butceniz-batsin-sizin-duzeniniz-752634",
+      "tarih": "2026-12-17T16:37:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Goldman Sachs'tan Wall Street için 2027 uyarısı, 3 kritik başlık öne çıktı",
       "ozet": "ABD'li yatırım bankası Goldman Sachs, 2027 yılında finansal piyasaların yönünü etkileyebilecek üç temel riski açıkladı. Yapay zeka yatırımlarındaki büyüme hızının yavaşlaması, Fed'in sıkı para politikası ve petrol fiy...",
