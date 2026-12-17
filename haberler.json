@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2026-12-17T13:40:09.426Z",
+  "guncelleme": "2026-12-17T14:35:16.573Z",
   "kaynaklar": [
     "EKONOMIM",
+    "DUNYA",
     "YENISAFAK",
     "TRTHABER",
     "AA",
@@ -38,6 +39,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Goldman Sachs'tan Wall Street için 2027 uyarısı, 3 kritik başlık öne çıktı",
+      "ozet": "ABD'li yatırım bankası Goldman Sachs, 2027 yılında finansal piyasaların yönünü etkileyebilecek üç temel riski açıkladı. Yapay zeka yatırımlarındaki büyüme hızının yavaşlaması, Fed'in sıkı para politikası ve petrol fiy...",
+      "link": "https://www.ekonomim.com/ekonomi/goldman-sachstan-wall-street-icin-2027-uyarisi-3-kritik-baslik-one-cikti-haberi-938225",
+      "tarih": "2026-12-17T13:39:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran ekonomisinde çift haneli küçülme",
+      "ozet": "ABD ve İsrail'in saldırıları, petrol ihracatına yönelik yaptırımlar ve limanlara uygulanan ablukanın etkisiyle İran'ın gayri safi yurt içi hasılası altı aylık dönemde yüzde 10,8 geriledi. Petrol dışındaki ekonomik faa...",
+      "link": "https://www.dunya.com/ekonomi/iran-ekonomisinde-cift-haneli-kuculme-haberi-851385",
+      "tarih": "2026-12-17T13:38:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Irak'ta Petrol Pazarlama Şirketi Genel Müdürü Ali Nizar eş-Şatri görevden alındı",
       "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzlukla mücadele, petrol kaçakçılığının önlenmesi ve silahların devlet kontrolünde toplanmasına yönelik politikaları sürerken, Petrol Bakanlığına bağlı Petrol Pazarlama Şirketi (S...",
