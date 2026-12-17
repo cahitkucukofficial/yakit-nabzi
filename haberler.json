@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-17T20:06:14.985Z",
+  "guncelleme": "2026-12-17T21:05:27.544Z",
   "kaynaklar": [
+    "TRTHABER",
     "EKONOMIM",
     "BIRGUN",
     "DUNYA",
     "YENISAFAK",
-    "TRTHABER",
     "AA",
     "CUMHURIYET",
     "SOZCU",
@@ -40,6 +40,13 @@
   },
   "haberler": [
     {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazında bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin deniz mayınlarına çarparak patladığını, bugün mayına çarpan tanker sayısının 4'e yükseldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
+      "tarih": "2026-12-17T20:44:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "Fitch 2027 petrol fiyatları için rakam verdi",
       "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, küresel petrol arz fazlasının 2027'de büyümesini ve Brent petrolün varil fiyatının 80 dolara gerilemesini bekliyor. İran ile yaşanan çatışmaların sona ermesi h...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/fitchten-petrol-piyasasi-icin-carpici-tahmin-brent-55-dolara-dusebilir-galeri-938265",
@@ -66,13 +73,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/altin-2027de-ne-kadar-olacak-altin-fiyatlari-dusecek-mi-yukselecek-mi-2027-gram-ve-ons-altin-tahmini-aciklandi-4883675",
       "tarih": "2026-12-17T11:24:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-2-petrol-tankerinde-patlama-meydana-geldi-966946.html",
-      "tarih": "2026-12-17T10:48:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
@@ -157,13 +157,6 @@
       "link": "https://www.yenisafak.com/ekonomi/savas-petrol-devlerine-yaradi-9-ayda-281-milyar-dolar-kar-4883553",
       "tarih": "2026-12-17T01:00:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Irak Başbakanı Zeydi'den orduya Curf en-Nasr bölgesine ilerleme talimatı",
-      "ozet": "Irak Başbakanı Ali ez-Zeydi, Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine yönelik olarak orduya ilerleme talimatı verdi.",
-      "link": "https://www.birgun.net/haber/irak-basbakani-zeydi-den-orduya-curf-en-nasr-bolgesine-ilerleme-talimati-752478",
-      "tarih": "2026-12-16T20:45:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Ortadoğu'daki çatışmalar petrol şirketlerinin kârını katladı: 9 ayda 281 milyar dolar",
