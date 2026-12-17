@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-17T00:48:20.449Z",
+  "guncelleme": "2026-12-17T01:43:24.078Z",
   "kaynaklar": [
+    "YENISAFAK",
     "DUNYA",
     "HABER7",
     "BIRGUN",
@@ -10,7 +11,6 @@
     "HABERTURK",
     "SABAH",
     "AA",
-    "YENISAFAK",
     "SOZCU"
   ],
   "beklenti": {
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Savaş petrol devlerine yaradı: 9 ayda 281 milyar dolar kar",
+      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
+      "link": "https://www.yenisafak.com/ekonomi/savas-petrol-devlerine-yaradi-9-ayda-281-milyar-dolar-kar-4883553",
+      "tarih": "2026-12-17T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Irak Başbakanı'ndan orduya kritik talimat: Curf en-Nasr'a ilerleyin",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarının bulunduğu tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi. Zeydi, 9. Zırhlı Tümen'in Babil vilayetine bağlı b...",
