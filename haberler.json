@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-17T05:23:51.058Z",
+  "guncelleme": "2026-12-17T06:19:02.331Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "SABAH",
+    "SOZCU",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "YENISAFAK",
     "HABER7",
-    "BLOOMBERGHT",
-    "CUMHURIYET",
-    "HABERTURK",
-    "AA",
-    "SOZCU"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +25,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 17 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 17 Aralık 2026 Perşembe günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
+      "tarih": "2026-12-17T06:08:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "ABD petrol stokları belli oldu: 2,1 milyon varil azaldı",
+      "ozet": "ABD Enerji Enformasyon İdaresi (EIA), verilerine göre, ABD'nin ticari ham petrol stokları 2,1 milyon varil azaldı.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/abd-petrol-stoklari-belli-oldu-21-milyon-varil-azaldi-7723755",
+      "tarih": "2026-12-17T05:58:44.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Hürmüz'de gerilim tırmandı: Petrol fiyatları hızla yükseldi",
+      "ozet": "Ortadoğu'da tankerlere yönelik saldırıların arz kesintisi endişelerini artırmasıyla Brent petrol 87,99 dolara, WTI 79,90...",
+      "link": "https://www.sozcu.com.tr/hurmuzde-gerilim-tirmandi-petrol-fiyatlari-hizla-yukseldi-p390300",
+      "tarih": "2026-12-17T05:24:52.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "İran'ın tanker saldırıları petrol fiyatlarını yükseltti",
+      "ozet": "İran'ın tanker saldırılarını yoğunlaştırmasıyla Brent petrol 88 doları aştı.",
+      "link": "https://www.bloomberght.com/iranin-tanker-saldirilari-petrol-fiyatlarini-yukseltti-3797966",
+      "tarih": "2026-12-17T05:20:15.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Petrolde sert yükseliş: Hürmüz Boğazı'nda yeni saldırılar fiyatları ateşledi",
       "ozet": "Ortadoğu'da petrol tankerlerini hedef alan saldırıların yeniden gündeme gelmesi, küresel petrol arzına ilişkin endişeleri artırdı. ABD ham petrol stoklarının beklentilerin aksine gerilemesi de fiyatlardaki yükselişi d...",
@@ -68,13 +96,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Irak Başbakanı'ndan orduya kritik talimat: Curf en-Nasr'a ilerleyin",
-      "ozet": "Irak Başbakanı Ali ez-Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarının bulunduğu tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi. Zeydi, 9. Zırhlı Tümen'in Babil vilayetine bağlı b...",
-      "link": "https://www.dunya.com/dunya/irak-basbakanindan-orduya-kritik-talimat-curf-en-nasra-ilerleyin-haberi-851269",
-      "tarih": "2026-12-16T21:24:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
       "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
       "link": "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
@@ -115,13 +136,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
       "tarih": "2026-12-16T09:04:25.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
-      "ozet": "Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak 281 milyar dolar oldu.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-petrol-devlerinin-kari-9-ayda-yuzde-54-3-artti/4160892",
-      "tarih": "2026-12-16T08:02:22.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Dolar ve Euro ne kadar oldu? İşte 16 Aralık 2026 güncel döviz kurları",
