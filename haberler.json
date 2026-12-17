@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-17T08:10:48.276Z",
+  "guncelleme": "2026-12-17T09:04:27.420Z",
   "kaynaklar": [
-    "AA",
-    "AKSAM",
-    "EKONOMIM",
     "DUNYA",
+    "HABER7",
     "SABAH",
+    "STAR",
+    "AA",
+    "EKONOMIM",
     "TRTHABER",
     "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN",
-    "HABER7",
     "SOZCU",
-    "BLOOMBERGHT",
-    "HABERTURK"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -44,18 +43,53 @@
   },
   "haberler": [
     {
+      "baslik": "Hürmüz'de saldırılar arttı: Petrol tankerlerinin sefer süresi yüzde 30 uzadı",
+      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemileri hedef alan saldırıların yoğunlaşması, küresel petrol taşımacılığında maliyetleri yukarı çekti. Körfez'den Asya'ya mekik sistemiyle yapılan seferlerin süresi ortalama 72 güne...",
+      "link": "https://www.dunya.com/dunya/hurmuzde-saldirilar-artti-petrol-tankerlerinin-sefer-suresi-yuzde-30-uzadi-haberi-851334",
+      "tarih": "2026-12-17T08:49:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrol Ofisi ve Medline Sağlık Grubu'ndan İstasyonlarda Acil Sağlık Desteği için İş Birliği",
+      "ozet": "Türkiye'nin enerji altyapı grubu Petrol Ofisi ile Medline arasında gerçekleştirilen iş birliği kapsamında, Petrol Ofisi'nin İstanbul'daki 64 istasyonunda, çalışanlara ve müşterilere ücretsiz acil sağlık hizmeti sunulm...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685639-petrol-ofisi-ve-medline-saglik-grubundan-istasyonlarda-acil-saglik-destegi-icin-is-birligi",
+      "tarih": "2026-12-17T08:31:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz'de 167 teyit edilmiş saldırı! Güvenlik endişe petrol fiyatlarını artırıyor",
+      "ozet": "Petrol fiyatları, Orta Doğu'da yaşanan gelişmelere bağlı olarak sürekli olarak değişti. Fiyatlardaki gelişmelerde arz endişeleri, jeopolitik risklerin artması etkili oldu. Uzmanlar, tanker saldırılarının...Devamı için...",
+      "link": "https://www.sabah.com.tr/ekonomi/hurmuzde-167-teyit-edilmis-saldiri-guvenlik-endise-petrol-fiyatlarini-artiriyor-7723883",
+      "tarih": "2026-12-17T08:28:31.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685630-silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi",
+      "tarih": "2026-12-17T08:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
+      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini artırdı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685629-hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi",
+      "tarih": "2026-12-17T08:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz'de saldırılar petrolün faturasını kabarttı",
+      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırdı. Sefer süreleri uzarken navlun ve güvenlik maliyetlerinde de artış yaşandı.",
+      "link": "https://www.star.com.tr/ekonomi/hurmuzde-saldirilar-petrolun-faturasini-kabartti-haber-2060522/",
+      "tarih": "2026-12-17T08:11:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
       "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
       "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini artırdı.",
       "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
       "tarih": "2026-12-17T08:09:10.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Irak Başbakanı orduya talimat verdi: Petrole çıkan yollar kapatıldı",
-      "ozet": "Irak Başbakanı Ali ez-Zeydi'nin orduya verdiği talimatın ardından, Ketaib Hizbullah'ın (Hizbullah Tugayları) faaliyet gösterdiği ve petrol sahalarının bulunduğu tartışmalı Curf es-Sahar bölgesine giden yol Irak polisi...",
-      "link": "https://www.aksam.com.tr/dunya/irak-basbakani-orduya-talimat-verdi-petrole-cikan-yollar-kapatildi/haber-1723210",
-      "tarih": "2026-12-17T08:01:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
@@ -84,13 +118,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-966901.html",
       "tarih": "2026-12-17T07:52:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Resmi Gazete'de yayımlandı: Silivri'de yeni maden bölgesi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.",
-      "link": "https://www.aksam.com.tr/ekonomi/resmi-gazetede-yayimlandi-silivride-yeni-maden-bolgesi/haber-1723202",
-      "tarih": "2026-12-17T07:48:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "2035'te benzinli ve dizel otomobil yasaklanacaktı: Yeni karar geldi",
@@ -149,13 +176,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "MUFG'den 2027 petrol tahmini: Arz fazlası fiyatları 88 dolara çekebilir",
-      "ozet": "Orta Doğu'daki üretim kayıplarının telafi edilmesiyle gelecek yıl küresel petrol piyasasında ciddi bir arz fazlası oluşacağını öngören Japon finans devi MUFG, Brent petrolün ortalama varil fiyatının 2027'de 88 dolar s...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/mufgden-2027-petrol-tahmini-arz-fazlasi-fiyatlari-88-dolara-cekebilir-haberi-938078",
-      "tarih": "2026-12-17T06:29:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Beklenti artış yönündeydi: ABD'nin petrol stoklarında dikkat çeken gerileme",
       "ozet": "ABD'nin ticari ham petrol stoklarında piyasa beklentilerinin aksine düşüş yaşandı. Geçen hafta 2,1 milyon varil azalan stoklar 422,5 milyon varile geriledi.",
       "link": "https://www.yenisafak.com/ekonomi/beklenti-artis-yonundeydi-abdnin-petrol-stoklarinda-dikkat-ceken-gerileme-4883584",
@@ -198,13 +218,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Komşu ülkede sıcak saatler: Başbakandan orduya talimat! Bölgede hareketlilik",
-      "ozet": "Son dakika haberi... Irak Başbakanı Zeydi, orduya Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine ilerleme talimatı verdi.",
-      "link": "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
-      "tarih": "2026-12-16T21:15:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Irak Başbakanı Zeydi'den orduya Curf en-Nasr bölgesine ilerleme talimatı",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, Ketaib Hizbullah'ın faaliyet gösterdiği ve petrol sahalarına sahip tartışmalı Curf en-Nasr bölgesine yönelik olarak orduya ilerleme talimatı verdi.",
       "link": "https://www.birgun.net/haber/irak-basbakani-zeydi-den-orduya-curf-en-nasr-bolgesine-ilerleme-talimati-752478",
@@ -231,13 +244,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-daki-catismalar-petrol-sirketlerinin-karini-katladi-9-ayda-281-milyar-dolar-2565397",
       "tarih": "2026-12-16T09:28:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol devlerinin kârları yükseldi",
-      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
-      "link": "https://www.haberturk.com/ekonomi/petrol-devlerinin-krlari-yukseldi-3935382",
-      "tarih": "2026-12-16T09:04:25.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Dolar ve Euro ne kadar oldu? İşte 16 Aralık 2026 güncel döviz kurları",
@@ -314,13 +320,6 @@
       "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
       "tarih": "2026-12-11T09:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
-      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
-      "tarih": "2026-12-11T09:00:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
