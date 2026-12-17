@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-17T03:33:41.917Z",
+  "guncelleme": "2026-12-17T04:28:45.428Z",
   "kaynaklar": [
+    "DUNYA",
     "BIRGUN",
     "YENISAFAK",
-    "DUNYA",
     "HABER7",
     "TRTHABER",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABERTURK",
-    "SABAH",
     "AA",
     "SOZCU"
   ],
@@ -26,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (17 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 17 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-17-aralik-2026-haberi-851277",
+      "tarih": "2026-12-17T04:20:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İktidar ÖTV'yi yine artırdı: Akaryakıtta indirim yurttaşa gelmeden vergiye gitti",
       "ozet": "İktidar, Resmi Gazete’de yayımlanan kararla benzin ve motorinde ÖTV tutarlarını yükseltti. Uluslararası petrol fiyatlarındaki düşüşün pompa fiyatlarına indirim olarak yansıması engellenirken ocak ayında da 6 aylık üre...",
@@ -104,13 +110,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Petrol devleri karına kar ekledi: En yüksek kar Saudi Aramco'nun",
-      "ozet": "Küresel petrol piyasalarında fiyatlar üzerindeki belirsizliğin sürmesine rağmen Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak...Devamı için t...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrol-devleri-karina-kar-ekledi-en-yuksek-kar-saudi-aramconun-7723172",
-      "tarih": "2026-12-16T08:21:20.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Küresel petrol devlerinin karı 9 ayda yüzde 54,3 arttı",
       "ozet": "Dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin toplam karı yılın 9 ayında 98,9 milyar dolar artarak 281 milyar dolar oldu.",
       "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-petrol-devlerinin-kari-9-ayda-yuzde-54-3-artti/4160892",
@@ -172,20 +171,6 @@
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-otv-karari-pompaya-artis-yansimayacak-p389947",
       "tarih": "2026-12-16T04:14:13.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Benzin ve motorinde ÖTV yeniden belirlendi",
-      "ozet": "Resmî Gazete'de yayımlanan kararla motorinin litre başına ÖTV tutarı 16,0166 liraya, 95 oktan benzinin ise 16,2777 liraya yükseltildi. Petrol fiyatlarındaki gerilemeyle dengelenecek vergi artışlarının pompa fiyatların...",
-      "link": "https://www.birgun.net/haber/benzin-ve-motorinde-otv-yeniden-belirlendi-752281",
-      "tarih": "2026-12-16T02:30:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
-      "ozet": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
-      "link": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
-      "tarih": "2026-12-15T21:48:28.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
