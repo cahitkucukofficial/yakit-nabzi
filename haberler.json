@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-17T11:49:53.078Z",
+  "guncelleme": "2026-12-17T12:45:01.298Z",
   "kaynaklar": [
+    "EKONOMIM",
     "YENISAFAK",
     "TRTHABER",
     "DUNYA",
@@ -39,6 +40,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Irak'ta Petrol Pazarlama Şirketi Genel Müdürü Ali Nizar eş-Şatri görevden alındı",
+      "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzlukla mücadele, petrol kaçakçılığının önlenmesi ve silahların devlet kontrolünde toplanmasına yönelik politikaları sürerken, Petrol Bakanlığına bağlı Petrol Pazarlama Şirketi (S...",
+      "link": "https://www.ekonomim.com/dunya/irakta-petrol-pazarlama-sirketi-genel-muduru-ali-nizar-es-satri-gorevden-alindi-haberi-938202",
+      "tarih": "2026-12-17T12:38:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Altında yeni yıl beklentisi belli oldu: 2027'de altın ne kadar olacak?",
       "ozet": "2026 yılına yükselişle başlayan altın fiyatları, ABD ve İsrail’in İran’la savaşı, petrol fiyatlarındaki artış ve Fed’in faiz artırımı nedeniyle baskı altında kaldı. Mart ayından bu yana yatırımcısının yüzünü pek güldü...",
