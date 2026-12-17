@@ -1,15 +1,13 @@
 {
-  "guncelleme": "2026-12-17T21:05:27.544Z",
+  "guncelleme": "2026-12-17T22:00:39.548Z",
   "kaynaklar": [
-    "TRTHABER",
     "EKONOMIM",
+    "TRTHABER",
     "BIRGUN",
-    "DUNYA",
     "YENISAFAK",
     "AA",
     "CUMHURIYET",
-    "SOZCU",
-    "BLOOMBERGHT"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -40,6 +38,13 @@
   },
   "haberler": [
     {
+      "baslik": "Tüm taksicileri ilgilendiren vergi kolaylığı! Hasılatın yüzde 10'u üzerinden hesaplama yapılacak",
+      "ozet": "Hazine ve Maliye Bakanlığı, tüm gelirini yeni nesil \"taksi mali cihaz\" üzerinden belgeleyen taksiciler için vergi hesabını kökten basitleştirdi. Yeni sistemde taksicilerin mazot veya sanayi fişi toplamasına gerek kalm...",
+      "link": "https://www.ekonomim.com/ekonomi/tum-taksicileri-ilgilendiren-vergi-kolayligi-hasilatin-yuzde-10u-uzerinden-hesaplama-yapilacak-haberi-938300",
+      "tarih": "2026-12-17T21:16:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazında bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin deniz mayınlarına çarparak patladığını, bugün mayına çarpan tanker sayısının 4'e yükseldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
@@ -59,13 +64,6 @@
       "link": "https://www.birgun.net/haber/yeni-partili-agbaba-dan-iktidara-tepki-batsin-sizin-butceniz-batsin-sizin-duzeniniz-752634",
       "tarih": "2026-12-17T16:37:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "İran ekonomisinde çift haneli küçülme",
-      "ozet": "ABD ve İsrail'in saldırıları, petrol ihracatına yönelik yaptırımlar ve limanlara uygulanan ablukanın etkisiyle İran'ın gayri safi yurt içi hasılası altı aylık dönemde yüzde 10,8 geriledi. Petrol dışındaki ekonomik faa...",
-      "link": "https://www.dunya.com/ekonomi/iran-ekonomisinde-cift-haneli-kuculme-haberi-851385",
-      "tarih": "2026-12-17T13:38:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Altında yeni yıl beklentisi belli oldu: 2027'de altın ne kadar olacak?",
@@ -136,13 +134,6 @@
       "link": "https://www.sozcu.com.tr/hurmuzde-gerilim-tirmandi-petrol-fiyatlari-hizla-yukseldi-p390300",
       "tarih": "2026-12-17T05:24:52.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran'ın tanker saldırıları petrol fiyatlarını yükseltti",
-      "ozet": "İran'ın tanker saldırılarını yoğunlaştırmasıyla Brent petrol 88 doları aştı.",
-      "link": "https://www.bloomberght.com/iranin-tanker-saldirilari-petrol-fiyatlarini-yukseltti-3797966",
-      "tarih": "2026-12-17T05:20:15.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "İktidar ÖTV'yi yine artırdı: Akaryakıtta indirim yurttaşa gelmeden vergiye gitti",
