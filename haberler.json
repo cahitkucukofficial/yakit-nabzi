@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-17T01:51:26.566Z",
+  "guncelleme": "2026-12-17T02:38:28.899Z",
   "kaynaklar": [
+    "BIRGUN",
     "YENISAFAK",
     "DUNYA",
     "HABER7",
-    "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "CUMHURIYET",
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İktidar ÖTV'yi yine artırdı: Akaryakıtta indirim yurttaşa gelmeden vergiye gitti",
+      "ozet": "İktidar, Resmi Gazete’de yayımlanan kararla benzin ve motorinde ÖTV tutarlarını yükseltti. Uluslararası petrol fiyatlarındaki düşüşün pompa fiyatlarına indirim olarak yansıması engellenirken ocak ayında da 6 aylık üre...",
+      "link": "https://www.birgun.net/haber/iktidar-otv-yi-yine-artirdi-akaryakitta-indirim-yurttasa-gelmeden-vergiye-gitti-752475",
+      "tarih": "2026-12-17T02:00:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Savaş petrol devlerine yaradı: 9 ayda 281 milyar dolar kar",
       "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
