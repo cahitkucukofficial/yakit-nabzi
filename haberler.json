@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-17T10:15:31.973Z",
+  "guncelleme": "2026-12-17T10:54:45.652Z",
   "kaynaklar": [
     "AKSAM",
     "TRTHABER",
@@ -8,7 +8,6 @@
     "SABAH",
     "STAR",
     "AA",
-    "EKONOMIM",
     "YENISAFAK",
     "CUMHURIYET",
     "BIRGUN",
@@ -43,6 +42,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 tankerde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama/haber-1723281",
+      "tarih": "2026-12-17T10:22:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Kürtçe hikâye anlatıcılığı yapay zekâyla dijitale taşındı. Projeye UNESCO'dan ödül aldı",
       "ozet": "Türkiye Petrolleri Fatıma Zehra Kız Anadolu İmam Hatip Lisesi öğrencileri, Kürtçe hikâye anlatıcılığının yapay zekâyla dijital ortama taşındığı \"Bin Yıllık Bir Fısıltı: Çırok Projesi\" ile UNESCO İlişkili Okullar Ağı U...",
@@ -107,13 +113,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti. Konuya ilişkin ilan, Resmi Gazete'de yayımlandı.",
-      "link": "https://www.ekonomim.com/ekonomi/silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-haberi-938119",
-      "tarih": "2026-12-17T07:58:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Bakanlıktan yeni karar: Silivri'deki kum ve çakıl ocakları maden bölgesi ilan edildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), İstanbul'un Silivri ilçesindeki kum ve çakıl ocaklarını maden bölgesi ilan etti.Devamı için tıklayınız",
       "link": "https://www.sabah.com.tr/ekonomi/bakanliktan-yeni-karar-silivrideki-kum-ve-cakil-ocaklari-maden-bolgesi-ilan-edildi-7723858",
@@ -140,13 +139,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
       "tarih": "2026-12-17T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 88,13 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,13 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8813-dolardan-islem-goruyor-966889.html",
-      "tarih": "2026-12-17T06:58:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Petrol fiyatlarında Hürmüz etkisi",
@@ -223,13 +215,6 @@
       "ozet": "Rusya Devlet Başkanı Vladimir Putin, ABD'li enerji şirketi ExxonMobil'in Sakhalin-1 petrol ve doğalgaz projesindeki payının satışı için tanınan süreyi bir yıl uzattı.",
       "link": "https://www.bloomberght.com/putin-den-exxonmobil-e-sure-uzatimi-3797898",
       "tarih": "2026-12-16T12:39:24.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Küresel petrol devlerinden kâr yarışı",
-      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
-      "link": "https://www.bloomberght.com/kuresel-petrol-devlerinden-kr-yarisi-3797889",
-      "tarih": "2026-12-16T11:18:01.000Z",
       "kaynak": "BLOOMBERGHT"
     },
     {
@@ -321,6 +306,20 @@
       "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
       "tarih": "2026-12-11T06:54:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
+      "tarih": "2026-12-11T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
+      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
+      "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
