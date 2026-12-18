@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-18T18:15:11.485Z",
+  "guncelleme": "2026-12-18T19:10:29.256Z",
   "kaynaklar": [
-    "DUNYA",
     "EKONOMIM",
+    "DUNYA",
     "TRTHABER",
     "SABAH",
     "SOZCU",
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Fitch'ten Orta Doğu ekonomileri için dikkat çeken tahmin: Petrol fiyatları düşerken büyüme artacak",
+      "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, ABD-İran Savaşı'nda 2027 yılında gerilimin azalacağı varsayımına dayanan temel senaryosunda, bu gelişmenin Orta Doğu'da ekonomik büyümeyi desteklemesini bekliy...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/fitchten-orta-dogu-ekonomileri-icin-dikkat-ceken-tahmin-petrol-fiyatlari-duserken-buyume-artacak-haberi-938490",
+      "tarih": "2026-12-18T18:22:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde",
       "ozet": "Borsa İstanbul'da haftanın son işlem gününde alıcılı bir seyir izlendi. BIST 100 endeksi yüzde 1,09 yükselerek 11.009,96 puana ulaştı. Kimya petrol plastik sektörü getirisiyle öne çıkarken, analistler gelecek hafta iç...",
