@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-18T07:12:13.891Z",
+  "guncelleme": "2026-12-18T08:07:24.892Z",
   "kaynaklar": [
-    "HABER7",
     "CUMHURIYET",
+    "HABER7",
+    "TRTHABER",
+    "BIRGUN",
+    "EKONOMIM",
     "SOZCU",
     "BLOOMBERGHT",
-    "TRTHABER",
     "YENISAFAK",
-    "EKONOMIM",
     "STAR",
-    "AA",
-    "BIRGUN",
-    "DUNYA"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -42,11 +41,46 @@
   },
   "haberler": [
     {
+      "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
+      "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
+      "tarih": "2026-12-18T08:06:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol arama faaliyetlerinde yeni hamle! TPAO'ya 5 yıllık ruhsat çıktı",
+      "ozet": "MAPEG, TPAO’nun 31 Temmuz tarihli başvurusu üzerine Batman’da 11 bin 702 hektarlık kara sahası için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685930-petrol-arama-faaliyetlerinde-yeni-hamle-tpaoya-5-yillik-ruhsat-cikti",
+      "tarih": "2026-12-18T07:28:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "TPAO, Batman'da 5 yıl petrol arayacak",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü MAPEG, Türkiye Petrolleri Anonim Ortaklığına TPAO Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/tpao-batmanda-5-yil-petrol-arayacak-967048.html",
+      "tarih": "2026-12-18T07:16:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "Sokağa benzin, Filistinlilere hedef tahtası: Tel Aviv'de sokaklar yangın yeri!",
       "ozet": "İsrail'de Eisenkot hükümetini protesto eden Netanyahu yanlıları çeşitli kentlerde yolları kapatıp Filistinlilere ait araçlara saldırdı; 10 kişi gözaltına alınırken Netanyahu cumartesi için yeni eylem çağrısı yaptı.",
       "link": "https://www.haber7.com/dunya/haber/3685920-sokaga-benzin-filistinlilere-hedef-tahtasi-tel-avivde-sokaklar-yangin-yeri",
       "tarih": "2026-12-18T07:05:00.000Z",
       "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrol fiyatlarında sınırlı düşüş: Brent 89,39 dolara geriledi",
+      "ozet": "Ortadoğu'da tanker saldırılarının artması Hürmüz Boğazı'ndaki sevkiyata ilişkin endişeleri artırırken arz kesintisi riskinin sınırlı kalması petrol fiyatlarını baskılıyor. Brent petrolün varil fiyatı yüzde 0,3 düşüşle...",
+      "link": "https://www.birgun.net/haber/petrol-fiyatlarinda-sinirli-dusus-brent-89-39-dolara-geriledi-752732",
+      "tarih": "2026-12-18T07:03:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Goldman Sachs'tan petrol taşımacılığında yüksek navlun uyarısı",
+      "ozet": "Goldman Sachs, petrol taşımacılığında navlun fiyatlarının savaş sona erene kadar yüksek seyretmeye devam edeceğini öngördü.",
+      "link": "https://www.ekonomim.com/emtia/goldman-sachstan-petrol-tasimaciliginda-yuksek-navlun-uyarisi-haberi-938368",
+      "tarih": "2026-12-18T07:02:00.000Z",
+      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -126,13 +160,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Petrol fiyatlarında sert yükseliş! Brent 90 dolar sınırına dayandı",
-      "ozet": "Ortadoğu'da tanker saldırılarının artması ve jeopolitik risk priminin yükselmesi, petrol fiyatlarını yukarı taşıdı. Hafta başında dört ayın en düşük seviyelerini gören Brent petrol ve ABD ham petrolü, haftalık bazda y...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-sert-yukselis-brent-90-dolar-sinirina-dayandi-haberi-938333",
-      "tarih": "2026-12-18T05:36:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Piyasalar hareketli! Sürpriz sonrası altında art arda kayıplar! Petrol uçuşa geçti",
       "ozet": "ECB ve BOJ'un faiz artırımı, BOE'nin ise sürpriz sabit kararı sonras altın fiyatlarında aşağı yönlü seyir devam ediyor! Hürmüz Boğazı’ndaki sevkiyat güvenliğine yönelik endişeler, Brent petrolü 90 dolar sınırına taşıdı.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3685872-piyasalar-hareketli-surpriz-sonrasi-altinda-art-arda-kayiplar-petrol-ucusa-gecti",
@@ -140,39 +167,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum: İşte 18 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-18-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938323",
-      "tarih": "2026-12-18T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Piyasalar diken üstünde: Altın düştü, petrol uçtu",
       "ozet": "Küresel piyasalarda hareketlilik sürüyor. Haftanın son işlem gününde FED'den gelen sıkılaşma sinyalleri altın fiyatların...",
       "link": "https://www.sozcu.com.tr/piyasalar-diken-ustunde-altin-dustu-petrol-uctu-p390590",
       "tarih": "2026-12-18T04:37:07.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (18 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 18 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-18-aralik-2026-haberi-851430",
-      "tarih": "2026-12-18T04:24:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol 90 dolara dayandı: Haftalık yükseliş yüzde 5'e yaklaştı",
-      "ozet": "Petrol fiyatları son iki işlem günündeki sert yükselişin ardından bu sabah sınırlı geriledi. Orta Doğu'da enerji taşımacılığına yönelik tehditlerin artması ve Rusya'da rafinerilerin üretim kaybı, arz güvenliğini yenid...",
-      "link": "https://www.dunya.com/gundem/petrol-90-dolara-dayandi-haftalik-yukselis-yuzde-5e-yaklasti-haberi-851424",
-      "tarih": "2026-12-18T03:32:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazında bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin deniz mayınlarına çarparak patladığını, bugün mayına çarpan tanker sayısının 4'e yükseldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
-      "tarih": "2026-12-17T20:44:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "YENİ Partili Ağbaba'dan iktidara tepki: \"Batsın sizin bütçeniz, batsın sizin düzeniniz\"",
@@ -222,13 +221,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
       "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Savaş petrol devlerine yaradı: 9 ayda 281 milyar dolar kar",
-      "ozet": "Orta Doğu'daki çatışmaların küresel petrol arzı üzerinde oluşturduğu baskıyla yükselen petrol fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın 9 ayındaki toplam kârını geçen yılın ...",
-      "link": "https://www.yenisafak.com/ekonomi/savas-petrol-devlerine-yaradi-9-ayda-281-milyar-dolar-kar-4883553",
-      "tarih": "2026-12-17T01:00:00.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Ortadoğu'daki çatışmalar petrol şirketlerinin kârını katladı: 9 ayda 281 milyar dolar",
@@ -319,6 +311,13 @@
       "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
       "tarih": "2026-12-11T06:54:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
+      "tarih": "2026-12-11T06:42:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
