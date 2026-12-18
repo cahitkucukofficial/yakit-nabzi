@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-18T09:02:38.443Z",
+  "guncelleme": "2026-12-18T09:57:48.930Z",
   "kaynaklar": [
+    "SABAH",
     "DUNYA",
+    "TRTHABER",
     "SOZCU",
     "CUMHURIYET",
     "HABER7",
-    "TRTHABER",
     "BIRGUN",
     "EKONOMIM",
     "BLOOMBERGHT",
@@ -27,11 +28,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Petrolde dengeler değişiyor! Goldman Sachs 2027'yi işaret etti",
+      "ozet": "Orta Doğu'daki çatışmaların petrol tankerlerinin taşımacılık maliyetlerini yüksek tutması bekleniyor. Goldman Sachs, küresel tanker filosunun bölgedeki aksamalara uyum sağlaması ve yeni gemilerin hizmete...Devamı için...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrolde-dengeler-degisiyor-goldman-sachs-2027yi-isaret-etti-7724637",
+      "tarih": "2026-12-18T09:11:17.000Z",
+      "kaynak": "SABAH"
+    },
+    {
       "baslik": "Almanya'da üretici enflasyonu 45 ayın zirvesinde: Enerji fiyatları maliyetleri artırdı",
       "ozet": "Almanya'da sanayi ürünleri üretici fiyatları kasım ayında yıllık yüzde 8,5 artarak 45 ayın en hızlı yükselişini kaydetti. Orta Doğu'daki çatışmaların etkisiyle petrol ürünlerinin fiyatı yüzde 45,9, doğal gaz fiyatları...",
       "link": "https://www.dunya.com/ekonomi/almanyada-uretici-enflasyonu-45-ayin-zirvesinde-enerji-fiyatlari-maliyetleri-artirdi-haberi-851464",
       "tarih": "2026-12-18T09:00:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İran, ABD'nin deniz ablukasına karşı Hürmüz Boğazı'nda ticari gemilere yönelik saldırılarını artırdı",
+      "ozet": "İran, petrol ihracatını büyük ölçüde sekteye uğratan ABD'nin deniz ablukasına karşı Hürmüz Boğazı ve çevresinde ticari gemilere yönelik saldırılarını artırırken ablukayı kırmaya yönelik askeri hazırlıkların da başlatı...",
+      "link": "https://www.trthaber.com/haber/dunya/iran-abdnin-deniz-ablukasina-karsi-hurmuz-bogazinda-ticari-gemilere-yonelik-saldirilarini-artirdi-967065.html",
+      "tarih": "2026-12-18T09:00:00.000Z",
+      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Elektrik faturasının alt satırındaki rakama dikkat: Sınırı aşanlar zamlı tarifeye geçecek",
@@ -151,13 +166,6 @@
       "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-tpao-ya-batman-da-petrol-aramasi-icin-5-yillik-ruhsat-752721",
       "tarih": "2026-12-18T05:50:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Piyasalar hareketli! Sürpriz sonrası altında art arda kayıplar! Petrol uçuşa geçti",
-      "ozet": "ECB ve BOJ'un faiz artırımı, BOE'nin ise sürpriz sabit kararı sonras altın fiyatlarında aşağı yönlü seyir devam ediyor! Hürmüz Boğazı’ndaki sevkiyat güvenliğine yönelik endişeler, Brent petrolü 90 dolar sınırına taşıdı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685872-piyasalar-hareketli-surpriz-sonrasi-altinda-art-arda-kayiplar-petrol-ucusa-gecti",
-      "tarih": "2026-12-18T05:00:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Piyasalar diken üstünde: Altın düştü, petrol uçtu",
@@ -297,13 +305,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
