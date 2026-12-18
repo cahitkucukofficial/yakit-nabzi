@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-18T15:29:34.886Z",
+  "guncelleme": "2026-12-18T16:24:48.786Z",
   "kaynaklar": [
+    "DUNYA",
     "EKONOMIM",
     "TRTHABER",
     "HABER7",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde",
+      "ozet": "Borsa İstanbul'da haftanın son işlem gününde alıcılı bir seyir izlendi. BIST 100 endeksi yüzde 1,09 yükselerek 11.009,96 puana ulaştı. Kimya petrol plastik sektörü getirisiyle öne çıkarken, analistler gelecek hafta iç...",
+      "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-haftayi-yukselisle-kapatti-bist-100-yeniden-11-bin-puanin-uzerinde-haberi-851510",
+      "tarih": "2026-12-18T15:45:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Sterlinde pozisyonlar nötre dönerken baskı sürüyor",
       "ozet": "İngiltere'de faiz artırımı beklentilerinin zayıflaması, sterlinin getiri avantajını kısmen kaybetmesine yol açabilir. Nuveen Makro Kredi Bölümü Başkanı Laura Cooper, bu görünüm karşısında geçen aydan itibaren İngiliz ...",
