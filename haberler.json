@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-18T05:22:03.865Z",
+  "guncelleme": "2026-12-18T05:42:58.321Z",
   "kaynaklar": [
-    "HABER7",
     "EKONOMIM",
+    "HABER7",
     "SOZCU",
     "DUNYA",
     "TRTHABER",
@@ -39,6 +39,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol fiyatlarında sert yükseliş! Brent 90 dolar sınırına dayandı",
+      "ozet": "Ortadoğu'da tanker saldırılarının artması ve jeopolitik risk priminin yükselmesi, petrol fiyatlarını yukarı taşıdı. Hafta başında dört ayın en düşük seviyelerini gören Brent petrol ve ABD ham petrolü, haftalık bazda y...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-sert-yukselis-brent-90-dolar-sinirina-dayandi-haberi-938333",
+      "tarih": "2026-12-18T05:36:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Piyasalar hareketli! Sürpriz sonrası altında art arda kayıplar! Petrol uçuşa geçti",
       "ozet": "ECB ve BOJ'un faiz artırımı, BOE'nin ise sürpriz sabit kararı sonras altın fiyatlarında aşağı yönlü seyir devam ediyor! Hürmüz Boğazı’ndaki sevkiyat güvenliğine yönelik endişeler, Brent petrolü 90 dolar sınırına taşıdı.",
