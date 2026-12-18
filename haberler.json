@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-18T20:05:52.477Z",
+  "guncelleme": "2026-12-18T21:01:01.605Z",
   "kaynaklar": [
     "EKONOMIM",
     "DUNYA",
@@ -8,7 +8,6 @@
     "SOZCU",
     "CUMHURIYET",
     "BIRGUN",
-    "BLOOMBERGHT",
     "YENISAFAK"
   ],
   "beklenti": {
@@ -24,6 +23,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "JPMorgan'dan 2027 tahmini: Dolar ve euro eşitlenebilir, petrol fiyatları düşebilir",
+      "ozet": "JPMorgan Asset Management, 2027 yılında küresel piyasaları etkileyebilecek gelişmelere ilişkin beklentilerini açıkladı. Bankaya göre petrolün varil fiyatı 60 doların altına gerileyebilir, dolar ile euro yeniden eşitle...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/jpmorgandan-2027-tahmini-dolar-ve-euro-esitlenebilir-petrol-fiyatlari-dusebilir-haberi-938496",
+      "tarih": "2026-12-18T19:58:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Fitch'ten Orta Doğu ekonomileri için dikkat çeken tahmin: Petrol fiyatları düşerken büyüme artacak",
       "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, ABD-İran Savaşı'nda 2027 yılında gerilimin azalacağı varsayımına dayanan temel senaryosunda, bu gelişmenin Orta Doğu'da ekonomik büyümeyi desteklemesini bekliy...",
@@ -93,13 +99,6 @@
       "link": "https://www.sozcu.com.tr/tpao-ya-batman-da-5-yillik-petrol-arama-ruhsati-verildi-p390636",
       "tarih": "2026-12-18T06:23:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrolde iki günlük artışa ara",
-      "ozet": "Petrol fiyatları, Orta Doğu'da saldırıların bölgeden yapılan petrol akışını tehdit etmesi üzerine yaşadığı iki günlük yükselişine ara verdi.",
-      "link": "https://www.bloomberght.com/petrolde-iki-gunluk-artisa-ara-3798193",
-      "tarih": "2026-12-18T06:22:38.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
