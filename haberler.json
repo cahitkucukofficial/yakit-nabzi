@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-18T06:16:58.599Z",
+  "guncelleme": "2026-12-18T07:12:13.891Z",
   "kaynaklar": [
+    "HABER7",
+    "CUMHURIYET",
+    "SOZCU",
+    "BLOOMBERGHT",
+    "TRTHABER",
     "YENISAFAK",
     "EKONOMIM",
     "STAR",
-    "AKSAM",
     "AA",
-    "SOZCU",
-    "HABER7",
-    "DUNYA",
-    "TRTHABER",
     "BIRGUN",
-    "CUMHURIYET"
+    "DUNYA"
   ],
   "beklenti": {
     "motorin": {
@@ -42,6 +42,48 @@
   },
   "haberler": [
     {
+      "baslik": "Sokağa benzin, Filistinlilere hedef tahtası: Tel Aviv'de sokaklar yangın yeri!",
+      "ozet": "İsrail'de Eisenkot hükümetini protesto eden Netanyahu yanlıları çeşitli kentlerde yolları kapatıp Filistinlilere ait araçlara saldırdı; 10 kişi gözaltına alınırken Netanyahu cumartesi için yeni eylem çağrısı yaptı.",
+      "link": "https://www.haber7.com/dunya/haber/3685920-sokaga-benzin-filistinlilere-hedef-tahtasi-tel-avivde-sokaklar-yangin-yeri",
+      "tarih": "2026-12-18T07:05:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
+      "tarih": "2026-12-18T06:52:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 89,39 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,39 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685901-brent-petrolun-varili-8939-dolardan-islem-goruyor",
+      "tarih": "2026-12-18T06:26:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığın...",
+      "link": "https://www.sozcu.com.tr/tpao-ya-batman-da-5-yillik-petrol-arama-ruhsati-verildi-p390636",
+      "tarih": "2026-12-18T06:23:25.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrolde iki günlük artışa ara",
+      "ozet": "Petrol fiyatları, Orta Doğu'da saldırıların bölgeden yapılan petrol akışını tehdit etmesi üzerine yaşadığı iki günlük yükselişine ara verdi.",
+      "link": "https://www.bloomberght.com/petrolde-iki-gunluk-artisa-ara-3798193",
+      "tarih": "2026-12-18T06:22:38.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Brent petrolün varili 89,39 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,39 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8939-dolardan-islem-goruyor-967032.html",
+      "tarih": "2026-12-18T06:20:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
@@ -63,13 +105,6 @@
       "kaynak": "STAR"
     },
     {
-      "baslik": "Bir ilimizde petrol izi! Türk devine 5 yıl verildi",
-      "ozet": "Batman'da petrol arayışında yeni dönem başlıyor. MAPEG, Türkiye Petrolleri Anonim Ortaklığına (TPAO) kentteki 11 bin 702 hektarlık alanda petrol arama faaliyetleri yürütmesi için 5 yıllık ruhsat verdi.",
-      "link": "https://www.aksam.com.tr/ekonomi/bir-ilimizde-petrol-izi-turk-devine-5-yil-verildi/haber-1723515",
-      "tarih": "2026-12-18T05:57:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi/4163327",
@@ -82,6 +117,13 @@
       "link": "https://www.sozcu.com.tr/elektrikli-araclarda-kaputun-altina-benzinli-motor-geliyor-p390621",
       "tarih": "2026-12-18T05:51:25.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
+      "ozet": "MAPEG, TPAO'ya Batman'da 11 bin 702 hektarlık alanda petrol araması için 5 yıllık ruhsat verdi. Karar Resmi Gazete'de yayımlandı.",
+      "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-tpao-ya-batman-da-petrol-aramasi-icin-5-yillik-ruhsat-752721",
+      "tarih": "2026-12-18T05:50:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol fiyatlarında sert yükseliş! Brent 90 dolar sınırına dayandı",
@@ -126,13 +168,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Tüm taksicileri ilgilendiren vergi kolaylığı! Hasılatın yüzde 10'u üzerinden hesaplama yapılacak",
-      "ozet": "Hazine ve Maliye Bakanlığı, tüm gelirini yeni nesil \"taksi mali cihaz\" üzerinden belgeleyen taksiciler için vergi hesabını kökten basitleştirdi. Yeni sistemde taksicilerin mazot veya sanayi fişi toplamasına gerek kalm...",
-      "link": "https://www.ekonomim.com/ekonomi/tum-taksicileri-ilgilendiren-vergi-kolayligi-hasilatin-yuzde-10u-uzerinden-hesaplama-yapilacak-haberi-938300",
-      "tarih": "2026-12-17T21:16:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazında bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinin deniz mayınlarına çarparak patladığını, bugün mayına çarpan tanker sayısının 4'e yükseldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-sayisi-4e-cikti-966996.html",
@@ -166,13 +201,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
       "tarih": "2026-12-17T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzinli ve dizel araç yasağı değişiyor: Yeni formül masada",
-      "ozet": "Avrupa Birliği'nin yıllardır gündemde olan otomobil yasağında değişiklik için yeni formül masaya geldi. Benzinli ve dize...",
-      "link": "https://www.sozcu.com.tr/benzinli-ve-dizel-arac-yasagi-degisiyor-yeni-formul-masada-p390330",
-      "tarih": "2026-12-17T06:34:54.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin ve motorinde kritik eşik: Akaryakıtta tabela değişebilir",
@@ -291,34 +319,6 @@
       "ozet": "Brent petrol fiyatları ve döviz kurundaki dalgalanmaların ardından benzine zam geldi. Gece yarısından itibaren pompaya yansıyan fiyat artışıyla birlikte üç büyük şehirde akaryakıt fiyatları yeniden yükselirken, bazı d...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-gece-yarisi-zammi-tabelalardaki-yeni-fiyatlar-belli-oldu-2563953",
       "tarih": "2026-12-11T06:54:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam geldi! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
-      "tarih": "2026-12-11T06:42:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
-      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
-      "tarih": "2026-12-10T14:19:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında yeni zam beklentisi: Benzin ne kadar olacak?",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi sürücüleri yakından ilgilendiriyor. Petrol fiyatları ve döviz kurundaki hareketliliğin ardından benzin tabelalarının yeniden değişmesi beklenirken, gözler pompaya yansıyacak ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-yeni-zam-beklentisi-benzin-ne-kadar-olacak-2563643",
-      "tarih": "2026-12-10T07:02:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563619",
-      "tarih": "2026-12-10T06:12:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
