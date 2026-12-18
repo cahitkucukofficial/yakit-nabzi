@@ -1,17 +1,15 @@
 {
-  "guncelleme": "2026-12-18T11:48:18.414Z",
+  "guncelleme": "2026-12-18T12:43:30.661Z",
   "kaynaklar": [
+    "TRTHABER",
     "EKONOMIM",
     "HABER7",
     "SABAH",
-    "DUNYA",
-    "TRTHABER",
     "SOZCU",
     "CUMHURIYET",
     "BIRGUN",
     "BLOOMBERGHT",
-    "YENISAFAK",
-    "AA"
+    "YENISAFAK"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran, Basra Körfezi'nde gemiden gemiye petrol aktarımı yapan tankerlerin daha sıkı takip edileceğini açıkladı",
+      "ozet": "İran, \"usulsüz\" olarak nitelendirdiği gemiden gemiye ham petrol aktarımı faaliyetlerine katılan gemilerin daha sıkı istihbarat takibine alınacağını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-basra-korfezinde-gemiden-gemiye-petrol-aktarimi-yapan-tankerlerin-daha-siki-takip-edilecegini-acikladi-967081.html",
+      "tarih": "2026-12-18T11:54:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Özgür Hatipoğlu uyardı: Borsada defansif rotasyon başladı, Noel Baba rallisi hayal mi?",
       "ozet": "NTM Global Advisory CEO'su Özgür Hatipoğlu, küresel piyasalarda doları destekleyen mevcut ortama rağmen majör para birimlerinde ve borsalarda kritik kırılmaların eşiğinde olunduğunu belirtti. Hatipoğlu; Japon yenindek...",
@@ -53,13 +58,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/petrolde-dengeler-degisiyor-goldman-sachs-2027yi-isaret-etti-7724637",
       "tarih": "2026-12-18T09:11:17.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Almanya'da üretici enflasyonu 45 ayın zirvesinde: Enerji fiyatları maliyetleri artırdı",
-      "ozet": "Almanya'da sanayi ürünleri üretici fiyatları kasım ayında yıllık yüzde 8,5 artarak 45 ayın en hızlı yükselişini kaydetti. Orta Doğu'daki çatışmaların etkisiyle petrol ürünlerinin fiyatı yüzde 45,9, doğal gaz fiyatları...",
-      "link": "https://www.dunya.com/ekonomi/almanyada-uretici-enflasyonu-45-ayin-zirvesinde-enerji-fiyatlari-maliyetleri-artirdi-haberi-851464",
-      "tarih": "2026-12-18T09:00:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran, ABD'nin deniz ablukasına karşı Hürmüz Boğazı'nda ticari gemilere yönelik saldırılarını artırdı",
@@ -118,25 +116,11 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Brent petrolün varili 89,39 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,39 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8939-dolardan-islem-goruyor-967032.html",
-      "tarih": "2026-12-18T06:20:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi/4163327",
-      "tarih": "2026-12-18T05:56:12.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Elektrikli araçlarda kaputun altına benzinli motor geliyor",
@@ -171,13 +155,6 @@
       "ozet": "2026 yılına yükselişle başlayan altın fiyatları, ABD ve İsrail’in İran’la savaşı, petrol fiyatlarındaki artış ve Fed’in faiz artırımı nedeniyle baskı altında kaldı. Mart ayından bu yana yatırımcısının yüzünü pek güldü...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/altin-2027de-ne-kadar-olacak-altin-fiyatlari-dusecek-mi-yukselecek-mi-2027-gram-ve-ons-altin-tahmini-aciklandi-4883675",
       "tarih": "2026-12-17T11:24:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "2035'te benzinli ve dizel otomobil yasaklanacaktı: Yeni karar geldi",
-      "ozet": "Avrupa Birliği'nin otomotiv sektöründe köklü değişikliklere yol açması beklenen 2035 yılı içten yanmalı motor yasağı planında yeni bir gelişme yaşandı. AB, benzinli ve dizel otomobil satışlarının tamamen sona erdirilm...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/2035te-benzinli-ve-dizel-otomobil-yasaklanacakti-yeni-karar-geldi-4883620",
-      "tarih": "2026-12-17T07:47:19.000Z",
       "kaynak": "YENISAFAK"
     },
     {
