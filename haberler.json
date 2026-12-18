@@ -1,14 +1,15 @@
 {
-  "guncelleme": "2026-12-18T04:26:35.210Z",
+  "guncelleme": "2026-12-18T05:22:03.865Z",
   "kaynaklar": [
-    "DUNYA",
+    "HABER7",
     "EKONOMIM",
+    "SOZCU",
+    "DUNYA",
     "TRTHABER",
     "BIRGUN",
     "YENISAFAK",
     "AA",
-    "CUMHURIYET",
-    "SOZCU"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -38,6 +39,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Piyasalar hareketli! Sürpriz sonrası altında art arda kayıplar! Petrol uçuşa geçti",
+      "ozet": "ECB ve BOJ'un faiz artırımı, BOE'nin ise sürpriz sabit kararı sonras altın fiyatlarında aşağı yönlü seyir devam ediyor! Hürmüz Boğazı’ndaki sevkiyat güvenliğine yönelik endişeler, Brent petrolü 90 dolar sınırına taşıdı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685872-piyasalar-hareketli-surpriz-sonrasi-altinda-art-arda-kayiplar-petrol-ucusa-gecti",
+      "tarih": "2026-12-18T05:00:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 18 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-18-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938323",
+      "tarih": "2026-12-18T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Piyasalar diken üstünde: Altın düştü, petrol uçtu",
+      "ozet": "Küresel piyasalarda hareketlilik sürüyor. Haftanın son işlem gününde FED'den gelen sıkılaşma sinyalleri altın fiyatların...",
+      "link": "https://www.sozcu.com.tr/piyasalar-diken-ustunde-altin-dustu-petrol-uctu-p390590",
+      "tarih": "2026-12-18T04:37:07.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (18 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 18 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-18-aralik-2026-haberi-851430",
+      "tarih": "2026-12-18T04:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol 90 dolara dayandı: Haftalık yükseliş yüzde 5'e yaklaştı",
       "ozet": "Petrol fiyatları son iki işlem günündeki sert yükselişin ardından bu sabah sınırlı geriledi. Orta Doğu'da enerji taşımacılığına yönelik tehditlerin artması ve Rusya'da rafinerilerin üretim kaybı, arz güvenliğini yenid...",
