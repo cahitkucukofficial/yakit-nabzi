@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-18T09:57:48.930Z",
+  "guncelleme": "2026-12-18T10:53:04.866Z",
   "kaynaklar": [
+    "EKONOMIM",
     "SABAH",
     "DUNYA",
     "TRTHABER",
@@ -8,10 +9,8 @@
     "CUMHURIYET",
     "HABER7",
     "BIRGUN",
-    "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
-    "STAR",
     "AA"
   ],
   "beklenti": {
@@ -27,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Rusya Merkez Bankası faiz artırımını pas geçti",
+      "ozet": "Rusya'da fiyat baskıları yıl sonuna yaklaşılırken güçlenmeye devam ediyor. Planlananın üzerinde seyreden askeri harcamalar ve Ukrayna'nın petrol rafinerilerine yönelik insansız hava aracı saldırıları, enflasyon görünü...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/rusya-merkez-bankasi-faiz-artirimini-pas-gecti-haberi-938422",
+      "tarih": "2026-12-18T10:51:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Petrolde dengeler değişiyor! Goldman Sachs 2027'yi işaret etti",
       "ozet": "Orta Doğu'daki çatışmaların petrol tankerlerinin taşımacılık maliyetlerini yüksek tutması bekleniyor. Goldman Sachs, küresel tanker filosunun bölgedeki aksamalara uyum sağlaması ve yeni gemilerin hizmete...Devamı için...",
@@ -91,25 +97,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Goldman Sachs'tan petrol taşımacılığında yüksek navlun uyarısı",
-      "ozet": "Goldman Sachs, petrol taşımacılığında navlun fiyatlarının savaş sona erene kadar yüksek seyretmeye devam edeceğini öngördü.",
-      "link": "https://www.ekonomim.com/emtia/goldman-sachstan-petrol-tasimaciliginda-yuksek-navlun-uyarisi-haberi-938368",
-      "tarih": "2026-12-18T07:02:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
       "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 89,39 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,39 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685901-brent-petrolun-varili-8939-dolardan-islem-goruyor",
-      "tarih": "2026-12-18T06:26:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
@@ -138,13 +130,6 @@
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Batman'da petrol başvurusu! 5 yıllık ruhsat çıktı",
-      "ozet": "TPAO'nun başvurusu üzerine, Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verildi.",
-      "link": "https://www.star.com.tr/ekonomi/batmanda-petrol-basvurusu-5-yillik-ruhsat-cikti-haber-2060728/",
-      "tarih": "2026-12-18T05:57:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
@@ -305,6 +290,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 10 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-geldi-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-10-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2563949",
       "tarih": "2026-12-11T06:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "ABD'de kasım ayı enflasyonu açıklandı: Piyasaların gözü bu verideydi",
+      "ozet": "ABD'de kasım ayı enflasyon verileri açıklandı. Petrol fiyatlarındaki düşüşün etkisiyle tüketici fiyatlarında gerileme yaşanırken, Fed'in faiz politikasına ilişkin beklentileri etkileyebilecek çekirdek enflasyon verisi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/abd-de-kasim-ayi-enflasyonu-aciklandi-piyasalarin-gozu-bu-verideydi-2563811",
+      "tarih": "2026-12-10T14:19:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
