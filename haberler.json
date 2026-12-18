@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-18T03:31:34.871Z",
+  "guncelleme": "2026-12-18T04:26:35.210Z",
   "kaynaklar": [
+    "DUNYA",
     "EKONOMIM",
     "TRTHABER",
     "BIRGUN",
@@ -37,6 +38,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol 90 dolara dayandı: Haftalık yükseliş yüzde 5'e yaklaştı",
+      "ozet": "Petrol fiyatları son iki işlem günündeki sert yükselişin ardından bu sabah sınırlı geriledi. Orta Doğu'da enerji taşımacılığına yönelik tehditlerin artması ve Rusya'da rafinerilerin üretim kaybı, arz güvenliğini yenid...",
+      "link": "https://www.dunya.com/gundem/petrol-90-dolara-dayandi-haftalik-yukselis-yuzde-5e-yaklasti-haberi-851424",
+      "tarih": "2026-12-18T03:32:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Tüm taksicileri ilgilendiren vergi kolaylığı! Hasılatın yüzde 10'u üzerinden hesaplama yapılacak",
       "ozet": "Hazine ve Maliye Bakanlığı, tüm gelirini yeni nesil \"taksi mali cihaz\" üzerinden belgeleyen taksiciler için vergi hesabını kökten basitleştirdi. Yeni sistemde taksicilerin mazot veya sanayi fişi toplamasına gerek kalm...",
