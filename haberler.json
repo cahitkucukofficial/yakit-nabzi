@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-18T14:34:24.700Z",
+  "guncelleme": "2026-12-18T15:29:34.886Z",
   "kaynaklar": [
-    "TRTHABER",
     "EKONOMIM",
+    "TRTHABER",
     "HABER7",
     "SABAH",
     "SOZCU",
@@ -25,6 +25,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Sterlinde pozisyonlar nötre dönerken baskı sürüyor",
+      "ozet": "İngiltere'de faiz artırımı beklentilerinin zayıflaması, sterlinin getiri avantajını kısmen kaybetmesine yol açabilir. Nuveen Makro Kredi Bölümü Başkanı Laura Cooper, bu görünüm karşısında geçen aydan itibaren İngiliz ...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/sterlinde-pozisyonlar-notre-donerken-baski-suruyor-haberi-938472",
+      "tarih": "2026-12-18T14:42:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "İran, Basra Körfezi'nde gemiden gemiye petrol aktarımı yapan tankerlerin daha sıkı takip edileceğini açıkladı",
       "ozet": "İran, \"usulsüz\" olarak nitelendirdiği gemiden gemiye ham petrol aktarımı faaliyetlerine katılan gemilerin daha sıkı istihbarat takibine alınacağını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-basra-korfezinde-gemiden-gemiye-petrol-aktarimi-yapan-tankerlerin-daha-siki-takip-edilecegini-acikladi-967081.html",
@@ -44,13 +51,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3686021-hurmuz-riski-ve-iran-ablukasi-navlunu-sisiriyor-goldmandan-2027-tahmini",
       "tarih": "2026-12-18T11:26:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Rusya Merkez Bankası faiz artırımını pas geçti",
-      "ozet": "Rusya'da fiyat baskıları yıl sonuna yaklaşılırken güçlenmeye devam ediyor. Planlananın üzerinde seyreden askeri harcamalar ve Ukrayna'nın petrol rafinerilerine yönelik insansız hava aracı saldırıları, enflasyon görünü...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/rusya-merkez-bankasi-faiz-artirimini-pas-gecti-haberi-938422",
-      "tarih": "2026-12-18T10:51:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrolde dengeler değişiyor! Goldman Sachs 2027'yi işaret etti",
