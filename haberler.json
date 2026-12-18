@@ -1,14 +1,16 @@
 {
-  "guncelleme": "2026-12-18T05:42:58.321Z",
+  "guncelleme": "2026-12-18T06:16:58.599Z",
   "kaynaklar": [
+    "YENISAFAK",
     "EKONOMIM",
-    "HABER7",
+    "STAR",
+    "AKSAM",
+    "AA",
     "SOZCU",
+    "HABER7",
     "DUNYA",
     "TRTHABER",
     "BIRGUN",
-    "YENISAFAK",
-    "AA",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -39,6 +41,48 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
+      "tarih": "2026-12-18T06:15:30.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "link": "https://www.ekonomim.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-haberi-938337",
+      "tarih": "2026-12-18T06:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Batman'da petrol başvurusu! 5 yıllık ruhsat çıktı",
+      "ozet": "TPAO'nun başvurusu üzerine, Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verildi.",
+      "link": "https://www.star.com.tr/ekonomi/batmanda-petrol-basvurusu-5-yillik-ruhsat-cikti-haber-2060728/",
+      "tarih": "2026-12-18T05:57:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Bir ilimizde petrol izi! Türk devine 5 yıl verildi",
+      "ozet": "Batman'da petrol arayışında yeni dönem başlıyor. MAPEG, Türkiye Petrolleri Anonim Ortaklığına (TPAO) kentteki 11 bin 702 hektarlık alanda petrol arama faaliyetleri yürütmesi için 5 yıllık ruhsat verdi.",
+      "link": "https://www.aksam.com.tr/ekonomi/bir-ilimizde-petrol-izi-turk-devine-5-yil-verildi/haber-1723515",
+      "tarih": "2026-12-18T05:57:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi/4163327",
+      "tarih": "2026-12-18T05:56:12.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Elektrikli araçlarda kaputun altına benzinli motor geliyor",
+      "ozet": "Elektrikli otomobillerin geleceğine ilişkin tartışmalar sürerken Renault-Geely ortaklığından yeni bir hamle geldi. Yeni ...",
+      "link": "https://www.sozcu.com.tr/elektrikli-araclarda-kaputun-altina-benzinli-motor-geliyor-p390621",
+      "tarih": "2026-12-18T05:51:25.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Petrol fiyatlarında sert yükseliş! Brent 90 dolar sınırına dayandı",
       "ozet": "Ortadoğu'da tanker saldırılarının artması ve jeopolitik risk priminin yükselmesi, petrol fiyatlarını yukarı taşıdı. Hafta başında dört ayın en düşük seviyelerini gören Brent petrol ve ABD ham petrolü, haftalık bazda y...",
@@ -110,13 +154,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Hürmüz'de artan saldırılarla petrolün yolu uzadı, faturası kabardı",
-      "ozet": "Hürmüz Boğazı ve çevresinde ticari gemilere yönelik son aylarda yoğunlaşan saldırılar, petrol tankerlerinin operasyonlarını zorlaştırırken sefer sürelerini uzattı, navlun ve güvenlik maliyetlerini artırdı.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/hurmuzde-artan-saldirilarla-petrolun-yolu-uzadi-faturasi-kabardi/4162280",
-      "tarih": "2026-12-17T08:09:10.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "2035'te benzinli ve dizel otomobil yasaklanacaktı: Yeni karar geldi",
       "ozet": "Avrupa Birliği'nin otomotiv sektöründe köklü değişikliklere yol açması beklenen 2035 yılı içten yanmalı motor yasağı planında yeni bir gelişme yaşandı. AB, benzinli ve dizel otomobil satışlarının tamamen sona erdirilm...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/2035te-benzinli-ve-dizel-otomobil-yasaklanacakti-yeni-karar-geldi-4883620",
@@ -129,13 +166,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
       "tarih": "2026-12-17T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında Hürmüz etkisi",
-      "ozet": "Hürmüz Boğazı'nda artan tanker saldırıları ve ABD petrol stoklarındaki beklenmedik düşüş, petrol fiyatlarını yukarı taşıdı. Brent petrolün varil fiyatı yüzde 2,26 artışla 88,13 dolara yükselirken, gözler arz güvenliği...",
-      "link": "https://www.birgun.net/haber/petrol-fiyatlarinda-hurmuz-etkisi-752504",
-      "tarih": "2026-12-17T06:48:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzinli ve dizel araç yasağı değişiyor: Yeni formül masada",
@@ -164,13 +194,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
       "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Hürmüz'de gerilim tırmandı: Petrol fiyatları hızla yükseldi",
-      "ozet": "Ortadoğu'da tankerlere yönelik saldırıların arz kesintisi endişelerini artırmasıyla Brent petrol 87,99 dolara, WTI 79,90...",
-      "link": "https://www.sozcu.com.tr/hurmuzde-gerilim-tirmandi-petrol-fiyatlari-hizla-yukseldi-p390300",
-      "tarih": "2026-12-17T05:24:52.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Savaş petrol devlerine yaradı: 9 ayda 281 milyar dolar kar",
