@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-18T10:53:04.866Z",
+  "guncelleme": "2026-12-18T11:48:18.414Z",
   "kaynaklar": [
     "EKONOMIM",
+    "HABER7",
     "SABAH",
     "DUNYA",
     "TRTHABER",
     "SOZCU",
     "CUMHURIYET",
-    "HABER7",
     "BIRGUN",
     "BLOOMBERGHT",
     "YENISAFAK",
@@ -26,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Özgür Hatipoğlu uyardı: Borsada defansif rotasyon başladı, Noel Baba rallisi hayal mi?",
+      "ozet": "NTM Global Advisory CEO'su Özgür Hatipoğlu, küresel piyasalarda doları destekleyen mevcut ortama rağmen majör para birimlerinde ve borsalarda kritik kırılmaların eşiğinde olunduğunu belirtti. Hatipoğlu; Japon yenindek...",
+      "link": "https://www.ekonomim.com/ekonomi/ozgur-hatipoglu-uyardi-borsada-defansif-rotasyon-basladi-noel-baba-rallisi-hayal-mi-haberi-938432",
+      "tarih": "2026-12-18T11:39:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Hürmüz riski ve İran ablukası navlunu şişiriyor! Goldman’dan 2027 tahmini!",
+      "ozet": "Goldman Sachs, çatışmalar sürerken petrol navlunlarının yüksek seviyelerde kalacağını, 2027’de ise filo uyumu ve yeni gemilerle tanker taşımacılığı maliyetlerinin kademeli gerileyeceğini tahmin etti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686021-hurmuz-riski-ve-iran-ablukasi-navlunu-sisiriyor-goldmandan-2027-tahmini",
+      "tarih": "2026-12-18T11:26:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Rusya Merkez Bankası faiz artırımını pas geçti",
       "ozet": "Rusya'da fiyat baskıları yıl sonuna yaklaşılırken güçlenmeye devam ediyor. Planlananın üzerinde seyreden askeri harcamalar ve Ukrayna'nın petrol rafinerilerine yönelik insansız hava aracı saldırıları, enflasyon görünü...",
@@ -69,25 +83,11 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrol arama faaliyetlerinde yeni hamle! TPAO'ya 5 yıllık ruhsat çıktı",
-      "ozet": "MAPEG, TPAO’nun 31 Temmuz tarihli başvurusu üzerine Batman’da 11 bin 702 hektarlık kara sahası için 5 yıl süreyle petrol arama ruhsatı verdi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3685930-petrol-arama-faaliyetlerinde-yeni-hamle-tpaoya-5-yillik-ruhsat-cikti",
-      "tarih": "2026-12-18T07:28:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "TPAO, Batman'da 5 yıl petrol arayacak",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü MAPEG, Türkiye Petrolleri Anonim Ortaklığına TPAO Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.trthaber.com/haber/ekonomi/tpao-batmanda-5-yil-petrol-arayacak-967048.html",
       "tarih": "2026-12-18T07:16:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Sokağa benzin, Filistinlilere hedef tahtası: Tel Aviv'de sokaklar yangın yeri!",
-      "ozet": "İsrail'de Eisenkot hükümetini protesto eden Netanyahu yanlıları çeşitli kentlerde yolları kapatıp Filistinlilere ait araçlara saldırdı; 10 kişi gözaltına alınırken Netanyahu cumartesi için yeni eylem çağrısı yaptı.",
-      "link": "https://www.haber7.com/dunya/haber/3685920-sokaga-benzin-filistinlilere-hedef-tahtasi-tel-avivde-sokaklar-yangin-yeri",
-      "tarih": "2026-12-18T07:05:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrol fiyatlarında sınırlı düşüş: Brent 89,39 dolara geriledi",
