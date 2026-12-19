@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-19T05:18:59.998Z",
+  "guncelleme": "2026-12-19T06:13:42.980Z",
   "kaynaklar": [
-    "DUNYA",
     "EKONOMIM",
-    "CUMHURIYET",
+    "DUNYA",
     "BIRGUN",
+    "SOZCU",
+    "CUMHURIYET",
     "YENISAFAK"
   ],
   "beklenti": {
@@ -21,6 +22,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıta zam veya indirim var mı? 19 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "19 Aralık 2026 itibarıyla araç sahipleri, petrol fiyatları ve döviz kurundaki değişimlerin akaryakıt tabelalarına yansıyıp yansımadığını takip ediyor. Benzin, motorin ve LPG fiyatlarında son durum merak edilirken, göz...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-veya-indirim-var-mi-19-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938521",
+      "tarih": "2026-12-19T05:49:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Doğal gazda serbest tüketici sınırı değişmedi",
       "ozet": "EPDK, doğal gaz piyasasında konut aboneleri için yıllık 75 bin standart metreküp olarak uygulanan serbest tüketici sınırının korunmasına karar verdi. Karar, 1 Ocak 2027'de yürürlüğe girecek.",
       "link": "https://www.dunya.com/enerji/dogal-gazda-serbest-tuketici-siniri-degismedi-haberi-851529",
@@ -33,6 +41,13 @@
       "link": "https://www.ekonomim.com/gundem/romanya-aciklarinda-saldiriya-ugrayan-tankerin-turk-kaptani-kayip-video-haberi-938514",
       "tarih": "2026-12-19T04:42:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK'den yan hizmet ödemelerine yeni düzenleme Resmi Gazete'de",
+      "ozet": "EPDK, Elektrik Piyasası Yan Hizmetler Yönetmeliği’nde değişikliğe gitti. Toplayıcılara talep tarafı katılımı hizmeti kapsamında yapılacak ödemelerin hesaplanma yöntemi yeniden düzenlenirken geçici maddede yer alan uyg...",
+      "link": "https://www.birgun.net/haber/epdk-den-yan-hizmet-odemelerine-yeni-duzenleme-resmi-gazete-de-752885",
+      "tarih": "2026-12-19T04:25:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "JPMorgan'dan 2027 tahmini: Dolar ve euro eşitlenebilir, petrol fiyatları düşebilir",
@@ -49,18 +64,11 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Borsa İstanbul haftayı yükselişle kapattı: BIST 100 yeniden 11 bin puanın üzerinde",
-      "ozet": "Borsa İstanbul'da haftanın son işlem gününde alıcılı bir seyir izlendi. BIST 100 endeksi yüzde 1,09 yükselerek 11.009,96 puana ulaştı. Kimya petrol plastik sektörü getirisiyle öne çıkarken, analistler gelecek hafta iç...",
-      "link": "https://www.dunya.com/finans/borsa/borsa-istanbul-haftayi-yukselisle-kapatti-bist-100-yeniden-11-bin-puanin-uzerinde-haberi-851510",
-      "tarih": "2026-12-18T15:45:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Sterlinde pozisyonlar nötre dönerken baskı sürüyor",
-      "ozet": "İngiltere'de faiz artırımı beklentilerinin zayıflaması, sterlinin getiri avantajını kısmen kaybetmesine yol açabilir. Nuveen Makro Kredi Bölümü Başkanı Laura Cooper, bu görünüm karşısında geçen aydan itibaren İngiliz ...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/sterlinde-pozisyonlar-notre-donerken-baski-suruyor-haberi-938472",
-      "tarih": "2026-12-18T14:42:00.000Z",
-      "kaynak": "EKONOMIM"
+      "baslik": "Elektrik faturasının alt satırındaki rakama dikkat: Sınırı aşanlar zamlı tarifeye geçecek",
+      "ozet": "EPDK’nın 2027 yılı için yıllık elektrik tüketim sınırını 3 bin kilovatsaate çekmesiyle 6,5 milyon abone devlet desteğini...",
+      "link": "https://www.sozcu.com.tr/elektrik-faturasinin-alt-satirindaki-rakama-dikkat-siniri-asanlar-zamli-tarifeye-gececek-p390717",
+      "tarih": "2026-12-18T08:50:28.000Z",
+      "kaynak": "SOZCU"
     },
     {
       "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
@@ -85,10 +93,24 @@
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığın...",
+      "link": "https://www.sozcu.com.tr/tpao-ya-batman-da-5-yillik-petrol-arama-ruhsati-verildi-p390636",
+      "tarih": "2026-12-18T06:23:25.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Elektrikli araçlarda kaputun altına benzinli motor geliyor",
+      "ozet": "Elektrikli otomobillerin geleceğine ilişkin tartışmalar sürerken Renault-Geely ortaklığından yeni bir hamle geldi. Yeni ...",
+      "link": "https://www.sozcu.com.tr/elektrikli-araclarda-kaputun-altina-benzinli-motor-geliyor-p390621",
+      "tarih": "2026-12-18T05:51:25.000Z",
+      "kaynak": "SOZCU"
     },
     {
       "baslik": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
