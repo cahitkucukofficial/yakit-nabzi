@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-19T16:21:09.699Z",
+  "guncelleme": "2026-12-19T17:13:53.792Z",
   "kaynaklar": [
-    "BLOOMBERGHT",
-    "AKSAM",
-    "HABER7",
-    "BIRGUN",
     "TRTHABER",
+    "HABER7",
+    "BLOOMBERGHT",
+    "BIRGUN",
     "SABAH",
     "YENISAFAK",
     "AA",
@@ -45,18 +44,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
+      "tarih": "2026-12-19T16:52:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "İran son dakika duyurdu! Hürmüz'de peş peşe patlamalar",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldiğini açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
+      "tarih": "2026-12-19T16:40:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
       "ozet": "Irak, ABD'li petrol şirketlerini geniş ham petrol sahalarına yeniden çekmek amacıyla kârlı yeni sözleşmeler teklif ederken, liderler bu hamlenin gelirleri artıracağını ve Hürmüz Boğazı'nı baypas edecek boru hatlarının...",
       "link": "https://www.bloomberght.com/irak-abdli-petrol-sirketlerine-yeni-sozlesmeler-sunuyor-3798321",
       "tarih": "2026-12-19T15:23:32.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Batman Petrolspor evinde Antalyaspor'u yendi",
-      "ozet": "Batman Petrolspor, Trendyol 1. Lig'in 19. hafta mücadelesinde sahasında karşı karşıya geldiği Antalyaspor'u 3-2 mağlup etti.",
-      "link": "https://www.aksam.com.tr/spor/batman-petrolspor-evinde-antalyasporu-yendi/haber-1723826",
-      "tarih": "2026-12-19T14:20:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "1. Lig'de nefes kesen maç! 90+1'de gelen gol üçüncülüğe taşıdı",
