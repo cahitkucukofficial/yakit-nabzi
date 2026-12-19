@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T08:59:30.934Z",
+  "guncelleme": "2026-12-19T09:30:22.263Z",
   "kaynaklar": [
     "TRTHABER",
     "HABER7",
@@ -8,6 +8,7 @@
     "BIRGUN",
     "YENISAFAK",
     "EKONOMIM",
+    "AA",
     "SOZCU",
     "CUMHURIYET"
   ],
@@ -58,6 +59,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
+      "tarih": "2026-12-19T09:04:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda \"izinsiz güzergahı\" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
@@ -122,6 +130,13 @@
       "kaynak": "HABER7"
     },
     {
+      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
+      "tarih": "2026-12-19T07:08:11.000Z",
+      "kaynak": "AA"
+    },
+    {
       "baslik": "Motorine zam için tarih verildi",
       "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt tabelalarına yeni bir artış olarak yansımaya hazırlanıyor. Motorin grubunda...",
       "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
@@ -157,13 +172,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Romanya açıklarında saldırıya uğrayan tankerin Türk kaptanı kayıp (Video)",
-      "ozet": "Romanyalı yetkililer, Ukrayna'nın İzmail Limanı'na doğru ilerleyen Panama bayraklı \"ORIS SOFI\" petrol tankerine düzenlenen insansız hava aracı (İHA) saldırısı sonucu gemide yangın çıktığını, 14 kişilik mürettebattan 1...",
-      "link": "https://www.ekonomim.com/gundem/romanya-aciklarinda-saldiriya-ugrayan-tankerin-turk-kaptani-kayip-video-haberi-938514",
-      "tarih": "2026-12-19T04:42:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "EPDK'den yan hizmet ödemelerine yeni düzenleme Resmi Gazete'de",
       "ozet": "EPDK, Elektrik Piyasası Yan Hizmetler Yönetmeliği’nde değişikliğe gitti. Toplayıcılara talep tarafı katılımı hizmeti kapsamında yapılacak ödemelerin hesaplanma yöntemi yeniden düzenlenirken geçici maddede yer alan uyg...",
       "link": "https://www.birgun.net/haber/epdk-den-yan-hizmet-odemelerine-yeni-duzenleme-resmi-gazete-de-752885",
@@ -185,13 +193,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrol fiyatlarında sınırlı düşüş: Brent 89,39 dolara geriledi",
-      "ozet": "Ortadoğu'da tanker saldırılarının artması Hürmüz Boğazı'ndaki sevkiyata ilişkin endişeleri artırırken arz kesintisi riskinin sınırlı kalması petrol fiyatlarını baskılıyor. Brent petrolün varil fiyatı yüzde 0,3 düşüşle...",
-      "link": "https://www.birgun.net/haber/petrol-fiyatlarinda-sinirli-dusus-brent-89-39-dolara-geriledi-752732",
-      "tarih": "2026-12-18T07:03:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
@@ -211,13 +212,6 @@
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
-      "ozet": "MAPEG, TPAO'ya Batman'da 11 bin 702 hektarlık alanda petrol araması için 5 yıllık ruhsat verdi. Karar Resmi Gazete'de yayımlandı.",
-      "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-tpao-ya-batman-da-petrol-aramasi-icin-5-yillik-ruhsat-752721",
-      "tarih": "2026-12-18T05:50:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
