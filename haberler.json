@@ -1,16 +1,47 @@
 {
-  "guncelleme": "2026-12-19T07:09:07.432Z",
+  "guncelleme": "2026-12-19T08:04:16.708Z",
   "kaynaklar": [
-    "SOZCU",
-    "EKONOMIM",
-    "CUMHURIYET",
+    "SABAH",
     "DUNYA",
+    "YENISAFAK",
+    "EKONOMIM",
+    "HABER7",
+    "SOZCU",
     "BIRGUN",
-    "YENISAFAK"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 3.15,
+      "tarih": "2026-12-22",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 3,
+      "tarihAdaylari": [
+        "2026-12-22"
+      ],
+      "dogrulayanKaynakSayisi": 3,
+      "kaynaklar": [
+        {
+          "kaynak": "DUNYA",
+          "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
+          "tarih": "2026-12-22"
+        },
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tabelalar-degisecek-iste-yeni-zamli-fiyatlar-haberi-938536",
+          "tarih": "2026-12-22"
+        },
+        {
+          "kaynak": "BIRGUN",
+          "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901",
+          "tarih": "2026-12-22"
+        }
+      ],
+      "kaynakBaslik": "Motorine büyük zam! 90 lirayı aşacak",
+      "kaynak": "DUNYA",
+      "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545"
     },
     "benzin": {
       "expected": false
@@ -19,22 +50,63 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "artis",
-      "baslik": "Motorine zam için tarih verildi",
-      "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-19T06:53:17.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/epdkdan-dogal-gaz-karari-konutlarda-serbest-tuketici-siniri-degismedi-7725193",
+      "tarih": "2026-12-19T07:53:51.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Motorine büyük zam! 90 lirayı aşacak",
+      "ozet": "Motorinin litre fiyatına 22 Aralık 2026 Salı gününden itibaren geçerli olmak üzere 3 lira 15 kuruş zam yapılması bekleniyor. Artışın gerçekleşmesi halinde motorinin litresi Ankara ve İzmir'de 90 lirayı, bazı doğu ille...",
+      "link": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
+      "tarih": "2026-12-19T07:27:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Depoyu doldurmak için acele edin: Motorine dev zam geliyor",
+      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt istasyonlarındaki satış fiyatlarına yeni bir artış olarak yansımaya hazırlanıyor. Motorinin litresine yapılması planlanan 3,19 liralık zammın 22 Aralık Salı gününden itibar...",
+      "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
+      "tarih": "2026-12-19T07:16:29.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://www.ekonomim.com/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi-haberi-938538",
+      "tarih": "2026-12-19T07:15:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Motorine zam geliyor: Tabelalar değişecek! İşte yeni zamlı fiyatlar",
+      "ozet": "Akaryakıt fiyatlarında yeni bir artış bekleniyor. Petrol fiyatlarındaki hareketliliğin pompa fiyatlarına yansımasıyla motorinin litre fiyatına 3,19 lira zam yapılması planlanıyor. Artışın 22 Aralık Salı gününden itiba...",
+      "link": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tabelalar-degisecek-iste-yeni-zamli-fiyatlar-haberi-938536",
+      "tarih": "2026-12-19T07:14:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686220-epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi",
+      "tarih": "2026-12-19T07:14:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Motorine zam için tarih verildi",
       "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt tabelalarına yeni bir artış olarak yansımaya hazırlanıyor. Motorin grubunda...",
       "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
       "tarih": "2026-12-19T06:53:17.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıta yeni zam: Motorinin litresi 90 lirayı aşacak",
+      "ozet": "Akaryakıtta indirim beklentisi ÖTV artışıyla boşa çıkarken motorine yeni zam yolda. Salı gününden itibaren geçerli olması beklenen 3 lira 15 kuruşluk artışla motorinin litre fiyatının 90 lirayı aşacağı öngörülüyor. Kü...",
+      "link": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901",
+      "tarih": "2026-12-19T06:46:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "ABD'den İran'a yeni yaptırım paketi: Türk şirketleri de listede",
@@ -77,20 +149,6 @@
       "link": "https://www.birgun.net/haber/epdk-den-yan-hizmet-odemelerine-yeni-duzenleme-resmi-gazete-de-752885",
       "tarih": "2026-12-19T04:25:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "JPMorgan'dan 2027 tahmini: Dolar ve euro eşitlenebilir, petrol fiyatları düşebilir",
-      "ozet": "JPMorgan Asset Management, 2027 yılında küresel piyasaları etkileyebilecek gelişmelere ilişkin beklentilerini açıkladı. Bankaya göre petrolün varil fiyatı 60 doların altına gerileyebilir, dolar ile euro yeniden eşitle...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/jpmorgandan-2027-tahmini-dolar-ve-euro-esitlenebilir-petrol-fiyatlari-dusebilir-haberi-938496",
-      "tarih": "2026-12-18T19:58:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Fitch'ten Orta Doğu ekonomileri için dikkat çeken tahmin: Petrol fiyatları düşerken büyüme artacak",
-      "ozet": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, ABD-İran Savaşı'nda 2027 yılında gerilimin azalacağı varsayımına dayanan temel senaryosunda, bu gelişmenin Orta Doğu'da ekonomik büyümeyi desteklemesini bekliy...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/fitchten-orta-dogu-ekonomileri-icin-dikkat-ceken-tahmin-petrol-fiyatlari-duserken-buyume-artacak-haberi-938490",
-      "tarih": "2026-12-18T18:22:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Elektrik faturasının alt satırındaki rakama dikkat: Sınırı aşanlar zamlı tarifeye geçecek",
@@ -237,13 +295,6 @@
       "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
       "tarih": "2026-12-11T09:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolde sert gerileme: Fiyatlar 5 ayın en düşüğünde",
-      "ozet": "Batı Asya'daki jeopolitik gelişmelerin ardından Brent petrolün varil fiyatı sert düşüş kaydetti. ABD'den gelen İran savaşını sınırlandırma hamlesi ve İsrail'deki iktidar değişimi fiyatlar üzerindeki risk primini azalt...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrolde-sert-gerileme-fiyatlar-5-ayin-en-dusugunde-2564013",
-      "tarih": "2026-12-11T09:00:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
