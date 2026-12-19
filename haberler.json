@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-19T17:16:22.785Z",
+  "guncelleme": "2026-12-19T18:11:34.939Z",
   "kaynaklar": [
+    "DUNYA",
+    "HABER7",
     "AKSAM",
     "TRTHABER",
-    "HABER7",
     "BLOOMBERGHT",
     "BIRGUN",
     "SABAH",
@@ -45,6 +46,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil",
+      "ozet": "Irak, petrol üretimini iki katından fazla artırmak için ABD'li enerji devlerini yeniden ülkeye çekmeye hazırlanıyor. ExxonMobil ve Chevron ile görüşmeler hız kazanırken, Bağdat yönetimi elde edilecek gelirle Hürmüz Bo...",
+      "link": "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
+      "tarih": "2026-12-19T17:51:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İran son dakika duyurdu! Hürmüz'de peş peşe patlamalar",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldiğini açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
+      "tarih": "2026-12-19T17:51:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Hürmüz'de gerilim tırmanıyor! Petrol transferi yapan iki tankerde patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.aksam.com.tr/dunya/hurmuzde-gerilim-tirmnaniyor-petrol-transferi-yapan-iki-tankerde-patlama/haber-1723851",
@@ -57,13 +72,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
       "tarih": "2026-12-19T16:52:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "İran son dakika duyurdu! Hürmüz'de peş peşe patlamalar",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldiğini açıkladı.",
-      "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
-      "tarih": "2026-12-19T16:40:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
