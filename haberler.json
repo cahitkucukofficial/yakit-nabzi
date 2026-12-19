@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-19T11:45:14.369Z",
+  "guncelleme": "2026-12-19T12:40:20.634Z",
   "kaynaklar": [
     "TRTHABER",
     "HABER7",
@@ -7,7 +7,6 @@
     "DUNYA",
     "BIRGUN",
     "YENISAFAK",
-    "EKONOMIM",
     "AA",
     "SOZCU",
     "CUMHURIYET"
@@ -19,11 +18,11 @@
       "amount": 3.15,
       "tarih": "2026-12-22",
       "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 4,
+      "tarihDogrulayanSayisi": 3,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 4,
+      "dogrulayanKaynakSayisi": 3,
       "kaynaklar": [
         {
           "kaynak": "HABER7",
@@ -33,11 +32,6 @@
         {
           "kaynak": "DUNYA",
           "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tabelalar-degisecek-iste-yeni-zamli-fiyatlar-haberi-938536",
           "tarih": "2026-12-22"
         },
         {
@@ -111,27 +105,6 @@
     {
       "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-      "link": "https://www.ekonomim.com/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi-haberi-938538",
-      "tarih": "2026-12-19T07:15:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Motorine zam geliyor: Tabelalar değişecek! İşte yeni zamlı fiyatlar",
-      "ozet": "Akaryakıt fiyatlarında yeni bir artış bekleniyor. Petrol fiyatlarındaki hareketliliğin pompa fiyatlarına yansımasıyla motorinin litre fiyatına 3,19 lira zam yapılması planlanıyor. Artışın 22 Aralık Salı gününden itiba...",
-      "link": "https://www.ekonomim.com/ekonomi/motorine-zam-geliyor-tabelalar-degisecek-iste-yeni-zamli-fiyatlar-haberi-938536",
-      "tarih": "2026-12-19T07:14:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686220-epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi",
-      "tarih": "2026-12-19T07:14:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
       "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
       "tarih": "2026-12-19T07:08:11.000Z",
       "kaynak": "AA"
@@ -184,13 +157,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
       "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığın...",
-      "link": "https://www.sozcu.com.tr/tpao-ya-batman-da-5-yillik-petrol-arama-ruhsati-verildi-p390636",
-      "tarih": "2026-12-18T06:23:25.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
