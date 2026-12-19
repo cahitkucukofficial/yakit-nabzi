@@ -1,10 +1,9 @@
 {
-  "guncelleme": "2026-12-19T19:06:45.034Z",
+  "guncelleme": "2026-12-19T20:01:54.161Z",
   "kaynaklar": [
-    "EKONOMIM",
     "DUNYA",
+    "EKONOMIM",
     "HABER7",
-    "AKSAM",
     "TRTHABER",
     "BLOOMBERGHT",
     "BIRGUN",
@@ -47,6 +46,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz Boğazı'nda iki petrol tankerinde daha patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi gerçekleştiren iki tankerde daha patlama yaşandığını duyurdu. Böylece bugün bölgede patlama meydana gelen tanker sayısı 4'e çıktı.",
+      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-iki-petrol-tankerinde-daha-patlama-haberi-851582",
+      "tarih": "2026-12-19T19:03:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Irak, ABD'li enerji devlerini geri çağırıyor: Yüklü teklifler masada",
       "ozet": "Irak yönetimi, petrol üretimini iki katından fazla artırarak 2030'lu yılların başında günlük 10 milyon varil seviyesine ulaştırmak amacıyla ABD'li enerji şirketlerine yönelik yeni bir yatırım hamlesi başlattı. Irak'ta...",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/irak-abdli-enerji-devlerini-geri-cagiriyor-yuklu-teklifler-masada-haberi-938632",
@@ -66,13 +72,6 @@
       "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
       "tarih": "2026-12-19T17:51:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Hürmüz'de gerilim tırmanıyor! Petrol transferi yapan iki tankerde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzde-gerilim-tirmnaniyor-petrol-transferi-yapan-iki-tankerde-patlama/haber-1723851",
-      "tarih": "2026-12-19T17:16:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
