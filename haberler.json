@@ -1,13 +1,14 @@
 {
-  "guncelleme": "2026-12-19T08:04:16.708Z",
+  "guncelleme": "2026-12-19T08:59:30.934Z",
   "kaynaklar": [
+    "TRTHABER",
+    "HABER7",
     "SABAH",
     "DUNYA",
+    "BIRGUN",
     "YENISAFAK",
     "EKONOMIM",
-    "HABER7",
     "SOZCU",
-    "BIRGUN",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -17,12 +18,17 @@
       "amount": 3.15,
       "tarih": "2026-12-22",
       "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
+      "tarihDogrulayanSayisi": 4,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 3,
+      "dogrulayanKaynakSayisi": 4,
       "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
+          "tarih": "2026-12-22"
+        },
         {
           "kaynak": "DUNYA",
           "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
@@ -39,9 +45,9 @@
           "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Motorine büyük zam! 90 lirayı aşacak",
-      "kaynak": "DUNYA",
-      "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545"
+      "kaynakBaslik": "Araç sahipleri dikkat! Motorine zam geliyor",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor"
     },
     "benzin": {
       "expected": false
@@ -52,6 +58,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda \"izinsiz güzergahı\" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html",
+      "tarih": "2026-12-19T08:45:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Araç sahipleri dikkat! Motorine zam geliyor",
+      "ozet": "Motorinin litre fiyatına 22 Aralık 2026 Salı gününden itibaren geçerli olmak üzere 3 lira 15 kuruş zam yapılması bekleniyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
+      "tarih": "2026-12-19T08:20:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.Devamı için tıklayınız",
@@ -65,6 +85,13 @@
       "link": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
       "tarih": "2026-12-19T07:27:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Resmi Gazete'de yayımlandı: Konutlarda doğalgaz serbest tüketici sınırı hakkında karar",
+      "ozet": "EPDK, konut tüketicileri için doğalgaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu. 1 Ocak 2027'de yürürlüğe girecek olan bu kararın yanı sıra Opet ve Akpet'e ait bazı ilet...",
+      "link": "https://www.birgun.net/haber/resmi-gazete-de-yayimlandi-konutlarda-dogalgaz-serbest-tuketici-siniri-hakkinda-karar-752913",
+      "tarih": "2026-12-19T07:23:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Depoyu doldurmak için acele edin: Motorine dev zam geliyor",
@@ -130,13 +157,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Doğal gazda serbest tüketici sınırı değişmedi",
-      "ozet": "EPDK, doğal gaz piyasasında konut aboneleri için yıllık 75 bin standart metreküp olarak uygulanan serbest tüketici sınırının korunmasına karar verdi. Karar, 1 Ocak 2027'de yürürlüğe girecek.",
-      "link": "https://www.dunya.com/enerji/dogal-gazda-serbest-tuketici-siniri-degismedi-haberi-851529",
-      "tarih": "2026-12-19T05:11:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Romanya açıklarında saldırıya uğrayan tankerin Türk kaptanı kayıp (Video)",
       "ozet": "Romanyalı yetkililer, Ukrayna'nın İzmail Limanı'na doğru ilerleyen Panama bayraklı \"ORIS SOFI\" petrol tankerine düzenlenen insansız hava aracı (İHA) saldırısı sonucu gemide yangın çıktığını, 14 kişilik mürettebattan 1...",
       "link": "https://www.ekonomim.com/gundem/romanya-aciklarinda-saldiriya-ugrayan-tankerin-turk-kaptani-kayip-video-haberi-938514",
@@ -191,13 +211,6 @@
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Elektrikli araçlarda kaputun altına benzinli motor geliyor",
-      "ozet": "Elektrikli otomobillerin geleceğine ilişkin tartışmalar sürerken Renault-Geely ortaklığından yeni bir hamle geldi. Yeni ...",
-      "link": "https://www.sozcu.com.tr/elektrikli-araclarda-kaputun-altina-benzinli-motor-geliyor-p390621",
-      "tarih": "2026-12-18T05:51:25.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
@@ -288,13 +301,6 @@
       "ozet": "Uluslararası Enerji Ajansı, Ortadoğu ve Rusya'da enerji altyapısına yönelik saldırıların artmasıyla küresel petrol arzının kasım ayında günlük 2 milyon 280 bin varil azalarak 103 milyon 140 bin varile gerilediğini bil...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-ve-rusya-daki-saldirilar-uretimi-vurdu-kuresel-petrol-arzi-103-milyon-varile-indi-2564017",
       "tarih": "2026-12-11T10:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol fiyatları ağustostan bu yana en düşük seviyede: Varil fiyatı 85,89 dolara geriledi",
-      "ozet": "ABD Temsilciler Meclisi'nin İran saldırılarını sınırlandıran kararı onaylaması ve İsrail'de Binyamin Netanyahu hükümetinin sona ermesiyle jeopolitik risk primi geriledi. Brent petrolün varil fiyatı yaklaşık yüzde 4,75...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/brent-petrol-fiyatlari-agustostan-bu-yana-en-dusuk-seviyede-varil-fiyati-85-89-dolara-geriledi-2564012",
-      "tarih": "2026-12-11T09:46:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
