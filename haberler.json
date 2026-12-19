@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-19T12:40:20.634Z",
+  "guncelleme": "2026-12-19T13:35:29.515Z",
   "kaynaklar": [
-    "TRTHABER",
     "HABER7",
-    "SABAH",
-    "DUNYA",
     "BIRGUN",
+    "TRTHABER",
+    "SABAH",
     "YENISAFAK",
     "AA",
     "SOZCU",
@@ -17,32 +16,22 @@
       "direction": "artis",
       "amount": 3.15,
       "tarih": "2026-12-22",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 3,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "DUNYA",
-          "kaynakLink": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
-          "tarih": "2026-12-22"
-        },
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901",
           "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Araç sahipleri dikkat! Motorine zam geliyor",
-      "kaynak": "HABER7",
-      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor"
+      "kaynakBaslik": "Akaryakıta yeni zam: Motorinin litresi 90 lirayı aşacak",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901"
     },
     "benzin": {
       "expected": false
@@ -53,6 +42,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "1. Lig'de nefes kesen maç! 90+1'de gelen gol üçüncülüğe taşıdı",
+      "ozet": "Trendyol 1. Lig'in 19. haftasında Batman Petrolspor, sahasında Antalyaspor'u 90+1'de attığı golle 3-2 mağlup etti ve maç fazlasıyla üçüncü sıraya yerleşti.",
+      "link": "https://spor.haber7.com/birinci-lig/haber/3686338-1-ligde-nefes-kesen-mac-901de-gelen-gol-ucunculuge-tasidi",
+      "tarih": "2026-12-19T13:29:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Batman Petrolspor son dakikada üç puanı aldı",
+      "ozet": "1. Lig'in 19. haftasında Batman Petrolspor, sahasında Antalyaspor'u 3-2 mağlup ederek zirve takibini sürdürdü.",
+      "link": "https://www.birgun.net/haber/batman-petrolspor-son-dakikada-uc-puani-aldi-752984",
+      "tarih": "2026-12-19T12:34:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
@@ -68,25 +71,11 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Araç sahipleri dikkat! Motorine zam geliyor",
-      "ozet": "Motorinin litre fiyatına 22 Aralık 2026 Salı gününden itibaren geçerli olmak üzere 3 lira 15 kuruş zam yapılması bekleniyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
-      "tarih": "2026-12-19T08:20:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "EPDK'dan doğal gaz kararı! Konutlarda serbest tüketici sınırı değişmedi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.Devamı için tıklayınız",
       "link": "https://www.sabah.com.tr/ekonomi/epdkdan-dogal-gaz-karari-konutlarda-serbest-tuketici-siniri-degismedi-7725193",
       "tarih": "2026-12-19T07:53:51.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Motorine büyük zam! 90 lirayı aşacak",
-      "ozet": "Motorinin litre fiyatına 22 Aralık 2026 Salı gününden itibaren geçerli olmak üzere 3 lira 15 kuruş zam yapılması bekleniyor. Artışın gerçekleşmesi halinde motorinin litresi Ankara ve İzmir'de 90 lirayı, bazı doğu ille...",
-      "link": "https://www.dunya.com/ekonomi/motorine-buyuk-zam-90-lirayi-asacak-haberi-851545",
-      "tarih": "2026-12-19T07:27:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı: Konutlarda doğalgaz serbest tüketici sınırı hakkında karar",
