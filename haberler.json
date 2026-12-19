@@ -1,10 +1,8 @@
 {
-  "guncelleme": "2026-12-19T04:23:23.926Z",
+  "guncelleme": "2026-12-19T05:18:59.998Z",
   "kaynaklar": [
-    "AKSAM",
-    "EKONOMIM",
     "DUNYA",
-    "SOZCU",
+    "EKONOMIM",
     "CUMHURIYET",
     "BIRGUN",
     "YENISAFAK"
@@ -23,11 +21,18 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "Karadeniz'de petrol tankerine İHA saldırısı: Türk kaptandan haber alınamıyor",
-      "ozet": "Ukrayna'nın İzmail Limanı'na doğru ilerleyen Panama bayraklı 'ORIS SOFI' petrol tankerine düzenlenen İHA saldırısının ardından gemide yangın çıktı. 14 kişilik mürettebattan 13'ü kurtarılırken, kayıp Türk kaptanı arama...",
-      "link": "https://www.aksam.com.tr/guncel/karadenizde-petrol-tankerine-iha-saldirisi-turk-kaptandan--alinamiyor/haber-1723695",
-      "tarih": "2026-12-18T22:47:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Doğal gazda serbest tüketici sınırı değişmedi",
+      "ozet": "EPDK, doğal gaz piyasasında konut aboneleri için yıllık 75 bin standart metreküp olarak uygulanan serbest tüketici sınırının korunmasına karar verdi. Karar, 1 Ocak 2027'de yürürlüğe girecek.",
+      "link": "https://www.dunya.com/enerji/dogal-gazda-serbest-tuketici-siniri-degismedi-haberi-851529",
+      "tarih": "2026-12-19T05:11:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Romanya açıklarında saldırıya uğrayan tankerin Türk kaptanı kayıp (Video)",
+      "ozet": "Romanyalı yetkililer, Ukrayna'nın İzmail Limanı'na doğru ilerleyen Panama bayraklı \"ORIS SOFI\" petrol tankerine düzenlenen insansız hava aracı (İHA) saldırısı sonucu gemide yangın çıktığını, 14 kişilik mürettebattan 1...",
+      "link": "https://www.ekonomim.com/gundem/romanya-aciklarinda-saldiriya-ugrayan-tankerin-turk-kaptani-kayip-video-haberi-938514",
+      "tarih": "2026-12-19T04:42:00.000Z",
+      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "JPMorgan'dan 2027 tahmini: Dolar ve euro eşitlenebilir, petrol fiyatları düşebilir",
@@ -58,13 +63,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Elektrik faturasının alt satırındaki rakama dikkat: Sınırı aşanlar zamlı tarifeye geçecek",
-      "ozet": "EPDK’nın 2027 yılı için yıllık elektrik tüketim sınırını 3 bin kilovatsaate çekmesiyle 6,5 milyon abone devlet desteğini...",
-      "link": "https://www.sozcu.com.tr/elektrik-faturasinin-alt-satirindaki-rakama-dikkat-siniri-asanlar-zamli-tarifeye-gececek-p390717",
-      "tarih": "2026-12-18T08:50:28.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
       "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
@@ -87,24 +85,10 @@
     },
     {
       "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığın...",
-      "link": "https://www.sozcu.com.tr/tpao-ya-batman-da-5-yillik-petrol-arama-ruhsati-verildi-p390636",
-      "tarih": "2026-12-18T06:23:25.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "TPAO'ya Batman'da 5 yıllık petrol arama ruhsatı verildi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı Maden ve Petrol İşleri Genel Müdürlüğü (MAPEG), Türkiye Petrolleri Anonim Ortaklığına (TPAO) Batman'da 11 bin 702 hektarlık saha için 5 yıl süreyle petrol arama ruhsatı verdi.",
       "link": "https://www.yenisafak.com/ekonomi/tpaoya-batmanda-5-yillik-petrol-arama-ruhsati-verildi-4883853",
       "tarih": "2026-12-18T06:15:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Elektrikli araçlarda kaputun altına benzinli motor geliyor",
-      "ozet": "Elektrikli otomobillerin geleceğine ilişkin tartışmalar sürerken Renault-Geely ortaklığından yeni bir hamle geldi. Yeni ...",
-      "link": "https://www.sozcu.com.tr/elektrikli-araclarda-kaputun-altina-benzinli-motor-geliyor-p390621",
-      "tarih": "2026-12-18T05:51:25.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Resmi Gazete yayımladı: TPAO'ya Batman'da petrol araması için 5 yıllık ruhsat",
@@ -112,13 +96,6 @@
       "link": "https://www.birgun.net/haber/resmi-gazete-yayimladi-tpao-ya-batman-da-petrol-aramasi-icin-5-yillik-ruhsat-752721",
       "tarih": "2026-12-18T05:50:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Piyasalar diken üstünde: Altın düştü, petrol uçtu",
-      "ozet": "Küresel piyasalarda hareketlilik sürüyor. Haftanın son işlem gününde FED'den gelen sıkılaşma sinyalleri altın fiyatların...",
-      "link": "https://www.sozcu.com.tr/piyasalar-diken-ustunde-altin-dustu-petrol-uctu-p390590",
-      "tarih": "2026-12-18T04:37:07.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
