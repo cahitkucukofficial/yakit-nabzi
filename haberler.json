@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-19T06:13:42.980Z",
+  "guncelleme": "2026-12-19T07:09:07.432Z",
   "kaynaklar": [
+    "SOZCU",
     "EKONOMIM",
+    "CUMHURIYET",
     "DUNYA",
     "BIRGUN",
-    "SOZCU",
-    "CUMHURIYET",
     "YENISAFAK"
   ],
   "beklenti": {
@@ -19,8 +19,37 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Motorine zam için tarih verildi",
+      "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-19T06:53:17.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Motorine zam için tarih verildi",
+      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt tabelalarına yeni bir artış olarak yansımaya hazırlanıyor. Motorin grubunda...",
+      "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
+      "tarih": "2026-12-19T06:53:17.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "ABD'den İran'a yeni yaptırım paketi: Türk şirketleri de listede",
+      "ozet": "ABD yönetimi, İran'ın petrol ve petrokimya ürünleri ticaretinden elde ettiği gelirleri hedef alan yeni bir yaptırım paketi açıkladı. Türkiye, Hindistan ve Pakistan merkezli kuruluşların da yer aldığı yaptırım listesi ...",
+      "link": "https://www.ekonomim.com/ekonomi/abdden-irana-yeni-yaptirim-paketi-turk-sirketleri-de-listede-haberi-938529",
+      "tarih": "2026-12-19T06:36:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
+      "tarih": "2026-12-19T06:36:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Akaryakıta zam veya indirim var mı? 19 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "19 Aralık 2026 itibarıyla araç sahipleri, petrol fiyatları ve döviz kurundaki değişimlerin akaryakıt tabelalarına yansıyıp yansımadığını takip ediyor. Benzin, motorin ve LPG fiyatlarında son durum merak edilirken, göz...",
