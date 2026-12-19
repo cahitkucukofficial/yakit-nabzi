@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-19T13:35:29.515Z",
+  "guncelleme": "2026-12-19T14:30:43.708Z",
   "kaynaklar": [
+    "AKSAM",
     "HABER7",
     "BIRGUN",
     "TRTHABER",
@@ -42,6 +43,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Batman Petrolspor evinde Antalyaspor'u yendi",
+      "ozet": "Batman Petrolspor, Trendyol 1. Lig'in 19. hafta mücadelesinde sahasında karşı karşıya geldiği Antalyaspor'u 3-2 mağlup etti.",
+      "link": "https://www.aksam.com.tr/spor/batman-petrolspor-evinde-antalyasporu-yendi/haber-1723826",
+      "tarih": "2026-12-19T14:20:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "1. Lig'de nefes kesen maç! 90+1'de gelen gol üçüncülüğe taşıdı",
       "ozet": "Trendyol 1. Lig'in 19. haftasında Batman Petrolspor, sahasında Antalyaspor'u 90+1'de attığı golle 3-2 mağlup etti ve maç fazlasıyla üçüncü sıraya yerleşti.",
