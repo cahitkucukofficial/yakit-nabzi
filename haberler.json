@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-20T13:30:53.638Z",
+  "guncelleme": "2026-12-20T14:26:15.801Z",
   "kaynaklar": [
+    "DUNYA",
+    "AKSAM",
     "HABER7",
     "CUMHURIYET",
     "SABAH",
     "BLOOMBERGHT",
-    "DUNYA",
     "YENISAFAK",
     "EKONOMIM",
     "BIRGUN",
@@ -44,6 +45,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Irak kara sularında petrol tankerine İHA saldırısı",
+      "ozet": "Irak kara sularında demirli SHT2 adlı petrol tankeri, kimliği henüz belirlenemeyen bir insansız hava aracının (İHA) hedefi oldu. Olayda can kaybı veya maddi hasar yaşanmadığı bildirildi.",
+      "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
+      "tarih": "2026-12-20T14:16:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Irak'ta petrol tankerine İHA saldırısı",
+      "ozet": "Irak Başbakanlık Askeri Ofisi'ne bağlı Güvenlik Medya Birimi2nden yapılan açıklamada, \"Irak kara sularında petrol tankerine kimliği belirsiz bir İHA ile saldırı düzenlendi.\" ifadeleri kullanıldı.",
+      "link": "https://www.aksam.com.tr/dunya/irakta-petrol-tankerine-iha-saldirisi/haber-1724054",
+      "tarih": "2026-12-20T13:59:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Fed’in faiz beklentisi emtia piyasasını vurdu! Kazananlar ve kaybedenler belli oldu",
       "ozet": "Emtia piyasasında fiyatların seyrini Fed’in faiz politikası, jeopolitik gelişmeler ve arz kaynaklı endişeler belirledi. Haftayı altın ve gümüş değer kaybıyla kapatırken petrol, platin ve kakao yükseliş kaydetti.",
