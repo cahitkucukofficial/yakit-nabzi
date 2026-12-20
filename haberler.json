@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-20T19:57:36.832Z",
+  "guncelleme": "2026-12-20T20:52:47.920Z",
   "kaynaklar": [
+    "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "TRTHABER",
@@ -44,6 +45,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Goldman Sachs'tan petrol tahmini: Fiyatlar gerileyecek",
+      "ozet": "Goldman Sachs, küresel petrol piyasasında aralıkta günlük 800 bin varillik arz fazlası öngörürken Brent petrolün 2027 sonunda 70 doların üst bandına gerilemesini bekliyor.",
+      "link": "https://www.ekonomim.com/ekonomi/goldman-sachstan-petrol-tahmini-fiyatlar-gerileyecek-haberi-938737",
+      "tarih": "2026-12-20T20:09:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Irak'tan petrol üretiminde 10 milyon varil hedefi",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, ülkenin günlük petrol üretimini önümüzdeki yıllarda 10 milyon varile çıkarma hedefini kararlılıkla uyguladıklarını belirterek, petrol sahalarının geliştirilmesi ve üretim kapasitesinin art...",
@@ -148,13 +156,6 @@
       "link": "https://www.bloomberght.com/irak-abdli-petrol-sirketlerine-yeni-sozlesmeler-sunuyor-3798321",
       "tarih": "2026-12-19T15:23:32.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Batman Petrolspor son dakikada üç puanı aldı",
-      "ozet": "1. Lig'in 19. haftasında Batman Petrolspor, sahasında Antalyaspor'u 3-2 mağlup ederek zirve takibini sürdürdü.",
-      "link": "https://www.birgun.net/haber/batman-petrolspor-son-dakikada-uc-puani-aldi-752984",
-      "tarih": "2026-12-19T12:34:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Depoyu doldurmak için acele edin: Motorine dev zam geliyor",
