@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-20T21:48:17.620Z",
+  "guncelleme": "2026-12-20T22:43:39.838Z",
   "kaynaklar": [
     "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "TRTHABER",
-    "HABER7",
     "CUMHURIYET",
     "SABAH",
     "BLOOMBERGHT",
@@ -45,6 +44,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Irak, TotalEnergies ve ConocoPhillips ile görüşmede: Hedef günlük petrol üretimini 10 milyon varile çıkarmak",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi, ilerleyen yıllarda günlük petrol üretimini 10 milyon varile çıkarma yönündeki stratejik planı kararlılıkla uyguladıklarını belirtti.",
+      "link": "https://www.ekonomim.com/sektorler/enerji/irak-totalenergies-ve-conocophillips-ile-gorusmede-hedef-gunluk-petrol-uretimini-10-milyon-varile-cikarmak-haberi-938768",
+      "tarih": "2026-12-20T21:52:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Goldman Sachs'tan petrol tahmini: Fiyatlar gerileyecek",
       "ozet": "Goldman Sachs, küresel petrol piyasasında aralıkta günlük 800 bin varillik arz fazlası öngörürken Brent petrolün 2027 sonunda 70 doların üst bandına gerilemesini bekliyor.",
@@ -93,13 +99,6 @@
       "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
       "tarih": "2026-12-20T14:16:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Fed’in faiz beklentisi emtia piyasasını vurdu! Kazananlar ve kaybedenler belli oldu",
-      "ozet": "Emtia piyasasında fiyatların seyrini Fed’in faiz politikası, jeopolitik gelişmeler ve arz kaynaklı endişeler belirledi. Haftayı altın ve gümüş değer kaybıyla kapatırken petrol, platin ve kakao yükseliş kaydetti.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686546-fedin-faiz-beklentisi-emtia-piyasasini-vurdu-kazananlar-ve-kaybedenler-belli-oldu",
-      "tarih": "2026-12-20T12:25:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
