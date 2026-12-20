@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-20T16:16:36.444Z",
+  "guncelleme": "2026-12-20T17:11:47.377Z",
   "kaynaklar": [
     "AKSAM",
     "BIRGUN",
@@ -9,7 +9,6 @@
     "SABAH",
     "BLOOMBERGHT",
     "YENISAFAK",
-    "EKONOMIM",
     "SOZCU",
     "AA"
   ],
@@ -67,13 +66,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Irak'ta petrol tankerine İHA saldırısı",
-      "ozet": "Irak kara sularında demirli SHT2 adlı petrol tankeri, kaynağı henüz belirlenemeyen bir insansız hava aracının (İHA) saldırısına uğradı.",
-      "link": "https://www.aksam.com.tr/dunya/irakta-petrol-tankerine-iha-saldirisi/haber-1724054",
-      "tarih": "2026-12-20T13:59:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Fed’in faiz beklentisi emtia piyasasını vurdu! Kazananlar ve kaybedenler belli oldu",
       "ozet": "Emtia piyasasında fiyatların seyrini Fed’in faiz politikası, jeopolitik gelişmeler ve arz kaynaklı endişeler belirledi. Haftayı altın ve gümüş değer kaybıyla kapatırken petrol, platin ve kakao yükseliş kaydetti.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3686546-fedin-faiz-beklentisi-emtia-piyasasini-vurdu-kazananlar-ve-kaybedenler-belli-oldu",
@@ -121,13 +113,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-zam-tarihi-belli-oldu-iste-guncel-motorin-ve-benzin-fiyati-4884333",
       "tarih": "2026-12-20T08:06:28.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran Cumhurbaşkanı Pezeşkiyan: Petrol ihracatı için alternatif yollar geliştiriyoruz",
-      "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, İran'ın petrol ihracatı için alternatif yollar geliştirdiklerini bildirdi.",
-      "link": "https://www.ekonomim.com/dunya/iran-cumhurbaskani-pezeskiyan-petrol-ihracati-icin-alternatif-yollar-gelistiriyoruz-haberi-938670",
-      "tarih": "2026-12-20T07:30:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Motorine zam geliyor",
