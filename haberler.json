@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-20T04:18:50.225Z",
+  "guncelleme": "2026-12-20T05:13:47.859Z",
   "kaynaklar": [
-    "DUNYA",
+    "AKSAM",
+    "SOZCU",
     "EKONOMIM",
+    "DUNYA",
     "HABER7",
     "TRTHABER",
     "BLOOMBERGHT",
     "BIRGUN",
     "YENISAFAK",
     "AA",
-    "SOZCU",
     "CUMHURIYET"
   ],
   "beklenti": {
@@ -44,6 +45,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Türk kaptan kayıp! Karadeniz'de tankere saldırı",
+      "ozet": "Türkiye'den Ukrayna'nın İzmail Limanı'na giden petrol tankeri Romanya açıklarında İHA ile vuruldu. 14 mürettebat kurtarılırken Türk kaptanın kayıp olduğu bildirildi.",
+      "link": "https://www.aksam.com.tr/yasam/turk-kaptan-kayip-karadenizde-tankere-saldiri/haber-1723916",
+      "tarih": "2026-12-20T05:14:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
+      "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
+      "link": "https://www.sozcu.com.tr/irak-tan-petrol-piyasasini-sarsacak-hamle-abd-li-devler-geri-donuyor-p392085",
+      "tarih": "2026-12-20T04:49:27.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıta zam bekleniyor: İşte 20 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-bekleniyor-iste-20-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938650",
+      "tarih": "2026-12-20T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (20 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 20 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-20-aralik-2026-haberi-851596",
+      "tarih": "2026-12-20T04:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda iki petrol tankerinde daha patlama",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi gerçekleştiren iki tankerde daha patlama yaşandığını duyurdu. Böylece bugün bölgede patlama meydana gelen tanker sayısı 4'e çıktı.",
@@ -105,13 +134,6 @@
       "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
       "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
       "tarih": "2026-12-19T09:04:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda \"izinsiz güzergahı\" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html",
-      "tarih": "2026-12-19T08:45:00.000Z",
       "kaynak": "TRTHABER"
     },
     {
