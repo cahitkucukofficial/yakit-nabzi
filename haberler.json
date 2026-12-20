@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-20T06:08:58.761Z",
+  "guncelleme": "2026-12-20T07:04:10.475Z",
   "kaynaklar": [
+    "BIRGUN",
     "HABER7",
     "SOZCU",
-    "AKSAM",
     "EKONOMIM",
     "DUNYA",
     "TRTHABER",
     "BLOOMBERGHT",
-    "BIRGUN",
     "YENISAFAK",
     "AA",
     "CUMHURIYET"
@@ -27,19 +26,19 @@
       "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
         {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
-          "tarih": "2026-12-22"
-        },
-        {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901",
           "tarih": "2026-12-22"
+        },
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
+          "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Motorine zam bekleniyor! Litre fiyatı 90 TL'yi aşacak",
-      "kaynak": "HABER7",
-      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak"
+      "kaynakBaslik": "Motorine zam geliyor",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/motorine-zam-geliyor-753067"
     },
     "benzin": {
       "expected": false
@@ -50,6 +49,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Motorine zam geliyor",
+      "ozet": "Akaryakıt fiyatlarında yeni bir artış gündemde. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması bekleniyor. Artışın gerçekleşmesi halinde motorinin litresi Ankara ve İzmir'de 90 liray...",
+      "link": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
+      "tarih": "2026-12-20T06:15:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Motorine zam bekleniyor! Litre fiyatı 90 TL'yi aşacak",
       "ozet": "Akaryakıt fiyatlarında yeni bir artış bekleniyor. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması öngörülüyor. İşte detaylar...",
@@ -72,13 +78,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Türk kaptan kayıp! Karadeniz'de tankere saldırı",
-      "ozet": "Türkiye'den Ukrayna'nın İzmail Limanı'na giden petrol tankeri Romanya açıklarında İHA ile vuruldu. 14 mürettebat kurtarılırken Türk kaptanın kayıp olduğu bildirildi.",
-      "link": "https://www.aksam.com.tr/yasam/turk-kaptan-kayip-karadenizde-tankere-saldiri/haber-1723916",
-      "tarih": "2026-12-20T05:14:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Akaryakıta zam bekleniyor: İşte 20 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-bekleniyor-iste-20-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938650",
@@ -90,13 +89,6 @@
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 20 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-20-aralik-2026-haberi-851596",
       "tarih": "2026-12-20T04:31:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda iki petrol tankerinde daha patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi gerçekleştiren iki tankerde daha patlama yaşandığını duyurdu. Böylece bugün bölgede patlama meydana gelen tanker sayısı 4'e çıktı.",
-      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-iki-petrol-tankerinde-daha-patlama-haberi-851582",
-      "tarih": "2026-12-19T19:03:00.000Z",
       "kaynak": "DUNYA"
     },
     {
@@ -133,13 +125,6 @@
       "link": "https://www.birgun.net/haber/batman-petrolspor-son-dakikada-uc-puani-aldi-752984",
       "tarih": "2026-12-19T12:34:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-      "link": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html",
-      "tarih": "2026-12-19T09:04:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı: Konutlarda doğalgaz serbest tüketici sınırı hakkında karar",
