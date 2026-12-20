@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-20T11:40:30.696Z",
+  "guncelleme": "2026-12-20T12:35:36.654Z",
   "kaynaklar": [
+    "HABER7",
     "CUMHURIYET",
     "SABAH",
-    "HABER7",
     "BLOOMBERGHT",
     "DUNYA",
     "YENISAFAK",
     "EKONOMIM",
     "BIRGUN",
     "SOZCU",
-    "TRTHABER",
     "AA"
   ],
   "beklenti": {
@@ -45,6 +44,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Fed’in faiz beklentisi emtia piyasasını vurdu! Kazananlar ve kaybedenler belli oldu",
+      "ozet": "Emtia piyasasında fiyatların seyrini Fed’in faiz politikası, jeopolitik gelişmeler ve arz kaynaklı endişeler belirledi. Haftayı altın ve gümüş değer kaybıyla kapatırken petrol, platin ve kakao yükseliş kaydetti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686546-fedin-faiz-beklentisi-emtia-piyasasini-vurdu-kazananlar-ve-kaybedenler-belli-oldu",
+      "tarih": "2026-12-20T12:25:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
       "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
@@ -128,13 +134,6 @@
       "link": "https://www.sozcu.com.tr/sali-gunune-dikkat-akaryakitta-tabelalar-sil-bastan-p392090",
       "tarih": "2026-12-20T05:15:42.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda petrol transferi yapan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldi-967186.html",
-      "tarih": "2026-12-19T16:52:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
