@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-20T10:45:35.833Z",
+  "guncelleme": "2026-12-20T11:40:30.696Z",
   "kaynaklar": [
+    "CUMHURIYET",
+    "SABAH",
     "HABER7",
     "BLOOMBERGHT",
     "DUNYA",
@@ -9,7 +11,7 @@
     "BIRGUN",
     "SOZCU",
     "TRTHABER",
-    "CUMHURIYET"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -17,21 +19,16 @@
       "direction": "artis",
       "amount": 3.19,
       "tarih": "2026-12-22",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
           "tarih": "2026-12-22"
         }
       ],
@@ -48,6 +45,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
+      "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
+      "tarih": "2026-12-20T11:04:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "İran'dan petrol ihracatı açıklaması",
+      "ozet": "İran Cumhurbaşkanı Pezeşkiyan \"Petrol ihracatı engellenirse alternatif güzergahlardan ihracatı sürdüreceğiz\" dedi.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/irandan-petrol-ihracati-aciklamasi-7725870",
+      "tarih": "2026-12-20T10:42:37.000Z",
+      "kaynak": "SABAH"
+    },
     {
       "baslik": "Husiler Suudi Arabistan'ın LPG tesisini vurdu",
       "ozet": "Yemen'deki Husilerin Suudi Arabistan’da bulunan Khazeen Gas Co şirketine ait sıvılaştırılmış petrol gazı (LPG) depolama ve dolum tesisine insansız hava aracıyla saldırı düzenledi.",
@@ -105,13 +116,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Motorine zam bekleniyor! Litre fiyatı 90 TL'yi aşacak",
-      "ozet": "Akaryakıt fiyatlarında yeni bir artış bekleniyor. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması öngörülüyor. İşte detaylar...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
-      "tarih": "2026-12-20T05:57:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
       "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
       "link": "https://www.sozcu.com.tr/irak-tan-petrol-piyasasini-sarsacak-hamle-abd-li-devler-geri-donuyor-p392085",
@@ -124,13 +128,6 @@
       "link": "https://www.sozcu.com.tr/sali-gunune-dikkat-akaryakitta-tabelalar-sil-bastan-p392090",
       "tarih": "2026-12-20T05:15:42.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıta zam bekleniyor: İşte 20 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-bekleniyor-iste-20-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938650",
-      "tarih": "2026-12-20T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
@@ -154,18 +151,18 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Resmi Gazete'de yayımlandı: Konutlarda doğalgaz serbest tüketici sınırı hakkında karar",
-      "ozet": "EPDK, konut tüketicileri için doğalgaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu. 1 Ocak 2027'de yürürlüğe girecek olan bu kararın yanı sıra Opet ve Akpet'e ait bazı ilet...",
-      "link": "https://www.birgun.net/haber/resmi-gazete-de-yayimlandi-konutlarda-dogalgaz-serbest-tuketici-siniri-hakkinda-karar-752913",
-      "tarih": "2026-12-19T07:23:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Depoyu doldurmak için acele edin: Motorine dev zam geliyor",
       "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt istasyonlarındaki satış fiyatlarına yeni bir artış olarak yansımaya hazırlanıyor. Motorinin litresine yapılması planlanan 3,19 liralık zammın 22 Aralık Salı gününden itibar...",
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
       "tarih": "2026-12-19T07:16:29.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
+      "tarih": "2026-12-19T07:08:11.000Z",
+      "kaynak": "AA"
     },
     {
       "baslik": "Motorine zam için tarih verildi",
@@ -263,13 +260,6 @@
       "ozet": "Motorin fiyatlarında yeni bir indirim beklentisi oluştu. Sektör kaynaklarına göre pompa fiyatlarına salı gecesinden itibaren yansıması beklenen indirim, sürücülerin akaryakıt maliyetini aşağı çekecek.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-icin-tarih-verildi-akaryakit-fiyatlarinda-yeni-beklenti-2564725",
       "tarih": "2026-12-14T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 12 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatl...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-12-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564227",
-      "tarih": "2026-12-12T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
