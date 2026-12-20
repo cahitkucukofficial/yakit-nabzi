@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-20T14:26:15.801Z",
+  "guncelleme": "2026-12-20T15:21:22.913Z",
   "kaynaklar": [
-    "DUNYA",
     "AKSAM",
+    "DUNYA",
     "HABER7",
     "CUMHURIYET",
     "SABAH",
@@ -46,6 +46,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Basra açıklarında petrol tankerine İHA saldırısı! Saldırının kaynağı araştırılıyor",
+      "ozet": "Irak'ın Basra vilayeti açıklarında \"SHT2\" adlı petrol tankerine insansız hava aracıyla saldırı düzenlendi. Enkaz parçalarının yakındaki \"OPHELIA1\" tankerine de düştüğü bildirildi.",
+      "link": "https://www.aksam.com.tr/dunya/basra-aciklarinda-petrol-tankerine-iha-saldirisi-saldirinin-kaynagi-arastiriliyor/haber-1724068",
+      "tarih": "2026-12-20T15:18:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "Irak kara sularında petrol tankerine İHA saldırısı",
       "ozet": "Irak kara sularında demirli SHT2 adlı petrol tankeri, kimliği henüz belirlenemeyen bir insansız hava aracının (İHA) hedefi oldu. Olayda can kaybı veya maddi hasar yaşanmadığı bildirildi.",
       "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
@@ -54,7 +61,7 @@
     },
     {
       "baslik": "Irak'ta petrol tankerine İHA saldırısı",
-      "ozet": "Irak Başbakanlık Askeri Ofisi'ne bağlı Güvenlik Medya Birimi2nden yapılan açıklamada, \"Irak kara sularında petrol tankerine kimliği belirsiz bir İHA ile saldırı düzenlendi.\" ifadeleri kullanıldı.",
+      "ozet": "Irak kara sularında demirli SHT2 adlı petrol tankeri, kaynağı henüz belirlenemeyen bir insansız hava aracının (İHA) saldırısına uğradı.",
       "link": "https://www.aksam.com.tr/dunya/irakta-petrol-tankerine-iha-saldirisi/haber-1724054",
       "tarih": "2026-12-20T13:59:00.000Z",
       "kaynak": "AKSAM"
@@ -100,13 +107,6 @@
       "link": "https://www.bloomberght.com/pezeskiyan-dan-petrol-icin-alternatif-rota-cikisi-3798324",
       "tarih": "2026-12-20T08:56:09.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Pezeşkiyan'dan abluka mesajı: Petrol ihracatını sürdüreceğiz",
-      "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, ABD'nin deniz ablukası ve yaptırımları karşısında petrol ihracatını alternatif güzergahlar üzerinden sürdürmeye hazırlandıklarını açıkladı. Pezeşkiyan, ülkenin petrol işleme kapasi...",
-      "link": "https://www.dunya.com/dunya/pezeskiyandan-abluka-mesaji-petrol-ihracatini-surdurecegiz-haberi-851616",
-      "tarih": "2026-12-20T08:56:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor: Zam tarihi belli oldu işte güncel motorin ve benzin fiyatı",
