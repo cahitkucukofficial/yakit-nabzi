@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-20T07:04:10.475Z",
+  "guncelleme": "2026-12-20T07:59:20.254Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "DUNYA",
     "BIRGUN",
     "HABER7",
     "SOZCU",
-    "EKONOMIM",
-    "DUNYA",
     "TRTHABER",
     "BLOOMBERGHT",
     "YENISAFAK",
@@ -49,6 +49,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran Cumhurbaşkanı Pezeşkiyan: Petrol ihracatı için alternatif yollar geliştiriyoruz",
+      "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, İran'ın petrol ihracatı için alternatif yollar geliştirdiklerini bildirdi.",
+      "link": "https://www.ekonomim.com/dunya/iran-cumhurbaskani-pezeskiyan-petrol-ihracati-icin-alternatif-yollar-gelistiriyoruz-haberi-938670",
+      "tarih": "2026-12-20T07:30:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "En az arıza çıkaran otomobiller ezber bozdu: 320 bin araç incelendi en güvenilir markalar açıklandı!",
+      "ozet": "320 bin aracın incelendiği ve gerçek kullanıcı verilerine dayanan yeni araştırma en az arıza çıkaran otomobillere ve en güvenilir otomobil markalarına ilişkin ezberleri bozdu. Dev markalar listenin sonuna demir atarke...",
+      "link": "https://www.dunya.com/foto-galeri/otomotiv/en-az-ariza-cikaran-otomobiller-ezber-bozdu-320-bin-arac-incelendi-en-guvenilir-markalar-aciklandi-galeri-851611",
+      "tarih": "2026-12-20T07:18:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Motorine zam geliyor",
       "ozet": "Akaryakıt fiyatlarında yeni bir artış gündemde. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması bekleniyor. Artışın gerçekleşmesi halinde motorinin litresi Ankara ve İzmir'de 90 liray...",
