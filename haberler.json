@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-20T07:59:20.254Z",
+  "guncelleme": "2026-12-20T08:54:44.516Z",
   "kaynaklar": [
+    "YENISAFAK",
     "EKONOMIM",
     "DUNYA",
     "BIRGUN",
@@ -8,7 +9,6 @@
     "SOZCU",
     "TRTHABER",
     "BLOOMBERGHT",
-    "YENISAFAK",
     "AA",
     "CUMHURIYET"
   ],
@@ -50,6 +50,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor: Zam tarihi belli oldu işte güncel motorin ve benzin fiyatı",
+      "ozet": "Araç sahipleri dikkat! Akaryakıt tabelaları bir kez daha değişiyor. Petrol fiyatlarındaki hareketlilik sonrası yeni bir zam beklentisi gündeme geldi. 22 Aralık Salı gününden itibaren motorin grubunda pompaya yansıması...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-zam-tarihi-belli-oldu-iste-guncel-motorin-ve-benzin-fiyati-4884333",
+      "tarih": "2026-12-20T08:06:28.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "İran Cumhurbaşkanı Pezeşkiyan: Petrol ihracatı için alternatif yollar geliştiriyoruz",
       "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan, İran'ın petrol ihracatı için alternatif yollar geliştirdiklerini bildirdi.",
       "link": "https://www.ekonomim.com/dunya/iran-cumhurbaskani-pezeskiyan-petrol-ihracati-icin-alternatif-yollar-gelistiriyoruz-haberi-938670",
@@ -57,9 +64,9 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "En az arıza çıkaran otomobiller ezber bozdu: 320 bin araç incelendi en güvenilir markalar açıklandı!",
+      "baslik": "En sorunsuz otomobiller ezber bozdu: 320 bin araç incelendi en güvenilir markalar açıklandı!",
       "ozet": "320 bin aracın incelendiği ve gerçek kullanıcı verilerine dayanan yeni araştırma en az arıza çıkaran otomobillere ve en güvenilir otomobil markalarına ilişkin ezberleri bozdu. Dev markalar listenin sonuna demir atarke...",
-      "link": "https://www.dunya.com/foto-galeri/otomotiv/en-az-ariza-cikaran-otomobiller-ezber-bozdu-320-bin-arac-incelendi-en-guvenilir-markalar-aciklandi-galeri-851611",
+      "link": "https://www.dunya.com/foto-galeri/otomotiv/en-sorunsuz-otomobiller-ezber-bozdu-320-bin-arac-incelendi-en-guvenilir-markalar-aciklandi-galeri-851611",
       "tarih": "2026-12-20T07:18:00.000Z",
       "kaynak": "DUNYA"
     },
@@ -104,20 +111,6 @@
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-20-aralik-2026-haberi-851596",
       "tarih": "2026-12-20T04:31:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Irak, ABD'li enerji devlerini geri çağırıyor: Yüklü teklifler masada",
-      "ozet": "Irak yönetimi, petrol üretimini iki katından fazla artırarak 2030'lu yılların başında günlük 10 milyon varil seviyesine ulaştırmak amacıyla ABD'li enerji şirketlerine yönelik yeni bir yatırım hamlesi başlattı. Irak'ta...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/irak-abdli-enerji-devlerini-geri-cagiriyor-yuklu-teklifler-masada-haberi-938632",
-      "tarih": "2026-12-19T18:29:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran son dakika duyurdu! Hürmüz'de peş peşe patlamalar",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldiğini açıkladı.",
-      "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
-      "tarih": "2026-12-19T17:51:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki petrol tankerinde patlama meydana geldi",
@@ -181,13 +174,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
       "tarih": "2026-12-19T06:36:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "EPDK'den yan hizmet ödemelerine yeni düzenleme Resmi Gazete'de",
-      "ozet": "EPDK, Elektrik Piyasası Yan Hizmetler Yönetmeliği’nde değişikliğe gitti. Toplayıcılara talep tarafı katılımı hizmeti kapsamında yapılacak ödemelerin hesaplanma yöntemi yeniden düzenlenirken geçici maddede yer alan uyg...",
-      "link": "https://www.birgun.net/haber/epdk-den-yan-hizmet-odemelerine-yeni-duzenleme-resmi-gazete-de-752885",
-      "tarih": "2026-12-19T04:25:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Elektrik faturasının alt satırındaki rakama dikkat: Sınırı aşanlar zamlı tarifeye geçecek",
