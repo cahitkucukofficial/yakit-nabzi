@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-20T05:13:47.859Z",
+  "guncelleme": "2026-12-20T05:27:40.866Z",
   "kaynaklar": [
-    "AKSAM",
     "SOZCU",
+    "AKSAM",
     "EKONOMIM",
     "DUNYA",
     "HABER7",
@@ -46,18 +46,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
+      "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
+      "link": "https://www.sozcu.com.tr/irak-tan-petrol-piyasasini-sarsacak-hamle-abd-li-devler-geri-donuyor-p392085",
+      "tarih": "2026-12-20T05:17:20.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Salı gününe dikkat: Akaryakıtta tabelalar sil baştan",
+      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt fiyatlarını doğrudan etkiliyor. Sektör kaynaklarının aktardığına göre motor...",
+      "link": "https://www.sozcu.com.tr/sali-gunune-dikkat-akaryakitta-tabelalar-sil-bastan-p392090",
+      "tarih": "2026-12-20T05:15:42.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
       "baslik": "Türk kaptan kayıp! Karadeniz'de tankere saldırı",
       "ozet": "Türkiye'den Ukrayna'nın İzmail Limanı'na giden petrol tankeri Romanya açıklarında İHA ile vuruldu. 14 mürettebat kurtarılırken Türk kaptanın kayıp olduğu bildirildi.",
       "link": "https://www.aksam.com.tr/yasam/turk-kaptan-kayip-karadenizde-tankere-saldiri/haber-1723916",
       "tarih": "2026-12-20T05:14:00.000Z",
       "kaynak": "AKSAM"
-    },
-    {
-      "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
-      "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
-      "link": "https://www.sozcu.com.tr/irak-tan-petrol-piyasasini-sarsacak-hamle-abd-li-devler-geri-donuyor-p392085",
-      "tarih": "2026-12-20T04:49:27.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Akaryakıta zam bekleniyor: İşte 20 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
