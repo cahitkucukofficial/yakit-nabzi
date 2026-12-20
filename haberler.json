@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-20T05:27:40.866Z",
+  "guncelleme": "2026-12-20T06:08:58.761Z",
   "kaynaklar": [
+    "HABER7",
     "SOZCU",
     "AKSAM",
     "EKONOMIM",
     "DUNYA",
-    "HABER7",
     "TRTHABER",
     "BLOOMBERGHT",
     "BIRGUN",
@@ -17,24 +17,29 @@
     "motorin": {
       "expected": true,
       "direction": "artis",
-      "amount": 3.15,
+      "amount": 3.19,
       "tarih": "2026-12-22",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
+          "tarih": "2026-12-22"
+        },
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901",
           "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Akaryakıta yeni zam: Motorinin litresi 90 lirayı aşacak",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/akaryakita-yeni-zam-motorinin-litresi-90-lirayi-asacak-752901"
+      "kaynakBaslik": "Motorine zam bekleniyor! Litre fiyatı 90 TL'yi aşacak",
+      "kaynak": "HABER7",
+      "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak"
     },
     "benzin": {
       "expected": false
@@ -45,6 +50,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Motorine zam bekleniyor! Litre fiyatı 90 TL'yi aşacak",
+      "ozet": "Akaryakıt fiyatlarında yeni bir artış bekleniyor. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması öngörülüyor. İşte detaylar...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak",
+      "tarih": "2026-12-20T05:57:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
       "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
@@ -95,13 +107,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Irak'tan ABD'li petrol devlerine cazip teklif: Hedef günlük 10 milyon varil",
-      "ozet": "Irak, petrol üretimini iki katından fazla artırmak için ABD'li enerji devlerini yeniden ülkeye çekmeye hazırlanıyor. ExxonMobil ve Chevron ile görüşmeler hız kazanırken, Bağdat yönetimi elde edilecek gelirle Hürmüz Bo...",
-      "link": "https://www.dunya.com/ekonomi/iraktan-abdli-petrol-devlerine-cazip-teklif-hedef-gunluk-10-milyon-varil-haberi-851579",
-      "tarih": "2026-12-19T17:51:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran son dakika duyurdu! Hürmüz'de peş peşe patlamalar",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda 2 petrol tankerinde patlama meydana geldiğini açıkladı.",
       "link": "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar",
@@ -121,13 +126,6 @@
       "link": "https://www.bloomberght.com/irak-abdli-petrol-sirketlerine-yeni-sozlesmeler-sunuyor-3798321",
       "tarih": "2026-12-19T15:23:32.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "1. Lig'de nefes kesen maç! 90+1'de gelen gol üçüncülüğe taşıdı",
-      "ozet": "Trendyol 1. Lig'in 19. haftasında Batman Petrolspor, sahasında Antalyaspor'u 90+1'de attığı golle 3-2 mağlup etti ve maç fazlasıyla üçüncü sıraya yerleşti.",
-      "link": "https://spor.haber7.com/birinci-lig/haber/3686338-1-ligde-nefes-kesen-mac-901de-gelen-gol-ucunculuge-tasidi",
-      "tarih": "2026-12-19T13:29:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Batman Petrolspor son dakikada üç puanı aldı",
