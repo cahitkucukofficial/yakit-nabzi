@@ -1,10 +1,9 @@
 {
-  "guncelleme": "2026-12-20T18:07:08.660Z",
+  "guncelleme": "2026-12-20T19:02:26.054Z",
   "kaynaklar": [
-    "TRTHABER",
-    "AKSAM",
-    "BIRGUN",
     "DUNYA",
+    "BIRGUN",
+    "TRTHABER",
     "HABER7",
     "CUMHURIYET",
     "SABAH",
@@ -46,18 +45,25 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda belirlenen deniz ulaşım güzergahlarının dışından geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını bildirdi.",
+      "link": "https://www.dunya.com/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-haberi-851667",
+      "tarih": "2026-12-20T18:16:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "Devrim Muhafızları Ordusu tarafından yapılan açıklamada, 2 tankerin öğleden sonra Hürmüz Boğazı'nda belirlenen deniz ulaşım güzergahlarının dışından geçtikleri sırada deniz mayınlarına çarptığı belirtildi.",
+      "link": "https://www.birgun.net/haber/iran-devrim-muhafizlari-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-753138",
+      "tarih": "2026-12-20T17:34:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-967254.html",
       "tarih": "2026-12-20T17:26:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Basra açıklarında petrol tankerine İHA saldırısı! Saldırının kaynağı araştırılıyor",
-      "ozet": "Irak'ın Basra vilayeti açıklarında \"SHT2\" adlı petrol tankerine insansız hava aracıyla saldırı düzenlendi. Enkaz parçalarının yakındaki \"OPHELIA1\" tankerine de düştüğü bildirildi.",
-      "link": "https://www.aksam.com.tr/dunya/basra-aciklarinda-petrol-tankerine-iha-saldirisi-saldirinin-kaynagi-arastiriliyor/haber-1724068",
-      "tarih": "2026-12-20T15:18:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Irak kara sularındaki petrol tankerine İHA saldırısı",
@@ -93,13 +99,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/irandan-petrol-ihracati-aciklamasi-7725870",
       "tarih": "2026-12-20T10:42:37.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Husiler Suudi Arabistan'ın LPG tesisini vurdu",
-      "ozet": "Yemen'deki Husilerin Suudi Arabistan’da bulunan Khazeen Gas Co şirketine ait sıvılaştırılmış petrol gazı (LPG) depolama ve dolum tesisine insansız hava aracıyla saldırı düzenledi.",
-      "link": "https://www.haber7.com/dunya/haber/3686512-husiler-suudi-arabistanin-lpg-tesisini-vurdu",
-      "tarih": "2026-12-20T10:18:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Pezeşkiyan'dan petrol için alternatif rota çıkışı",
