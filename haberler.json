@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T04:53:59.506Z",
+  "guncelleme": "2026-12-21T05:49:29.933Z",
   "kaynaklar": [
     "EKONOMIM",
     "SOZCU",
@@ -9,8 +9,7 @@
     "TRTHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
-    "YENISAFAK",
-    "AA"
+    "YENISAFAK"
   ],
   "beklenti": {
     "motorin": {
@@ -44,6 +43,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrolde 3 hafta sonra bir ilk! Brent 90 doları aştı, arz endişesi büyüdü",
+      "ozet": "Brent petrol fiyatları, üç haftalık düşüş serisinin ardından yeniden yükselişe geçti. Geçen haftayı yaklaşık yüzde 6 primle tamamlayan Brent petrol, yeni haftanın ilk işlem gününde de 90 doların üzerine çıktı. İran ve...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-3-hafta-sonra-bir-ilk-brent-90-dolari-asti-arz-endisesi-buyudu-haberi-938786",
+      "tarih": "2026-12-21T05:16:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Akaryakıta zam kapıda: İşte 21 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
@@ -85,27 +91,6 @@
       "link": "https://www.ekonomim.com/sektorler/enerji/irak-totalenergies-ve-conocophillips-ile-gorusmede-hedef-gunluk-petrol-uretimini-10-milyon-varile-cikarmak-haberi-938768",
       "tarih": "2026-12-20T21:52:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Goldman Sachs'tan petrol tahmini: Fiyatlar gerileyecek",
-      "ozet": "Goldman Sachs, küresel petrol piyasasında aralıkta günlük 800 bin varillik arz fazlası öngörürken Brent petrolün 2027 sonunda 70 doların üst bandına gerilemesini bekliyor.",
-      "link": "https://www.ekonomim.com/ekonomi/goldman-sachstan-petrol-tahmini-fiyatlar-gerileyecek-haberi-938737",
-      "tarih": "2026-12-20T20:09:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Irak'tan petrol üretiminde 10 milyon varil hedefi",
-      "ozet": "Irak Başbakanı Ali ez-Zeydi, ülkenin günlük petrol üretimini önümüzdeki yıllarda 10 milyon varile çıkarma hedefini kararlılıkla uyguladıklarını belirterek, petrol sahalarının geliştirilmesi ve üretim kapasitesinin art...",
-      "link": "https://www.dunya.com/dunya/iraktan-petrol-uretiminde-10-milyon-varil-hedefi-haberi-851668",
-      "tarih": "2026-12-20T18:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarparak patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda belirlenen deniz ulaşım güzergahlarının dışından geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını bildirdi.",
-      "link": "https://www.dunya.com/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-haberi-851667",
-      "tarih": "2026-12-20T18:16:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
@@ -183,13 +168,6 @@
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
       "tarih": "2026-12-19T07:16:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
-      "tarih": "2026-12-19T07:08:11.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Motorine zam için tarih verildi",
