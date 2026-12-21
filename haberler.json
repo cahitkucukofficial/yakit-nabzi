@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-21T10:25:09.956Z",
+  "guncelleme": "2026-12-21T10:59:14.164Z",
   "kaynaklar": [
     "HABER7",
     "STAR",
     "CUMHURIYET",
+    "BIRGUN",
     "SOZCU",
-    "DUNYA",
     "TRTHABER",
     "YENISAFAK",
     "HABERTURK",
-    "BLOOMBERGHT",
-    "BIRGUN"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -71,18 +70,18 @@
       "kaynak": "CUMHURIYET"
     },
     {
+      "baslik": "Doğalgazda kademe şikayetleri büyüyor: Aynı ev, aynı tüketim, iki kat fatura",
+      "ozet": "Kış aylarında doğalgaz tüketiminin artmasıyla kademeli tarife uygulaması faturaları ikiye katladı. Yüksek faturalara tepki gösteren yurttaşlar CİMER ve EPDK'ye şikâyet yağdırırken, gözler BOTAŞ'ın 2027 yılı için belir...",
+      "link": "https://www.birgun.net/haber/dogalgazda-kademe-sikayetleri-buyuyor-ayni-ev-ayni-tuketim-iki-kat-fatura-753231",
+      "tarih": "2026-12-21T09:39:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Brent petrolün varili 87,90 dolarda tutunuyor",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-90-dolarda-tutunuyor-p392401",
       "tarih": "2026-12-21T07:50:24.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol fiyatlarında arz endişesi: Brent 88 dolara yaklaştı",
-      "ozet": "Orta Doğu'da enerji tesisleri ve petrol tankerlerine yönelik saldırıların artması, küresel piyasalarda arz güvenliğine ilişkin endişeleri güçlendirdi. Geçen hafta yüzde 6 değer kazanan Brent petrolün varil fiyatı, yen...",
-      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-arz-endisesi-brent-88-dolara-yaklasti-haberi-851705",
-      "tarih": "2026-12-21T07:36:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
@@ -167,13 +166,6 @@
       "link": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
       "tarih": "2026-12-20T06:15:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Salı gününe dikkat: Akaryakıtta tabelalar sil baştan",
-      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt fiyatlarını doğrudan etkiliyor. Sektör kaynaklarının aktardığına göre motor...",
-      "link": "https://www.sozcu.com.tr/sali-gunune-dikkat-akaryakitta-tabelalar-sil-bastan-p392090",
-      "tarih": "2026-12-20T05:15:42.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
