@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-21T06:44:24.011Z",
+  "guncelleme": "2026-12-21T07:39:37.447Z",
   "kaynaklar": [
+    "HABER7",
+    "TRTHABER",
+    "DUNYA",
     "YENISAFAK",
     "HABERTURK",
-    "HABER7",
-    "DUNYA",
     "BLOOMBERGHT",
     "EKONOMIM",
     "SOZCU",
     "BIRGUN",
-    "TRTHABER",
     "CUMHURIYET",
     "AA"
   ],
@@ -63,6 +63,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686688-brent-petrolun-varili-8790-dolardan-islem-goruyor",
+      "tarih": "2026-12-21T07:32:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8790-dolardan-islem-goruyor-967295.html",
+      "tarih": "2026-12-21T07:25:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Dev bankalardan 2027 petrol tahmini: 80 dolara gerileyebilir",
+      "ozet": "Orta Doğu'daki çatışmalar ve tanker taşımacılığındaki aksaklıklar devam ederken Goldman Sachs, Brent petrol ile ABD tipi ham petrol arasındaki fiyat farkının yeni yılda ortalama 7 dolar olacağını öngördü. UBS ise mart...",
+      "link": "https://www.dunya.com/finans/haberler/dev-bankalardan-2027-petrol-tahmini-80-dolara-gerileyebilir-haberi-851698",
+      "tarih": "2026-12-21T06:36:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
       "ozet": "Brent petrol, döviz kuru ve vergi artışlarının etkisiyle 21 Aralık Pazartesi gece yarısı motorinin litre fiyatına 3,19 TL zam yapılması öngörülüyor. 22 Aralık Salı gününden itibaren motorin grubunda pompaya yansıması ...",
@@ -120,32 +141,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (21 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 21 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-21-aralik-2026-haberi-851678",
-      "tarih": "2026-12-21T04:24:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Orta Doğu'da gerilim petrolü yükseltti: Arz güvenliği yeniden gündemde",
-      "ozet": "Petrol fiyatları, Orta Doğu'da arz kesintisi yaşanabileceğine yönelik endişelerle haftanın ilk işlem gününde yükseldi. Hürmüz Boğazı'nda iki geminin kimliği belirlenemeyen cisimlerle vurulduğuna ilişkin bildirimler, k...",
-      "link": "https://www.dunya.com/enerji/orta-doguda-gerilim-petrolu-yukseltti-arz-guvenligi-yeniden-gundemde-haberi-851676",
-      "tarih": "2026-12-21T04:17:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Şii milisler yıllar sonra çekildi! Geride sadece acı bıraktılar",
       "ozet": "Şii milislerin 10 yıl sonra çıktığı Curf es-Sahar'a giren Irak ordusu, işkence merkezleri ve idam sehpalarıyla karşılaştı. Resmi kaynaklar 2,5 milyon Sünninin sürüldüğünü doğrularken, bölgede kaçak petrol hatları da b...",
       "link": "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
       "tarih": "2026-12-21T04:04:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Irak, TotalEnergies ve ConocoPhillips ile görüşmede: Hedef günlük petrol üretimini 10 milyon varile çıkarmak",
-      "ozet": "Irak Başbakanı Ali ez-Zeydi, ilerleyen yıllarda günlük petrol üretimini 10 milyon varile çıkarma yönündeki stratejik planı kararlılıkla uyguladıklarını belirtti.",
-      "link": "https://www.ekonomim.com/sektorler/enerji/irak-totalenergies-ve-conocophillips-ile-gorusmede-hedef-gunluk-petrol-uretimini-10-milyon-varile-cikarmak-haberi-938768",
-      "tarih": "2026-12-20T21:52:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
@@ -230,13 +230,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
       "tarih": "2026-12-19T07:08:11.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Motorine zam için tarih verildi",
-      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt tabelalarına yeni bir artış olarak yansımaya hazırlanıyor. Motorin grubunda...",
-      "link": "https://www.sozcu.com.tr/motorine-zam-icin-tarih-verildi-p391921",
-      "tarih": "2026-12-19T06:53:17.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
