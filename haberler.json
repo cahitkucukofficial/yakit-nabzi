@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T22:23:21.982Z",
+  "guncelleme": "2026-12-21T23:18:54.019Z",
   "kaynaklar": [
     "DUNYA",
     "TRTHABER",
@@ -23,15 +23,7 @@
       "expected": false
     }
   },
-  "gundem": {
-    "motorin": {
-      "yon": "artis",
-      "baslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-21T06:29:54.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
     {
       "baslik": "2027’de enerji dengesi değişiyor: Krize, şebeke rekabeti ve siber güvenlik de ekleniyor",
