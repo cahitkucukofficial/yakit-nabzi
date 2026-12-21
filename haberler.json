@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-20T22:43:39.838Z",
+  "guncelleme": "2026-12-21T00:18:01.576Z",
   "kaynaklar": [
     "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "TRTHABER",
+    "HABER7",
     "CUMHURIYET",
     "SABAH",
     "BLOOMBERGHT",
@@ -99,6 +100,13 @@
       "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
       "tarih": "2026-12-20T14:16:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Fed’in faiz beklentisi emtia piyasasını vurdu! Kazananlar ve kaybedenler belli oldu",
+      "ozet": "Emtia piyasasında fiyatların seyrini Fed’in faiz politikası, jeopolitik gelişmeler ve arz kaynaklı endişeler belirledi. Haftayı altın ve gümüş değer kaybıyla kapatırken petrol, platin ve kakao yükseliş kaydetti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686546-fedin-faiz-beklentisi-emtia-piyasasini-vurdu-kazananlar-ve-kaybedenler-belli-oldu",
+      "tarih": "2026-12-20T12:25:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
