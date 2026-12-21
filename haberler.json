@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-21T07:39:37.447Z",
+  "guncelleme": "2026-12-21T08:34:47.009Z",
   "kaynaklar": [
+    "SOZCU",
+    "DUNYA",
     "HABER7",
     "TRTHABER",
-    "DUNYA",
     "YENISAFAK",
     "HABERTURK",
     "BLOOMBERGHT",
     "EKONOMIM",
-    "SOZCU",
     "BIRGUN",
-    "CUMHURIYET",
-    "AA"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -63,6 +62,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrolün varili 87,90 dolarda tutunuyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
+      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-90-dolarda-tutunuyor-p392401",
+      "tarih": "2026-12-21T07:50:24.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Petrol fiyatlarında arz endişesi: Brent 88 dolara yaklaştı",
+      "ozet": "Orta Doğu'da enerji tesisleri ve petrol tankerlerine yönelik saldırıların artması, küresel piyasalarda arz güvenliğine ilişkin endişeleri güçlendirdi. Geçen hafta yüzde 6 değer kazanan Brent petrolün varil fiyatı, yen...",
+      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-arz-endisesi-brent-88-dolara-yaklasti-haberi-851705",
+      "tarih": "2026-12-21T07:36:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
@@ -127,13 +140,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıta zam kapıda: İşte 21 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-kapida-iste-21-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938780",
-      "tarih": "2026-12-21T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Akaryakıtta yeni fiyatlar: Tabelalar bir kez daha değişiyor",
       "ozet": "Küresel piyasalarda akaryakıt ürünleri fiyatlarında yaşanan yükselişin ardından yurt içinde motorin fiyatlarına yeni bir...",
       "link": "https://www.sozcu.com.tr/akaryakitta-yeni-fiyatlar-tabelalar-bir-kez-daha-degisiyor-p392326",
@@ -153,13 +159,6 @@
       "link": "https://www.birgun.net/haber/iran-devrim-muhafizlari-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-753138",
       "tarih": "2026-12-20T17:34:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda izin verilmeyen güzergahlardan geçtiği öne sürülen 2 petrol tankerinin deniz mayınlarına çarparak patladığını ve alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-967254.html",
-      "tarih": "2026-12-20T17:26:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Irak kara sularındaki petrol tankerine İHA saldırısı",
@@ -223,13 +222,6 @@
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
       "tarih": "2026-12-19T07:16:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
-      "tarih": "2026-12-19T07:08:11.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
