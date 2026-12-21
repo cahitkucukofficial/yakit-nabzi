@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T11:20:23.158Z",
+  "guncelleme": "2026-12-21T12:15:55.429Z",
   "kaynaklar": [
     "HABER7",
     "STAR",
@@ -17,21 +17,16 @@
       "direction": "artis",
       "amount": 3.19,
       "tarih": "2026-12-22",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
           "tarih": "2026-12-22"
         }
       ],
@@ -82,13 +77,6 @@
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-90-dolarda-tutunuyor-p392401",
       "tarih": "2026-12-21T07:50:24.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686688-brent-petrolun-varili-8790-dolardan-islem-goruyor",
-      "tarih": "2026-12-21T07:32:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Brent petrolün varili 87,90 dolardan işlem görüyor",
@@ -159,13 +147,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-zam-tarihi-belli-oldu-iste-guncel-motorin-ve-benzin-fiyati-4884333",
       "tarih": "2026-12-20T08:06:28.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Motorine zam geliyor",
-      "ozet": "Akaryakıt fiyatlarında yeni bir artış gündemde. Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3,19 lira zam yapılması bekleniyor. Artışın gerçekleşmesi halinde motorinin litresi Ankara ve İzmir'de 90 liray...",
-      "link": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
-      "tarih": "2026-12-20T06:15:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Irak ABD'li petrol şirketlerine yeni sözleşmeler sunuyor",
