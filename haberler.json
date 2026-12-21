@@ -1,15 +1,15 @@
 {
-  "guncelleme": "2026-12-21T03:58:48.867Z",
+  "guncelleme": "2026-12-21T04:53:59.506Z",
   "kaynaklar": [
     "EKONOMIM",
+    "SOZCU",
     "DUNYA",
+    "HABER7",
     "BIRGUN",
     "TRTHABER",
     "CUMHURIYET",
-    "SABAH",
     "BLOOMBERGHT",
     "YENISAFAK",
-    "SOZCU",
     "AA"
   ],
   "beklenti": {
@@ -44,6 +44,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıta zam kapıda: İşte 21 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-kapida-iste-21-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938780",
+      "tarih": "2026-12-21T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıtta yeni fiyatlar: Tabelalar bir kez daha değişiyor",
+      "ozet": "Küresel piyasalarda akaryakıt ürünleri fiyatlarında yaşanan yükselişin ardından yurt içinde motorin fiyatlarına yeni bir...",
+      "link": "https://www.sozcu.com.tr/akaryakitta-yeni-fiyatlar-tabelalar-bir-kez-daha-degisiyor-p392326",
+      "tarih": "2026-12-21T04:39:01.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (21 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 21 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-21-aralik-2026-haberi-851678",
+      "tarih": "2026-12-21T04:24:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Orta Doğu'da gerilim petrolü yükseltti: Arz güvenliği yeniden gündemde",
+      "ozet": "Petrol fiyatları, Orta Doğu'da arz kesintisi yaşanabileceğine yönelik endişelerle haftanın ilk işlem gününde yükseldi. Hürmüz Boğazı'nda iki geminin kimliği belirlenemeyen cisimlerle vurulduğuna ilişkin bildirimler, k...",
+      "link": "https://www.dunya.com/enerji/orta-doguda-gerilim-petrolu-yukseltti-arz-guvenligi-yeniden-gundemde-haberi-851676",
+      "tarih": "2026-12-21T04:17:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Şii milisler yıllar sonra çekildi! Geride sadece acı bıraktılar",
+      "ozet": "Şii milislerin 10 yıl sonra çıktığı Curf es-Sahar'a giren Irak ordusu, işkence merkezleri ve idam sehpalarıyla karşılaştı. Resmi kaynaklar 2,5 milyon Sünninin sürüldüğünü doğrularken, bölgede kaçak petrol hatları da b...",
+      "link": "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
+      "tarih": "2026-12-21T04:04:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Irak, TotalEnergies ve ConocoPhillips ile görüşmede: Hedef günlük petrol üretimini 10 milyon varile çıkarmak",
       "ozet": "Irak Başbakanı Ali ez-Zeydi, ilerleyen yıllarda günlük petrol üretimini 10 milyon varile çıkarma yönündeki stratejik planı kararlılıkla uyguladıklarını belirtti.",
@@ -94,25 +129,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Irak kara sularında petrol tankerine İHA saldırısı",
-      "ozet": "Irak kara sularında demirli SHT2 adlı petrol tankeri, kimliği henüz belirlenemeyen bir insansız hava aracının (İHA) hedefi oldu. Olayda can kaybı veya maddi hasar yaşanmadığı bildirildi.",
-      "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
-      "tarih": "2026-12-20T14:16:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
       "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
       "tarih": "2026-12-20T11:04:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "İran'dan petrol ihracatı açıklaması",
-      "ozet": "İran Cumhurbaşkanı Pezeşkiyan \"Petrol ihracatı engellenirse alternatif güzergahlardan ihracatı sürdüreceğiz\" dedi.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/irandan-petrol-ihracati-aciklamasi-7725870",
-      "tarih": "2026-12-20T10:42:37.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Pezeşkiyan'dan petrol için alternatif rota çıkışı",
