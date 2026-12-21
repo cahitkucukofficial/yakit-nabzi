@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-21T09:30:01.422Z",
+  "guncelleme": "2026-12-21T10:25:09.956Z",
   "kaynaklar": [
+    "HABER7",
+    "STAR",
+    "CUMHURIYET",
     "SOZCU",
     "DUNYA",
-    "HABER7",
     "TRTHABER",
     "YENISAFAK",
     "HABERTURK",
     "BLOOMBERGHT",
-    "BIRGUN",
-    "CUMHURIYET"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -18,20 +19,15 @@
       "amount": 3.19,
       "tarih": "2026-12-22",
       "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 3,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
           "tarih": "2026-12-22"
         },
         {
@@ -51,16 +47,29 @@
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "artis",
-      "baslik": "Akaryakıtta tabela yeniden değişiyor: Salı günü pompaya yansıyacak",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
-      "kaynak": "HABER7",
-      "tarih": "2026-12-21T06:17:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "TPAO'nun adresi belli oldu! Trakya'da yeni doğal gaz sondajı",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), Trakya Bölgesi'ndeki doğal gaz arama faaliyetleri çerçevesinde Kırklareli'nde yeni bir sondaj çalışması gerçekleştirmeye hazırlanıyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686748-tpaonun-adresi-belli-oldu-trakyada-yeni-dogal-gaz-sondaji",
+      "tarih": "2026-12-21T10:13:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "TPAO'nun adresi belli oldu! Trakya'da yeni doğal gaz sondajı",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), Trakya Bölgesi'ndeki doğal gaz arama faaliyetleri kapsamında Kırklareli'nde yeni bir sondaj çalışması gerçekleştirmeye hazırlanıyor. Çalışmanın sonuçları, bölgenin doğal gaz...",
+      "link": "https://www.star.com.tr/ekonomi/tpaonun-adresi-belli-oldu-trakyada-yeni-dogal-gaz-sondaji-haber-2061419/",
+      "tarih": "2026-12-21T10:03:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Motorine bu gece yarısı zam bekleniyor: İşte güncel fiyatlar",
+      "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin kullanıcılarını üzecek yeni zam beklentisi gündeme geldi. Bu gece yarısından itibaren pompaya yansıması beklenen artışla birlikte İstanbul, Ankara ve İzmir'de günce...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
+      "tarih": "2026-12-21T09:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Brent petrolün varili 87,90 dolarda tutunuyor",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
@@ -90,13 +99,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Dev bankalardan 2027 petrol tahmini: 80 dolara gerileyebilir",
-      "ozet": "Orta Doğu'daki çatışmalar ve tanker taşımacılığındaki aksaklıklar devam ederken Goldman Sachs, Brent petrol ile ABD tipi ham petrol arasındaki fiyat farkının yeni yılda ortalama 7 dolar olacağını öngördü. UBS ise mart...",
-      "link": "https://www.dunya.com/finans/haberler/dev-bankalardan-2027-petrol-tahmini-80-dolara-gerileyebilir-haberi-851698",
-      "tarih": "2026-12-21T06:36:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
       "ozet": "Brent petrol, döviz kuru ve vergi artışlarının etkisiyle 21 Aralık Pazartesi gece yarısı motorinin litre fiyatına 3,19 TL zam yapılması öngörülüyor. 22 Aralık Salı gününden itibaren motorin grubunda pompaya yansıması ...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
@@ -111,13 +113,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Akaryakıtta tabela yeniden değişiyor: Salı günü pompaya yansıyacak",
-      "ozet": "Brent petrol fiyatlarındaki dalgalanma iç piyasada akaryakıt tabelalarını etkilemeye devam ediyor. 22 Aralık Salı gününden geçerli motorine 3,15 TL zam beklenirken benzinde değişiklik öngörülmüyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
-      "tarih": "2026-12-21T06:17:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Petrolde jeopolitik gerilimin etkileri sürüyor",
       "ozet": "İran'ın deniz taşımacılığına yönelik saldırılarını yoğunlaştırması ve Tahran destekli Husilerin Suudi Arabistan'daki bir limanı hedef almasıyla birlikte petrol fiyatları üst üste dördüncü gün yükseliş kaydetti.",
       "link": "https://www.bloomberght.com/petrolde-jeopolitik-gerilimin-etkileri-suruyor-3798336",
@@ -130,13 +125,6 @@
       "link": "https://www.sozcu.com.tr/akaryakitta-yeni-fiyatlar-tabelalar-bir-kez-daha-degisiyor-p392326",
       "tarih": "2026-12-21T04:39:01.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Şii milisler yıllar sonra çekildi! Geride sadece acı bıraktılar",
-      "ozet": "Şii milislerin 10 yıl sonra çıktığı Curf es-Sahar'a giren Irak ordusu, işkence merkezleri ve idam sehpalarıyla karşılaştı. Resmi kaynaklar 2,5 milyon Sünninin sürüldüğünü doğrularken, bölgede kaçak petrol hatları da b...",
-      "link": "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
-      "tarih": "2026-12-21T04:04:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
@@ -179,13 +167,6 @@
       "link": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
       "tarih": "2026-12-20T06:15:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Irak’tan petrol piyasasını sarsacak hamle: ABD’li devler geri dönüyor",
-      "ozet": "Irak yönetimi, 2030'lu yılların başında günlük petrol üretimini iki katından fazla artırarak 10 milyon varile ulaştırmak...",
-      "link": "https://www.sozcu.com.tr/irak-tan-petrol-piyasasini-sarsacak-hamle-abd-li-devler-geri-donuyor-p392085",
-      "tarih": "2026-12-20T05:17:20.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Salı gününe dikkat: Akaryakıtta tabelalar sil baştan",
