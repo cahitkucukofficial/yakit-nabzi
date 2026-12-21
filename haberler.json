@@ -1,15 +1,17 @@
 {
-  "guncelleme": "2026-12-21T05:49:29.933Z",
+  "guncelleme": "2026-12-21T06:44:24.011Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "HABERTURK",
+    "HABER7",
+    "DUNYA",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "SOZCU",
-    "DUNYA",
-    "HABER7",
     "BIRGUN",
     "TRTHABER",
     "CUMHURIYET",
-    "BLOOMBERGHT",
-    "YENISAFAK"
+    "AA"
   ],
   "beklenti": {
     "motorin": {
@@ -17,22 +19,32 @@
       "direction": "artis",
       "amount": 3.19,
       "tarih": "2026-12-22",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 3,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 3,
       "kaynaklar": [
+        {
+          "kaynak": "YENISAFAK",
+          "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
+          "tarih": "2026-12-22"
+        },
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
+          "tarih": "2026-12-22"
+        },
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/motorine-zam-geliyor-753067",
           "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Motorine zam geliyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/motorine-zam-geliyor-753067"
+      "kaynakBaslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
+      "kaynak": "YENISAFAK",
+      "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525"
     },
     "benzin": {
       "expected": false
@@ -41,8 +53,51 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "artis",
+      "baslik": "Akaryakıtta tabela yeniden değişiyor: Salı günü pompaya yansıyacak",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-21T06:17:00.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
+      "ozet": "Brent petrol, döviz kuru ve vergi artışlarının etkisiyle 21 Aralık Pazartesi gece yarısı motorinin litre fiyatına 3,19 TL zam yapılması öngörülüyor. 22 Aralık Salı gününden itibaren motorin grubunda pompaya yansıması ...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
+      "tarih": "2026-12-21T06:29:54.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Irak, günlük petrol üretimini 10 milyon varile çıkarmayı hedefliyor",
+      "ozet": "Irak Başbakanı Ali ez-Zeydi, ilerleyen yıllarda günlük petrol üretimini 10 milyon varile çıkarma yönündeki stratejik planı kararlılıkla uyguladıklarını belirtti. Başbakanlık Basın Ofisinden yapılan yazılı açıklamaya g...",
+      "link": "https://www.haberturk.com/ekonomi/irak-gunluk-petrol-uretimini-10-milyon-varile-cikarmayi-hedefliyor-3936542",
+      "tarih": "2026-12-21T06:19:50.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Akaryakıtta tabela yeniden değişiyor: Salı günü pompaya yansıyacak",
+      "ozet": "Brent petrol fiyatlarındaki dalgalanma iç piyasada akaryakıt tabelalarını etkilemeye devam ediyor. 22 Aralık Salı gününden geçerli motorine 3,15 TL zam beklenirken benzinde değişiklik öngörülmüyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak",
+      "tarih": "2026-12-21T06:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Küresel piyasalar Noel haftasına yükselişle başladı: Gözler ABD'nin kritik enflasyon verisinde",
+      "ozet": "Yapay zeka sektörüne ilişkin olumlu gelişmeler küresel piyasalarda risk iştahını artırırken Noel tatili nedeniyle işlem hacimlerinin düşük kalması bekleniyor. Yatırımcılar çarşamba günü ABD'de açıklanacak enflasyon ve...",
+      "link": "https://www.dunya.com/ekonomi/kuresel-piyasalar-noel-haftasina-yukselisle-basladi-gozler-abdnin-kritik-enflasyon-verisinde-haberi-851692",
+      "tarih": "2026-12-21T06:01:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrolde jeopolitik gerilimin etkileri sürüyor",
+      "ozet": "İran'ın deniz taşımacılığına yönelik saldırılarını yoğunlaştırması ve Tahran destekli Husilerin Suudi Arabistan'daki bir limanı hedef almasıyla birlikte petrol fiyatları üst üste dördüncü gün yükseliş kaydetti.",
+      "link": "https://www.bloomberght.com/petrolde-jeopolitik-gerilimin-etkileri-suruyor-3798336",
+      "tarih": "2026-12-21T05:46:06.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Petrolde 3 hafta sonra bir ilk! Brent 90 doları aştı, arz endişesi büyüdü",
       "ozet": "Brent petrol fiyatları, üç haftalık düşüş serisinin ardından yeniden yükselişe geçti. Geçen haftayı yaklaşık yüzde 6 primle tamamlayan Brent petrol, yeni haftanın ilk işlem gününde de 90 doların üzerine çıktı. İran ve...",
@@ -168,6 +223,13 @@
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
       "tarih": "2026-12-19T07:16:29.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "EPDK, konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), konut tüketicileri için doğal gaz piyasasında serbest tüketici olma sınırını yıllık 75 bin standart metreküp olarak korudu.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi/4164391",
+      "tarih": "2026-12-19T07:08:11.000Z",
+      "kaynak": "AA"
     },
     {
       "baslik": "Motorine zam için tarih verildi",
