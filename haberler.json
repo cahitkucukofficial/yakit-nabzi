@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-21T19:37:34.543Z",
+  "guncelleme": "2026-12-21T20:32:55.412Z",
   "kaynaklar": [
+    "TRTHABER",
+    "TAKVIM",
     "BLOOMBERGHT",
     "DUNYA",
     "STAR",
@@ -8,31 +10,35 @@
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
-    "HABERTURK",
-    "TAKVIM"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
       "expected": true,
       "direction": "artis",
-      "amount": 3.19,
+      "amount": 3.15,
       "tarih": "2026-12-22",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-22"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "TAKVIM",
+          "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
+          "tarih": "2026-12-22"
+        },
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
           "tarih": "2026-12-22"
         }
       ],
-      "kaynakBaslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
-      "kaynak": "YENISAFAK",
-      "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525"
+      "kaynakBaslik": "Motorine bu gece 3,15 TL zam bekleniyor! İki büyükşehirde litre fiyatı 90 TL’yi aşabilir",
+      "kaynak": "TAKVIM",
+      "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir"
     },
     "benzin": {
       "expected": false
@@ -43,6 +49,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı",
+      "ozet": "İran Ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967378.html",
+      "tarih": "2026-12-21T20:11:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Motorine bu gece 3,15 TL zam bekleniyor! İki büyükşehirde litre fiyatı 90 TL’yi aşabilir",
+      "ozet": "Motorinin litre fiyatına 22 Aralık Salı gününden itibaren 3 lira 15 kuruş zam bekleniyor. Artış pompaya yansırsa Ankara ve İzmir’de litre fiyatı 90 lirayı aşacak. İstanbul’un iki yakasında ise fiyatların 90 liranın al...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
+      "tarih": "2026-12-21T20:08:11.000Z",
+      "kaynak": "TAKVIM"
+    },
     {
       "baslik": "Rusya'nın petrol üretimi 23 yıl öncesine döndü",
       "ozet": "Rusya'nın ham petrol üretimi, Ukrayna'nın rafinerilere yönelik saldırıları nedeniyle yaklaşık çeyrek asrın en düşük seviyesine geriledi.",
