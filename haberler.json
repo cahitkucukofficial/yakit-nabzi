@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-21T14:06:23.182Z",
+  "guncelleme": "2026-12-21T15:01:28.153Z",
   "kaynaklar": [
     "BLOOMBERGHT",
     "DUNYA",
@@ -9,7 +9,8 @@
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
-    "HABERTURK"
+    "HABERTURK",
+    "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
@@ -163,6 +164,13 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
+      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
+      "tarih": "2026-12-19T13:28:32.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
       "baslik": "Depoyu doldurmak için acele edin: Motorine dev zam geliyor",
       "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt istasyonlarındaki satış fiyatlarına yeni bir artış olarak yansımaya hazırlanıyor. Motorinin litresine yapılması planlanan 3,19 liralık zammın 22 Aralık Salı gününden itibar...",
       "link": "https://www.yenisafak.com/ekonomi/depoyu-doldurmak-icin-acele-edin-akaryakita-dev-zam-geliyor-4884103",
@@ -226,6 +234,13 @@
       "kaynak": "CUMHURIYET"
     },
     {
+      "baslik": "Akaryakıtta ÖTV yeniden belirlendi! Benzin ve motorinde vergi artışı pompaya zam olarak yansımayacak",
+      "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
+      "tarih": "2026-12-15T22:29:45.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
       "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
       "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
@@ -245,6 +260,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-mazot-fiyatlarina-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-15-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565013",
       "tarih": "2026-12-15T06:23:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
+      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
+      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
+      "tarih": "2026-12-14T10:03:26.000Z",
+      "kaynak": "TAKVIM"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
