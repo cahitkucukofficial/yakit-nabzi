@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-21T20:32:55.412Z",
+  "guncelleme": "2026-12-21T21:12:51.537Z",
   "kaynaklar": [
+    "DUNYA",
     "TRTHABER",
     "TAKVIM",
     "BLOOMBERGHT",
-    "DUNYA",
     "STAR",
     "CUMHURIYET",
     "BIRGUN",
@@ -14,31 +14,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 3.15,
-      "tarih": "2026-12-22",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 2,
-      "tarihAdaylari": [
-        "2026-12-22"
-      ],
-      "dogrulayanKaynakSayisi": 2,
-      "kaynaklar": [
-        {
-          "kaynak": "TAKVIM",
-          "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
-          "tarih": "2026-12-22"
-        },
-        {
-          "kaynak": "YENISAFAK",
-          "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakita-zam-kapida-tabelalar-bu-gece-yarisi-degisecek-4884525",
-          "tarih": "2026-12-22"
-        }
-      ],
-      "kaynakBaslik": "Motorine bu gece 3,15 TL zam bekleniyor! İki büyükşehirde litre fiyatı 90 TL’yi aşabilir",
-      "kaynak": "TAKVIM",
-      "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -47,8 +23,23 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Motorine bu gece 3,15 TL zam bekleniyor! İki büyükşehirde litre fiyatı 90 TL’yi aşabilir",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
+      "kaynak": "TAKVIM",
+      "tarih": "2026-12-21T20:08:11.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "2027’de enerji dengesi değişiyor: Krize, şebeke rekabeti ve siber güvenlik de ekleniyor",
+      "ozet": "Petrol 90 doları aşarken nükleer inşaatta 40 yılın zirvesi görüldü. İTÜ’den fahri doktora alan IEA Başkanı Dr. Fatih Birol, 2027’de elektrik çağının şebekelerde yapay zeka gerilimi ve santrallere yüzde 400 artan siber...",
+      "link": "https://www.dunya.com/surdurulebilir-dunya/2027de-enerji-dengesi-degisiyor-krize-sebeke-rekabeti-ve-siber-guvenlik-de-ekleniyor-haberi-851776",
+      "tarih": "2026-12-21T21:00:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı",
       "ozet": "İran Ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı.",
@@ -69,13 +60,6 @@
       "link": "https://www.bloomberght.com/rusya-nin-petrol-uretimi-23-yil-oncesine-dondu-3798385",
       "tarih": "2026-12-21T12:59:37.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Fatih Birol 2027'nin enerji haritasını çizdi: Petrol fiyatları ve elektrik maliyetleri ne olacak?",
-      "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, 2027'de küresel enerji piyasalarını şekillendirecek gelişmeleri açıkladı. Hürmüz Boğazı'nda kalıcı barış sağlanması halinde petrol fiyatlarında ciddi düşüş baskısı...",
-      "link": "https://www.dunya.com/ekonomi/fatih-birol-2027nin-enerji-haritasini-cizdi-petrol-fiyatlari-ve-elektrik-maliyetleri-ne-olacak-haberi-851745",
-      "tarih": "2026-12-21T12:35:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "TPAO'nun adresi belli oldu! Trakya'da yeni doğal gaz sondajı",
@@ -141,25 +125,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Irak kara sularındaki petrol tankerine İHA saldırısı",
-      "ozet": "Irak kara sularında demirli “SHT2” adlı petrol tankerine kimliği belirsiz bir insansız hava aracı (İHA) ile saldırı düzenlendi. Irak Başbakanlık Askerî Ofisine bağlı Güvenlik Medya Birimi, olayda can kaybı veya hasar ...",
-      "link": "https://www.birgun.net/haber/irak-kara-sularindaki-petrol-tankerine-iha-saldirisi-753127",
-      "tarih": "2026-12-20T15:07:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
       "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
       "tarih": "2026-12-20T11:04:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Pezeşkiyan'dan petrol için alternatif rota çıkışı",
-      "ozet": "İran Cumhurbaşkanı Mesud Pezeşkiyan \"Petrol ihracatı engellenirse alternatif güzergahlardan ihracatı sürdüreceğiz\" ifadelerini kullandı.",
-      "link": "https://www.bloomberght.com/pezeskiyan-dan-petrol-icin-alternatif-rota-cikisi-3798324",
-      "tarih": "2026-12-20T08:56:09.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor: Zam tarihi belli oldu işte güncel motorin ve benzin fiyatı",
