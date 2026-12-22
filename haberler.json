@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-22T03:55:25.761Z",
+  "guncelleme": "2026-12-22T04:50:36.961Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "DUNYA",
     "TRTHABER",
     "SOZCU",
-    "DUNYA",
     "TAKVIM",
     "BLOOMBERGHT",
     "STAR",
@@ -25,6 +26,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıta zam geldi, tablo değişti: İşte 22 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-geldi-tablo-degisti-iste-22-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938985",
+      "tarih": "2026-12-22T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (22 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatı 3,19 lira arttı. Zamla birlikte 50 litrelik deponun maliyeti 159,5...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-22-aralik-2026-haberi-851792",
+      "tarih": "2026-12-22T04:35:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrol piyasasında dengeler değişiyor: ABD'nin rezervleri tarihi dipte",
+      "ozet": "Petrol fiyatları, Hürmüz Boğazı'nda gemilere yönelik saldırıların arz güvenliği endişelerini artırmasına rağmen yatay seyrediyor. Suudi Arabistan'ın ham petrol ihracatının şubattan bu yana en yüksek seviyesine ulaşmas...",
+      "link": "https://www.dunya.com/enerji/petrol-piyasasinda-dengeler-degisiyor-abdnin-rezervleri-tarihi-dipte-haberi-851790",
+      "tarih": "2026-12-22T04:23:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama oldu",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ve batısında iki petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
