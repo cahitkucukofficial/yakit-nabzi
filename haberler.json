@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-22T08:31:35.158Z",
+  "guncelleme": "2026-12-22T09:26:46.732Z",
   "kaynaklar": [
+    "HABER7",
+    "DUNYA",
     "SOZCU",
     "TRTHABER",
     "CUMHURIYET",
-    "HABER7",
     "BLOOMBERGHT",
     "HABERTURK",
     "YENISAFAK",
@@ -25,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Basra Limanı'nda bir petrol tankeri vuruldu",
+      "ozet": "Irak'ın güneyindeki Basra Limanı'nda bir petrol tankerinin kaynağı belirsiz mühimmatla hedef alındığı belirtildi.",
+      "link": "https://www.haber7.com/dunya/haber/3686996-basra-limaninda-bir-petrol-tankeri-vuruldu",
+      "tarih": "2026-12-22T08:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Avrupa'da akaryakıt fiyatları dengeleri değiştirdi! Kazanan Çinli otomobil devleri oldu",
+      "ozet": "Avrupa'da yükselen akaryakıt fiyatları otomobil pazarındaki dengeleri değiştirdi. Elektrikli otomobil satışları kasımda yüzde 62'ye yakın artarken, benzinli ve dizel araçlara talep geriledi. Pazardaki dönüşümün en büy...",
+      "link": "https://www.dunya.com/sektorler/otomotiv/avrupada-akaryakit-fiyatlari-dengeleri-degistirdi-kazanan-cinli-otomobil-devleri-oldu-haberi-851830",
+      "tarih": "2026-12-22T08:33:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Brent petrolün varili 90 dolara dayandı",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,27 dolar seviyesinde bulunuyor.",
@@ -87,13 +102,6 @@
       "link": "https://www.haberturk.com/ekonomi/motorine-zam-pompaya-yansidi-bazi-illerde-litre-fiyati-90-tl-yi-asti-3936820",
       "tarih": "2026-12-22T05:41:44.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Son dakika haberi: Motorine 3 lira 15 kuruşluk zam",
-      "ozet": "Hürmüz'de petrol tankerlerine yönelik saldırıların artmasıyla brent petrol 90 dolara yaklaştı. Arz endişesiyle motorinin litre fiyatına 3,15 lira zam gelirken, fiyatlar İstanbul'da 89,20, Ankara'da 90,30 ve doğu iller...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
-      "tarih": "2026-12-22T05:33:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Akaryakıtta tabelalar değişti motorine zam geldi: Bir depo ne kadara doluyor?",
@@ -261,13 +269,6 @@
       "ozet": "Akaryakıt fiyatlarında yeni indirim beklentisi oluştu. Uluslararası piyasalardaki gerilemenin ardından benzin ve motorin fiyatlarının birlikte düşmesi beklenirken, yeni tarifenin pompaya yansımasıyla sürücülerin maliy...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
       "tarih": "2026-12-15T06:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, mazot fiyatlarına indirim! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 15 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Peki, Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 15 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyat...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-mazot-fiyatlarina-indirim-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-15-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565013",
-      "tarih": "2026-12-15T06:23:00.000Z",
       "kaynak": "CUMHURIYET"
     },
     {
