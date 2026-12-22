@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-22T05:45:50.702Z",
+  "guncelleme": "2026-12-22T06:41:04.013Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
+    "EKONOMIM",
+    "HABERTURK",
     "HABER7",
     "YENISAFAK",
-    "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "TRTHABER",
     "SOZCU",
     "TAKVIM",
-    "BLOOMBERGHT",
     "STAR",
-    "CUMHURIYET",
-    "HABERTURK"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -27,6 +27,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrolde yönü Trump-Eisenkot görüşmesi belirleyecek",
+      "ozet": "Petrol fiyatları, dört günlük yükselişin ardından geriledi. Hürmüz Boğazı'nda gemilere yönelik saldırılar ve İsrail'in yeni lideri ile ABD Başkanı Donald Trump arasındaki görüşme petrolün yeni yönünü belirleyecek.",
+      "link": "https://www.bloomberght.com/petrolde-yonu-trump-eisenkot-gorusmesi-belirleyecek-3798445",
+      "tarih": "2026-12-22T06:32:58.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Barclays, 2027 yılında petrol arz fazlasının sınırlı kalacağını öngördü",
+      "ozet": "Brent petrol, 21 Aralık’taki kapanışı yaklaşık 90,60 dolardan yaptı. Fiyatlardaki sakin seyre karşın yatırımcı pozisyonları düşük seviyelerde bulunuyor. Barclays, bu tablo içinde 2027 yılına ilişkin arz fazlası hesabı...",
+      "link": "https://www.ekonomim.com/emtia/barclays-2027-yilinda-petrol-arz-fazlasinin-sinirli-kalacagini-ongordu-haberi-939031",
+      "tarih": "2026-12-22T06:15:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Motorine zam geldi",
+      "ozet": "Motorinin litresine ortalama 3 lira 20 kuruş zam geldi. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte çoğu şehirde motorin fiyatları 90 TL'yi geçti",
+      "link": "https://www.haberturk.com/ekonomi/motorine-zam-pompaya-yansidi-bazi-illerde-litre-fiyati-90-tl-yi-asti-3936820",
+      "tarih": "2026-12-22T05:41:44.000Z",
+      "kaynak": "HABERTURK"
+    },
     {
       "baslik": "Son dakika haberi: Motorine 3 lira 15 kuruşluk zam",
       "ozet": "Hürmüz'de petrol tankerlerine yönelik saldırıların artmasıyla brent petrol 90 dolara yaklaştı. Arz endişesiyle motorinin litre fiyatına 3,15 lira zam gelirken, fiyatlar İstanbul'da 89,20, Ankara'da 90,30 ve doğu iller...",
@@ -46,20 +67,6 @@
       "ozet": "Kardeşler Tarım, altı farklı modelden oluşan mazotlu ısıtıcı ürün grubuyla evlerden fabrikalara, seralardan inşaat alanlarına kadar geniş bir kullanım alanına hitap ediyor. Farklı kapasite seçenekleriyle sunulan makin...",
       "link": "https://www.ekonomim.com/sirketler/kardesler-tarimdan-alti-farkli-modelle-isitma-cozumu-haberi-938994",
       "tarih": "2026-12-22T05:06:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Brent petrol 90 dolara kilitlendi! Piyasaları hareketlendiren gelişme",
-      "ozet": "Petrol fiyatları, Orta Doğu'da artan jeopolitik gerilim ve Suudi Arabistan'ın ham petrol ihracatındaki yükselişin etkisiyle yatay seyretti. Hürmüz Boğazı'nda gemilere yönelik saldırılar arz endişelerini artırırken, Su...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-90-dolara-kilitlendi-piyasalari-hareketlendiren-gelisme-haberi-938990",
-      "tarih": "2026-12-22T04:57:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Akaryakıta zam geldi, tablo değişti: İşte 22 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-geldi-tablo-degisti-iste-22-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938985",
-      "tarih": "2026-12-22T04:40:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -96,13 +103,6 @@
       "link": "https://www.sozcu.com.tr/akaryakit-fiyatlarinda-tabelalar-degisti-p392567",
       "tarih": "2026-12-22T01:20:00.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "2027’de enerji dengesi değişiyor: Krize, şebeke rekabeti ve siber güvenlik de ekleniyor",
-      "ozet": "Petrol 90 doları aşarken nükleer inşaatta 40 yılın zirvesi görüldü. İTÜ’den fahri doktora alan IEA Başkanı Dr. Fatih Birol, 2027’de elektrik çağının şebekelerde yapay zeka gerilimi ve santrallere yüzde 400 artan siber...",
-      "link": "https://www.dunya.com/surdurulebilir-dunya/2027de-enerji-dengesi-degisiyor-krize-sebeke-rekabeti-ve-siber-guvenlik-de-ekleniyor-haberi-851776",
-      "tarih": "2026-12-21T21:00:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı",
@@ -292,13 +292,6 @@
       "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
       "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 14 Aralık 2026 Pazartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Araç sahipleri, benzin, motorin ve LPG fiyatlarındaki son durumu yakından takip ediyor. Brent petrol fiyatları ve döviz kurundaki hareketlilik akaryakıt fiyatlarını etkilemeye devam ederken 14 Aralık 2026 Pazartesi gü...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-14-aralik-2026-pazartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2564763",
-      "tarih": "2026-12-14T08:22:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
