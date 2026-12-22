@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-22T09:26:46.732Z",
+  "guncelleme": "2026-12-22T10:22:14.819Z",
   "kaynaklar": [
+    "BIRGUN",
     "HABER7",
     "DUNYA",
     "SOZCU",
@@ -9,9 +10,7 @@
     "BLOOMBERGHT",
     "HABERTURK",
     "YENISAFAK",
-    "BIRGUN",
-    "TAKVIM",
-    "STAR"
+    "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Esnaf isyan etti: Pazarda tezgah açmanın bedeli 10 bin lira",
+      "ozet": "Elazığ’da Salı Pazarı esnafı, artan mazot, nakliye ve işçilik giderleri ile yurttaşların alım gücündeki düşüş nedeniyle satış yapamamaktan şikâyetçi. Günlük tezgâh açma maliyetinin 10 bin liraya ulaştığını belirten pa...",
+      "link": "https://www.birgun.net/haber/esnaf-isyan-etti-pazarda-tezgah-acmanin-bedeli-10-bin-lira-753405",
+      "tarih": "2026-12-22T09:13:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Basra Limanı'nda bir petrol tankeri vuruldu",
       "ozet": "Irak'ın güneyindeki Basra Limanı'nda bir petrol tankerinin kaynağı belirsiz mühimmatla hedef alındığı belirtildi.",
@@ -137,13 +143,6 @@
       "link": "https://www.bloomberght.com/rusya-nin-petrol-uretimi-23-yil-oncesine-dondu-3798385",
       "tarih": "2026-12-21T12:59:37.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "TPAO'nun adresi belli oldu! Trakya'da yeni doğal gaz sondajı",
-      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), Trakya Bölgesi'ndeki doğal gaz arama faaliyetleri kapsamında Kırklareli'nde yeni bir sondaj çalışması gerçekleştirmeye hazırlanıyor. Çalışmanın sonuçları, bölgenin doğal gaz...",
-      "link": "https://www.star.com.tr/ekonomi/tpaonun-adresi-belli-oldu-trakyada-yeni-dogal-gaz-sondaji-haber-2061419/",
-      "tarih": "2026-12-21T10:03:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Motorine bu gece yarısı zam bekleniyor: İşte güncel fiyatlar",
@@ -262,13 +261,6 @@
       "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
       "tarih": "2026-12-15T21:46:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorine indirim yolda: Tabelalar ne zaman değişecek?",
-      "ozet": "Akaryakıt fiyatlarında yeni indirim beklentisi oluştu. Uluslararası piyasalardaki gerilemenin ardından benzin ve motorin fiyatlarının birlikte düşmesi beklenirken, yeni tarifenin pompaya yansımasıyla sürücülerin maliy...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-ve-motorine-indirim-yolda-tabelalar-ne-zaman-degisecek-2565026",
-      "tarih": "2026-12-15T06:46:00.000Z",
       "kaynak": "CUMHURIYET"
     },
     {
