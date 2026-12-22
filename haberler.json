@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-22T20:29:53.464Z",
+  "guncelleme": "2026-12-22T21:25:15.174Z",
   "kaynaklar": [
+    "TRTHABER",
     "AA",
     "YENISAFAK",
     "SOZCU",
@@ -23,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını ve seyrine devam edemediğini bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-967544.html",
+      "tarih": "2026-12-22T20:53:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
       "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
@@ -106,13 +114,6 @@
       "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330",
       "tarih": "2026-12-22T04:34:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında tabelalar değişti",
-      "ozet": "Küresel piyasalardaki yaşanan hareketlilik akaryakıt fiyatlarına yansımaya devam ediyor. Motorinin litre fiyatına yapıla...",
-      "link": "https://www.sozcu.com.tr/akaryakit-fiyatlarinda-tabelalar-degisti-p392567",
-      "tarih": "2026-12-22T01:20:00.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
