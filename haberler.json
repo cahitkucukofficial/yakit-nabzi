@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-22T16:48:43.177Z",
+  "guncelleme": "2026-12-22T17:43:55.602Z",
   "kaynaklar": [
+    "AA",
     "YENISAFAK",
     "SOZCU",
     "EKONOMIM",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
+      "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648",
+      "tarih": "2026-12-22T16:49:15.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "Benzin ve dizel araç yasağı değişiyor: Yeni formül teklifi masaya geldi",
       "ozet": "Avrupa otomotiv sektöründe 2035 yılına yönelik içten yanmalı motor düzenlemesi yeniden gündeme geldi. Avrupa Birliği'nin benzinli ve dizel otomobillerin yeni satışlarını sona erdirmeyi öngören mevcut hedefinde esnekli...",
@@ -50,20 +58,6 @@
       "ozet": "Irak Başbakanlık Askeri Ofisine bağlı Güvenlik Medya Birimi, Irak kara sularında bir petrol tankerine kimliği belirsiz İHA ile saldırı düzenlendiğini açıkladı.",
       "link": "https://www.haber7.com/dunya/haber/3686996-basbakanlik-ofisi-duyurdu-irak-karasularinda-bir-petrol-tankeri-vuruldu",
       "tarih": "2026-12-22T12:26:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Bakan Mehmet Şimşek'ten petrol analizi: 76 dolar fırsat, 110 dolarlık şok dahi yönetilebilir",
-      "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, Türkiye ekonomisinde cari denge, enflasyon ve büyümenin en kritik belirleyicilerinden birinin petrol fiya...",
-      "link": "https://www.ekonomim.com/ekonomi/bakan-mehmet-simsekten-petrol-analizi-76-dolar-firsat-110-dolarlik-sok-dahi-yonetilebilir-haberi-939136",
-      "tarih": "2026-12-22T12:20:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Tartıştığı kız kardeşinin aracını benzinle yakan abi herkesi korkuttu",
-      "ozet": "Antalya'nın Manavgat ilçesinde bir otoparkta park halindeki otomobil, göre araç sahibinin tartıştığı erkek kardeşi tarafından benzin dökülerek kundaklandı.",
-      "link": "https://www.haber7.com/3sayfa/haber/3687054-tartistigi-kiz-kardesinin-aracini-benzinle-yakan-abi-herkesi-korkuttu",
-      "tarih": "2026-12-22T11:41:00.000Z",
       "kaynak": "HABER7"
     },
     {
