@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-22T11:17:36.025Z",
+  "guncelleme": "2026-12-22T12:12:37.228Z",
   "kaynaklar": [
-    "BIRGUN",
     "HABER7",
+    "BIRGUN",
     "DUNYA",
     "SOZCU",
     "TRTHABER",
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Tartıştığı kız kardeşinin aracını benzinle yakan abi herkesi korkuttu",
+      "ozet": "Antalya'nın Manavgat ilçesinde bir otoparkta park halindeki otomobil, göre araç sahibinin tartıştığı erkek kardeşi tarafından benzin dökülerek kundaklandı.",
+      "link": "https://www.haber7.com/3sayfa/haber/3687054-tartistigi-kiz-kardesinin-aracini-benzinle-yakan-abi-herkesi-korkuttu",
+      "tarih": "2026-12-22T11:41:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Esnaf isyan etti: Pazarda tezgah açmanın bedeli 10 bin lira",
       "ozet": "Elazığ’da Salı Pazarı esnafı, artan mazot, nakliye ve işçilik giderleri ile yurttaşların alım gücündeki düşüş nedeniyle satış yapamamaktan şikâyetçi. Günlük tezgâh açma maliyetinin 10 bin liraya ulaştığını belirten pa...",
@@ -164,13 +171,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
       "tarih": "2026-12-20T11:04:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor: Zam tarihi belli oldu işte güncel motorin ve benzin fiyatı",
-      "ozet": "Araç sahipleri dikkat! Akaryakıt tabelaları bir kez daha değişiyor. Petrol fiyatlarındaki hareketlilik sonrası yeni bir zam beklentisi gündeme geldi. 22 Aralık Salı gününden itibaren motorin grubunda pompaya yansıması...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakit-tabelalari-yeniden-degisiyor-zam-tarihi-belli-oldu-iste-guncel-motorin-ve-benzin-fiyati-4884333",
-      "tarih": "2026-12-20T08:06:28.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
