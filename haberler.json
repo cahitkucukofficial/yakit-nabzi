@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-22T01:09:30.057Z",
+  "guncelleme": "2026-12-22T02:04:41.612Z",
   "kaynaklar": [
+    "SOZCU",
     "DUNYA",
     "TRTHABER",
     "TAKVIM",
@@ -8,7 +9,6 @@
     "STAR",
     "CUMHURIYET",
     "BIRGUN",
-    "SOZCU",
     "YENISAFAK",
     "HABERTURK"
   ],
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında tabelalar değişti",
+      "ozet": "Küresel piyasalardaki yaşanan hareketlilik akaryakıt fiyatlarına yansımaya devam ediyor. Motorinin litre fiyatına yapıla...",
+      "link": "https://www.sozcu.com.tr/akaryakit-fiyatlarinda-tabelalar-degisti-p392567",
+      "tarih": "2026-12-22T01:20:00.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "2027’de enerji dengesi değişiyor: Krize, şebeke rekabeti ve siber güvenlik de ekleniyor",
       "ozet": "Petrol 90 doları aşarken nükleer inşaatta 40 yılın zirvesi görüldü. İTÜ’den fahri doktora alan IEA Başkanı Dr. Fatih Birol, 2027’de elektrik çağının şebekelerde yapay zeka gerilimi ve santrallere yüzde 400 artan siber...",
