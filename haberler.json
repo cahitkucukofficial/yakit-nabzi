@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-22T12:12:37.228Z",
+  "guncelleme": "2026-12-22T13:07:50.998Z",
   "kaynaklar": [
     "HABER7",
+    "EKONOMIM",
     "BIRGUN",
-    "DUNYA",
     "SOZCU",
-    "TRTHABER",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "HABERTURK",
@@ -26,6 +25,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Başbakanlık Ofisi duyurdu: Irak karasularında bir petrol tankeri vuruldu",
+      "ozet": "Irak Başbakanlık Askeri Ofisine bağlı Güvenlik Medya Birimi, Irak kara sularında bir petrol tankerine kimliği belirsiz İHA ile saldırı düzenlendiğini açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3686996-basbakanlik-ofisi-duyurdu-irak-karasularinda-bir-petrol-tankeri-vuruldu",
+      "tarih": "2026-12-22T12:26:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Bakan Mehmet Şimşek'ten petrol analizi: 76 dolar fırsat, 110 dolarlık şok dahi yönetilebilir",
+      "ozet": "Ekonomim.com'un düzenlediği \"Ekonominin Ufuk Turu'27\" zirvesinde konuşan Hazine ve Maliye Bakanı Mehmet Şimşek, Türkiye ekonomisinde cari denge, enflasyon ve büyümenin en kritik belirleyicilerinden birinin petrol fiya...",
+      "link": "https://www.ekonomim.com/ekonomi/bakan-mehmet-simsekten-petrol-analizi-76-dolar-firsat-110-dolarlik-sok-dahi-yonetilebilir-haberi-939136",
+      "tarih": "2026-12-22T12:20:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Tartıştığı kız kardeşinin aracını benzinle yakan abi herkesi korkuttu",
       "ozet": "Antalya'nın Manavgat ilçesinde bir otoparkta park halindeki otomobil, göre araç sahibinin tartıştığı erkek kardeşi tarafından benzin dökülerek kundaklandı.",
       "link": "https://www.haber7.com/3sayfa/haber/3687054-tartistigi-kiz-kardesinin-aracini-benzinle-yakan-abi-herkesi-korkuttu",
@@ -40,32 +53,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Basra Limanı'nda bir petrol tankeri vuruldu",
-      "ozet": "Irak'ın güneyindeki Basra Limanı'nda bir petrol tankerinin kaynağı belirsiz mühimmatla hedef alındığı belirtildi.",
-      "link": "https://www.haber7.com/dunya/haber/3686996-basra-limaninda-bir-petrol-tankeri-vuruldu",
-      "tarih": "2026-12-22T08:53:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Avrupa'da akaryakıt fiyatları dengeleri değiştirdi! Kazanan Çinli otomobil devleri oldu",
-      "ozet": "Avrupa'da yükselen akaryakıt fiyatları otomobil pazarındaki dengeleri değiştirdi. Elektrikli otomobil satışları kasımda yüzde 62'ye yakın artarken, benzinli ve dizel araçlara talep geriledi. Pazardaki dönüşümün en büy...",
-      "link": "https://www.dunya.com/sektorler/otomotiv/avrupada-akaryakit-fiyatlari-dengeleri-degistirdi-kazanan-cinli-otomobil-devleri-oldu-haberi-851830",
-      "tarih": "2026-12-22T08:33:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Brent petrolün varili 90 dolara dayandı",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,27 dolar seviyesinde bulunuyor.",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-90-dolara-dayandi-p392672",
       "tarih": "2026-12-22T08:24:25.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin mayına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-bir-petrol-tankeri-alev-aldi-967436.html",
-      "tarih": "2026-12-22T07:28:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
@@ -131,32 +123,11 @@
       "kaynak": "TAKVIM"
     },
     {
-      "baslik": "Rusya'nın petrol üretimi 23 yıl öncesine döndü",
-      "ozet": "Rusya'nın ham petrol üretimi, Ukrayna'nın rafinerilere yönelik saldırıları nedeniyle yaklaşık çeyrek asrın en düşük seviyesine geriledi.",
-      "link": "https://www.bloomberght.com/rusya-nin-petrol-uretimi-23-yil-oncesine-dondu-3798385",
-      "tarih": "2026-12-21T12:59:37.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Motorine bu gece yarısı zam bekleniyor: İşte güncel fiyatlar",
       "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin kullanıcılarını üzecek yeni zam beklentisi gündeme geldi. Bu gece yarısından itibaren pompaya yansıması beklenen artışla birlikte İstanbul, Ankara ve İzmir'de günce...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
       "tarih": "2026-12-21T09:56:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Doğalgazda kademe şikayetleri büyüyor: Aynı ev, aynı tüketim, iki kat fatura",
-      "ozet": "Kış aylarında doğalgaz tüketiminin artmasıyla kademeli tarife uygulaması faturaları ikiye katladı. Yüksek faturalara tepki gösteren yurttaşlar CİMER ve EPDK'ye şikâyet yağdırırken, gözler BOTAŞ'ın 2027 yılı için belir...",
-      "link": "https://www.birgun.net/haber/dogalgazda-kademe-sikayetleri-buyuyor-ayni-ev-ayni-tuketim-iki-kat-fatura-753231",
-      "tarih": "2026-12-21T09:39:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Brent petrolün varili 87,90 dolarda tutunuyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 87,90 dolar seviyesinde bulunuyor.",
-      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-90-dolarda-tutunuyor-p392401",
-      "tarih": "2026-12-21T07:50:24.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Akaryakıta zam kapıda: Tabelalar bu gece yarısı değişecek",
