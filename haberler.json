@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-22T13:07:50.998Z",
+  "guncelleme": "2026-12-22T14:03:04.474Z",
   "kaynaklar": [
-    "HABER7",
-    "EKONOMIM",
-    "BIRGUN",
     "SOZCU",
+    "EKONOMIM",
+    "HABER7",
+    "BIRGUN",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "HABERTURK",
@@ -24,6 +24,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Ülke benzinli araçlara veda etti: Satışları neredeyse durdu",
+      "ozet": "Norveç’in ardından elektrikli otomobil dönüşümünde tarihi bir başarıya imza atan Danimarka, 2030 hedefine dört yıl erken...",
+      "link": "https://www.sozcu.com.tr/ulke-benzinli-araclara-veda-etti-satislari-neredeyse-durdu-p392756",
+      "tarih": "2026-12-22T13:22:54.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Hürmüz’de tanker saldırıları nedeniyle brent petrolde yükseliş yüzde 3’ü aştı",
+      "ozet": "Hürmüz çevresinde petrol tankerlerini hedef alan saldırılar, sevkiyatların aksayabileceği endişesini artırırken Brent petrolün günlük yükselişi yüzde 3’ü aştı.",
+      "link": "https://www.ekonomim.com/sektorler/enerji/hurmuzde-tanker-saldirilari-nedeniyle-brent-petrolde-yukselis-yuzde-3u-asti-haberi-939153",
+      "tarih": "2026-12-22T13:16:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Başbakanlık Ofisi duyurdu: Irak karasularında bir petrol tankeri vuruldu",
       "ozet": "Irak Başbakanlık Askeri Ofisine bağlı Güvenlik Medya Birimi, Irak kara sularında bir petrol tankerine kimliği belirsiz İHA ile saldırı düzenlendiğini açıkladı.",
