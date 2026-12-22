@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-22T02:04:41.612Z",
+  "guncelleme": "2026-12-22T02:47:12.251Z",
   "kaynaklar": [
+    "TRTHABER",
     "SOZCU",
     "DUNYA",
-    "TRTHABER",
     "TAKVIM",
     "BLOOMBERGHT",
     "STAR",
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama oldu",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının doğusunda ve batısında iki petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-oldu-967390.html",
+      "tarih": "2026-12-22T01:50:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında tabelalar değişti",
       "ozet": "Küresel piyasalardaki yaşanan hareketlilik akaryakıt fiyatlarına yansımaya devam ediyor. Motorinin litre fiyatına yapıla...",
