@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-22T14:03:04.474Z",
+  "guncelleme": "2026-12-22T14:58:16.272Z",
   "kaynaklar": [
+    "YENISAFAK",
     "SOZCU",
     "EKONOMIM",
     "HABER7",
@@ -8,7 +9,6 @@
     "CUMHURIYET",
     "BLOOMBERGHT",
     "HABERTURK",
-    "YENISAFAK",
     "TAKVIM"
   ],
   "beklenti": {
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzin ve dizel araç yasağı değişiyor: Yeni formül teklifi masaya geldi",
+      "ozet": "Avrupa otomotiv sektöründe 2035 yılına yönelik içten yanmalı motor düzenlemesi yeniden gündeme geldi. Avrupa Birliği'nin benzinli ve dizel otomobillerin yeni satışlarını sona erdirmeyi öngören mevcut hedefinde esnekli...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-ve-dizel-arac-yasagi-degisiyor-yeni-formul-teklifi-masaya-geldi-4885182",
+      "tarih": "2026-12-22T14:20:29.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Ülke benzinli araçlara veda etti: Satışları neredeyse durdu",
       "ozet": "Norveç’in ardından elektrikli otomobil dönüşümünde tarihi bir başarıya imza atan Danimarka, 2030 hedefine dört yıl erken...",
