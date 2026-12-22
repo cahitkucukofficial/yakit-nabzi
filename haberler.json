@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-22T04:50:36.961Z",
+  "guncelleme": "2026-12-22T05:45:50.702Z",
   "kaynaklar": [
+    "HABER7",
+    "YENISAFAK",
     "EKONOMIM",
     "DUNYA",
+    "BIRGUN",
     "TRTHABER",
     "SOZCU",
     "TAKVIM",
     "BLOOMBERGHT",
     "STAR",
     "CUMHURIYET",
-    "BIRGUN",
-    "YENISAFAK",
     "HABERTURK"
   ],
   "beklenti": {
@@ -27,6 +28,34 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Son dakika haberi: Motorine 3 lira 15 kuruşluk zam",
+      "ozet": "Hürmüz'de petrol tankerlerine yönelik saldırıların artmasıyla brent petrol 90 dolara yaklaştı. Arz endişesiyle motorinin litre fiyatına 3,15 lira zam gelirken, fiyatlar İstanbul'da 89,20, Ankara'da 90,30 ve doğu iller...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
+      "tarih": "2026-12-22T05:33:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıtta tabelalar değişti motorine zam geldi: Bir depo ne kadara doluyor?",
+      "ozet": "Petrol piyasalarında yaşanan hareketlilik akaryakıt fiyatlarını yukarı çekti. Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar nedeniyle sevkiyatların aksayabileceği endişesi, arz sıkıntısı beklentisini artırd...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabelalar-degisti-motorine-zam-geldi-4884746",
+      "tarih": "2026-12-22T05:27:43.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Kardeşler Tarım’dan altı farklı modelle ısıtma çözümü",
+      "ozet": "Kardeşler Tarım, altı farklı modelden oluşan mazotlu ısıtıcı ürün grubuyla evlerden fabrikalara, seralardan inşaat alanlarına kadar geniş bir kullanım alanına hitap ediyor. Farklı kapasite seçenekleriyle sunulan makin...",
+      "link": "https://www.ekonomim.com/sirketler/kardesler-tarimdan-alti-farkli-modelle-isitma-cozumu-haberi-938994",
+      "tarih": "2026-12-22T05:06:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Brent petrol 90 dolara kilitlendi! Piyasaları hareketlendiren gelişme",
+      "ozet": "Petrol fiyatları, Orta Doğu'da artan jeopolitik gerilim ve Suudi Arabistan'ın ham petrol ihracatındaki yükselişin etkisiyle yatay seyretti. Hürmüz Boğazı'nda gemilere yönelik saldırılar arz endişelerini artırırken, Su...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-90-dolara-kilitlendi-piyasalari-hareketlendiren-gelisme-haberi-938990",
+      "tarih": "2026-12-22T04:57:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Akaryakıta zam geldi, tablo değişti: İşte 22 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-geldi-tablo-degisti-iste-22-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-938985",
@@ -39,6 +68,13 @@
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-22-aralik-2026-haberi-851792",
       "tarih": "2026-12-22T04:35:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Tabela yeniden değişti: Motorin fiyatlarında 90 lira eşiği aşıldı",
+      "ozet": "Motorinin litre fiyatına 3 lira 19 kuruş zam yapıldı. Gece yarısından itibaren pompaya yansıyan artışla motorinin litre fiyatı İstanbul’da 89 lirayı, Ankara’da 90 lirayı, İzmir’de ise 90,50 lirayı aştı. Fiyatlar, dağı...",
+      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330",
+      "tarih": "2026-12-22T04:34:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrol piyasasında dengeler değişiyor: ABD'nin rezervleri tarihi dipte",
