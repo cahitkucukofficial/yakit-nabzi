@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-23T13:59:01.585Z",
+  "guncelleme": "2026-12-23T14:54:17.225Z",
   "kaynaklar": [
+    "AKSAM",
+    "HABER7",
     "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
@@ -49,6 +51,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol ve doğal gaza yerli teknoloji: 20 milyon dolar cepte kaldı",
+      "ozet": "TPAO AR-GE Merkezi, yurt içi ve dışındaki sondajlardan alınan petrol, doğal gaz ve kayaç numunelerini yerli imkanlarla analiz ederek enerji arama ve üretimine bilimsel destek sağlıyor. Daha önce yurt dışından temin ed...",
+      "link": "https://www.aksam.com.tr/ekonomi/petrol-ve-dogal-gaza-yerli-teknoloji-20-milyon-dolar-cepte-kaldi/haber-1724831",
+      "tarih": "2026-12-23T14:18:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İki petrol tankeri vuruldu: Irak'tan İHA saldırısı açıklaması",
+      "ozet": "Irak'ın güneyindeki Basra Limanı'nda iki petrol tankerine insansız hava aracıyla (İHA) saldırı düzenlendiği bildirildi.",
+      "link": "https://www.aksam.com.tr/dunya/iki-petrol-tankeri-vuruldu-iraktan-iha-saldirisi-aciklamasi/haber-1724829",
+      "tarih": "2026-12-23T14:11:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Irak: 2 petrol tankeri Basra Limanı açıklarında saldırıya uğradı",
+      "ozet": "Irak Başbakanlık Askeri Ofisi, Basra Limanı açıklarında 2 petrol tankeri saldırıya uğradığını açıkladı.",
+      "link": "https://www.haber7.com/dunya/haber/3687416-irak-2-petrol-tankeri-basra-limani-aciklarinda-saldiriya-ugradi",
+      "tarih": "2026-12-23T13:58:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
       "ozet": "Benzinin litre fiyatına perşembe gününden itibaren 2 lira 30 kuruş zam gelecek. Artışla birlikte İstanbul'da benzinin litre fiyatı 77,07 TL ile 77,34 TL aralığına yükselecek.",
@@ -156,7 +179,7 @@
     },
     {
       "baslik": "Asgari ücret tartışmasında 'altın et benzin hesabı yapın' diyenlere cevap geldi",
-      "ozet": "Gündem 7x24, asgari ücretin dolar bazında karşılaştırılmasına yönelik “Algı yapma” yorumlarına videolu yanıt hazırladı. Takipçilerin altın, ekmek, et, tavuk ve benzin üzerinden karşılaştırma yapılması yönündeki talepl...",
+      "ozet": "Gündem 7x24 hesabının yıllara göre asgari ücretin dolar karşılığını paylaştığı gönderiye bir kullanıcı, “Algı yapma admin! Altına, ekmeğe, etin ve tavuğun kilosuna, benzinin litresine göre karşılaştır” yorumunda bulun...",
       "link": "https://www.yenisafak.com/video/ekonomi/asgari-ucret-tartismasinda-altin-et-benzin-hesabi-yapin-diyenlere-cevap-geldi-4885346",
       "tarih": "2026-12-23T07:24:37.000Z",
       "kaynak": "YENISAFAK"
@@ -307,20 +330,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
       "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV yeniden belirlendi! Benzin ve motorinde vergi artışı pompaya zam olarak yansımayacak",
-      "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
-      "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
-      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
-      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
-      "tarih": "2026-12-14T10:03:26.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
