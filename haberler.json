@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-23T05:42:20.689Z",
+  "guncelleme": "2026-12-23T06:37:22.936Z",
   "kaynaklar": [
     "BLOOMBERGHT",
+    "HABER7",
+    "DUNYA",
     "EKONOMIM",
     "SOZCU",
     "BIRGUN",
-    "DUNYA",
     "TRTHABER",
     "AA",
     "YENISAFAK",
@@ -45,13 +46,34 @@
   "gundem": {
     "benzin": {
       "yon": "artis",
-      "baslik": "Benzine zam geliyor: Tabela yine değişecek",
-      "link": "https://www.birgun.net/haber/benzine-zam-geliyor-tabela-yine-degisecek-753544",
-      "kaynak": "BIRGUN",
-      "tarih": "2026-12-23T04:33:00.000Z"
+      "baslik": "Araç sahipleri dikkat! Benzin fiyatlarına güncelleme bekleniyor",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
+      "kaynak": "HABER7",
+      "tarih": "2026-12-23T06:13:00.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "Altın düşüş eğilimini sürdürüyor",
+      "ozet": "Altın fiyatları, petrol fiyatlarındaki artış ve Fed'in faizleri daha da yükselteceği yönündeki endişelerin derinleşmesiyle düşüş eğilimini sürdürdü.",
+      "link": "https://www.bloomberght.com/altin-dusus-egilimini-surduruyor-3798566",
+      "tarih": "2026-12-23T06:14:57.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Araç sahipleri dikkat! Benzin fiyatlarına güncelleme bekleniyor",
+      "ozet": "Sektör kaynaklarından alınan bilgilere göre, akaryakıt ürünlerinden benzinin litre fiyatına 2 lira 30 kuruşluk zam gelmesi bekleniyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
+      "tarih": "2026-12-23T06:13:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "EPDK'den lisanssız elektrik üretimine ilişkin yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile ilişkili tüketim tesislerinin mahsuplaşma işlemlerine yönelik usul ve esaslarda değişikliğe gitti. Düzenleme, Resmi Gazete'de yayımlanar...",
+      "link": "https://www.dunya.com/enerji/epdkden-lisanssiz-elektrik-uretimine-iliskin-yeni-duzenleme-haberi-851925",
+      "tarih": "2026-12-23T05:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik saldırıları yakın vadede yeniden başlatma planı olmadığı sinyalini vermesi, bölgede gerilimin tırmanma ihtimalini azaltarak petrol fiyatlarını aşağı çekti.",
@@ -275,13 +297,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
-      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre b...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
-      "tarih": "2026-12-15T21:46:00.000Z",
-      "kaynak": "CUMHURIYET"
     },
     {
       "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
