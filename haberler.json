@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-23T10:37:44.231Z",
+  "guncelleme": "2026-12-23T11:13:26.616Z",
   "kaynaklar": [
-    "AKSAM",
     "STAR",
-    "EKONOMIM",
-    "HABER7",
+    "AKSAM",
     "AA",
     "TRTHABER",
+    "EKONOMIM",
+    "HABER7",
     "SOZCU",
     "BIRGUN",
     "YENISAFAK",
@@ -47,6 +47,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Petrol üretimi masaya yatırıldı! Gabar'da yeni sondaj çalışmaları gündemde",
+      "ozet": "AK Parti Şırnak Milletvekili Arslan Tatar, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Şırnak'ın enerji yatırımlarını görüştü. Toplantıda Gabar'daki petrol üretimi, yeni sondaj çalışmaları, üretim kapasit...",
+      "link": "https://www.star.com.tr/ekonomi/petrol-uretimi-masaya-yatirildi-gabarda-yeni-sondaj-calismalari-gundemde-haber-2061894/",
+      "tarih": "2026-12-23T10:45:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
       "baslik": "Rusya'dan benzin ithalatı kararı",
       "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
       "link": "https://www.aksam.com.tr/dunya/rusyadan-benzin-ithalati-karari/haber-1724751",
@@ -59,6 +66,20 @@
       "link": "https://www.star.com.tr/ekonomi/rusya-tarih-verdi-benzin-ithalatina-geri-donuluyor-haber-2061892/",
       "tarih": "2026-12-23T10:35:00.000Z",
       "kaynak": "STAR"
+    },
+    {
+      "baslik": "Rusya ocakta benzin ithalatını sürdürecek",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
+      "tarih": "2026-12-23T10:34:12.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı TPAO ARGE Merkezi, yurt içi ve dışındaki sondaj faaliyetlerinden elde edilen kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek hem enerji arama ve üretim ...",
+      "link": "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html",
+      "tarih": "2026-12-23T10:27:00.000Z",
+      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Altında 5 bin dolar beklentisi: Yükseliş öncesi yeni düşüş riski",
@@ -222,13 +243,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Esnaf isyan etti: Pazarda tezgah açmanın bedeli 10 bin lira",
-      "ozet": "Elazığ’da Salı Pazarı esnafı, artan mazot, nakliye ve işçilik giderleri ile yurttaşların alım gücündeki düşüş nedeniyle satış yapamamaktan şikâyetçi. Günlük tezgâh açma maliyetinin 10 bin liraya ulaştığını belirten pa...",
-      "link": "https://www.birgun.net/haber/esnaf-isyan-etti-pazarda-tezgah-acmanin-bedeli-10-bin-lira-753405",
-      "tarih": "2026-12-22T09:13:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
       "ozet": "Motorine gelen yeni zam, akaryakıt fiyatlarını yeniden gündeme taşıdı. Bazı illerde litre fiyatı 92 TL sınırına yaklaşırken benzin ve LPG fiyatlarında değişiklik olmadı.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
@@ -310,13 +324,6 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
-      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
-      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
-      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
