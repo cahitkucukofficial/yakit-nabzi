@@ -242,7 +242,7 @@ async function tamMetniCek(url) {
 const BEKLENTI_IFADESI = /bekleniyor|beklentisi|beklenen|bekleyen|gelecek|yapılacak|olacak|öngörülüyor|geliyor|gelebilir|yolda|gündemde|gundemde|kesinleşirse|kesinlesirse|gece yarısı|gece yarisi|yarın|yarin|tabelalar/i;
 const BEKLENTI_KAPISI = /bekle|geliyor|yolda|gelecek|yapılacak|olacak|gündem|gundem|tarih belli|tabela|gece yar|yarın|yarin|öngörül|kesinleş|kesinles|müjde|mujde/i;
 const YON_KAPISI = /indirim|\bzam|zamm|artış|artis|artacak|yükselecek|yukselecek|düşüş|dusus|düşecek|dusecek/i;
-const GECMIS_ZAMAN = /uygulan(?:dı|di|ırken|irken|mıştı|mistı|mıştır)|yapıldı|yapildi|yapılmıştı|yapilmisti|gerçekleşti|gerceklesti|geldi\b|oldu\b|edildi/i;
+const GECMIS_ZAMAN = /uygulan(?:dı|di|ırken|irken|mıştı|mistı|mıştır)|yapıldı|yapildi|yapılmıştı|yapilmisti|gerçekleşti|gerceklesti|geldi\b|oldu\b|edildi|zamland[ıi]|yans[ıi]d[ıi]|yans[ıi]t[ıi]ld[ıi]/i;
 const MAKS_DEGISIM_TL = 25; // yakit fiyat SEVIYELERI (28+ TL) tutar sanilmasin
 
 function tarihleriBul(metin) {
@@ -291,7 +291,13 @@ function tarihleriBul(metin) {
   return bulunanlar;
 }
 
-function enYakinUrun(metin, tutarBas, tutarSon) {
+function enYakinUrun(metin, tutarBas, tutarSon, parca) {
+  // Kendi parçasında tutardan önce ürün yoksa ama hemen arkasında varsa ("... 5,5 TL'lik motorin indirimi") o ürün esastır;
+  // önceki cümledeki başka yakıt bu tutarı üstlenmez.
+  if (parca && !parcadakiUrunler({ metin: metin.slice(parca.bas, tutarBas) }).length) {
+    const arka = parcadakiUrunler({ metin: metin.slice(tutarSon, Math.min(parca.son, tutarSon + 50)) });
+    if (arka.length === 1) return arka[0];
+  }
   // Once tutardan ONCE gelen en yakin urun kelimesi (140 karakter icinde);
   // yoksa tutardan hemen SONRA gelen (50 karakter icinde, "5,5 TL'lik motorin indirimi").
   let enIyi = null;
@@ -372,8 +378,64 @@ function goreliTarihBul(pencere, haberTarihi) {
   return null;
 }
 
-function adaylariCikar(metin, haberTarihi) {
+/* ---------- cümlecik ayrımı: gelmiş zam ile beklenen zam karışmasın ----------
+   Canlı örnek (Sözcü, 23 Aralık 2026): "Motorine gelen 3 lira 15 kuruşluk zammın ardından benzinin litre
+   fiyatına 24 Aralık Perşembe gününden itibaren..." -> 3,15 GELMİŞ motorin zammıdır, 24 Aralık benzinindir.
+   Metin; cümle sonlarından ve "ardından / sonrasında / ...ken" bağlaçlarından parçalara bölünür. Tutarın yönü,
+   geçmiş/gelecek zamanı ve tarihi önce KENDİ parçasında aranır. Zam/indirim ve üç ürün için kural aynıdır. */
+const HARF_DEVAMI = "(?![a-zçğıöşü])";
+const BAGLAC_SONU = new RegExp("(?:ard[ıi]ndan|sonras[ıi]nda|sonras[ıi]|akabinde|pe[şs]inden|[a-zçğıöşü]{2,}[ıiuüae]rken)" + HARF_DEVAMI, "gi");
+const ARDINDAN_SONU = /(?:ard[ıi]ndan|sonras[ıi]nda|sonras[ıi]|akabinde|pe[şs]inden)\s*$/i;
+const GELMIS_SIFAT = /(?:^|\s)(?:gelen|yap[ıi]lan|yans[ıi]yan|yans[ıi]t[ıi]lan|uygulanan|ger[çc]ekle[şs]en|ya[şs]anan)(?=\s|$)/i;
+const GELECEK_SIFAT = /beklenen|gelecek|yap[ıi]lacak|yans[ıi]yacak|yans[ıi]mas[ıi]|yap[ıi]lmas[ıi]|gelmesi|uygulanacak|olas[ıi]|[öo]ng[öo]r[üu]len|muhtemel|planlanan/i;
+const GELECEK_FIIL = /bekle|[öo]ng[öo]r|geliyor|gelecek|gelebilir|yolda|g[üu]ndem|olacak|yap[ıi]lacak|yans[ıi]yacak|uygulanacak/i;
+const ESKI_SIFAT = /ge[çc]ti[ğg]imiz|ge[çc]en\s+(?:hafta|g[üu]n|ay)|ge[çc]mi[şs]/i;
+
+// "gelen 3,15 lira" / "yapılan 2,22 TL": sıfat ile tutar arasında başka söz grubu olmamalı.
+// ("Piyasalarda yaşanan gerilemeyle benzinin litresinde 6 lira indirim" -> sıfat petrolün, tutar beklenen indirimin)
+function gelmisSifatVar(onAlan) {
+  const m = GELMIS_SIFAT.exec(onAlan);
+  if (!m) return false;
+  const ara = onAlan.slice(m.index + m[0].length);
+  return ara.length <= 40 && !GELECEK_SIFAT.test(ara) && !Object.values(URUN_DESENLERI).some((ds) => ds.some((d) => d.test(ara)));
+}
+
+function parcalaraBol(metin, baslikSonu) {
+  const sinirlar = []; // { yer, cumle }: cumle=true -> cümle/başlık sonu, false -> aynı cümlede bağlaç
+  if (baslikSonu > 0 && baslikSonu < metin.length) sinirlar.push({ yer: baslikSonu, cumle: true });
+  let m;
+  const cumleSonu = /[.!?…]+(?=\s|$)/g;
+  while ((m = cumleSonu.exec(metin)) !== null) sinirlar.push({ yer: m.index + m[0].length, cumle: true });
+  BAGLAC_SONU.lastIndex = 0;
+  while ((m = BAGLAC_SONU.exec(metin)) !== null) sinirlar.push({ yer: m.index + m[0].length, cumle: false });
+  sinirlar.sort((a, b) => a.yer - b.yer);
+  const parcalar = [];
+  let bas = 0, cumle = 0;
+  for (const s of sinirlar.concat([{ yer: metin.length, cumle: true }])) {
+    if (s.yer > bas) parcalar.push({ bas, son: s.yer, metin: metin.slice(bas, s.yer), cumle });
+    if (s.cumle) cumle++;
+    bas = Math.max(bas, s.yer);
+  }
+  return parcalar;
+}
+const parcaBul = (parcalar, konum) => parcalar.find((p) => konum >= p.bas && konum < p.son) || parcalar[parcalar.length - 1];
+const parcadakiUrunler = (p) => Object.keys(URUN_DESENLERI).filter((u) => URUN_DESENLERI[u].some((d) => d.test(p.metin)));
+// "Motorine gelen zammın ardından" / "Motorinin ardından": olmuş bir değişimi anlatan parça
+function gelmisParcaMi(p) {
+  if (GELECEK_SIFAT.test(p.metin)) return false;
+  if (ARDINDAN_SONU.test(p.metin)) return YON_KAPISI.test(p.metin) || /(?:motorin|benzin|lpg|otogaz)['’]?[ıiuü]n\s+ard[ıi]ndan\s*$/i.test(p.metin);
+  return false;
+}
+// Ürün metinde YALNIZCA olmuş değişimi anlatan parçada mı geçiyor? ("Motorine gelen zammın ardından benzine zam yolda" -> motorin için beklenti yok)
+function urunYalnizGecmisteMi(baslik, ozet, urun) {
+  const parcalar = parcalaraBol((baslik || "") + " " + (ozet || ""), (baslik || "").length);
+  const gecen = parcalar.filter((p) => URUN_DESENLERI[urun].some((d) => d.test(p.metin)));
+  return gecen.length > 0 && gecen.every(gelmisParcaMi);
+}
+
+function adaylariCikar(metin, haberTarihi, baslikSonu) {
   const sonuc = [];
+  const parcalar = parcalaraBol(metin, baslikSonu);
   const tarihler = tarihleriBul(metin);
   const tumTutarlar = tutarlariBul(metin);
 
@@ -405,8 +467,12 @@ function adaylariCikar(metin, haberTarihi) {
     }
   }
 
-  for (const ta of tumTutarlar) {
-    const { bas, son, tutar } = ta;
+  for (let sira = 0; sira < tumTutarlar.length; sira++) {
+    const { bas, son, tutar } = tumTutarlar[sira];
+    const parca = parcaBul(parcalar, bas);
+    // Bu tutara ait dar alan: kendi parçası içinde, önceki tutarın sonundan sonraki tutarın başına kadar
+    const alanBas = Math.max(parca.bas, sira > 0 ? tumTutarlar[sira - 1].son : 0);
+    const alanSon = Math.min(parca.son, sira + 1 < tumTutarlar.length ? tumTutarlar[sira + 1].bas : metin.length);
     if (!(tutar >= 0.05 && tutar <= MAKS_DEGISIM_TL)) continue;
     if (gecmisTutarlar.has(tutar.toFixed(2))) continue;
 
@@ -415,13 +481,17 @@ function adaylariCikar(metin, haberTarihi) {
     const sonrasi3 = metin.slice(son, son + 4);
     if (/^(?:['’]?(?:ya|ye|dan|den)\b|ya\b|ye\b|dan\b|den\b)/i.test(sonrasi3)) continue;
     const oncesi = metin.slice(Math.max(0, bas - 22), bas);
-    if (/['’](?:da|de|ta|te)\s*$/i.test(oncesi) || /:\s*$/.test(oncesi)) continue;
+    const ayEki = /(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)['’](?:da|de|ta|te)\s*$/i.test(oncesi); // "24 Aralık'ta 2 lira zam" şehir fiyatı değildir
+    if ((/['’](?:da|de|ta|te)\s*$/i.test(oncesi) && !ayEki) || /:\s*$/.test(oncesi)) continue;
 
-    // Tutardan hemen önce "geçtiğimiz hafta ... yapılan 3,54 TL'lik düşüş" gibi GEÇMİŞE ait anlatım -> beklenti değil.
-    if (/ge[çc]ti[ğg]imiz|ge[çc]en\s+(?:hafta|g[üu]n|ay)|ge[çc]mi[şs]|yapılan|yapilan|yansıyan|yansiyan|uygulanan|gerçekleşen|gerceklesen/i.test(metin.slice(Math.max(0, bas - 70), bas))) continue;
-    // Gecmis zaman ("2,22 TL indirim uygulanirken/yapildi") -> zaten gerceklesmis.
-    const hemenSonra = metin.slice(son, son + 70);
-    if (GECMIS_ZAMAN.test(hemenSonra)) continue;
+    // GELMİŞ değişim -> beklenti değil. Yalnızca bu tutara ait alana bakılır; yandaki yakıtın geçmişi bu tutarı elemez.
+    const onAlan = metin.slice(Math.max(alanBas, bas - 70), bas);
+    if (ESKI_SIFAT.test(onAlan) || gelmisSifatVar(onAlan)) continue; // "gelen / yapılan 3,15 lira"
+    if (ARDINDAN_SONU.test(parca.metin) && gelmisParcaMi(parca)) continue; // "3,15 liralık zammın ardından"
+    // Fiil cümle sonunda ortak olabilir ("motorine 3,10 lira zam, LPG'ye 4,20 lira indirim yapıldı"): tutardan sonraki İLK fiil belirler.
+    const arka = metin.slice(son, Math.min(parca.son, son + 160));
+    const gecmis = GECMIS_ZAMAN.exec(arka);
+    if (gecmis && !GELECEK_FIIL.test(arka.slice(0, gecmis.index))) continue;
 
     const yerel = metin.slice(Math.max(0, bas - 120), son + 160);
     if (!BEKLENTI_IFADESI.test(yerel)) continue;
@@ -438,21 +508,37 @@ function adaylariCikar(metin, haberTarihi) {
       if (!enYakinYon || uzaklik < enYakinYon.uzaklik) enYakinYon = { yon, uzaklik };
       if (yonDeseni.lastIndex === ym.index) yonDeseni.lastIndex++;
     }
+    // Aynı metinde hem zam hem indirim varsa ("motorine 3,09 lira zam, LPG'ye 4,20 lira indirim") tutarın hemen arkasındaki söz esastır.
+    const arkaYon = /(indirim|düşüş|dusus|düşecek|dusecek)|(\bzam|artış|artis|artacak|yükselecek|yukselecek)/i.exec(metin.slice(son, Math.min(alanSon, son + 60)));
+    if (arkaYon) enYakinYon = { yon: arkaYon[1] ? "dusus" : "artis", uzaklik: 0 };
     if (!enYakinYon) continue;
 
-    const urun = enYakinUrun(metin, bas, son);
+    const urun = enYakinUrun(metin, bas, son, parca);
     if (!urun) continue;
 
+    // Tarih hangi parçadan alınabilir? Kendi parçası; yoksa bu ürünü anan ya da hiç ürün anmayan parça.
+    // Aynı cümlede öndeki ortak tarih ("24 Aralık'ta motorine 3 lira zam beklenirken benzine 2 lira...") paylaşılır.
+    const tarihAlinabilir = (p, konum) => {
+      if (p === parca) return true;
+      const urunler = parcadakiUrunler(p);
+      if (gelmisParcaMi(p) && urunler.length) return false;
+      if (!urunler.length || urunler.includes(urun)) return true;
+      return p.cumle === parca.cumle && konum < bas;
+    };
     // Tarih: tutara en yakin, BUGUNDEN SONRAKI (veya bugun) tarih (+-140 karakter).
     let secilen = null;
     for (const t of tarihler) {
       if (t.index < bas - 140 || t.index > son + 140) continue;
       if (tarihGecmisMi(t.iso)) continue;
+      if (!tarihAlinabilir(parcaBul(parcalar, t.index), t.index)) continue; // tarih başka yakıtın cümlesinde
       const uzaklik = Math.abs(t.index - bas);
       if (!secilen || uzaklik < secilen.uzaklik) secilen = { iso: t.iso, uzaklik };
     }
     if (!secilen) {
-      const gorece = goreliTarihBul(metin.slice(Math.max(0, bas - 120), son + 120), haberTarihi);
+      const pencere = parcalar
+        .filter((p) => p.son > bas - 120 && p.bas < son + 120 && tarihAlinabilir(p, p.bas))
+        .map((p) => metin.slice(Math.max(p.bas, bas - 120), Math.min(p.son, son + 120))).join(" ");
+      const gorece = goreliTarihBul(pencere, haberTarihi);
       if (gorece && !tarihGecmisMi(gorece)) secilen = { iso: gorece, uzaklik: 0 };
     }
     // Tarih bulunamazsa aday tarihsiz (null) olarak tutulur; ancak baska bir
@@ -478,7 +564,8 @@ async function beklentiCikarBirHaberden(haber) {
   const etiket = (c) => ({ ...c, kaynakBaslik: haber.baslik, kaynakLink: haber.link, kaynak: haber.kaynak });
 
   // 1) Once sadece baslik+ozetten dene; TARIHLI aday varsa tamam.
-  let adaylar = adaylariCikar(ozetMetin, haber.tarih);
+  const baslikSonu = (haber.baslik || "").length;
+  let adaylar = adaylariCikar(ozetMetin, haber.tarih, baslikSonu);
   // Özet "..." ile kesilmişse ve metinde geçen bir ürün (ör. LPG) için aday bulunamadıysa,
   // o ürünün cümlesi kesilen kısımda olabilir: tam makaleye de bak.
   const gecenUrunler = Object.keys(URUN_DESENLERI).filter((u) => URUN_DESENLERI[u].some((d) => d.test(ozetMetin)));
@@ -492,7 +579,7 @@ async function beklentiCikarBirHaberden(haber) {
     tamMetinKullanilan++;
     const tamMetin = await tamMetniCek(haber.link);
     if (tamMetin) {
-      const a2 = adaylariCikar(ozetMetin + " " + tamMetin, haber.tarih);
+      const a2 = adaylariCikar(ozetMetin + " " + tamMetin, haber.tarih, baslikSonu);
       if (a2.some((a) => a.tarih)) return a2.map(etiket);
       if (a2.length) yedek = a2;
     }
@@ -642,6 +729,16 @@ function gerceklesmisMi(fiyat, urun, yon, tutar, haberZamani) {
   return null;
 }
 
+// Haber, fiyata zaten yansımış AYNI değişimi (yön aynı, tutar en fazla 15 kuruş farklı) sonraki 4 gün içinde yeniden
+// anlatıyorsa beklenti değildir. En az 2 kaynağın söylediği beklentiye uygulanmaz (arka arkaya iki benzer zam olabilir).
+function yenidenAnlatimMi(fiyat, urun, yon, tutar, haberZamani) {
+  const sd = fiyat && fiyat.sonDegisim && fiyat.sonDegisim[urun];
+  if (!sd || typeof sd.fark !== "number" || !haberZamani || !(tutar > 0)) return null;
+  if ((sd.fark > 0) !== (yon === "artis") || Math.abs(Math.abs(sd.fark) - tutar) > 0.15) return null;
+  const gecen = haberZamani - new Date(sd.tarih).getTime();
+  return gecen >= 0 && gecen <= 4 * 24 * 3600 * 1000 ? "ayni degisim yeniden anlatiliyor: " + sd.fark.toFixed(2) + " TL @" + sd.tarih : null;
+}
+
 /* ---------- "gundem": tutar/tarih cikarilamasa bile haberlerde zam/indirim gundemde mi? ----------
    Kesin beklenti (tutar + tarih) bulunamayan urunler icin, son ~30 saatteki haberlerin BASLIK+OZET'inde
    "yolda/geliyor/bekleniyor" gibi gelecek ifadesi + zam/indirim yonu varsa haberin yalnizca basligi ve
@@ -661,6 +758,7 @@ function gundemCikar(haberler, fiyatVerisi) {
         const metin = (n.baslik || "") + " " + (n.ozet || "");
         if (!URUN_DESENLERI[urun].some((d) => d.test(metin))) return false;
         if (GUNDEM_SIYAH.test(n.baslik || "") || GUNDEM_YANSIDI.test(metin)) return false; // gerceklesmis degisiklik
+        if (urunYalnizGecmisteMi(n.baslik, n.ozet, urun)) return false; // "motorine gelen zammin ardindan benzine zam" -> motorin gundemde degil
         if (!YON_KAPISI.test(metin) || !BEKLENTI_KAPISI.test(metin)) return false;
         // Sadece baslik degil, ozet de gecmis-zaman icerebilir (orn. baslik "Motorine
         // 5,60 TL indirim" notr ama ozeti "...gece yarisindan itibaren...yapildi" diyor,
@@ -967,7 +1065,8 @@ async function main() {
       // Yururluk tarihi D ise degisim D gununun 00:00'inda (TR) olur: o andan itibaren "beklenti" bitmistir.
       if (b.tarih <= bugunIso) { kaldir("yururluk gunu geldi/gecti (" + b.tarih + ", bugun TR " + bugunIso + ")"); continue; }
       // 3) fiyat capraz kontrolu (en eski kaynak haber zamanina gore)
-      const gerc = gerceklesmisMi(fiyatVerisiDogrulama, urun, b.direction, b.amount, enEski);
+      const gerc = gerceklesmisMi(fiyatVerisiDogrulama, urun, b.direction, b.amount, enEski)
+        || ((b.dogrulayanKaynakSayisi || 1) < 2 && yenidenAnlatimMi(fiyatVerisiDogrulama, urun, b.direction, b.amount, enYeni));
       if (gerc) { kaldir("zaten gerceklesmis (" + gerc + ")"); continue; }
       // 4) haber capraz kontrolu
       const yansiyan = haberler.find((h) => h.tarih && new Date(h.tarih).getTime() > enYeni && URUN_DESENLERI[urun].some((d) => d.test(h.baslik || "")) && GUNDEM_YANSIDI.test(h.baslik || "") && !GUNDEM_SIYAH.test(h.baslik || "") && (b.direction === "dusus" ? DUSUS_KELIME : ARTIS_KELIME).test(h.baslik || ""));
