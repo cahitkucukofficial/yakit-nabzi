@@ -813,7 +813,7 @@ async function beklentileriBirlestir(haberler) {
       .map((a) => {
         if (a.tarih) return a;
         const es = tarihliler.find((b) => b.yon === a.yon && b.tutar === a.tutar);
-        return es ? { ...a, tarih: es.tarih } : null;
+        return es ? { ...a, tarih: es.tarih, tarihOdunc: true } : null; // tarihi kendi söylemiyor: teyitte sayılmaz
       })
       .filter(Boolean);
   }
@@ -834,19 +834,20 @@ async function beklentileriBirlestir(haberler) {
     const enIyiGrup = Object.values(gruplu).sort((a, b) => kaynakSay(b) - kaynakSay(a) || b.length - a.length)[0];
     // TARİH TEYİDİ: her tarihi kaç FARKLI kaynak söylüyor? En çok kaynağın söylediği tarih seçilir;
     // en az 2 kaynak aynı tarihte birleşmediyse ya da kaynaklar ayrışıyorsa "teyitli" sayılmaz.
+    // Yalnızca tarihi KENDİ metninde yazan kaynak oy verir. Aynı yakıtın aynı yöndeki değişimi için başka tutar yazan kaynak da
+    // günü doğrular (tutarlar gazeteden gazeteye değişir, gün aynı olaydır); ama yeni bir aday tarih ekleyemez.
     const oylar = new Map();
-    for (const e of enIyiGrup) {
-      if (!oylar.has(e.tarih)) oylar.set(e.tarih, new Set());
-      oylar.get(e.tarih).add(e.kaynak);
-    }
+    for (const e of enIyiGrup) if (!e.tarihOdunc && !oylar.has(e.tarih)) oylar.set(e.tarih, new Set());
+    for (const e of liste) if (!e.tarihOdunc && e.yon === enIyiGrup[0].yon && oylar.has(e.tarih)) oylar.get(e.tarih).add(e.kaynak);
     const siraliTarihler = Array.from(oylar.entries()).sort((a, b) => b[1].size - a[1].size || (a[0] < b[0] ? -1 : 1));
     const [kazananTarih, kazananKaynaklar] = siraliTarihler[0];
     const rakipVarMi = siraliTarihler.length > 1 && siraliTarihler[1][1].size === kazananKaynaklar.size;
     const toplamKaynak = kaynakSay(enIyiGrup);
     let tarihDurumu = "teyitli";
     if (toplamKaynak === 1) tarihDurumu = "tek-kaynak";
-    else if (kazananKaynaklar.size < 2 || rakipVarMi) tarihDurumu = "belirsiz";
-    const ornek = enIyiGrup.find((e) => e.tarih === kazananTarih) || enIyiGrup[0];
+    else if (rakipVarMi) tarihDurumu = "belirsiz"; // kaynaklar farklı gün söylüyor
+    else if (kazananKaynaklar.size < 2) tarihDurumu = siraliTarihler.length > 1 ? "belirsiz" : "tek-kaynak"; // günü yalnız bir kaynak söylüyor
+    const ornek = enIyiGrup.find((e) => e.tarih === kazananTarih && !e.tarihOdunc) || enIyiGrup[0];
     sonuc[urun] = {
       expected: true,
       direction: ornek.yon,
@@ -857,7 +858,7 @@ async function beklentileriBirlestir(haberler) {
       tarihAdaylari: siraliTarihler.map((x) => x[0]).sort(),
       dogrulayanKaynakSayisi: toplamKaynak,
       // Doğrulayan her kaynak: bağlantısı + o kaynağın söylediği tarih (uygulamada "3 kaynak" düğmesine basınca listelenir)
-      kaynaklar: Array.from(new Map(enIyiGrup.map((e) => [e.kaynak, { kaynak: e.kaynak, kaynakLink: e.kaynakLink, tarih: e.tarih }])).values()),
+      kaynaklar: Array.from(new Map(enIyiGrup.map((e) => [e.kaynak, { kaynak: e.kaynak, kaynakLink: e.kaynakLink, tarih: e.tarihOdunc ? null : e.tarih }])).values()),
       kaynakBaslik: ornek.kaynakBaslik,
       kaynak: ornek.kaynak,
       kaynakLink: ornek.kaynakLink,
@@ -1060,7 +1061,7 @@ async function main() {
         const dogru = [...acik][0];
         console.log("[beklenti] " + urun + " tarihi haber metniyle uyusmuyor (" + b.tarih + " -> " + dogru + ") duzeltildi");
         b.tarih = dogru; b.tarihAdaylari = [dogru];
-        if (Array.isArray(b.kaynaklar)) b.kaynaklar = b.kaynaklar.map((k) => ({ ...k, tarih: dogru }));
+        if (Array.isArray(b.kaynaklar)) b.kaynaklar = b.kaynaklar.map((k) => ({ ...k, tarih: k.tarih ? dogru : k.tarih }));
       }
       // Yururluk tarihi D ise degisim D gununun 00:00'inda (TR) olur: o andan itibaren "beklenti" bitmistir.
       if (b.tarih <= bugunIso) { kaldir("yururluk gunu geldi/gecti (" + b.tarih + ", bugun TR " + bugunIso + ")"); continue; }
