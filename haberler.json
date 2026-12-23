@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-23T13:03:48.969Z",
+  "guncelleme": "2026-12-23T13:59:01.585Z",
   "kaynaklar": [
     "EKONOMIM",
     "BLOOMBERGHT",
@@ -9,7 +9,6 @@
     "STAR",
     "AA",
     "TRTHABER",
-    "HABER7",
     "CUMHURIYET",
     "TAKVIM"
   ],
@@ -22,22 +21,27 @@
       "direction": "artis",
       "amount": 2.3,
       "tarih": "2026-12-24",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 2,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 3,
       "tarihAdaylari": [
         "2026-12-24"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
+          "tarih": "2026-12-24"
+        },
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
           "tarih": "2026-12-24"
         }
       ],
-      "kaynakBaslik": "Akaryakıta zam kapıda: Tarih belli oldu",
-      "kaynak": "YENISAFAK",
-      "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336"
+      "kaynakBaslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
+      "kaynak": "EKONOMIM",
+      "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400"
     },
     "lpg": {
       "expected": false
@@ -45,6 +49,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
+      "ozet": "Benzinin litre fiyatına perşembe gününden itibaren 2 lira 30 kuruş zam gelecek. Artışla birlikte İstanbul'da benzinin litre fiyatı 77,07 TL ile 77,34 TL aralığına yükselecek.",
+      "link": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
+      "tarih": "2026-12-23T13:01:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Altın ve gümüşte 2027 için 'U' dönüşü beklentisi: Hangisi daha hızlı yükselecek?",
       "ozet": "Emtia piyasalarında 2027 yılına ilişkin beklentiler şekillenmeye başladı. Emtia Piyasaları Uzmanı Zafer Ergezen, yılın ilk yarısında altın, gümüş ve petrol başta olmak üzere emtia fiyatları üzerinde baskının sürebilec...",
@@ -123,32 +134,11 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Altında 5 bin dolar beklentisi: Yükseliş öncesi yeni düşüş riski",
-      "ozet": "TD Securities, yükselen petrol fiyatları, yüksek ABD tahvil getirileri ve Fed'in şahin para politikası nedeniyle ons altında kısa vadede satış baskısının derinleşebileceği uyarısında bulundu. Altının 3 bin 450 doların...",
-      "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-5-bin-dolar-beklentisi-yukselis-oncesi-yeni-dusus-riski-haberi-939359",
-      "tarih": "2026-12-23T09:58:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Benzinlikte şok tabancalı müdahale: Alevler içinde kalan adam kameraya yansıdı",
-      "ozet": "ABD'nin Arizona eyaletindeki bir akaryakıt istasyonunda polisin şok tabancası kullandığı adam alevler içinde kaldı. Vücut kamerasına yansıyan olayda birinci ve ikinci derece yanıklar oluştuğu, incelemenin sürdüğü bild...",
-      "link": "https://www.haber7.com/dunya/haber/3687304-benzinlikte-sok-tabancali-mudahale-alevler-icinde-kalan-adam-kameraya-yansidi",
-      "tarih": "2026-12-23T08:58:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
       "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO) AR-GE Merkezi, kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek ekonomik tasarrufa katkıda bulunuyor.",
       "link": "https://www.aa.com.tr/tr/ekonomi/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor/4168132",
       "tarih": "2026-12-23T08:08:41.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-967597.html",
-      "tarih": "2026-12-23T07:59:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Elektrik üretiminde çifte ayar: Yüzde 50 sınırı geldi, hesaplar artık böyle yapılacak",
@@ -323,6 +313,13 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
+      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
+      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
+      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
