@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-23T16:44:46.109Z",
+  "guncelleme": "2026-12-23T17:39:55.761Z",
   "kaynaklar": [
-    "HABERTURK",
+    "STAR",
     "AKSAM",
+    "AA",
+    "HABERTURK",
     "HABER7",
     "EKONOMIM",
     "BLOOMBERGHT",
     "YENISAFAK",
     "SOZCU",
     "BIRGUN",
-    "STAR",
-    "AA",
     "TRTHABER",
     "CUMHURIYET",
     "TAKVIM"
@@ -52,6 +52,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
+      "ozet": "İranlı ekonomist ve eski diplomat Ali Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlı...",
+      "link": "https://www.star.com.tr/ekonomi/savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi-haber-2061986/",
+      "tarih": "2026-12-23T17:38:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Savaş petrol gelirine darbe vurdu... Ablukanın İran'a bedeli belli oldu",
+      "ozet": "İranlı ekonomist Ali Macidi, ABD ve İsrail saldırılarının ardından uygulanan abluka nedeniyle İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandığını öne sürdü. Günlük ihracat 2 milyon 100 bin varilden 600 bi...",
+      "link": "https://www.aksam.com.tr/dunya/savas-petrol-gelirine-darbe-vurdu-ablukanin-irana-bedeli-belli-oldu/haber-1724868",
+      "tarih": "2026-12-23T17:29:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
+      "ozet": "İranlı ekonomist Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlık gelir kaybına uğrad...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
+      "tarih": "2026-12-23T17:09:52.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "2027'de enerjide en büyük kaygı ne? IEA Başkanı Fatih Birol açıkladı",
       "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, Habertürk Enerji Editörü İrem Kuşoğlu Görgü'nün sorularını yanıtladı. Birol, 2027'de küresel enerji piyasalarına ilişkin en büyük kaygısının Hürmüz Boğazı'ndaki so...",
@@ -310,27 +331,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
       "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
-      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
-      "tarih": "2026-12-17T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 17 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 17 Aralık 2026 Perşembe günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
-      "tarih": "2026-12-17T06:08:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta ÖTV yeniden belirlendi! Benzin ve motorinde vergi artışı pompaya zam olarak yansımayacak",
-      "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
-      "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
