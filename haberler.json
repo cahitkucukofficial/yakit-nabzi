@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-23T09:22:59.568Z",
+  "guncelleme": "2026-12-23T10:18:23.775Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "AA",
     "TRTHABER",
     "SOZCU",
-    "EKONOMIM",
     "BIRGUN",
     "YENISAFAK",
     "CUMHURIYET",
@@ -21,22 +21,17 @@
       "direction": "artis",
       "amount": 2.3,
       "tarih": "2026-12-24",
-      "tarihDurumu": "teyitli",
+      "tarihDurumu": "tek-kaynak",
       "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2026-12-24"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 1,
       "kaynaklar": [
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
           "tarih": "2026-12-24"
-        },
-        {
-          "kaynak": "HABER7",
-          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
-          "tarih": null
         }
       ],
       "kaynakBaslik": "Akaryakıta zam kapıda: Tarih belli oldu",
@@ -49,6 +44,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Altında 5 bin dolar beklentisi: Yükseliş öncesi yeni düşüş riski",
+      "ozet": "TD Securities, yükselen petrol fiyatları, yüksek ABD tahvil getirileri ve Fed'in şahin para politikası nedeniyle ons altında kısa vadede satış baskısının derinleşebileceği uyarısında bulundu. Altının 3 bin 450 doların...",
+      "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-5-bin-dolar-beklentisi-yukselis-oncesi-yeni-dusus-riski-haberi-939359",
+      "tarih": "2026-12-23T09:58:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Benzinlikte şok tabancalı müdahale: Alevler içinde kalan adam kameraya yansıdı",
       "ozet": "ABD'nin Arizona eyaletindeki bir akaryakıt istasyonunda polisin şok tabancası kullandığı adam alevler içinde kaldı. Vücut kamerasına yansıyan olayda birinci ve ikinci derece yanıklar oluştuğu, incelemenin sürdüğü bild...",
@@ -162,13 +164,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Araç sahipleri dikkat! Benzin fiyatlarına güncelleme bekleniyor",
-      "ozet": "Sektör kaynaklarından alınan bilgilere göre, akaryakıt ürünlerinden benzinin litre fiyatına 2 lira 30 kuruşluk zam gelmesi bekleniyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
-      "tarih": "2026-12-23T06:13:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik saldırıları yakın vadede yeniden başlatma planı olmadığı sinyalini vermesi, bölgede gerilimin tırmanma ihtimalini azaltarak petrol fiyatlarını aşağı çekti.",
       "link": "https://www.bloomberght.com/petrol-fiyatlari-trump-in-yeni-iran-aciklamalariyla-geriledi-3798561",
@@ -230,13 +225,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
       "tarih": "2026-12-22T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta tabelalar değişti motorine zam geldi: Bir depo ne kadara doluyor?",
-      "ozet": "Petrol piyasalarında yaşanan hareketlilik akaryakıt fiyatlarını yukarı çekti. Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar nedeniyle sevkiyatların aksayabileceği endişesi, arz sıkıntısı beklentisini artırd...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabelalar-degisti-motorine-zam-geldi-4884746",
-      "tarih": "2026-12-22T05:27:43.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
