@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-23T20:25:56.244Z",
+  "guncelleme": "2026-12-23T21:21:10.215Z",
   "kaynaklar": [
+    "AKSAM",
     "DUNYA",
     "BLOOMBERGHT",
-    "AKSAM",
     "STAR",
     "AA",
     "HABERTURK",
     "HABER7",
-    "EKONOMIM",
     "YENISAFAK",
     "SOZCU",
     "BIRGUN",
@@ -20,31 +19,7 @@
       "expected": false
     },
     "benzin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 2.3,
-      "tarih": "2026-12-24",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
-      "tarihAdaylari": [
-        "2026-12-24"
-      ],
-      "dogrulayanKaynakSayisi": 2,
-      "kaynaklar": [
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
-          "tarih": "2026-12-24"
-        },
-        {
-          "kaynak": "YENISAFAK",
-          "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
-          "tarih": "2026-12-24"
-        }
-      ],
-      "kaynakBaslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400"
+      "expected": false
     },
     "lpg": {
       "expected": false
@@ -52,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Libya'da petrol krizi çözüldü! 53 gündür kapalı olan vanalar yeniden açıldı",
+      "ozet": "Libya'da silahlı bir grubun 53 gündür kapalı tuttuğu ülkenin batısındaki Hamada-Zaviye petrol boru hattının vanasınının yeniden açıldığı belirtildi.",
+      "link": "https://www.aksam.com.tr/dunya/libyada-petrol-krizi-cozuldu-53-gundur-kapali-olan-vanalar-yeniden-acildi/haber-1724896",
+      "tarih": "2026-12-23T20:36:00.000Z",
+      "kaynak": "AKSAM"
+    },
     {
       "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
       "ozet": "Irak Petrol Bakanlığı, Basra Limanı'ndaki iki petrol tankerine yönelik İHA saldırılarına rağmen ham petrol ve petrol ürünlerinin ihracatında kesinti yaşanmadığını bildirdi. Bakanlık Sözcüsü Selim er-Rikabi, saldırılar...",
@@ -65,13 +47,6 @@
       "link": "https://www.bloomberght.com/abd-de-ham-petrol-stoklari-beklentinin-aksine-artti-3798671",
       "tarih": "2026-12-23T18:11:25.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Bölgede gerilim tırmanıyor... Basra'da petrol tankerine İHA saldırısı",
-      "ozet": "Irak'ın güneyindeki Basra Petrol Limanı'nda bulunan Stella adlı petrol tankeri iki insansız hava aracıyla hedef alındı. Saldırıda can kaybı yaşanmadığı açıklandı.",
-      "link": "https://www.aksam.com.tr/dunya/bolgede-gerilim-tirmaniyor-basrada-petrol-tankerine-iha-saldirisi/haber-1724874",
-      "tarih": "2026-12-23T18:05:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp iddiası",
@@ -107,13 +82,6 @@
       "link": "https://www.haber7.com/dunya/haber/3687416-irak-2-petrol-tankeri-basra-limani-aciklarinda-saldiriya-ugradi",
       "tarih": "2026-12-23T13:58:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Benzine dev zam kesinleşti: Tarih belli oldu",
-      "ozet": "Benzinin litre fiyatına perşembe gününden itibaren 2 lira 30 kuruş zam gelecek. Artışla birlikte İstanbul'da benzinin litre fiyatı 77,07 TL ile 77,34 TL aralığına yükselecek.",
-      "link": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
-      "tarih": "2026-12-23T13:01:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Rus petrolünde canlanma sinyali",
@@ -330,6 +298,13 @@
       "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
       "tarih": "2026-12-17T07:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 17 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 17 Aralık 2026 Perşembe günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
+      "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
