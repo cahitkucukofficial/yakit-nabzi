@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-23T12:08:36.132Z",
+  "guncelleme": "2026-12-23T13:03:48.969Z",
   "kaynaklar": [
-    "SOZCU",
+    "EKONOMIM",
+    "BLOOMBERGHT",
     "YENISAFAK",
+    "SOZCU",
     "BIRGUN",
     "STAR",
     "AA",
     "TRTHABER",
-    "EKONOMIM",
     "HABER7",
     "CUMHURIYET",
-    "BLOOMBERGHT",
     "TAKVIM"
   ],
   "beklenti": {
@@ -45,6 +45,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Altın ve gümüşte 2027 için 'U' dönüşü beklentisi: Hangisi daha hızlı yükselecek?",
+      "ozet": "Emtia piyasalarında 2027 yılına ilişkin beklentiler şekillenmeye başladı. Emtia Piyasaları Uzmanı Zafer Ergezen, yılın ilk yarısında altın, gümüş ve petrol başta olmak üzere emtia fiyatları üzerinde baskının sürebilec...",
+      "link": "https://www.ekonomim.com/emtia/altin-ve-gumuste-2027-icin-u-donusu-beklentisi-hangisi-daha-hizli-yukselecek-haberi-939397",
+      "tarih": "2026-12-23T12:53:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Rus petrolünde canlanma sinyali",
+      "ozet": "Rusya Başbakan Yardımcısı Novak, Ukrayna'nın rafinerilere yönelik saldırılarının azalmasıyla petrol üretiminin aralık ayında artmasını beklediklerini söyledi.",
+      "link": "https://www.bloomberght.com/rus-petrolunde-canlanma-sinyali-3798618",
+      "tarih": "2026-12-23T12:38:35.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Ülke benzinli araç satışına veda etti: Elektrikli otomobil pazarında dengeler değişti",
+      "ozet": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 ...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
+      "tarih": "2026-12-23T12:16:10.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Rusya ocakta benzin ithalatını sürdürecek",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçi...",
+      "link": "https://www.sozcu.com.tr/rusya-ocakta-benzin-ithalatini-surdurecek-p393041",
+      "tarih": "2026-12-23T12:12:34.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Dizel, benzin ve LPG'de dengeler değişti: Bir zamanların gözdesi satışta çakıldı",
       "ozet": "İkinci el otomobil piyasasında satışlar yüzde 26,5 gerilerken dizel, benzinli ve LPG'li araçlar sert düşüş yaşadı. Hibri...",
@@ -116,13 +144,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Komşudan dış müdahalelere kırmızı çizgi: Toprağımız hesaplaşma sahası olamayacak",
-      "ozet": "Zikar'daki İHA saldırısı sonrası olağanüstü toplanan Irak Başbakanı, \"Egemenliğimizi hedef alan saldırılara müsamaha gösterilmeyecek\" dedi. Petrol gemilerine yönelik saldırılar için İran'a gidecek bir heyet dahil iki ...",
-      "link": "https://www.haber7.com/dunya/haber/3687279-komsudan-dis-mudahalelere-kirmizi-cizgi-topragimiz-hesaplasma-sahasi-olamayacak",
-      "tarih": "2026-12-23T08:01:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-967597.html",
@@ -170,20 +191,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
       "tarih": "2026-12-23T06:55:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
-      "link": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
-      "tarih": "2026-12-23T06:53:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Brent petrolün varili 90,50 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,50 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9050-dolardan-islem-goruyor-967588.html",
-      "tarih": "2026-12-23T06:48:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "EPDK'den lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
@@ -316,13 +323,6 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
-      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
-      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
-      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
