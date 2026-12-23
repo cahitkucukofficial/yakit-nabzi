@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2026-12-23T15:49:29.907Z",
+  "guncelleme": "2026-12-23T16:44:46.109Z",
   "kaynaklar": [
     "HABERTURK",
+    "AKSAM",
     "HABER7",
     "EKONOMIM",
     "BLOOMBERGHT",
@@ -52,11 +53,18 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "2027'de küresel enerjide en büyük kaygı ne? IEA Başkanı Fatih Birol açıkladı",
+      "baslik": "2027'de enerjide en büyük kaygı ne? IEA Başkanı Fatih Birol açıkladı",
       "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, Habertürk Enerji Editörü İrem Kuşoğlu Görgü'nün sorularını yanıtladı. Birol, 2027'de küresel enerji piyasalarına ilişkin en büyük kaygısının Hürmüz Boğazı'ndaki so...",
       "link": "https://www.haberturk.com/ekonomi/2027-de-kuresel-enerji-piyasalarina-iliskin-en-buyuk-kaygi-ne-iea-baskani-fatih-birol-acikladi-3937280",
-      "tarih": "2026-12-23T14:46:11.000Z",
+      "tarih": "2026-12-23T15:51:26.000Z",
       "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Basra'da sıcak saatler: İki petrol tankeri İHA saldırısına uğradı",
+      "ozet": "Irak'ın Basra vilayeti açıklarında iki petrol tankerine yönelik insansız hava aracı (İHA) saldırısı düzenlendiği bildirildi.",
+      "link": "https://www.aksam.com.tr/dunya/basrada-sicak-saatler-iki-petrol-tankeri-iha-saldirisina-ugradi/haber-1724858",
+      "tarih": "2026-12-23T15:51:00.000Z",
+      "kaynak": "AKSAM"
     },
     {
       "baslik": "Irak: 2 petrol tankeri Basra Limanı açıklarında saldırıya uğradı",
@@ -322,13 +330,6 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
-      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
-      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
-      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
