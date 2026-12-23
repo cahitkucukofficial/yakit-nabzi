@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-23T10:18:23.775Z",
+  "guncelleme": "2026-12-23T10:37:44.231Z",
   "kaynaklar": [
+    "AKSAM",
+    "STAR",
     "EKONOMIM",
     "HABER7",
     "AA",
@@ -45,6 +47,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Rusya'dan benzin ithalatı kararı",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/rusyadan-benzin-ithalati-karari/haber-1724751",
+      "tarih": "2026-12-23T10:37:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Rusya tarih verdi! Benzin ithalatına geri dönülüyor",
+      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ayı ortasında yeniden değerlendirileceğini açıkladı. Novak, Rusya'nın Ocak 2027'de benzin ithalatına devam edeceğini bildirdi.",
+      "link": "https://www.star.com.tr/ekonomi/rusya-tarih-verdi-benzin-ithalatina-geri-donuluyor-haber-2061892/",
+      "tarih": "2026-12-23T10:35:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
       "baslik": "Altında 5 bin dolar beklentisi: Yükseliş öncesi yeni düşüş riski",
       "ozet": "TD Securities, yükselen petrol fiyatları, yüksek ABD tahvil getirileri ve Fed'in şahin para politikası nedeniyle ons altında kısa vadede satış baskısının derinleşebileceği uyarısında bulundu. Altının 3 bin 450 doların...",
       "link": "https://www.ekonomim.com/finans/haberler/altin/altinda-5-bin-dolar-beklentisi-yukselis-oncesi-yeni-dusus-riski-haberi-939359",
@@ -85,13 +101,6 @@
       "link": "https://www.sozcu.com.tr/elektrik-uretiminde-cifte-ayar-yuzde-50-siniri-geldi-hesaplar-artik-boyle-yapilacak-p392947",
       "tarih": "2026-12-23T07:58:34.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Avrupa'da siber saldırı alarmı: Nakit bulundurun, depolarınızı doldurun",
-      "ozet": "Avrupa Merkez Bankasının ardından Polonya hükümeti de vatandaşlara siber saldırılara karşı hazırlıklı olmaları çağrısında bulundu. Polonya Enerji Bakan Yardımcısı Piotr Masłowski, Noel ve yılbaşı döneminde vatandaşlar...",
-      "link": "https://www.ekonomim.com/ekonomi/avrupada-siber-saldiri-alarmi-nakit-bulundurun-depolarinizi-doldurun-haberi-939311",
-      "tarih": "2026-12-23T07:48:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol fiyatları, Trump'ın açıklamalarının ardından geriledi",
