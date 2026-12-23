@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-23T06:37:22.936Z",
+  "guncelleme": "2026-12-23T07:32:50.262Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "CUMHURIYET",
+    "TRTHABER",
+    "AA",
+    "EKONOMIM",
     "BLOOMBERGHT",
     "HABER7",
     "DUNYA",
-    "EKONOMIM",
     "SOZCU",
     "BIRGUN",
-    "TRTHABER",
-    "AA",
-    "YENISAFAK",
-    "CUMHURIYET",
     "TAKVIM"
   ],
   "beklenti": {
@@ -37,22 +37,101 @@
       "kaynakLink": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844"
     },
     "benzin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 2.3,
+      "tarih": "2026-12-24",
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
+      "tarihAdaylari": [
+        "2026-12-24"
+      ],
+      "dogrulayanKaynakSayisi": 2,
+      "kaynaklar": [
+        {
+          "kaynak": "YENISAFAK",
+          "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
+          "tarih": "2026-12-24"
+        },
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
+          "tarih": "2026-12-24"
+        }
+      ],
+      "kaynakBaslik": "Akaryakıta zam kapıda: Tarih belli oldu",
+      "kaynak": "YENISAFAK",
+      "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336"
     },
     "lpg": {
       "expected": false
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "artis",
-      "baslik": "Araç sahipleri dikkat! Benzin fiyatlarına güncelleme bekleniyor",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
-      "kaynak": "HABER7",
-      "tarih": "2026-12-23T06:13:00.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "Asgari ücret tartışmasında 'altın et benzin hesabı yapın' diyenlere cevap geldi",
+      "ozet": "Gündem 7x24, asgari ücretin dolar bazında karşılaştırılmasına yönelik “Algı yapma” yorumlarına videolu yanıt hazırladı. Takipçilerin altın, ekmek, et, tavuk ve benzin üzerinden karşılaştırma yapılması yönündeki talepl...",
+      "link": "https://www.yenisafak.com/video/ekonomi/asgari-ucret-tartismasinda-altin-et-benzin-hesabi-yapin-diyenlere-cevap-geldi-4885346",
+      "tarih": "2026-12-23T07:24:37.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Dünyanın 'yeni petrolü' için Türkiye’de dev adım: Yıl bitmeden başlıyor 1000 kişi işe alınacak",
+      "ozet": "Türkiye’nin bakır ve alaşımları imalat sanayisinde yüzde 76’ya ulaşan dışa bağımlılığını azaltacak kritik bir yatırım hayata geçiyor. Çanakkale’deki Halilağa Bakır Madeni, yaklaşık 420 milyon dolarlık yatırımla yıl bi...",
+      "link": "https://www.yenisafak.com/ekonomi/dunyanin-yeni-petrolu-icin-turkiyede-dev-adim-yil-bitmeden-basliyor-1000-kisi-ise-alinacak-4885339",
+      "tarih": "2026-12-23T07:18:38.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Akaryakıta zam kapıda: Tarih belli oldu",
+      "ozet": "Küresel petrol piyasasındaki sert dalgalanma pompaya yansımaya hazırlanıyor. Benzinin litresine bu gece yarısı (24 Aralık Perşembe) gününden geçerli olmak üzere 2,30 lira zam yapılması bekleniyor.",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
+      "tarih": "2026-12-23T07:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
+      "ozet": "Motorine gelen zammın ardından akaryakıt fiyatlarında yeni bir artış beklentisi gündeme geldi. Sektör kaynaklarına göre benzinin litre fiyatına 24 Aralık'tan itibaren zam yapılması bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
+      "tarih": "2026-12-23T06:55:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
+      "link": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html",
+      "tarih": "2026-12-23T06:53:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Brent petrolün varili 90,50 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,50 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9050-dolardan-islem-goruyor-967588.html",
+      "tarih": "2026-12-23T06:48:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "EPDK'den lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme/4168012",
+      "tarih": "2026-12-23T06:46:03.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "EPDK’dan lisanssız elektrik üretiminde yeni düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
+      "link": "https://www.ekonomim.com/sektorler/enerji/epdkdan-lisanssiz-elektrik-uretiminde-yeni-duzenleme-haberi-939282",
+      "tarih": "2026-12-23T06:45:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzine zam! Akaryakıt fiyatları ne kadar oldu, kaç TL? 23 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 23 Aralık 2026 Çarşamba günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-23-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567350",
+      "tarih": "2026-12-23T06:39:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Altın düşüş eğilimini sürdürüyor",
       "ozet": "Altın fiyatları, petrol fiyatlarındaki artış ve Fed'in faizleri daha da yükselteceği yönündeki endişelerin derinleşmesiyle düşüş eğilimini sürdürdü.",
@@ -96,39 +175,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Altın yatırımcısına yıl sonu şoku: Üç gündür düşüyor! Gram altın 6 bin TL'nin altında",
-      "ozet": "Altın fiyatları, ABD Merkez Bankası'nın (Fed) faiz artırımlarına devam edeceği beklentisi ve yükselen petrol fiyatlarının enflasyon endişelerini artırmasıyla üst üste üçüncü işlem gününde geriledi. Ons altın 3.600 dol...",
-      "link": "https://www.ekonomim.com/finans/haberler/altin-yatirimcisina-yil-sonu-soku-uc-gundur-dusuyor-gram-altin-6-bin-tlnin-altinda-haberi-939251",
-      "tarih": "2026-12-23T04:49:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Benzine zam bekleniyor: İşte 23 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-bekleniyor-iste-23-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-939249",
-      "tarih": "2026-12-23T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzine zam geliyor: Tabela yine değişecek",
       "ozet": "Motorine yapılan 3 lira 15 kuruşluk zammın ardından benzinin litre fiyatına da 1 lira 86 kuruş artış bekleniyor. Zammın 24 Aralık'tan itibaren pompa fiyatlarına yansıması öngörülüyor. Artışın gerçekleşmesi halinde 50 ...",
       "link": "https://www.birgun.net/haber/benzine-zam-geliyor-tabela-yine-degisecek-753544",
       "tarih": "2026-12-23T04:33:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (23 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 23 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-23-aralik-2026-haberi-851910",
-      "tarih": "2026-12-23T04:31:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol fiyatlarında Trump etkisi: Üç haftanın zirvesinden geriledi",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir askeri harekat planlanmadığını açıklamasının ardından hafif geriledi. Orta Doğu'da artan arz güvenliği endişeleri, önceki işlem gününde petrol fiya...",
-      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-trump-etkisi-uc-haftanin-zirvesinden-geriledi-haberi-851909",
-      "tarih": "2026-12-23T04:25:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "UKMTO: Irak açıklarında bir tankere saldırı düzenlendi",
@@ -180,13 +231,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Brent petrolün varili 90 dolara dayandı",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,27 dolar seviyesinde bulunuyor.",
-      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-90-dolara-dayandi-p392672",
-      "tarih": "2026-12-22T08:24:25.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
       "ozet": "Motorine gelen yeni zam, akaryakıt fiyatlarını yeniden gündeme taşıdı. Bazı illerde litre fiyatı 92 TL sınırına yaklaşırken benzin ve LPG fiyatlarında değişiklik olmadı.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
@@ -199,13 +243,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-tabelalar-degisti-motorine-zam-geldi-4884746",
       "tarih": "2026-12-22T05:27:43.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Tabela yeniden değişti: Motorin fiyatlarında 90 lira eşiği aşıldı",
-      "ozet": "Motorinin litre fiyatına 3 lira 19 kuruş zam yapıldı. Gece yarısından itibaren pompaya yansıyan artışla motorinin litre fiyatı İstanbul’da 89 lirayı, Ankara’da 90 lirayı, İzmir’de ise 90,50 lirayı aştı. Fiyatlar, dağı...",
-      "link": "https://www.birgun.net/haber/tabela-yeniden-degisti-motorin-fiyatlarinda-90-lira-esigi-asildi-753330",
-      "tarih": "2026-12-22T04:34:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
@@ -275,20 +312,6 @@
       "ozet": "Ortadoğu'daki çatışmaların küresel petrol arzını baskılamasıyla yükselen enerji fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın ilk 9 ayındaki toplam kârını yüzde 54,3 artırarak 2...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-daki-catismalar-petrol-sirketlerinin-karini-katladi-9-ayda-281-milyar-dolar-2565397",
       "tarih": "2026-12-16T09:28:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Dolar ve Euro ne kadar oldu? İşte 16 Aralık 2026 güncel döviz kurları",
-      "ozet": "Küresel piyasalarda ABD ÜFE verileri ve merkez bankalarının faiz kararları beklenirken döviz kurlarında hareketlilik sürüyor. Dolar endeksi 106 seviyesine yükselirken Brent petrol son 4 ayın en düşük seviyesine indi.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/dolar-ve-euro-ne-kadar-oldu-iste-16-aralik-2026-guncel-doviz-kurlari-2565354",
-      "tarih": "2026-12-16T07:33:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 16 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 16 Aralık 2026 Çarşamba günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-16-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565322",
-      "tarih": "2026-12-16T06:14:00.000Z",
       "kaynak": "CUMHURIYET"
     },
     {
