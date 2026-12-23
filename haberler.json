@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-23T11:13:26.616Z",
+  "guncelleme": "2026-12-23T12:08:36.132Z",
   "kaynaklar": [
+    "SOZCU",
+    "YENISAFAK",
+    "BIRGUN",
     "STAR",
-    "AKSAM",
     "AA",
     "TRTHABER",
     "EKONOMIM",
     "HABER7",
-    "SOZCU",
-    "BIRGUN",
-    "YENISAFAK",
     "CUMHURIYET",
     "BLOOMBERGHT",
     "TAKVIM"
@@ -47,18 +46,32 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Dizel, benzin ve LPG'de dengeler değişti: Bir zamanların gözdesi satışta çakıldı",
+      "ozet": "İkinci el otomobil piyasasında satışlar yüzde 26,5 gerilerken dizel, benzinli ve LPG'li araçlar sert düşüş yaşadı. Hibri...",
+      "link": "https://www.sozcu.com.tr/dizel-benzin-ve-lpg-de-dengeler-degisti-bir-zamanlarin-gozdesi-satista-cakildi-p393034",
+      "tarih": "2026-12-23T11:55:44.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Otomobil alacakların rotası değişti: İkinci el piyasasında LPG şoku hibrit ilanlarında patlama",
+      "ozet": "Türkiye ikinci el çevrim içi otomobil pazarında kasım ayı verileri, tüketici alışkanlıklarındaki köklü değişimi gözler önüne serdi. Toplam satışların yıllık bazda yüzde 26,5 daraldığı piyasada dizel, benzin ve LPG ser...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/otomobil-alacaklarin-rotasi-degisti-ikinci-el-piyasasinda-lpg-soku-hibrit-ilanlarinda-patlama-4885422",
+      "tarih": "2026-12-23T11:27:44.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankeri daha alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankerinin daha alev aldığını açıkladı.",
+      "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi-753637",
+      "tarih": "2026-12-23T11:22:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Petrol üretimi masaya yatırıldı! Gabar'da yeni sondaj çalışmaları gündemde",
       "ozet": "AK Parti Şırnak Milletvekili Arslan Tatar, Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar ile Şırnak'ın enerji yatırımlarını görüştü. Toplantıda Gabar'daki petrol üretimi, yeni sondaj çalışmaları, üretim kapasit...",
       "link": "https://www.star.com.tr/ekonomi/petrol-uretimi-masaya-yatirildi-gabarda-yeni-sondaj-calismalari-gundemde-haber-2061894/",
       "tarih": "2026-12-23T10:45:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "Rusya'dan benzin ithalatı kararı",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/rusyadan-benzin-ithalati-karari/haber-1724751",
-      "tarih": "2026-12-23T10:37:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Rusya tarih verdi! Benzin ithalatına geri dönülüyor",
@@ -222,25 +235,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
-      "ozet": "Rus enerji şirketi Gazprom, gelecek yıla ilişkin bütçesini küresel piyasalarda petrol ve doğal gaz fiyatlarının bu yıla kıyasla önemli ölçüde düşeceği varsayımıyla hazırladığını bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/gazprom-2027-butcesini-enerji-fiyatlarinin-dusecegi-varsayimiyla-hazirladi/4167648",
-      "tarih": "2026-12-22T16:49:15.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "Benzin ve dizel araç yasağı değişiyor: Yeni formül teklifi masaya geldi",
       "ozet": "Avrupa otomotiv sektöründe 2035 yılına yönelik içten yanmalı motor düzenlemesi yeniden gündeme geldi. Avrupa Birliği'nin benzinli ve dizel otomobillerin yeni satışlarını sona erdirmeyi öngören mevcut hedefinde esnekli...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/benzin-ve-dizel-arac-yasagi-degisiyor-yeni-formul-teklifi-masaya-geldi-4885182",
       "tarih": "2026-12-22T14:20:29.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Ülke benzinli araçlara veda etti: Satışları neredeyse durdu",
-      "ozet": "Norveç’in ardından elektrikli otomobil dönüşümünde tarihi bir başarıya imza atan Danimarka, 2030 hedefine dört yıl erken...",
-      "link": "https://www.sozcu.com.tr/ulke-benzinli-araclara-veda-etti-satislari-neredeyse-durdu-p392756",
-      "tarih": "2026-12-22T13:22:54.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
@@ -313,17 +312,17 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Ortadoğu'daki çatışmalar petrol şirketlerinin kârını katladı: 9 ayda 281 milyar dolar",
-      "ozet": "Ortadoğu'daki çatışmaların küresel petrol arzını baskılamasıyla yükselen enerji fiyatları, dünyanın önde gelen 13 petrol ve petrol sahası hizmetleri şirketinin yılın ilk 9 ayındaki toplam kârını yüzde 54,3 artırarak 2...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/ortadogu-daki-catismalar-petrol-sirketlerinin-karini-katladi-9-ayda-281-milyar-dolar-2565397",
-      "tarih": "2026-12-16T09:28:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
       "baslik": "Akaryakıtta ÖTV yeniden belirlendi! Benzin ve motorinde vergi artışı pompaya zam olarak yansımayacak",
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
+      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
+      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
+      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
