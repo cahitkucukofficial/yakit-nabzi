@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-23T17:39:55.761Z",
+  "guncelleme": "2026-12-23T18:35:23.056Z",
   "kaynaklar": [
-    "STAR",
+    "BLOOMBERGHT",
     "AKSAM",
+    "STAR",
     "AA",
     "HABERTURK",
     "HABER7",
     "EKONOMIM",
-    "BLOOMBERGHT",
     "YENISAFAK",
     "SOZCU",
     "BIRGUN",
-    "TRTHABER",
     "CUMHURIYET",
     "TAKVIM"
   ],
@@ -52,6 +51,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD'de ham petrol stokları beklentinin aksine arttı",
+      "ozet": "ABD'de ham petrol stokları, 18 Aralık'ta sona eren haftada düşüş beklentisine karşın 828 bin varil artarak 423,3 milyon varile yükseldi.",
+      "link": "https://www.bloomberght.com/abd-de-ham-petrol-stoklari-beklentinin-aksine-artti-3798671",
+      "tarih": "2026-12-23T18:11:25.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Bölgede gerilim tırmanıyor... Basra'da petrol tankerine İHA saldırısı",
+      "ozet": "Irak'ın güneyindeki Basra Petrol Limanı'nda bulunan Stella adlı petrol tankeri iki insansız hava aracıyla hedef alındı. Saldırıda can kaybı yaşanmadığı açıklandı.",
+      "link": "https://www.aksam.com.tr/dunya/bolgede-gerilim-tirmaniyor-basrada-petrol-tankerine-iha-saldirisi/haber-1724874",
+      "tarih": "2026-12-23T18:05:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp iddiası",
+      "ozet": "İranlı ekonomist ve eski diplomat Ali Macidi, yaptırımlar ve abluka nedeniyle ülkenin petrol gelirlerinde yaklaşık 24 milyar dolarlık kayıp yaşandığını öne sürdü.",
+      "link": "https://www.bloomberght.com/iran-in-petrol-gelirlerinde-24-milyar-dolarlik-kayip-iddiasi-3798670",
+      "tarih": "2026-12-23T17:55:48.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
       "ozet": "İranlı ekonomist ve eski diplomat Ali Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlı...",
@@ -170,13 +190,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
       "tarih": "2026-12-23T10:34:12.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
-      "ozet": "Türkiye Petrolleri Anonim Ortaklığı TPAO ARGE Merkezi, yurt içi ve dışındaki sondaj faaliyetlerinden elde edilen kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek hem enerji arama ve üretim ...",
-      "link": "https://www.trthaber.com/haber/gundem/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor-967624.html",
-      "tarih": "2026-12-23T10:27:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
@@ -316,20 +329,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
       "tarih": "2026-12-19T06:36:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
-      "tarih": "2026-12-18T08:06:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
-      "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
