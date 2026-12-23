@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-23T19:30:37.516Z",
+  "guncelleme": "2026-12-23T20:25:56.244Z",
   "kaynaklar": [
+    "DUNYA",
     "BLOOMBERGHT",
     "AKSAM",
     "STAR",
@@ -52,6 +53,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
+      "ozet": "Irak Petrol Bakanlığı, Basra Limanı'ndaki iki petrol tankerine yönelik İHA saldırılarına rağmen ham petrol ve petrol ürünlerinin ihracatında kesinti yaşanmadığını bildirdi. Bakanlık Sözcüsü Selim er-Rikabi, saldırılar...",
+      "link": "https://www.dunya.com/dunya/iraktan-petrol-ihracati-aciklamasi-sevkiyatlar-kesintisiz-suruyor-haberi-852030",
+      "tarih": "2026-12-23T19:41:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "ABD'de ham petrol stokları beklentinin aksine arttı",
       "ozet": "ABD'de ham petrol stokları, 18 Aralık'ta sona eren haftada düşüş beklentisine karşın 828 bin varil artarak 423,3 milyon varile yükseldi.",
       "link": "https://www.bloomberght.com/abd-de-ham-petrol-stoklari-beklentinin-aksine-artti-3798671",
@@ -80,13 +88,6 @@
       "kaynak": "STAR"
     },
     {
-      "baslik": "Savaş petrol gelirine darbe vurdu... Ablukanın İran'a bedeli belli oldu",
-      "ozet": "İranlı ekonomist Ali Macidi, ABD ve İsrail saldırılarının ardından uygulanan abluka nedeniyle İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandığını öne sürdü. Günlük ihracat 2 milyon 100 bin varilden 600 bi...",
-      "link": "https://www.aksam.com.tr/dunya/savas-petrol-gelirine-darbe-vurdu-ablukanin-irana-bedeli-belli-oldu/haber-1724868",
-      "tarih": "2026-12-23T17:29:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
       "ozet": "İranlı ekonomist Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlık gelir kaybına uğrad...",
       "link": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
@@ -112,13 +113,6 @@
       "ozet": "Benzinin litre fiyatına perşembe gününden itibaren 2 lira 30 kuruş zam gelecek. Artışla birlikte İstanbul'da benzinin litre fiyatı 77,07 TL ile 77,34 TL aralığına yükselecek.",
       "link": "https://www.ekonomim.com/ekonomi/benzine-dev-zam-kesinlesti-tarih-belli-oldu-haberi-939400",
       "tarih": "2026-12-23T13:01:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Altın ve gümüşte 2027 için 'U' dönüşü beklentisi: Hangisi daha hızlı yükselecek?",
-      "ozet": "Emtia piyasalarında 2027 yılına ilişkin beklentiler şekillenmeye başladı. Emtia Piyasaları Uzmanı Zafer Ergezen, yılın ilk yarısında altın, gümüş ve petrol başta olmak üzere emtia fiyatları üzerinde baskının sürebilec...",
-      "link": "https://www.ekonomim.com/emtia/altin-ve-gumuste-2027-icin-u-donusu-beklentisi-hangisi-daha-hizli-yukselecek-haberi-939397",
-      "tarih": "2026-12-23T12:53:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -329,6 +323,13 @@
       "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
       "tarih": "2026-12-18T06:52:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
+      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
+      "tarih": "2026-12-17T07:00:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
