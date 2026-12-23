@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-22T23:15:29.594Z",
+  "guncelleme": "2026-12-23T00:10:40.181Z",
   "kaynaklar": [
+    "SOZCU",
     "TRTHABER",
     "AA",
     "YENISAFAK",
-    "SOZCU",
     "BIRGUN",
     "CUMHURIYET",
     "BLOOMBERGHT",
@@ -13,7 +13,26 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": false
+      "expected": true,
+      "direction": "artis",
+      "amount": 3.15,
+      "tarih": "2026-12-24",
+      "tarihDurumu": "tek-kaynak",
+      "tarihDogrulayanSayisi": 1,
+      "tarihAdaylari": [
+        "2026-12-24"
+      ],
+      "dogrulayanKaynakSayisi": 1,
+      "kaynaklar": [
+        {
+          "kaynak": "SOZCU",
+          "kaynakLink": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
+          "tarih": "2026-12-24"
+        }
+      ],
+      "kaynakBaslik": "Akaryakıt tabelaları yeniden değişiyor",
+      "kaynak": "SOZCU",
+      "kaynakLink": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844"
     },
     "benzin": {
       "expected": false
@@ -22,8 +41,23 @@
       "expected": false
     }
   },
-  "gundem": {},
+  "gundem": {
+    "benzin": {
+      "yon": "artis",
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor",
+      "link": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-22T23:28:40.000Z"
+    }
+  },
   "haberler": [
+    {
+      "baslik": "Akaryakıt tabelaları yeniden değişiyor",
+      "ozet": "Motorine gelen 3 lira 15 kuruşluk zammın ardından benzinin litre fiyatına 24 Aralık Perşembe gününden itibaren geçerli o...",
+      "link": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
+      "tarih": "2026-12-22T23:28:40.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
       "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını ve seyrine devam edemediğini bildirdi.",
