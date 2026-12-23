@@ -1,40 +1,21 @@
 {
-  "guncelleme": "2026-12-23T07:32:50.262Z",
+  "guncelleme": "2026-12-23T08:27:53.623Z",
   "kaynaklar": [
+    "AA",
+    "AKSAM",
+    "HABER7",
+    "TRTHABER",
+    "SOZCU",
+    "EKONOMIM",
+    "BIRGUN",
     "YENISAFAK",
     "CUMHURIYET",
-    "TRTHABER",
-    "AA",
-    "EKONOMIM",
     "BLOOMBERGHT",
-    "HABER7",
-    "DUNYA",
-    "SOZCU",
-    "BIRGUN",
     "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "artis",
-      "amount": 3.15,
-      "tarih": "2026-12-24",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
-      "tarihAdaylari": [
-        "2026-12-24"
-      ],
-      "dogrulayanKaynakSayisi": 1,
-      "kaynaklar": [
-        {
-          "kaynak": "SOZCU",
-          "kaynakLink": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
-          "tarih": "2026-12-24"
-        }
-      ],
-      "kaynakBaslik": "Akaryakıt tabelaları yeniden değişiyor",
-      "kaynak": "SOZCU",
-      "kaynakLink": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844"
+      "expected": false
     },
     "benzin": {
       "expected": true,
@@ -69,6 +50,55 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
+      "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO) AR-GE Merkezi, kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek ekonomik tasarrufa katkıda bulunuyor.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor/4168132",
+      "tarih": "2026-12-23T08:08:41.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda mayın tuzağı: 2 petrol tankeri daha havaya uçtu",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayin-tuzagi-2-petrol-tankeri-daha-havaya-uctu/haber-1724702",
+      "tarih": "2026-12-23T08:01:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Komşudan dış müdahalelere kırmızı çizgi: Toprağımız hesaplaşma sahası olamayacak",
+      "ozet": "Zikar'daki İHA saldırısı sonrası olağanüstü toplanan Irak Başbakanı, \"Egemenliğimizi hedef alan saldırılara müsamaha gösterilmeyecek\" dedi. Petrol gemilerine yönelik saldırılar için İran'a gidecek bir heyet dahil iki ...",
+      "link": "https://www.haber7.com/dunya/haber/3687279-komsudan-dis-mudahalelere-kirmizi-cizgi-topragimiz-hesaplasma-sahasi-olamayacak",
+      "tarih": "2026-12-23T08:01:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-967597.html",
+      "tarih": "2026-12-23T07:59:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Elektrik üretiminde çifte ayar: Yüzde 50 sınırı geldi, hesaplar artık böyle yapılacak",
+      "ozet": "EPDK’dan hem lisanssız hem de lisanslı elektrik üreticilerini yakından ilgilendiren yeni karar geldi. Aynı kişiye ait te...",
+      "link": "https://www.sozcu.com.tr/elektrik-uretiminde-cifte-ayar-yuzde-50-siniri-geldi-hesaplar-artik-boyle-yapilacak-p392947",
+      "tarih": "2026-12-23T07:58:34.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Avrupa'da siber saldırı alarmı: Nakit bulundurun, depolarınızı doldurun",
+      "ozet": "Avrupa Merkez Bankasının ardından Polonya hükümeti de vatandaşlara siber saldırılara karşı hazırlıklı olmaları çağrısında bulundu. Polonya Enerji Bakan Yardımcısı Piotr Masłowski, Noel ve yılbaşı döneminde vatandaşlar...",
+      "link": "https://www.ekonomim.com/ekonomi/avrupada-siber-saldiri-alarmi-nakit-bulundurun-depolarinizi-doldurun-haberi-939311",
+      "tarih": "2026-12-23T07:48:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol fiyatları, Trump'ın açıklamalarının ardından geriledi",
+      "ozet": "Brent petrol, Trump'ın İran'a yönelik yeni bir askeri harekât planlanmadığı açıklamasının ardından geriledi. Jeopolitik tansiyonun düşmesi ve doların güçlenmesiyle Brent petrolün varil fiyatı yüzde 0,91 azalarak 90,50...",
+      "link": "https://www.birgun.net/haber/petrol-fiyatlari-trump-in-aciklamalarinin-ardindan-geriledi-753569",
+      "tarih": "2026-12-23T07:37:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Asgari ücret tartışmasında 'altın et benzin hesabı yapın' diyenlere cevap geldi",
       "ozet": "Gündem 7x24, asgari ücretin dolar bazında karşılaştırılmasına yönelik “Algı yapma” yorumlarına videolu yanıt hazırladı. Takipçilerin altın, ekmek, et, tavuk ve benzin üzerinden karşılaştırma yapılması yönündeki talepl...",
@@ -147,25 +177,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "EPDK'den lisanssız elektrik üretimine ilişkin yeni düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile ilişkili tüketim tesislerinin mahsuplaşma işlemlerine yönelik usul ve esaslarda değişikliğe gitti. Düzenleme, Resmi Gazete'de yayımlanar...",
-      "link": "https://www.dunya.com/enerji/epdkden-lisanssiz-elektrik-uretimine-iliskin-yeni-duzenleme-haberi-851925",
-      "tarih": "2026-12-23T05:57:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Petrol fiyatları Trump'ın yeni İran açıklamalarıyla geriledi",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik saldırıları yakın vadede yeniden başlatma planı olmadığı sinyalini vermesi, bölgede gerilimin tırmanma ihtimalini azaltarak petrol fiyatlarını aşağı çekti.",
       "link": "https://www.bloomberght.com/petrol-fiyatlari-trump-in-yeni-iran-aciklamalariyla-geriledi-3798561",
       "tarih": "2026-12-23T05:27:47.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrol fiyatları üç haftanın zirvesinden döndü! Trump konuştu, petrolün yönü değişti",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir saldırı planı bulunmadığını açıklaması, Ortadoğu'daki gerilimin etkisiyle üç haftanın zirvesine yaklaşan petrol fiyatlarını aşağı çekti. Önceki seansta yüzde 3'ün üz...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlari-uc-haftanin-zirvesinden-dondu-trump-konustu-petrolun-yonu-degisti-haberi-939255",
-      "tarih": "2026-12-23T05:16:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol fiyatlarında Trump etkisi: Fiyatlar düşüşe geçti",
@@ -194,13 +210,6 @@
       "link": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
       "tarih": "2026-12-22T23:28:40.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını ve seyrine devam edemediğini bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-967544.html",
-      "tarih": "2026-12-22T20:53:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Gazprom 2027 bütçesini enerji fiyatlarının düşeceği varsayımıyla hazırladı",
@@ -319,13 +328,6 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
-      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
-      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
-      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
