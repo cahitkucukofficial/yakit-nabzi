@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-12-23T08:32:55.303Z",
+  "guncelleme": "2026-12-23T09:22:59.568Z",
   "kaynaklar": [
-    "AA",
-    "AKSAM",
     "HABER7",
+    "AA",
     "TRTHABER",
     "SOZCU",
     "EKONOMIM",
@@ -51,18 +50,18 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Benzinlikte şok tabancalı müdahale: Alevler içinde kalan adam kameraya yansıdı",
+      "ozet": "ABD'nin Arizona eyaletindeki bir akaryakıt istasyonunda polisin şok tabancası kullandığı adam alevler içinde kaldı. Vücut kamerasına yansıyan olayda birinci ve ikinci derece yanıklar oluştuğu, incelemenin sürdüğü bild...",
+      "link": "https://www.haber7.com/dunya/haber/3687304-benzinlikte-sok-tabancali-mudahale-alevler-icinde-kalan-adam-kameraya-yansidi",
+      "tarih": "2026-12-23T08:58:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Yerin derinliklerinden gelen numuneler TPAO laboratuvarlarında ekonomik değere dönüşüyor",
       "ozet": "Türkiye Petrolleri Anonim Ortaklığı (TPAO) AR-GE Merkezi, kayaç, su, petrol ve doğal gaz numunelerini ileri teknolojiyle analiz ederek ekonomik tasarrufa katkıda bulunuyor.",
       "link": "https://www.aa.com.tr/tr/ekonomi/yerin-derinliklerinden-gelen-numuneler-tpao-laboratuvarlarinda-ekonomik-degere-donusuyor/4168132",
       "tarih": "2026-12-23T08:08:41.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda mayın tuzağı: 2 petrol tankeri daha havaya uçtu",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-mayin-tuzagi-2-petrol-tankeri-daha-havaya-uctu/haber-1724702",
-      "tarih": "2026-12-23T08:01:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Komşudan dış müdahalelere kırmızı çizgi: Toprağımız hesaplaşma sahası olamayacak",
@@ -149,13 +148,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "EPDK’dan lisanssız elektrik üretiminde yeni düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), lisanssız elektrik üretim tesisleri ile bunların ilişkili olduğu tüketim tesislerinin mahsuplaşma işlemlerine ilişkin usul ve esaslarda değişikliğe gitti.",
-      "link": "https://www.ekonomim.com/sektorler/enerji/epdkdan-lisanssiz-elektrik-uretiminde-yeni-duzenleme-haberi-939282",
-      "tarih": "2026-12-23T06:45:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzine zam! Akaryakıt fiyatları ne kadar oldu, kaç TL? 23 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 23 Aralık 2026 Çarşamba günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-23-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567350",
@@ -196,13 +188,6 @@
       "link": "https://www.birgun.net/haber/benzine-zam-geliyor-tabela-yine-degisecek-753544",
       "tarih": "2026-12-23T04:33:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "UKMTO: Irak açıklarında bir tankere saldırı düzenlendi",
-      "ozet": "İngiltere Deniz Ticaret Operasyonları UKMTO, Irak'ın Basra Petrol Terminali yakınlarında bir tankere kimliği belirsiz cisimle saldırı düzenlendiğini bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/ukmto-irak-aciklarinda-bir-tankere-saldiri-duzenlendi-967559.html",
-      "tarih": "2026-12-23T03:09:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Akaryakıt tabelaları yeniden değişiyor",
@@ -328,6 +313,13 @@
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıtta ÖTV düzenlemesi Resmi Gazete'de yayımlanarak yürürlüğe girdi. Cumhurbaşkanı Kararı ile litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan b...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/15/benzin-ve-motorinde-16-aralik-2026-otv-duzenlemesi",
       "tarih": "2026-12-15T22:29:45.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Motorin litre fiyatında indirim beklentisi! 14 Aralık 2026 güncel benzin, motorin ve LPG fiyatları tablosu",
+      "ozet": "Akaryakıt fiyatlarında yeni bir indirim beklentisi gündeme geldi. Motorinin litre fiyatının Salı (15 Aralık) gününden itibaren 3,50 TL'nin üzerinde indirim yapılması beklenirken, benzinde de indirim eşiğinin takip edi...",
+      "link": "https://www.takvim.com.tr/galeri/ekonomi/motorine-350-tlnin-uzerinde-indirim-beklentisi",
+      "tarih": "2026-12-14T10:03:26.000Z",
       "kaynak": "TAKVIM"
     }
   ]
