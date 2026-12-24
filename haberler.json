@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-24T04:43:07.371Z",
+  "guncelleme": "2026-12-24T05:38:19.324Z",
   "kaynaklar": [
-    "SOZCU",
     "EKONOMIM",
-    "AKSAM",
+    "HABERTURK",
+    "BLOOMBERGHT",
+    "SOZCU",
     "DUNYA",
     "HABER7",
     "BIRGUN",
-    "BLOOMBERGHT",
     "STAR",
     "AA",
-    "HABERTURK",
     "YENISAFAK",
     "CUMHURIYET",
     "TAKVIM"
@@ -29,10 +28,31 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "Gece yarısı harekete geçti: Altın ibre yeniden döndü",
+      "baslik": "Brent petrol Trump'ın açıklamasıyla geriledi! Fiyatları düşüren İran mesajı",
+      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a ilişkin açıklamalarının ardından düşüşe geçti. ABD ile İran arasında yeni bir askeri gerilim yaşanabileceğine yönelik endişelerin hafiflemesi, petrol piyasasındaki ...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-trumpin-aciklamasiyla-geriledi-fiyatlari-dusuren-iran-mesaji-haberi-939495",
+      "tarih": "2026-12-24T05:16:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzine zam geldi",
+      "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti",
+      "link": "https://www.haberturk.com/ekonomi/motorinin-ardindan-benzine-de-zam-geldi-bazi-illerde-litre-fiyati-80-tl-yi-asti-3937408",
+      "tarih": "2026-12-24T05:12:15.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
+      "ozet": "Petrol fiyatları, çarşamba günü yüzde 3'ü aşan düşüşün ardından Hürmüz Boğazı'ndaki petrol sevkiyatına ilişkin ABD'den gelen açıklamalar ve bölgede gemilere yönelik artan saldırıların etkisiyle yatay seyrediyor.",
+      "link": "https://www.bloomberght.com/petrolde-hurmuzdeki-gelismelerle-yatay-seyir-3798688",
+      "tarih": "2026-12-24T04:59:16.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Gece yarısı harekete geçti: Altında ibre yeniden döndü",
       "ozet": "ABD'de çekirdek PCE enflasyonunun aylık bazda yavaşlaması ve Brent petrol fiyatının gerilemesi altın fiyatlarını yukarı ...",
-      "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altin-ibre-yeniden-dondu-p393165",
-      "tarih": "2026-12-24T04:40:42.000Z",
+      "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altinda-ibre-yeniden-dondu-p393165",
+      "tarih": "2026-12-24T04:47:01.000Z",
       "kaynak": "SOZCU"
     },
     {
@@ -41,13 +61,6 @@
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-geldi-tablo-degisti-iste-24-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-939489",
       "tarih": "2026-12-24T04:40:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran'a açık tehdit! Trump: Uslu durmazlarsa bu işi bitiririz",
-      "ozet": "ABD Başkanı Donald Trump, İran'la yaşanan askeri gerilime ilişkin Tahran yönetimine sert mesajlar gönderdi. “Umarım uslu dururlar, yoksa bu işi bitiririz. Yolun sonuna geldiler” diyen Trump, ABD ordusunun dünyanın en ...",
-      "link": "https://www.aksam.com.tr/dunya/irana-acik-tehdit-trump-uslu-durmazlarsa-bu-isi-bitiririz/haber-1724920",
-      "tarih": "2026-12-24T04:09:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Petrolde 90 dolar sınavı: ABD stokları beklentinin aksine arttı",
@@ -76,13 +89,6 @@
       "link": "https://www.birgun.net/haber/trump-imzaladi-1-4-trilyon-dolarlik-tarim-yasasi-yururlukte-753729",
       "tarih": "2026-12-24T02:10:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
-      "ozet": "Irak Petrol Bakanlığı, Basra Limanı'ndaki iki petrol tankerine yönelik İHA saldırılarına rağmen ham petrol ve petrol ürünlerinin ihracatında kesinti yaşanmadığını bildirdi. Bakanlık Sözcüsü Selim er-Rikabi, saldırılar...",
-      "link": "https://www.dunya.com/dunya/iraktan-petrol-ihracati-aciklamasi-sevkiyatlar-kesintisiz-suruyor-haberi-852030",
-      "tarih": "2026-12-23T19:41:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "ABD'de ham petrol stokları beklentinin aksine arttı",
@@ -118,13 +124,6 @@
       "link": "https://www.haberturk.com/ekonomi/2027-de-kuresel-enerji-piyasalarina-iliskin-en-buyuk-kaygi-ne-iea-baskani-fatih-birol-acikladi-3937280",
       "tarih": "2026-12-23T15:51:26.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Irak: 2 petrol tankeri Basra Limanı açıklarında saldırıya uğradı",
-      "ozet": "Irak Başbakanlık Askeri Ofisi, Basra Limanı açıklarında 2 petrol tankeri saldırıya uğradığını açıkladı.",
-      "link": "https://www.haber7.com/dunya/haber/3687416-irak-2-petrol-tankeri-basra-limani-aciklarinda-saldiriya-ugradi",
-      "tarih": "2026-12-23T13:58:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Rus petrolünde canlanma sinyali",
@@ -260,13 +259,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Petrol fiyatlarında Trump etkisi: Fiyatlar düşüşe geçti",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni bir saldırı planı bulunmadığını söyledikten sonra petrol fiyatları geril...",
-      "link": "https://www.sozcu.com.tr/petrol-fiyatlarinda-trump-etkisi-fiyatlar-dususe-gecti-p392870",
-      "tarih": "2026-12-23T05:10:21.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Benzine zam geliyor: Tabela yine değişecek",
       "ozet": "Motorine yapılan 3 lira 15 kuruşluk zammın ardından benzinin litre fiyatına da 1 lira 86 kuruş artış bekleniyor. Zammın 24 Aralık'tan itibaren pompa fiyatlarına yansıması öngörülüyor. Artışın gerçekleşmesi halinde 50 ...",
       "link": "https://www.birgun.net/haber/benzine-zam-geliyor-tabela-yine-degisecek-753544",
@@ -307,6 +299,13 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
       "tarih": "2026-12-19T13:28:32.000Z",
       "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
+      "tarih": "2026-12-19T06:36:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
