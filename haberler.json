@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-24T18:31:28.276Z",
+  "guncelleme": "2026-12-24T19:03:24.457Z",
   "kaynaklar": [
+    "TRTHABER",
     "EKONOMIM",
     "DUNYA",
     "TAKVIM",
-    "TRTHABER",
     "YENISAFAK",
     "SOZCU",
     "CUMHURIYET",
     "BIRGUN",
-    "BLOOMBERGHT",
-    "HABERTURK"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazında mayına çarpan petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-petrol-tankerinde-patlama-meydana-geldi-967802.html",
+      "tarih": "2026-12-24T18:27:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Wall Street'te Noel molası başlıyor, ABD borsalarının kapanış saatleri belli oldu",
       "ozet": "Noel tatili nedeniyle ABD finans piyasalarında işlem saatleri değişiyor. New York Borsası ve Nasdaq bugün Türkiye saatiyle 21.00'de erken kapanırken, 25 Aralık'ta işlemlere tamamen ara verilecek. Altın, petrol, döviz ...",
@@ -108,13 +114,6 @@
       "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
       "tarih": "2026-12-24T05:39:50.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Benzine zam geldi",
-      "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti",
-      "link": "https://www.haberturk.com/ekonomi/motorinin-ardindan-benzine-de-zam-geldi-bazi-illerde-litre-fiyati-80-tl-yi-asti-3937408",
-      "tarih": "2026-12-24T05:12:15.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
