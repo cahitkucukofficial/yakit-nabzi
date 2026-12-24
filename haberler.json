@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-24T13:00:15.265Z",
+  "guncelleme": "2026-12-24T13:55:28.627Z",
   "kaynaklar": [
+    "DUNYA",
     "TAKVIM",
     "HABER7",
     "TRTHABER",
@@ -24,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Kripto yatırımcıları için kritik gün: Üç gelişme yükselişi destekledi",
+      "ozet": "Petrol fiyatlarının gerilemesi, teknoloji hisselerindeki toparlanma ve kuantum bilgisayarların oluşturabileceği güvenlik risklerine ilişkin endişelerin hafiflemesiyle Bitcoin 48 bin doları aştı. Küresel kripto para pi...",
+      "link": "https://www.dunya.com/finans/haberler/kripto-yatirimcilari-icin-kritik-gun-uc-gelisme-yukselisi-destekledi-haberi-852111",
+      "tarih": "2026-12-24T13:17:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
       "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
@@ -58,13 +66,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
       "tarih": "2026-12-24T07:30:33.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Brent petrolün varili 89,51 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 89,51 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8951-dolardan-islem-goruyor-967729.html",
-      "tarih": "2026-12-24T06:59:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Benzine gece yarısı zammı: İşte İstanbul, Ankara ve İzmir'de yeni fiyatlar",
@@ -177,13 +178,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/otomobil-alacaklarin-rotasi-degisti-ikinci-el-piyasasinda-lpg-soku-hibrit-ilanlarinda-patlama-4885422",
       "tarih": "2026-12-23T11:27:44.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankeri daha alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankerinin daha alev aldığını açıkladı.",
-      "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi-753637",
-      "tarih": "2026-12-23T11:22:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
