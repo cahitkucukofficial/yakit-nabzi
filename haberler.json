@@ -1,14 +1,15 @@
 {
-  "guncelleme": "2026-12-24T07:28:49.828Z",
+  "guncelleme": "2026-12-24T08:23:51.311Z",
   "kaynaklar": [
+    "STAR",
+    "EKONOMIM",
+    "TAKVIM",
+    "DUNYA",
     "HABER7",
     "TRTHABER",
     "YENISAFAK",
     "SOZCU",
-    "AKSAM",
-    "EKONOMIM",
     "CUMHURIYET",
-    "DUNYA",
     "BIRGUN",
     "BLOOMBERGHT",
     "HABERTURK",
@@ -27,6 +28,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Kalkınma Yolu Projesi'nde yeni imza! Irak'ın petrol gelirleri Türkiye'de toplanacak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdülkadir Uraloğlu, \"Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptını Irak Ulaştırma Bakanı Veheb Selman Muhammed ile imzaladık.\" açıklamasında bulundu. \"...",
+      "link": "https://www.star.com.tr/ekonomi/kalkinma-yolu-projesinde-yeni-imza-irakin-petrol-gelirleri-turkiyede-toplanacak-haber-2062081/",
+      "tarih": "2026-12-24T07:50:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Kalkınma Yolu Projesi mutabakat zaptı imzalandı: Petrol gelirleri ulaştırma yatırımlarının finansmanında kullanılacak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Petrol gelirleri ulaştırma yatırımlarının finansmanınd...",
+      "link": "https://www.ekonomim.com/ekonomi/son-dakika-kalkinma-yolu-projesi-mutabakat-zapti-imzalandi-haberi-939544",
+      "tarih": "2026-12-24T07:32:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
+      "tarih": "2026-12-24T07:30:33.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu'nda imzalar atıldı: Finansmanın merkezi Türkiye olacak",
+      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Irak'ın projeye tahsis edeceği ham petrolün satışından elde edilecek gelirler Türkiye'de açılacak h...",
+      "link": "https://www.dunya.com/ekonomi/kalkinma-yolunda-imzalar-atildi-finansmanin-merkezi-turkiye-olacak-haberi-852065",
+      "tarih": "2026-12-24T07:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Trump'tan İran’a \"yolun sonuna geldiler\" çıkışı: Umarım uslu durur, yoksa…",
       "ozet": "Mar-a-Lago'da konuşan Trump, İran'a \"Umarım uslu dururlar, yoksa bu işi bitiririz\" uyarısında bulundu. Trump, tarihin en büyük deniz ablukasını uyguladıklarını ve Hürmüz Boğazı'ndan savaş öncesinden fazla petrol geçir...",
@@ -54,13 +83,6 @@
       "link": "https://www.sozcu.com.tr/petrol-90-dolarin-altina-geriledi-p393221",
       "tarih": "2026-12-24T06:51:03.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Hürmüz'de 4 tanker mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda deniz mayınlarına çarpan 4 petrol tankerinin daha alev aldığını ve son 2 günde Hürmüz Boğazı'nın doğusunda ve Umman Denizi'nin batısında alev alan gemi sayıs...",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzde-4-tanker-mayina-carpti/haber-1724975",
-      "tarih": "2026-12-24T06:47:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Brent petrolün varili 89,51 dolardan işlem görüyor",
@@ -140,13 +162,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Brent petrol Trump'ın açıklamasıyla geriledi! Fiyatları düşüren İran mesajı",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a ilişkin açıklamalarının ardından düşüşe geçti. ABD ile İran arasında yeni bir askeri gerilim yaşanabileceğine yönelik endişelerin hafiflemesi, petrol piyasasındaki ...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/brent-petrol-trumpin-aciklamasiyla-geriledi-fiyatlari-dusuren-iran-mesaji-haberi-939495",
-      "tarih": "2026-12-24T05:16:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzine zam geldi",
       "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti",
       "link": "https://www.haberturk.com/ekonomi/motorinin-ardindan-benzine-de-zam-geldi-bazi-illerde-litre-fiyati-80-tl-yi-asti-3937408",
@@ -166,13 +181,6 @@
       "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altinda-ibre-yeniden-dondu-p393165",
       "tarih": "2026-12-24T04:47:01.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrolde 90 dolar sınavı: ABD stokları beklentinin aksine arttı",
-      "ozet": "Petrol fiyatları önceki işlem gününde yüzde 3'ü aşan kayıpların ardından bu sabah karışık seyrediyor. ABD'de ticari ham petrol stoklarının beklentinin aksine artması fiyatları baskılarken Orta Doğu'da arz riskleri dev...",
-      "link": "https://www.dunya.com/ekonomi/petrolde-90-dolar-sinavi-abd-stoklari-beklentinin-aksine-artti-haberi-852043",
-      "tarih": "2026-12-24T04:00:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "8 yıllık korkunç bilanço! Gıdada etiket oyunu vatandaşı bezdirdi",
@@ -266,20 +274,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Rusya ocakta benzin ithalatını sürdürecek",
-      "ozet": "Rusya Başbakan Yardımcısı Aleksandr Novak, akaryakıt ihracatına yönelik kısıtlamaların ocak ortasında tekrar gözden geçirileceğini belirterek, Ocak 2027'de benzin ithalatına devam edileceğini bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/rusya-ocakta-benzin-ithalatini-surdurecek/4168431",
-      "tarih": "2026-12-23T10:34:12.000Z",
-      "kaynak": "AA"
-    },
-    {
-      "baslik": "Elektrik üretiminde çifte ayar: Yüzde 50 sınırı geldi, hesaplar artık böyle yapılacak",
-      "ozet": "EPDK’dan hem lisanssız hem de lisanslı elektrik üreticilerini yakından ilgilendiren yeni karar geldi. Aynı kişiye ait te...",
-      "link": "https://www.sozcu.com.tr/elektrik-uretiminde-cifte-ayar-yuzde-50-siniri-geldi-hesaplar-artik-boyle-yapilacak-p392947",
-      "tarih": "2026-12-23T07:58:34.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Petrol fiyatları, Trump'ın açıklamalarının ardından geriledi",
       "ozet": "Brent petrol, Trump'ın İran'a yönelik yeni bir askeri harekât planlanmadığı açıklamasının ardından geriledi. Jeopolitik tansiyonun düşmesi ve doların güçlenmesiyle Brent petrolün varil fiyatı yüzde 0,91 azalarak 90,50...",
       "link": "https://www.birgun.net/haber/petrol-fiyatlari-trump-in-aciklamalarinin-ardindan-geriledi-753569",
@@ -306,6 +300,13 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-son-dakika-zam-geliyor-iste-23-aralik-guncel-akaryakit-fiyatlari-4885336",
       "tarih": "2026-12-23T07:00:00.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
+      "ozet": "Motorine gelen zammın ardından akaryakıt fiyatlarında yeni bir artış beklentisi gündeme geldi. Sektör kaynaklarına göre benzinin litre fiyatına 24 Aralık'tan itibaren zam yapılması bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
+      "tarih": "2026-12-23T06:55:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
