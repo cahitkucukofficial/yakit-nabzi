@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-24T02:52:23.675Z",
+  "guncelleme": "2026-12-24T03:47:56.895Z",
   "kaynaklar": [
+    "BIRGUN",
     "AKSAM",
     "DUNYA",
     "BLOOMBERGHT",
@@ -10,7 +11,6 @@
     "HABER7",
     "YENISAFAK",
     "SOZCU",
-    "BIRGUN",
     "CUMHURIYET",
     "TAKVIM"
   ],
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Trump imzaladı: 1,4 trilyon dolarlık tarım yasası yürürlükte",
+      "ozet": "ABD Başkanı Donald Trump, tarım destekleri, gıda yardımları ve kırsal kalkınmayı kapsayan beş yıllık tarım yasasını imzaladı. On yıllık maliyetinin yaklaşık 1,4 trilyon doları bulması beklenen düzenlemeyle çiftçilere ...",
+      "link": "https://www.birgun.net/haber/trump-imzaladi-1-4-trilyon-dolarlik-tarim-yasasi-yururlukte-753729",
+      "tarih": "2026-12-24T02:10:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Libya'da petrol krizi çözüldü! 53 gündür kapalı olan vanalar yeniden açıldı",
       "ozet": "Libya'da silahlı bir grubun 53 gündür kapalı tuttuğu ülkenin batısındaki Hamada-Zaviye petrol boru hattının vanasınının yeniden açıldığı belirtildi.",
@@ -298,13 +305,6 @@
       "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
       "tarih": "2026-12-17T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 17 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 17 Aralık 2026 Perşembe günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-17-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565632",
-      "tarih": "2026-12-17T06:08:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
