@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-24T13:55:28.627Z",
+  "guncelleme": "2026-12-24T14:50:42.110Z",
   "kaynaklar": [
+    "EKONOMIM",
     "DUNYA",
     "TAKVIM",
     "HABER7",
@@ -26,6 +27,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Wall Street'te Noel molası başlıyor, ABD borsalarının kapanış saatleri belli oldu",
+      "ozet": "Noel tatili nedeniyle ABD finans piyasalarında işlem saatleri değişiyor. New York Borsası ve Nasdaq bugün Türkiye saatiyle 21.00'de erken kapanırken, 25 Aralık'ta işlemlere tamamen ara verilecek. Altın, petrol, döviz ...",
+      "link": "https://www.ekonomim.com/ekonomi/wall-streette-noel-molasi-basliyor-abd-borsalarinin-kapanis-saatleri-belli-oldu-haberi-939636",
+      "tarih": "2026-12-24T14:02:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Kripto yatırımcıları için kritik gün: Üç gelişme yükselişi destekledi",
       "ozet": "Petrol fiyatlarının gerilemesi, teknoloji hisselerindeki toparlanma ve kuantum bilgisayarların oluşturabileceği güvenlik risklerine ilişkin endişelerin hafiflemesiyle Bitcoin 48 bin doları aştı. Küresel kripto para pi...",
       "link": "https://www.dunya.com/finans/haberler/kripto-yatirimcilari-icin-kritik-gun-uc-gelisme-yukselisi-destekledi-haberi-852111",
@@ -44,13 +52,6 @@
       "ozet": "Bakan Alparslan Bayraktar, Kanal 7 Medya Grubu tarafından düzenlenen Yükselen Türkiye Zirveleri'nin dördüncüsünde, Kanal 7 Genel Yayın Yönetmeni Mehmet Acet ve Ülke TV Genel Yayın Yönetmeni Hasan Öztürk'ün sorularını ...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3687583-yukselen-turkiye-zirveleri-bakan-bayraktar-osmangazi-petrol-kulesinde-ilk-gazi-yakacagiz",
       "tarih": "2026-12-24T09:42:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Bakan Bayraktar: Yeni Gabar'lar geliyor diyebiliriz!",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Kanal 7 Medya Grubu'nun düzenlediği Yükselen Türkiye Zirveleri'nde, \"Kayalardaki petrolü çıkartabilirsek, yeni Gabar'lar geliyor diyebiliriz\" dedi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687602-bakan-bayraktar-yeni-gabarlar-geliyor-diyebiliriz",
-      "tarih": "2026-12-24T09:25:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -170,13 +171,6 @@
       "ozet": "Avrupa'da elektrikli otomobillere geçiş hız kazanırken Danimarka, otomotiv pazarında dikkat çeken bir başarıya imza attı. Norveç'in ardından elektrikli araç dönüşümünde öne çıkan ülkeler arasına giren Danimarka, 2030 ...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/ulke-benzinli-arac-satisina-veda-etti-elektrikli-otomobil-pazarinda-dengeler-degisti-4885444",
       "tarih": "2026-12-23T12:16:10.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Otomobil alacakların rotası değişti: İkinci el piyasasında LPG şoku hibrit ilanlarında patlama",
-      "ozet": "Türkiye ikinci el çevrim içi otomobil pazarında kasım ayı verileri, tüketici alışkanlıklarındaki köklü değişimi gözler önüne serdi. Toplam satışların yıllık bazda yüzde 26,5 daraldığı piyasada dizel, benzin ve LPG ser...",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/otomobil-alacaklarin-rotasi-degisti-ikinci-el-piyasasinda-lpg-soku-hibrit-ilanlarinda-patlama-4885422",
-      "tarih": "2026-12-23T11:27:44.000Z",
       "kaynak": "YENISAFAK"
     },
     {
