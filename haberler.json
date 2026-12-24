@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-24T03:47:56.895Z",
+  "guncelleme": "2026-12-24T04:43:07.371Z",
   "kaynaklar": [
-    "BIRGUN",
+    "SOZCU",
+    "EKONOMIM",
     "AKSAM",
     "DUNYA",
+    "HABER7",
+    "BIRGUN",
     "BLOOMBERGHT",
     "STAR",
     "AA",
     "HABERTURK",
-    "HABER7",
     "YENISAFAK",
-    "SOZCU",
     "CUMHURIYET",
     "TAKVIM"
   ],
@@ -28,18 +29,53 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Gece yarısı harekete geçti: Altın ibre yeniden döndü",
+      "ozet": "ABD'de çekirdek PCE enflasyonunun aylık bazda yavaşlaması ve Brent petrol fiyatının gerilemesi altın fiyatlarını yukarı ...",
+      "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altin-ibre-yeniden-dondu-p393165",
+      "tarih": "2026-12-24T04:40:42.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzine zam geldi, tablo değişti: İşte 24 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzine-zam-geldi-tablo-degisti-iste-24-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-939489",
+      "tarih": "2026-12-24T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran'a açık tehdit! Trump: Uslu durmazlarsa bu işi bitiririz",
+      "ozet": "ABD Başkanı Donald Trump, İran'la yaşanan askeri gerilime ilişkin Tahran yönetimine sert mesajlar gönderdi. “Umarım uslu dururlar, yoksa bu işi bitiririz. Yolun sonuna geldiler” diyen Trump, ABD ordusunun dünyanın en ...",
+      "link": "https://www.aksam.com.tr/dunya/irana-acik-tehdit-trump-uslu-durmazlarsa-bu-isi-bitiririz/haber-1724920",
+      "tarih": "2026-12-24T04:09:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Petrolde 90 dolar sınavı: ABD stokları beklentinin aksine arttı",
+      "ozet": "Petrol fiyatları önceki işlem gününde yüzde 3'ü aşan kayıpların ardından bu sabah karışık seyrediyor. ABD'de ticari ham petrol stoklarının beklentinin aksine artması fiyatları baskılarken Orta Doğu'da arz riskleri dev...",
+      "link": "https://www.dunya.com/ekonomi/petrolde-90-dolar-sinavi-abd-stoklari-beklentinin-aksine-artti-haberi-852043",
+      "tarih": "2026-12-24T04:00:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "8 yıllık korkunç bilanço! Gıdada etiket oyunu vatandaşı bezdirdi",
+      "ozet": "Son 8 yılda dolar 9,8, benzin 12 ve motorin 15,4 kat artarken, temel gıda fiyatları 30 katı aşarak tüm maliyet kalemlerini solladı. Girdi baskısı yavaşlasa da yapılan fahiş zamlar, 2027 asgari ücretiyle birlikte rafla...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687496-8-yillik-korkunc-bilanco-gidada-etiket-oyunu-vatandasi-bezdirdi",
+      "tarih": "2026-12-24T03:56:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarına zam: Tabelalar gece yarısı değişti",
+      "ozet": "Benzinin litre fiyatına gece yarısından itibaren 2 lira 40 kuruş zam yapıldı. Artışla birlikte benzin İstanbul'da 77 lirayı, Ankara ve İzmir'de 78 lirayı aşarken, bazı doğu illerinde 80 liranın üzerine çıktı. Motorin ...",
+      "link": "https://www.birgun.net/haber/akaryakit-fiyatlarina-zam-tabelalar-gece-yarisi-degisti-753733",
+      "tarih": "2026-12-24T03:40:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Trump imzaladı: 1,4 trilyon dolarlık tarım yasası yürürlükte",
       "ozet": "ABD Başkanı Donald Trump, tarım destekleri, gıda yardımları ve kırsal kalkınmayı kapsayan beş yıllık tarım yasasını imzaladı. On yıllık maliyetinin yaklaşık 1,4 trilyon doları bulması beklenen düzenlemeyle çiftçilere ...",
       "link": "https://www.birgun.net/haber/trump-imzaladi-1-4-trilyon-dolarlik-tarim-yasasi-yururlukte-753729",
       "tarih": "2026-12-24T02:10:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Libya'da petrol krizi çözüldü! 53 gündür kapalı olan vanalar yeniden açıldı",
-      "ozet": "Libya'da silahlı bir grubun 53 gündür kapalı tuttuğu ülkenin batısındaki Hamada-Zaviye petrol boru hattının vanasınının yeniden açıldığı belirtildi.",
-      "link": "https://www.aksam.com.tr/dunya/libyada-petrol-krizi-cozuldu-53-gundur-kapali-olan-vanalar-yeniden-acildi/haber-1724896",
-      "tarih": "2026-12-23T20:36:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
@@ -238,13 +274,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Akaryakıt tabelaları yeniden değişiyor",
-      "ozet": "Motorine gelen 3 lira 15 kuruşluk zammın ardından benzinin litre fiyatına 24 Aralık Perşembe gününden itibaren geçerli o...",
-      "link": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
-      "tarih": "2026-12-22T23:28:40.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
       "ozet": "Motorine gelen yeni zam, akaryakıt fiyatlarını yeniden gündeme taşıdı. Bazı illerde litre fiyatı 92 TL sınırına yaklaşırken benzin ve LPG fiyatlarında değişiklik olmadı.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
@@ -278,34 +307,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
       "tarih": "2026-12-19T13:28:32.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
-      "tarih": "2026-12-19T06:36:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
-      "tarih": "2026-12-18T08:06:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
-      "tarih": "2026-12-18T06:52:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında yükseliş sürüyor: Uzman isimden kritik uyarı",
-      "ozet": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırıların yeniden yoğunlaşması, küresel enerji piyasalarında arz endişelerini artırdı. ABD'nin petrol stoklarındaki beklenmedik düşüş de fiyatları yukarı taşırken, petr...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-fiyatlarinda-yukselis-suruyor-uzman-isimden-kritik-uyari-2565658",
-      "tarih": "2026-12-17T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
