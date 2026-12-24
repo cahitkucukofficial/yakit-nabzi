@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-24T19:26:41.006Z",
+  "guncelleme": "2026-12-24T20:21:57.576Z",
   "kaynaklar": [
+    "BIRGUN",
     "TRTHABER",
     "EKONOMIM",
     "DUNYA",
@@ -8,7 +9,6 @@
     "YENISAFAK",
     "SOZCU",
     "CUMHURIYET",
-    "BIRGUN",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -24,6 +24,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Bakan Bayraktar: 8 milyon evin doğalgaz ihtiyacını kendi üretimimizle karşılayacağız",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Sakarya Gaz Sahası'nda ikinci faz çalışmalarının yıl sonuna kadar tamamlanacağını ve doğalgaz üretiminin 7,5 milyar metreküpe ulaşacağını açıkladı. Bayraktar, petr...",
+      "link": "https://www.birgun.net/haber/bakan-bayraktar-8-milyon-evin-dogalgaz-ihtiyacini-kendi-uretimimizle-karsilayacagiz-753903",
+      "tarih": "2026-12-24T19:33:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazında mayına çarpan petrol tankerinde patlama meydana geldi",
       "ozet": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
@@ -113,13 +120,6 @@
       "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti.",
       "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
       "tarih": "2026-12-24T05:39:50.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Petrolde Hürmüz'deki gelişmelerle yatay seyir",
-      "ozet": "Petrol fiyatları, çarşamba günü yüzde 3'ü aşan düşüşün ardından Hürmüz Boğazı'ndaki petrol sevkiyatına ilişkin ABD'den gelen açıklamalar ve bölgede gemilere yönelik artan saldırıların etkisiyle yatay seyrediyor.",
-      "link": "https://www.bloomberght.com/petrolde-hurmuzdeki-gelismelerle-yatay-seyir-3798688",
-      "tarih": "2026-12-24T04:59:16.000Z",
       "kaynak": "BLOOMBERGHT"
     },
     {
