@@ -1,19 +1,18 @@
 {
-  "guncelleme": "2026-12-24T09:19:21.757Z",
+  "guncelleme": "2026-12-24T10:14:36.130Z",
   "kaynaklar": [
+    "HABER7",
+    "AKSAM",
+    "TRTHABER",
     "STAR",
     "EKONOMIM",
     "TAKVIM",
-    "DUNYA",
-    "HABER7",
-    "TRTHABER",
     "YENISAFAK",
     "SOZCU",
     "CUMHURIYET",
     "BIRGUN",
     "BLOOMBERGHT",
-    "HABERTURK",
-    "AA"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -28,6 +27,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Yükselen Türkiye Zirveleri! Bakan Bayraktar: Osmangazi petrol kulesinde ilk gazı yakacağız",
+      "ozet": "Bakan Alparslan Bayraktar, Kanal 7 Medya Grubu tarafından düzenlenen Yükselen Türkiye Zirveleri'nin dördüncüsünde, Kanal 7 Genel Yayın Yönetmeni Mehmet Acet ve Ülke TV Genel Yayın Yönetmeni Hasan Öztürk'ün sorularını ...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687583-yukselen-turkiye-zirveleri-bakan-bayraktar-osmangazi-petrol-kulesinde-ilk-gazi-yakacagiz",
+      "tarih": "2026-12-24T09:42:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Umman açıklarında petrol tankeri vuruldu: Ölü ve yaralılar var",
+      "ozet": "İngiltere Deniz Ticaret Operasyonları (UKMTO), Umman'ın Sohar kentinin 22 deniz mili kuzeyinde bir petrol tankerinin saldırıya uğradığını, olayda can kaybı ve yaralanmaların meydana geldiğini bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/umman-aciklarinda-petrol-tankeri-vuruldu-olu-ve-yaralilar-var/haber-1725044",
+      "tarih": "2026-12-24T09:29:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Bakan Bayraktar: Yeni Gabar'lar geliyor diyebiliriz!",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Kanal 7 Medya Grubu'nun düzenlediği Yükselen Türkiye Zirveleri'nde, \"Kayalardaki petrolü çıkartabilirsek, yeni Gabar'lar geliyor diyebiliriz\" dedi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687602-bakan-bayraktar-yeni-gabarlar-geliyor-diyebiliriz",
+      "tarih": "2026-12-24T09:25:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "UKMTO: Umman açıklarında bir petrol tankeri vuruldu, can kaybı ve yaralanmalar var",
+      "ozet": "İngiltere Deniz Ticaret Operasyonları UKMTO, Umman'ın Sohar kentinin 22 deniz mili kuzeyinde bir petrol tankerinin saldırıya uğradığını, olayda can kaybı ve yaralanmaların meydana geldiğini bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/ukmto-umman-aciklarinda-bir-petrol-tankeri-vuruldu-can-kaybi-ve-yaralanmalar-var-967758.html",
+      "tarih": "2026-12-24T09:25:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Kalkınma Yolu Projesi'nde yeni imza! Irak'ın petrol gelirleri Türkiye'de toplanacak",
       "ozet": "Ulaştırma ve Altyapı Bakanı Abdülkadir Uraloğlu, \"Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptını Irak Ulaştırma Bakanı Veheb Selman Muhammed ile imzaladık.\" açıklamasında bulundu. \"...",
@@ -48,13 +75,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
       "tarih": "2026-12-24T07:30:33.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Kalkınma Yolu'nda imzalar atıldı: Finansmanın merkezi Türkiye olacak",
-      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Irak'ın projeye tahsis edeceği ham petrolün satışından elde edilecek gelirler Türkiye'de açılacak h...",
-      "link": "https://www.dunya.com/ekonomi/kalkinma-yolunda-imzalar-atildi-finansmanin-merkezi-turkiye-olacak-haberi-852065",
-      "tarih": "2026-12-24T07:28:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Trump'tan İran’a \"yolun sonuna geldiler\" çıkışı: Umarım uslu durur, yoksa…",
@@ -134,13 +154,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Araç sahipleri dikkat! Benzine zam geldi",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, akaryakıt fiyatlarını etkilemeye devam ediyor. Bu kapsamda benzinin litre fiyatına 2 lira 40 kuruş zam geldi. İşte detaylar...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687509-arac-sahipleri-dikkat-benzine-zam-geldi",
-      "tarih": "2026-12-24T05:52:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Benzine zam yapıldı",
       "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti.",
       "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
@@ -197,13 +210,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "İranlı ekonomist Macidi: Savaş sonrası İran'ın petrol gelirlerinde 24 milyar dolarlık kayıp yaşandı",
-      "ozet": "İranlı ekonomist Macidi, ABD ve İsrail'in İran'a yönelik saldırılarının başlamasının ardından uygulanan yaptırımlar ve abluka nedeniyle petrol ihracatı gerileyen ülkenin yaklaşık 24 milyar dolarlık gelir kaybına uğrad...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/iranli-ekonomist-macidi-savas-sonrasi-iranin-petrol-gelirlerinde-24-milyar-dolarlik-kayip-yasandi/4169018",
-      "tarih": "2026-12-23T17:09:52.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "2027'de enerjide en büyük kaygı ne? IEA Başkanı Fatih Birol açıkladı",
       "ozet": "Uluslararası Enerji Ajansı (IEA) Başkanı Fatih Birol, Habertürk Enerji Editörü İrem Kuşoğlu Görgü'nün sorularını yanıtladı. Birol, 2027'de küresel enerji piyasalarına ilişkin en büyük kaygısının Hürmüz Boğazı'ndaki so...",
       "link": "https://www.haberturk.com/ekonomi/2027-de-kuresel-enerji-piyasalarina-iliskin-en-buyuk-kaygi-ne-iea-baskani-fatih-birol-acikladi-3937280",
@@ -251,13 +257,6 @@
       "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nin-dogusunda-mayina-carpan-3-petrol-tankeri-daha-alev-aldi-753637",
       "tarih": "2026-12-23T11:22:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Asgari ücret tartışmasında 'altın et benzin hesabı yapın' diyenlere cevap geldi",
-      "ozet": "Gündem 7x24 hesabının yıllara göre asgari ücretin dolar karşılığını paylaştığı gönderiye bir kullanıcı, “Algı yapma admin! Altına, ekmeğe, etin ve tavuğun kilosuna, benzinin litresine göre karşılaştır” yorumunda bulun...",
-      "link": "https://www.yenisafak.com/video/ekonomi/asgari-ucret-tartismasinda-altin-et-benzin-hesabi-yapin-diyenlere-cevap-geldi-4885346",
-      "tarih": "2026-12-23T07:24:37.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
