@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-25T11:05:50.934Z",
+  "guncelleme": "2026-12-25T12:01:16.149Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "YENISAFAK",
     "HABER7",
     "DUNYA",
-    "EKONOMIM",
     "CUMHURIYET",
     "SOZCU",
     "TRTHABER",
@@ -11,7 +12,6 @@
     "BIRGUN",
     "SABAH",
     "BLOOMBERGHT",
-    "YENISAFAK",
     "TAKVIM"
   ],
   "beklenti": {
@@ -27,6 +27,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Fatih Birol'dan bakır uyarısı: Elektrik çağında arz sıkıntısı kapıda",
+      "ozet": "Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol, dünyanın kömür ve petrol çağlarının ardından elektrik çağına girdiğini belirterek bakırın enerji dönüşümünde kritik rol oynayacağını söyledi. Bakır madenlerine yet...",
+      "link": "https://www.ekonomim.com/emtia/fatih-biroldan-bakir-uyarisi-elektrik-caginda-arz-sikintisi-kapida-haberi-939824",
+      "tarih": "2026-12-25T11:42:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Dizel ve benzinli araçlar çakıldı ikinci el için yeni rota oluştu: Araba alacakların adresi değişti",
+      "ozet": "İkinci el otomobil piyasasında kasım ayı, yakıt türlerine göre satış tercihlerinin değiştiğini ortaya koydu. Türkiye'de çevrim içi ikinci el araç satışları geçen yılın aynı dönemine kıyasla yüzde 26,5 gerilerken, gele...",
+      "link": "https://www.yenisafak.com/ekonomi/dizel-ve-benzinli-araclar-cakildi-ikinci-el-icin-yeni-rota-olustu-araba-alacaklarin-adresi-degisti-4885993",
+      "tarih": "2026-12-25T11:20:46.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Savaşlar, petrol ve faiz kararları: Küresel piyasalar 2026'yı nasıl geçirdi?",
+      "ozet": "Jeopolitik gerilimler, enerji fiyatlarındaki dalgalanmalar, merkez bankalarının faiz politikaları ve küresel ekonomik belirsizlikler 2026 boyunca dünya piyasalarının yönünü belirledi. Petrol ve altın fiyatlarından bor...",
+      "link": "https://www.ekonomim.com/ekonomi/savaslar-petrol-ve-faiz-kararlari-kuresel-piyasalar-2026yi-nasil-gecirdi-haberi-939815",
+      "tarih": "2026-12-25T11:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Gözler Fitch ve Moody's'e çevrildi! 2027'de bizi neler bekliyor?",
       "ozet": "2027’de dezenflasyonun devamı, faiz indirimlerinin yeniden başlaması ve petroldeki gerilemenin ekonomiye destek sağlaması beklenirken; gözler kredi derecelendirme kuruluşlarına da çevriliyor. İşte detaylar...",
@@ -56,13 +77,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Dünyanın en değerli 10 para birimi: Dolar ve Euro bakın kaçıncı sırada!",
-      "ozet": "Dünya ekonomisinde ABD doları ve Euro, uluslararası ticaretin en önemli para birimleri arasında yer alsa da nominal değer sıralamasında zirve farklı ülkelere ait. Özellikle Körfez ülkelerinin para birimleri, dolar kar...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/dunyanin-en-degerli-10-para-birimi-dolar-ve-euro-bakin-kacinci-sirada-s1-galeri-939771",
-      "tarih": "2026-12-25T08:05:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Bitcoin yeniden 50 bin dolara göz kırptı",
       "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine yönelik endişeler...",
       "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolara-goz-kirpti-p393590",
@@ -75,20 +89,6 @@
       "link": "https://www.trthaber.com/haber/dunya/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-967854.html",
       "tarih": "2026-12-25T07:58:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
-      "ozet": "Bitcoin, petrol fiyatlarındaki düşüş, teknoloji hisselerindeki toparlanma ve kuantum bilgisayarların kripto varlıklar üzerindeki güvenlik risklerine ilişkin endişelerin azalmasıyla yüzde 3,54 yükselerek 50 bin dolar s...",
-      "link": "https://www.ekonomim.com/finans/kripto-para/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-haberi-939767",
-      "tarih": "2026-12-25T07:56:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "2027'de altın ne kadar olacak? İşte banka banka yeni tahminler",
-      "ozet": "Tarihi zirvesinden yüzde 35 gerileyen altın için dünyanın önde gelen yatırım bankalarının 2027 tahminleri belli oldu. Ons altında 5 bin dolara ulaşan fiyat beklentileri dikkat çekerken petrol fiyatlarının yükselmesi h...",
-      "link": "https://www.dunya.com/foto-galeri/ekonomi/2027de-altin-ne-kadar-olacak-iste-banka-banka-yeni-tahminler-galeri-852191",
-      "tarih": "2026-12-25T07:56:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
