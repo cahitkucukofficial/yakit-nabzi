@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-25T12:01:16.149Z",
+  "guncelleme": "2026-12-25T12:56:17.908Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "EKONOMIM",
     "YENISAFAK",
     "HABER7",
@@ -10,8 +11,6 @@
     "TRTHABER",
     "AA",
     "BIRGUN",
-    "SABAH",
-    "BLOOMBERGHT",
     "TAKVIM"
   ],
   "beklenti": {
@@ -27,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Brent petrolde 2027 tahminleri",
+      "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
+      "link": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
+      "tarih": "2026-12-25T12:29:02.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Fatih Birol'dan bakır uyarısı: Elektrik çağında arz sıkıntısı kapıda",
       "ozet": "Uluslararası Enerji Ajansı (UEA) Başkanı Fatih Birol, dünyanın kömür ve petrol çağlarının ardından elektrik çağına girdiğini belirterek bakırın enerji dönüşümünde kritik rol oynayacağını söyledi. Bakır madenlerine yet...",
@@ -61,13 +67,6 @@
       "link": "https://www.dunya.com/foto-galeri/ekonomi/2026da-ekonomiye-damga-vuran-15-gelisme-altin-rekor-kirdi-faiz-hesaplari-degisti-galeri-852195",
       "tarih": "2026-12-25T08:31:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol, altın, gıda… 2027'de emtia piyasalarını neler bekliyor?",
-      "ozet": "Küresel emtia piyasalarında 2027 yılında fiyatların genel olarak gerilemesi, ancak enerji, değerli metaller ve tarım ürünlerinde farklı yönlü hareketlerin yaşanması bekleniyor. Dünya Bankası'nın tahminlerine göre emti...",
-      "link": "https://www.ekonomim.com/emtia/petrol-altin-gida-2027de-emtia-piyasalarini-neler-bekliyor-haberi-939780",
-      "tarih": "2026-12-25T08:29:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
@@ -133,13 +132,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "EPDK 2027 yılı ceza tarifesini açıkladı: Cezalar 148 milyon lirayı aştı",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.Devamı için tıklayınız",
-      "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-yili-ceza-tarifesini-acikladi-cezalar-148-milyon-lirayi-asti-7729271",
-      "tarih": "2026-12-25T07:00:52.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Doğal Gaz, elektrik ve akaryakıt cezalarına zam",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasaların...",
       "link": "https://www.sozcu.com.tr/dogal-gaz-elektrik-ve-akaryakit-cezalarina-zam-p393556",
@@ -194,13 +186,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
       "tarih": "2026-12-25T06:23:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol, Noel tatili nedeniyle 90,59 dolarda sabit kaldı",
-      "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html",
-      "tarih": "2026-12-25T06:22:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "TOGG sonrası yeni yerli otomobil geliyor: Üretimde benzin ve hibrit model olacak",
@@ -305,6 +290,13 @@
       "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
       "tarih": "2026-12-18T08:06:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
+      "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
