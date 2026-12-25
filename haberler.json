@@ -1,11 +1,12 @@
 {
-  "guncelleme": "2026-12-25T12:56:17.908Z",
+  "guncelleme": "2026-12-25T13:51:32.891Z",
   "kaynaklar": [
+    "SABAH",
+    "DUNYA",
     "BLOOMBERGHT",
     "EKONOMIM",
     "YENISAFAK",
     "HABER7",
-    "DUNYA",
     "CUMHURIYET",
     "SOZCU",
     "TRTHABER",
@@ -26,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Altın, gümüş, petrol.... İşte 2026'da piyasalara damga vuran olaylar",
+      "ozet": "Küresel piyasalarda Orta Doğu'daki gerilim, enerji fiyatlarındaki hareketlilik ve merkez bankalarının para politikalarına ilişkin beklentiler belirleyici oldu. Türkiye'de ise TCMB'nin faiz kararları, rezerv...Devamı i...",
+      "link": "https://www.sabah.com.tr/ekonomi/altin-gumus-petrol-iste-2026da-piyasalara-damga-vuran-olaylar-7729483",
+      "tarih": "2026-12-25T13:31:13.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Dev bankalardan 2027 petrol tahmini",
+      "ozet": "Goldman Sachs, JPMorgan, UBS ve Morgan Stanley'nin de aralarında bulunduğu 24 kurumun 2027 yılı Brent petrol tahminleri belli oldu. Kurumların büyük bölümü petrol fiyatlarında yıl içerisinde düşüş beklerken yıl sonu t...",
+      "link": "https://www.dunya.com/finans/emtia/dev-bankalardan-2027-petrol-tahmini-haberi-852220",
+      "tarih": "2026-12-25T12:43:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Brent petrolde 2027 tahminleri",
       "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
@@ -62,13 +77,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "2026'da ekonomiye damga vuran 15 gelişme: Altın rekor kırdı, faiz hesapları değişti",
-      "ozet": "2026 yılı, küresel ekonomide beklentilerin altüst olduğu bir yıl olarak kayıtlara geçmeye hazırlanıyor. Altın tarihi zirvesine ulaştıktan sonra sert düşerken petrol fiyatları 126 doları aştı. Faiz indirimi beklenen AB...",
-      "link": "https://www.dunya.com/foto-galeri/ekonomi/2026da-ekonomiye-damga-vuran-15-gelisme-altin-rekor-kirdi-faiz-hesaplari-degisti-galeri-852195",
-      "tarih": "2026-12-25T08:31:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
       "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
@@ -102,13 +110,6 @@
       "link": "https://www.birgun.net/haber/bitcoin-50-bin-dolar-sinirina-yaklasti-yukseliste-ne-etkili-oldu-753975",
       "tarih": "2026-12-25T07:53:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Trump \"uslu durmazlarsa\" diyerek uyardı: Başlık başlık ülkeleri sıraladı!",
-      "ozet": "Donald Trump, Hürmüz ve İran petrolünü ABD'nin kontrol ettiğini öne sürerek Tahran'ı \"uslu durmazlarsa fazla uzun süre ortalıkta kalamazlar\" sözleriyle uyardı. Trump ayrıca Küba, Venezuela, çip yasası ve Ukrayna ateşk...",
-      "link": "https://www.haber7.com/dunya/haber/3687849-trump-uslu-durmazlarsa-diyerek-uyardi-baslik-baslik-ulkeleri-siraladi",
-      "tarih": "2026-12-25T07:52:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "25 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
@@ -290,13 +291,6 @@
       "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
       "tarih": "2026-12-18T08:06:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
-      "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
