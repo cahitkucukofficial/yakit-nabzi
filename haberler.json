@@ -1,14 +1,15 @@
 {
-  "guncelleme": "2026-12-25T04:39:21.997Z",
+  "guncelleme": "2026-12-25T05:34:41.407Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "AKSAM",
     "DUNYA",
     "YENISAFAK",
     "BIRGUN",
     "TRTHABER",
     "TAKVIM",
     "SOZCU",
-    "CUMHURIYET",
-    "BLOOMBERGHT"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -23,6 +24,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 25 Aralık 2026 benzin, motorin ve LPG fiyatları",
+      "ozet": "25 Aralık 2026 Cuma günü güncel benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Döviz kuru, Brent petrol fiyatları ve vergi düzenlemelerinin etkisiyle değişen akaryakıt fiya...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-25-aralik-2026-benzin-motorin-ve-lpg-fiyatlari-galeri-939714",
+      "tarih": "2026-12-25T05:15:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Altın yeniden rekor kıracak mı? Dev bankaların 2027 tahminleri belli oldu",
+      "ozet": "Noel tatili öncesindeki son işlem gününde ons altın yükseliş kaydetse de gün içindeki kazanımlarının bir bölümünü geri verdi. Tarihi zirvesinin yaklaşık yüzde 35 altında işlem gören altın için uluslararası yatırım ban...",
+      "link": "https://www.ekonomim.com/finans/haberler/altin/altin-yeniden-rekor-kiracak-mi-dev-bankalarin-2027-tahminleri-belli-oldu-haberi-939713",
+      "tarih": "2026-12-25T05:05:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu'nun merkezi Türkiye",
+      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Irak'ın projeye tahsis edeceği ham petrolün satışından elde edilecek gelir, Türkiye'de açılacak hes...",
+      "link": "https://www.aksam.com.tr/ekonomi/kalkinma-yolunun-merkezi-turkiye/haber-1725257",
+      "tarih": "2026-12-25T04:48:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (25 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 25 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-25-aralik-2026-haberi-852169",
+      "tarih": "2026-12-25T04:36:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrolde yüzde 48'lik yükselişin ardından 2027 senaryosu: Fiyatlar nereye gidecek?",
       "ozet": "Brent petrol, yılbaşından bu yana yaklaşık yüzde 48 değer kazanırken enerji piyasalarında gözler 2027 tahminlerine çevrildi. ABD'nin yeni yıl için öngördüğü arz artışı ve stok birikimi, petrol fiyatlarında düşüş bekle...",
@@ -108,25 +137,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Benzine zam yapıldı",
-      "ozet": "Motorinin ardından benzine de zam geldi. Benzinin litre fiyatı ortalama 2 lira 40 kuruş arttı. Zamlı fiyatlar bugün itibarıyla pompaya yansıdı. Son artışla birlikte bazı şehirde benzinin litre fiyatı 80 TL'yi geçti.",
-      "link": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
-      "tarih": "2026-12-24T05:39:50.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Gece yarısı harekete geçti: Altında ibre yeniden döndü",
       "ozet": "ABD'de çekirdek PCE enflasyonunun aylık bazda yavaşlaması ve Brent petrol fiyatının gerilemesi altın fiyatlarını yukarı ...",
       "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altinda-ibre-yeniden-dondu-p393165",
       "tarih": "2026-12-24T04:47:01.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarına zam: Tabelalar gece yarısı değişti",
-      "ozet": "Benzinin litre fiyatına gece yarısından itibaren 2 lira 40 kuruş zam yapıldı. Artışla birlikte benzin İstanbul'da 77 lirayı, Ankara ve İzmir'de 78 lirayı aşarken, bazı doğu illerinde 80 liranın üzerine çıktı. Motorin ...",
-      "link": "https://www.birgun.net/haber/akaryakit-fiyatlarina-zam-tabelalar-gece-yarisi-degisti-753733",
-      "tarih": "2026-12-24T03:40:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
