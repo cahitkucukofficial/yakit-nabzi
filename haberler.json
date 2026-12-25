@@ -1,16 +1,19 @@
 {
-  "guncelleme": "2026-12-25T06:29:50.274Z",
+  "guncelleme": "2026-12-25T07:25:10.763Z",
   "kaynaklar": [
-    "AKSAM",
     "EKONOMIM",
-    "CUMHURIYET",
-    "TRTHABER",
-    "YENISAFAK",
+    "SOZCU",
+    "AKSAM",
     "SABAH",
+    "TRTHABER",
+    "BLOOMBERGHT",
+    "STAR",
+    "AA",
+    "YENISAFAK",
+    "CUMHURIYET",
     "DUNYA",
     "BIRGUN",
-    "TAKVIM",
-    "SOZCU"
+    "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +28,90 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "EPDK, enerji piyasalarında 2027'de uygulanacak idari para cezalarını yeniden belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.ekonomim.com/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-haberi-939746",
+      "tarih": "2026-12-25T07:06:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Brent petrol, Noel tatili nedeniyle 90,59 dolara tutuldu",
+      "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
+      "link": "https://www.sozcu.com.tr/brent-petrol-noel-tatili-nedeniyle-90-59-dolara-tutuldu-p393558",
+      "tarih": "2026-12-25T07:04:33.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Cezalar artırıldı: EPDK'dan enerji piyasasına ağır yaptırım",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.aksam.com.tr/ekonomi/cezalar-artirildi-epdkdan-enerji-piyasasina-agir-yaptirim/haber-1725293",
+      "tarih": "2026-12-25T07:03:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "EPDK 2027 yılı ceza tarifesini açıkladı: Cezalar 148 milyon lirayı aştı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-yili-ceza-tarifesini-acikladi-cezalar-148-milyon-lirayi-asti-7729271",
+      "tarih": "2026-12-25T07:00:52.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Doğal Gaz, elektrik ve akaryakıt cezalarına zam",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasaların...",
+      "link": "https://www.sozcu.com.tr/dogal-gaz-elektrik-ve-akaryakit-cezalarina-zam-p393556",
+      "tarih": "2026-12-25T07:00:39.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Enerji piyasalarında uygulanacak cezalar yeniden belirlendi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu EPDK, doğal gaz, petrol, sıvılaştırılmış petrol gazları LPG ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html",
+      "tarih": "2026-12-25T06:59:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol fiyatları Hürmüz'e kulak asmadı",
+      "ozet": "Hürmüz Boğazı'ndaki saldırıların hız kesmemesine rağmen petrol fiyatları yatay seyrini sürdürdü.",
+      "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
+      "tarih": "2026-12-25T06:56:12.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Trump'tan İran'a uyarı: Uslu durmazlarsa fazla uzun süre ortalıkta kalamazlar",
+      "ozet": "ABD Başkanı Donald Trump, İran'daki petrolü ve Hürmüz Boğazı'nı ABD'nin kontrol ettiğini öne sürerek, Tahran yönetimine \"Noel zamanı böyle bir şey söylemek korkunç ama uslu durmazlarsa fazla uzun süre ortalıkta kalama...",
+      "link": "https://www.ekonomim.com/dunya/trumptan-irana-uyari-uslu-durmazlarsa-fazla-uzun-sure-ortalikta-kalamazlar-haberi-939738",
+      "tarih": "2026-12-25T06:52:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğalgaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
+      "tarih": "2026-12-25T06:49:26.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Elektrikten LPG'ye tüm piyasaları kapsıyor! Yeni cezalar 1 Ocak'ta yürürlüğe giriyor",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.star.com.tr/ekonomi/elektrikten-lpgye-tum-piyasalari-kapsiyor-yeni-cezalar-1-ocakta-yururluge-giriyor-haber-2062297/",
+      "tarih": "2026-12-25T06:47:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "EPDK, enerji piyasalarında 2027'de uygulanacak idari para cezalarını yeniden belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577",
+      "tarih": "2026-12-25T06:46:23.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Brent petrol yeni yıl tatili nedeniyle 90,59 dolarda sabit kaldı",
+      "ozet": "Brent petrolün varil fiyatı, yeni yıl tatili nedeniyle küresel piyasalarda işlem hacminin düşmesiyle 90,59 dolarda sabit kaldı. Büyük piyasalarda işlemlerin durması petrol fiyatlarında hareketliliği sınırlarken, Orta ...",
+      "link": "https://www.yenisafak.com/ekonomi/brent-petrol-yeni-yil-tatili-nedeniyle-9059-dolarda-sabit-kaldi-4885919",
+      "tarih": "2026-12-25T06:33:51.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Petrole Noel etkisi",
       "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
@@ -82,13 +169,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Türkiye'nin üç ilinde petrol kararı: Süre uzatıldı, devir yapıldı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı tarafından alınan kararla Tekirdağ ve Kırklareli'ni kapsayan petrol arama ruhsatının süresi, doğal gaz keşfi nedeniyle 2 yıl uzatıldı. Siirt ve Şırnak'taki 5 petrol arama ruhsatının...",
-      "link": "https://www.aksam.com.tr/ekonomi/turkiyenin-uc-ilinde-petrol-karari-sure-uzatildi-devir-yapildi/haber-1725276",
-      "tarih": "2026-12-25T05:59:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Akaryakıt fiyatlarında son durum: İşte 25 Aralık 2026 benzin, motorin ve LPG fiyatları",
       "ozet": "25 Aralık 2026 Cuma günü güncel benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Döviz kuru, Brent petrol fiyatları ve vergi düzenlemelerinin etkisiyle değişen akaryakıt fiya...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-25-aralik-2026-benzin-motorin-ve-lpg-fiyatlari-galeri-939714",
@@ -107,13 +187,6 @@
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 25 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-25-aralik-2026-haberi-852169",
       "tarih": "2026-12-25T04:36:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrolde yüzde 48'lik yükselişin ardından 2027 senaryosu: Fiyatlar nereye gidecek?",
-      "ozet": "Brent petrol, yılbaşından bu yana yaklaşık yüzde 48 değer kazanırken enerji piyasalarında gözler 2027 tahminlerine çevrildi. ABD'nin yeni yıl için öngördüğü arz artışı ve stok birikimi, petrol fiyatlarında düşüş bekle...",
-      "link": "https://www.dunya.com/enerji/petrolde-yuzde-48lik-yukselisin-ardindan-2027-senaryosu-fiyatlar-nereye-gidecek-haberi-852161",
-      "tarih": "2026-12-25T03:03:00.000Z",
       "kaynak": "DUNYA"
     },
     {
@@ -171,27 +244,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-24-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567666",
       "tarih": "2026-12-24T06:11:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları 800 bin varil arttı",
-      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 800 bin varil arttı.",
-      "link": "https://www.sozcu.com.tr/abd-nin-ticari-ham-petrol-stoklari-800-bin-varil-artti-p393194",
-      "tarih": "2026-12-24T06:02:12.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları 800 bin varil arttı",
-      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 800 bin varil arttı. Bu dönemde ABD'nin benzin stokları ise 900 bin varil artışla 227 milyon 200 bin varil olarak kayıtlara geçti.",
-      "link": "https://www.yenisafak.com/ekonomi/abdnin-ticari-ham-petrol-stoklari-800-bin-varil-artti-4885627",
-      "tarih": "2026-12-24T06:00:19.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrol piyasasında Hürmüz gerilimi: Brent 90 doların üzerinde",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki sevkiyata ilişkin belirsizlik ve bölgedeki gemilere yönelik saldırıların etkisiyle yatay seyrediyor. Brent petrol 90 doların üzerinde tutunurken, ABD tipi ham petrol 81 dolar civa...",
-      "link": "https://www.birgun.net/haber/petrol-piyasasinda-hurmuz-gerilimi-brent-90-dolarin-uzerinde-753745",
-      "tarih": "2026-12-24T05:52:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
@@ -254,13 +306,6 @@
       "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
       "tarih": "2026-12-18T08:06:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 18 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 18 Aralık 2026 Cuma günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehir ben...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-18-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2565954",
-      "tarih": "2026-12-18T06:52:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
