@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-25T00:58:22.764Z",
+  "guncelleme": "2026-12-25T01:30:26.235Z",
   "kaynaklar": [
+    "YENISAFAK",
     "BIRGUN",
     "TRTHABER",
     "TAKVIM",
-    "YENISAFAK",
     "SOZCU",
     "CUMHURIYET",
     "BLOOMBERGHT"
@@ -22,6 +22,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Kalkınma Yolu'na finansman imzası",
+      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi’nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Projenin parası Irak’ın tahsis edeceği petrol gelirlerinden sağlanacak. İşi üstlenecek şirketler ha...",
+      "link": "https://www.yenisafak.com/ekonomi/kalkinma-yoluna-finansman-imzasi-4885873",
+      "tarih": "2026-12-25T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Bakan Bayraktar: 8 milyon evin doğalgaz ihtiyacını kendi üretimimizle karşılayacağız",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Sakarya Gaz Sahası'nda ikinci faz çalışmalarının yıl sonuna kadar tamamlanacağını ve doğalgaz üretiminin 7,5 milyar metreküpe ulaşacağını açıkladı. Bayraktar, petr...",
