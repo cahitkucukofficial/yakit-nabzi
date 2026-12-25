@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-25T20:18:14.118Z",
+  "guncelleme": "2026-12-25T21:13:24.000Z",
   "kaynaklar": [
+    "AKSAM",
     "TRTHABER",
     "SABAH",
     "DUNYA",
@@ -26,8 +27,22 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz'de peş peşe patlamalar! 4 petrol tankeri mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldiğini duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzde-pes-pese-patlamalar-4-petrol-tankeri-mayina-carpti/haber-1725444",
+      "tarih": "2026-12-25T21:09:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi-967932.html",
+      "tarih": "2026-12-25T21:01:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
-      "ozet": "İran Ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı.",
+      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda deniz mayınına çarpan 2 petrol tankerinin alev aldığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-967927.html",
       "tarih": "2026-12-25T20:02:00.000Z",
       "kaynak": "TRTHABER"
