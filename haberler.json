@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-25T08:20:12.662Z",
+  "guncelleme": "2026-12-25T09:15:26.561Z",
   "kaynaklar": [
+    "HABER7",
+    "AKSAM",
+    "DUNYA",
     "EKONOMIM",
+    "CUMHURIYET",
     "SOZCU",
     "TRTHABER",
-    "DUNYA",
     "AA",
-    "HABER7",
-    "CUMHURIYET",
+    "BIRGUN",
     "SABAH",
     "BLOOMBERGHT",
-    "BIRGUN",
     "STAR",
     "YENISAFAK",
     "TAKVIM"
@@ -28,6 +29,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Gözler Fitch ve Moody's'e çevrildi! 2027'de bizi neler bekliyor?",
+      "ozet": "2027’de dezenflasyonun devamı, faiz indirimlerinin yeniden başlaması ve petroldeki gerilemenin ekonomiye destek sağlaması beklenirken; gözler kredi derecelendirme kuruluşlarına da çevriliyor. İşte detaylar...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687876-gozler-fitch-ve-moodyse-cevrildi-2027de-bizi-neler-bekliyor",
+      "tarih": "2026-12-25T09:03:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz'de 2 petrol tankeri mayınına çarparak patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğusunda ve Umman'a ait Ganem Adası'nın kuzeyinde petrol transferi yapan iki petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzde-2-petrol-tankeri-mayinina-carparak-patladi/haber-1725319",
+      "tarih": "2026-12-25T08:33:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "2026'da ekonomiye damga vuran 15 gelişme: Altın rekor kırdı, faiz hesapları değişti",
+      "ozet": "2026 yılı, küresel ekonomide beklentilerin altüst olduğu bir yıl olarak kayıtlara geçmeye hazırlanıyor. Altın tarihi zirvesine ulaştıktan sonra sert düşerken petrol fiyatları 126 doları aştı. Faiz indirimi beklenen AB...",
+      "link": "https://www.dunya.com/foto-galeri/ekonomi/2026da-ekonomiye-damga-vuran-15-gelisme-altin-rekor-kirdi-faiz-hesaplari-degisti-galeri-852195",
+      "tarih": "2026-12-25T08:31:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Petrol, altın, gıda… 2027'de emtia piyasalarını neler bekliyor?",
+      "ozet": "Küresel emtia piyasalarında 2027 yılında fiyatların genel olarak gerilemesi, ancak enerji, değerli metaller ve tarım ürünlerinde farklı yönlü hareketlerin yaşanması bekleniyor. Dünya Bankası'nın tahminlerine göre emti...",
+      "link": "https://www.ekonomim.com/emtia/petrol-altin-gida-2027de-emtia-piyasalarini-neler-bekliyor-haberi-939780",
+      "tarih": "2026-12-25T08:29:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
+      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
+      "tarih": "2026-12-25T08:26:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "Dünyanın en değerli 10 para birimi: Dolar ve Euro bakın kaçıncı sırada!",
       "ozet": "Dünya ekonomisinde ABD doları ve Euro, uluslararası ticaretin en önemli para birimleri arasında yer alsa da nominal değer sıralamasında zirve farklı ülkelere ait. Özellikle Körfez ülkelerinin para birimleri, dolar kar...",
@@ -71,11 +107,25 @@
       "kaynak": "AA"
     },
     {
+      "baslik": "Bitcoin 50 bin dolar sınırına yaklaştı: Yükselişte ne etkili oldu?",
+      "ozet": "Bitcoin, TSİ 10.35 itibarıyla son 24 saatte yüzde 3,54 değer kazanarak 49 bin 486,17 dolardan işlem görüyor. 50 bin dolar sınırına yaklaşan Bitcoin'deki yükselişte düşen petrol fiyatları, teknoloji hisselerindeki topa...",
+      "link": "https://www.birgun.net/haber/bitcoin-50-bin-dolar-sinirina-yaklasti-yukseliste-ne-etkili-oldu-753975",
+      "tarih": "2026-12-25T07:53:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Trump \"uslu durmazlarsa\" diyerek uyardı: Başlık başlık ülkeleri sıraladı!",
       "ozet": "Donald Trump, Hürmüz ve İran petrolünü ABD'nin kontrol ettiğini öne sürerek Tahran'ı \"uslu durmazlarsa fazla uzun süre ortalıkta kalamazlar\" sözleriyle uyardı. Trump ayrıca Küba, Venezuela, çip yasası ve Ukrayna ateşk...",
       "link": "https://www.haber7.com/dunya/haber/3687849-trump-uslu-durmazlarsa-diyerek-uyardi-baslik-baslik-ulkeleri-siraladi",
       "tarih": "2026-12-25T07:52:00.000Z",
       "kaynak": "HABER7"
+    },
+    {
+      "baslik": "25 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "Akaryakıt fiyatlarını takip eden araç sahipleri, 25 Aralık 2026 Cuma günü benzin, motorin ve LPG litre fiyatlarını araştırıyor. Brent petrol ve döviz kurundaki hareketlilik ile vergi düzenlemelerinin etkilediği pompa ...",
+      "link": "https://www.birgun.net/haber/25-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-753976",
+      "tarih": "2026-12-25T07:45:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
@@ -134,13 +184,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Trump'tan İran'a uyarı: Uslu durmazlarsa fazla uzun süre ortalıkta kalamazlar",
-      "ozet": "ABD Başkanı Donald Trump, İran'daki petrolü ve Hürmüz Boğazı'nı ABD'nin kontrol ettiğini öne sürerek, Tahran yönetimine \"Noel zamanı böyle bir şey söylemek korkunç ama uslu durmazlarsa fazla uzun süre ortalıkta kalama...",
-      "link": "https://www.ekonomim.com/dunya/trumptan-irana-uyari-uslu-durmazlarsa-fazla-uzun-sure-ortalikta-kalamazlar-haberi-939738",
-      "tarih": "2026-12-25T06:52:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Enerji piyasasında cezalara zam: Üst sınır 148 milyon lirayı aştı",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik, doğal gaz, petrol ve LPG piyasalarında uygulanacak idari para cezalarını 2027 yılı için yüzde 27,83 artırdı. Resmî Gazete'de yayımlanan tebliğlere göre cezalar, ihlal...",
       "link": "https://www.birgun.net/haber/enerji-piyasasinda-cezalara-zam-ust-sinir-148-milyon-lirayi-asti-753961",
@@ -176,13 +219,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Petrol fiyatlarında Noel sürprizi: Brent yükseldi, WTI geriledi",
-      "ozet": "Petrol fiyatları, Noel tatili öncesindeki son işlem gününde önceki seansta yaşanan sert düşüşün ardından farklı yönlerde hareket etti. Ortadoğu'daki arz güvenliği endişeleri Brent petrolü desteklerken ABD'nin İran'a y...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-noel-surprizi-brent-yukseldi-wti-geriledi-haberi-939727",
-      "tarih": "2026-12-25T06:24:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
@@ -202,13 +238,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-geliyor-uretimde-benzin-ve-hibrit-model-olacak-4882877",
       "tarih": "2026-12-25T06:15:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (25 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 25 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-25-aralik-2026-haberi-852169",
-      "tarih": "2026-12-25T04:36:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Kalkınma Yolu'na finansman imzası",
@@ -278,34 +307,6 @@
       "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin kullanıcılarını üzecek yeni zam beklentisi gündeme geldi. Bu gece yarısından itibaren pompaya yansıması beklenen artışla birlikte İstanbul, Ankara ve İzmir'de günce...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
       "tarih": "2026-12-21T09:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
-      "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
-      "tarih": "2026-12-20T11:04:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
-      "tarih": "2026-12-19T13:28:32.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
-      "tarih": "2026-12-19T06:36:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol dört ayın dibinden döndü: Küresel enflasyon için yeni risk",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı'ndaki tanker saldırılarının etkisiyle iki günde yüzde 7'yi aşan yükselişin ardından cuma günü geriledi. Jeopolitik riskler küresel enerji arzını tehdit ederken 2027 yılına ilişkin arz f...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/petrol-dort-ayin-dibinden-dondu-kuresel-enflasyon-icin-yeni-risk-2565979",
-      "tarih": "2026-12-18T08:06:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
