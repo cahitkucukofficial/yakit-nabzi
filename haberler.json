@@ -1,15 +1,13 @@
 {
-  "guncelleme": "2026-12-25T14:46:46.618Z",
+  "guncelleme": "2026-12-25T15:41:54.868Z",
   "kaynaklar": [
     "SABAH",
     "DUNYA",
     "BLOOMBERGHT",
     "EKONOMIM",
     "YENISAFAK",
-    "HABER7",
     "CUMHURIYET",
     "SOZCU",
-    "TRTHABER",
     "AA",
     "BIRGUN",
     "TAKVIM"
@@ -70,13 +68,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Gözler Fitch ve Moody's'e çevrildi! 2027'de bizi neler bekliyor?",
-      "ozet": "2027’de dezenflasyonun devamı, faiz indirimlerinin yeniden başlaması ve petroldeki gerilemenin ekonomiye destek sağlaması beklenirken; gözler kredi derecelendirme kuruluşlarına da çevriliyor. İşte detaylar...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3687876-gozler-fitch-ve-moodyse-cevrildi-2027de-bizi-neler-bekliyor",
-      "tarih": "2026-12-25T09:03:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
       "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
@@ -89,13 +80,6 @@
       "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolara-goz-kirpti-p393590",
       "tarih": "2026-12-25T07:59:23.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
-      "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişelerin kısmen azalmasıyla yeniden 50 bin dolar sınırına yaklaştı.",
-      "link": "https://www.trthaber.com/haber/dunya/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-967854.html",
-      "tarih": "2026-12-25T07:58:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
@@ -159,13 +143,6 @@
       "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
       "tarih": "2026-12-25T06:49:26.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "EPDK, enerji piyasalarında 2027'de uygulanacak idari para cezalarını yeniden belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-enerji-piyasalarinda-2027de-uygulanacak-idari-para-cezalarini-yeniden-belirledi/4170577",
-      "tarih": "2026-12-25T06:46:23.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Brent petrol yeni yıl tatili nedeniyle 90,59 dolarda sabit kaldı",
