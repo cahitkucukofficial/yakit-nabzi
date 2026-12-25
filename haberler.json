@@ -1,15 +1,16 @@
 {
-  "guncelleme": "2026-12-25T05:34:41.407Z",
+  "guncelleme": "2026-12-25T06:29:50.274Z",
   "kaynaklar": [
-    "EKONOMIM",
     "AKSAM",
-    "DUNYA",
-    "YENISAFAK",
-    "BIRGUN",
+    "EKONOMIM",
+    "CUMHURIYET",
     "TRTHABER",
+    "YENISAFAK",
+    "SABAH",
+    "DUNYA",
+    "BIRGUN",
     "TAKVIM",
-    "SOZCU",
-    "CUMHURIYET"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -25,6 +26,69 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Petrole Noel etkisi",
+      "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
+      "link": "https://www.aksam.com.tr/ekonomi/petrole-noel-etkisi/haber-1725282",
+      "tarih": "2026-12-25T06:25:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Petrol fiyatlarında Noel sürprizi: Brent yükseldi, WTI geriledi",
+      "ozet": "Petrol fiyatları, Noel tatili öncesindeki son işlem gününde önceki seansta yaşanan sert düşüşün ardından farklı yönlerde hareket etti. Ortadoğu'daki arz güvenliği endişeleri Brent petrolü desteklerken ABD'nin İran'a y...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-noel-surprizi-brent-yukseldi-wti-geriledi-haberi-939727",
+      "tarih": "2026-12-25T06:24:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
+      "tarih": "2026-12-25T06:23:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrol, Noel tatili nedeniyle 90,59 dolarda sabit kaldı",
+      "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrol-noel-tatili-nedeniyle-9059-dolarda-sabit-kaldi-967840.html",
+      "tarih": "2026-12-25T06:22:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "TOGG sonrası yeni yerli otomobil geliyor: Üretimde benzin ve hibrit model olacak",
+      "ozet": "Türkiye'nin otomotiv sektöründe yerli üretim hedefleri kapsamında yeni bir model daha gündeme geldi. Togg'un ardından HABAŞ tarafından geliştirilen yerli otomobil projesinde çalışmalar devam ederken, aracın tanıtım ta...",
+      "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-geliyor-uretimde-benzin-ve-hibrit-model-olacak-4882877",
+      "tarih": "2026-12-25T06:15:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Dört ilde petrol ve doğal gaz arama faaliyetlerini ilgilendiren karar Resmi Gazete'de",
+      "ozet": "Maden ve Petrol İşleri Genel Müdürlüğünün kararları Resmî Gazete'de yayımlandı. Tekirdağ ve Kırklareli'ndeki petrol arama ruhsatının süresi doğal gaz keşfi nedeniyle 2 yıl uzatılırken Siirt ve Şırnak'taki...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/dort-ilde-petrol-ve-dogal-gaz-arama-faaliyetlerini-ilgilendiren-karar-resmi-gazetede-7729227",
+      "tarih": "2026-12-25T06:06:54.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Cüneyt Kazokoğlu: Petrolde Hürmüz krizi toparlandı ancak stok riski sürüyor",
+      "ozet": "FGE Enerji Ekonomisi ve Dönüşümü Direktörü Cüneyt Kazokoğlu, Hürmüz Boğazı'nda yaşanan krizin petrol arzı üzerindeki baskısının alternatif rotalarla azaldığını ancak stratejik stokların yeniden doldurulma sürecinin 20...",
+      "link": "https://www.ekonomim.com/ekonomi/cuneyt-kazokoglu-petrolde-hurmuz-krizi-toparlandi-ancak-stok-riski-suruyor-haberi-939719",
+      "tarih": "2026-12-25T06:04:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "MAPEG'den petrol sektörüne ilişkin iki önemli karar",
+      "ozet": "Valeura Energy (Netherlands) B.V'nin Tekirdağ ve Kırklareli illerini kapsayan petrol arama ruhsatının süresi iki yıl uzatılırken High Power Eruh Petrol Arama ve Üretim Ltd'nin Siirt ve Şırnak'taki 5 petrol...Devamı iç...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-hakkina-muteallik-karar-7729221",
+      "tarih": "2026-12-25T05:59:20.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Türkiye'nin üç ilinde petrol kararı: Süre uzatıldı, devir yapıldı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığı tarafından alınan kararla Tekirdağ ve Kırklareli'ni kapsayan petrol arama ruhsatının süresi, doğal gaz keşfi nedeniyle 2 yıl uzatıldı. Siirt ve Şırnak'taki 5 petrol arama ruhsatının...",
+      "link": "https://www.aksam.com.tr/ekonomi/turkiyenin-uc-ilinde-petrol-karari-sure-uzatildi-devir-yapildi/haber-1725276",
+      "tarih": "2026-12-25T05:59:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "Akaryakıt fiyatlarında son durum: İşte 25 Aralık 2026 benzin, motorin ve LPG fiyatları",
       "ozet": "25 Aralık 2026 Cuma günü güncel benzin, motorin (mazot) ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. Döviz kuru, Brent petrol fiyatları ve vergi düzenlemelerinin etkisiyle değişen akaryakıt fiya...",
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-25-aralik-2026-benzin-motorin-ve-lpg-fiyatlari-galeri-939714",
@@ -37,13 +101,6 @@
       "link": "https://www.ekonomim.com/finans/haberler/altin/altin-yeniden-rekor-kiracak-mi-dev-bankalarin-2027-tahminleri-belli-oldu-haberi-939713",
       "tarih": "2026-12-25T05:05:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Kalkınma Yolu'nun merkezi Türkiye",
-      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi'nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Irak'ın projeye tahsis edeceği ham petrolün satışından elde edilecek gelir, Türkiye'de açılacak hes...",
-      "link": "https://www.aksam.com.tr/ekonomi/kalkinma-yolunun-merkezi-turkiye/haber-1725257",
-      "tarih": "2026-12-25T04:48:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (25 Aralık 2026)",
@@ -135,13 +192,6 @@
       "link": "https://www.birgun.net/haber/petrol-piyasasinda-hurmuz-gerilimi-brent-90-dolarin-uzerinde-753745",
       "tarih": "2026-12-24T05:52:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Gece yarısı harekete geçti: Altında ibre yeniden döndü",
-      "ozet": "ABD'de çekirdek PCE enflasyonunun aylık bazda yavaşlaması ve Brent petrol fiyatının gerilemesi altın fiyatlarını yukarı ...",
-      "link": "https://www.sozcu.com.tr/gece-yarisi-harekete-gecti-altinda-ibre-yeniden-dondu-p393165",
-      "tarih": "2026-12-24T04:47:01.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
