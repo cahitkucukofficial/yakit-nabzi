@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-26T04:35:08.420Z",
+  "guncelleme": "2026-12-26T05:30:10.152Z",
   "kaynaklar": [
+    "AKSAM",
+    "DUNYA",
     "TRTHABER",
     "SABAH",
     "BLOOMBERGHT",
@@ -24,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Savaşın faturasını Venezuela'ya kesti",
+      "ozet": "ABD Başkanı Trump, Maduro'yu alıkoydukları yaklaşık 1 yılda Venezuela petrolünden milyarlarca dolar kazandıklarını, İran savaşının bedelini misliyle çıkardıklarını açıkladı.",
+      "link": "https://www.aksam.com.tr/dunya/savasin-faturasini-venezuelaya-kesti/haber-1725477",
+      "tarih": "2026-12-26T05:07:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş",
+      "ozet": "Petrol fiyatlarındaki düşüş ve ABD'li teknoloji şirketlerinin hisselerindeki toparlanma kripto para piyasasına da yansıdı. Son 24 saatte yüzde 5 değer kazanan Bitcoin, 50 bin 600 doları aşarak iki haftanın en yüksek s...",
+      "link": "https://www.dunya.com/finans/kripto-para/bitcoin-iki-haftanin-zirvesinde-kripto-paralarda-sert-yukselis-haberi-852254",
+      "tarih": "2026-12-26T04:29:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi.",
@@ -163,13 +179,6 @@
       "link": "https://www.yenisafak.com/ekonomi/kalkinma-yoluna-finansman-imzasi-4885873",
       "tarih": "2026-12-25T01:00:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Bakan Bayraktar: 8 milyon evin doğalgaz ihtiyacını kendi üretimimizle karşılayacağız",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Sakarya Gaz Sahası'nda ikinci faz çalışmalarının yıl sonuna kadar tamamlanacağını ve doğalgaz üretiminin 7,5 milyar metreküpe ulaşacağını açıkladı. Bayraktar, petr...",
-      "link": "https://www.birgun.net/haber/bakan-bayraktar-8-milyon-evin-dogalgaz-ihtiyacini-kendi-uretimimizle-karsilayacagiz-753903",
-      "tarih": "2026-12-24T19:33:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
