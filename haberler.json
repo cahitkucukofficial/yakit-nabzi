@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-26T11:01:21.224Z",
+  "guncelleme": "2026-12-26T11:56:47.454Z",
   "kaynaklar": [
+    "HABERTURK",
     "SABAH",
     "AKSAM",
     "TRTHABER",
@@ -10,7 +11,6 @@
     "AA",
     "CUMHURIYET",
     "YENISAFAK",
-    "EKONOMIM",
     "BLOOMBERGHT",
     "SOZCU",
     "TAKVIM"
@@ -28,6 +28,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrolde 2027 beklentisi",
+      "ozet": "Brent petrolün aylık ortalama varil fiyatı, Orta Doğu'da şubat sonunda başlayan savaşın etkisiyle 2026'da 66,60 dolardan 123,93 dolara kadar çıktı. Viyana Enerji Araştırmaları Enstitüsü Başkanı Fereydoun Barkeshli, 20...",
+      "link": "https://www.haberturk.com/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak-3938013",
+      "tarih": "2026-12-26T11:04:57.000Z",
+      "kaynak": "HABERTURK"
+    },
     {
       "baslik": "Türkiye enerjide tam bağımsız olacak! Bakan Bayraktar'dan 2040 vurgusu: İşte yeni yol haritası...",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, enerjide tam bağımsızlığı vurgulayarak \"Petrolde, doğal gazda yapacağımız atılımlarla ve nükleere sahip, yenilenebilir enerjiyi kullanan bir Türkiye...Devamı için ...",
@@ -92,27 +99,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Petrol gerilerken Fed’in duruşu Bitcoin’i 60 bin dolara taşıyabilir mi?",
-      "ozet": "Kripto para piyasalarında zorlu bir yıl geride kalırken uzman Ali Eşelioğlu; makroekonomik baskılar, siber güvenlik endişeleri, ETF hareketleri ve yeni yıla ilişkin beklentileri detaylarıyla değerlendirdi.",
-      "link": "https://www.ekonomim.com/finans/kripto-para/petrol-gerilerken-fedin-durusu-bitcoini-60-bin-dolara-tasiyabilir-mi-haberi-939916",
-      "tarih": "2026-12-26T05:55:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "2027'de yatırımcının gözü altın, gümüş ve petrolde olacak: Yeni rekorlar mı, sert düşüş mü?",
-      "ozet": "",
-      "link": "https://www.ekonomim.com/kose-yazisi/2027de-yatirimcinin-gozu-altin-gumus-ve-petrolde-olacak-yeni-rekorlar-mi-sert-dusus-mu/939915",
-      "tarih": "2026-12-26T05:48:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Benzin, motorin, LPG kaç TL? İşte 26 Aralık 2026 güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında son durum araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü akaryakıt istasyonlarında güncel pompa fiyatları merak konusu oldu. Peki, bugün benzin, mo...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-lpg-kac-tl-iste-26-aralik-2026-guncel-akaryakit-fiyatlari-galeri-939912",
-      "tarih": "2026-12-26T05:30:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi.",
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi-967932.html",
@@ -146,20 +132,6 @@
       "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolara-goz-kirpti-p393590",
       "tarih": "2026-12-25T07:59:23.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Bitcoin 50 bin dolar sınırına yaklaştı: Yükselişte ne etkili oldu?",
-      "ozet": "Bitcoin, TSİ 10.35 itibarıyla son 24 saatte yüzde 3,54 değer kazanarak 49 bin 486,17 dolardan işlem görüyor. 50 bin dolar sınırına yaklaşan Bitcoin'deki yükselişte düşen petrol fiyatları, teknoloji hisselerindeki topa...",
-      "link": "https://www.birgun.net/haber/bitcoin-50-bin-dolar-sinirina-yaklasti-yukseliste-ne-etkili-oldu-753975",
-      "tarih": "2026-12-25T07:53:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "25 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "Akaryakıt fiyatlarını takip eden araç sahipleri, 25 Aralık 2026 Cuma günü benzin, motorin ve LPG litre fiyatlarını araştırıyor. Brent petrol ve döviz kurundaki hareketlilik ile vergi düzenlemelerinin etkilediği pompa ...",
-      "link": "https://www.birgun.net/haber/25-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-753976",
-      "tarih": "2026-12-25T07:45:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
