@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-26T09:10:53.453Z",
+  "guncelleme": "2026-12-26T10:06:08.259Z",
   "kaynaklar": [
+    "AKSAM",
+    "TRTHABER",
     "HABER7",
     "BIRGUN",
     "DUNYA",
@@ -8,7 +10,6 @@
     "CUMHURIYET",
     "YENISAFAK",
     "EKONOMIM",
-    "TRTHABER",
     "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
@@ -27,6 +28,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz'de mayına çarpan petrol tankerinde patlama",
+      "ozet": "İran Ordusu Deniz Kuvvetleri Komutanlığı, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuzde-mayina-carpan-petrol-tankerinde-patlama/haber-1725541",
+      "tarih": "2026-12-26T09:29:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Ordusu Deniz Kuvvetleri Komutanlığı, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html",
+      "tarih": "2026-12-26T09:22:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Hürmüz Boğazı'nda 4 petrol tankeri deniz mayınlarına çarptı",
       "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nda kuralları ihlal ettiği iddia edilen 4 petrol tankerinin deniz mayınlarına çarparak patladığını ve gemilerde yangın çıktığını öne sürdü.",
@@ -89,13 +104,6 @@
       "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-lpg-kac-tl-iste-26-aralik-2026-guncel-akaryakit-fiyatlari-galeri-939912",
       "tarih": "2026-12-26T05:30:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş",
-      "ozet": "Petrol fiyatlarındaki düşüş ve ABD'li teknoloji şirketlerinin hisselerindeki toparlanma kripto para piyasasına da yansıdı. Son 24 saatte yüzde 5 değer kazanan Bitcoin, 50 bin 600 doları aşarak iki haftanın en yüksek s...",
-      "link": "https://www.dunya.com/finans/kripto-para/bitcoin-iki-haftanin-zirvesinde-kripto-paralarda-sert-yukselis-haberi-852254",
-      "tarih": "2026-12-26T04:29:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
@@ -180,13 +188,6 @@
       "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
       "tarih": "2026-12-25T06:56:12.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Enerji piyasasında cezalara zam: Üst sınır 148 milyon lirayı aştı",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik, doğal gaz, petrol ve LPG piyasalarında uygulanacak idari para cezalarını 2027 yılı için yüzde 27,83 artırdı. Resmî Gazete'de yayımlanan tebliğlere göre cezalar, ihlal...",
-      "link": "https://www.birgun.net/haber/enerji-piyasasinda-cezalara-zam-ust-sinir-148-milyon-lirayi-asti-753961",
-      "tarih": "2026-12-25T06:50:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
