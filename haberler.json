@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-26T05:30:10.152Z",
+  "guncelleme": "2026-12-26T06:25:30.016Z",
   "kaynaklar": [
-    "AKSAM",
+    "CUMHURIYET",
+    "YENISAFAK",
+    "EKONOMIM",
     "DUNYA",
     "TRTHABER",
     "SABAH",
     "BLOOMBERGHT",
-    "YENISAFAK",
-    "CUMHURIYET",
     "SOZCU",
     "AA",
     "BIRGUN",
@@ -27,11 +27,39 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "Savaşın faturasını Venezuela'ya kesti",
-      "ozet": "ABD Başkanı Trump, Maduro'yu alıkoydukları yaklaşık 1 yılda Venezuela petrolünden milyarlarca dolar kazandıklarını, İran savaşının bedelini misliyle çıkardıklarını açıkladı.",
-      "link": "https://www.aksam.com.tr/dunya/savasin-faturasini-venezuelaya-kesti/haber-1725477",
-      "tarih": "2026-12-26T05:07:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+      "tarih": "2026-12-26T06:22:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "İkinci el için yeni rota oluştu: Araba alacakların tercihi değişti",
+      "ozet": "İkinci el otomobil piyasasında kasım ayı, yakıt türlerine göre satış tercihlerinin değiştiğini ortaya koydu. Türkiye'de çevrim içi ikinci el araç satışları geçen yılın aynı dönemine kıyasla yüzde 26,5 gerilerken, gele...",
+      "link": "https://www.yenisafak.com/ekonomi/ikinci-el-icin-yeni-rota-olustu-araba-alacaklarin-tercihi-degisti-4885993",
+      "tarih": "2026-12-26T06:17:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Petrol gerilerken Fed’in duruşu Bitcoin’i 60 bin dolara taşıyabilir mi?",
+      "ozet": "Kripto para piyasalarında zorlu bir yıl geride kalırken uzman Ali Eşelioğlu; makroekonomik baskılar, siber güvenlik endişeleri, ETF hareketleri ve yeni yıla ilişkin beklentileri detaylarıyla değerlendirdi.",
+      "link": "https://www.ekonomim.com/finans/kripto-para/petrol-gerilerken-fedin-durusu-bitcoini-60-bin-dolara-tasiyabilir-mi-haberi-939916",
+      "tarih": "2026-12-26T05:55:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "2027'de yatırımcının gözü altın, gümüş ve petrolde olacak: Yeni rekorlar mı, sert düşüş mü?",
+      "ozet": "",
+      "link": "https://www.ekonomim.com/kose-yazisi/2027de-yatirimcinin-gozu-altin-gumus-ve-petrolde-olacak-yeni-rekorlar-mi-sert-dusus-mu/939915",
+      "tarih": "2026-12-26T05:48:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Benzin, motorin, LPG kaç TL? İşte 26 Aralık 2026 güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatlarında son durum araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü akaryakıt istasyonlarında güncel pompa fiyatları merak konusu oldu. Peki, bugün benzin, mo...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-lpg-kac-tl-iste-26-aralik-2026-guncel-akaryakit-fiyatlari-galeri-939912",
+      "tarih": "2026-12-26T05:30:00.000Z",
+      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Bitcoin iki haftanın zirvesinde: Kripto paralarda sert yükseliş",
@@ -67,13 +95,6 @@
       "link": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
       "tarih": "2026-12-25T12:29:02.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Dizel ve benzinli araçlar çakıldı ikinci el için yeni rota oluştu: Araba alacakların adresi değişti",
-      "ozet": "İkinci el otomobil piyasasında kasım ayı, yakıt türlerine göre satış tercihlerinin değiştiğini ortaya koydu. Türkiye'de çevrim içi ikinci el araç satışları geçen yılın aynı dönemine kıyasla yüzde 26,5 gerilerken, gele...",
-      "link": "https://www.yenisafak.com/ekonomi/dizel-ve-benzinli-araclar-cakildi-ikinci-el-icin-yeni-rota-olustu-araba-alacaklarin-adresi-degisti-4885993",
-      "tarih": "2026-12-25T11:20:46.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
