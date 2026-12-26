@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2026-12-26T13:47:13.359Z",
+  "guncelleme": "2026-12-26T14:42:23.211Z",
   "kaynaklar": [
+    "TAKVIM",
     "DUNYA",
     "HABERTURK",
     "SABAH",
     "TRTHABER",
-    "HABER7",
     "BIRGUN",
     "AA",
     "CUMHURIYET",
     "YENISAFAK",
     "BLOOMBERGHT",
-    "SOZCU",
-    "TAKVIM"
+    "SOZCU"
   ],
   "beklenti": {
     "motorin": {
@@ -27,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
+      "tarih": "2026-12-26T13:41:16.000Z",
+      "kaynak": "TAKVIM"
+    },
     {
       "baslik": "İran'dan ABD ile müzakere açıklaması: Anlaşma ihtimali ortadan kalktı",
       "ozet": "İran Ordusu Sözcüsü Tuğgeneral Muhammed Ekreminiya, ABD ile yakın zamanda müzakere yürütülmesi ve anlaşmaya varılması ihtimalinin ortadan kalktığını düşündüklerini açıkladı. Öte yandan İran, Hürmüz Boğazı'nda üç petro...",
@@ -54,13 +60,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html",
       "tarih": "2026-12-26T09:22:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda 4 petrol tankeri deniz mayınlarına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nda kuralları ihlal ettiği iddia edilen 4 petrol tankerinin deniz mayınlarına çarparak patladığını ve gemilerde yangın çıktığını öne sürdü.",
-      "link": "https://www.haber7.com/dunya/haber/3688116-hurmuz-bogazinda-4-petrol-tankeri-deniz-mayinlarina-carpti",
-      "tarih": "2026-12-26T08:38:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "26 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
