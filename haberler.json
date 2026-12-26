@@ -1,13 +1,12 @@
 {
-  "guncelleme": "2026-12-26T11:56:47.454Z",
+  "guncelleme": "2026-12-26T12:51:58.120Z",
   "kaynaklar": [
+    "DUNYA",
     "HABERTURK",
     "SABAH",
-    "AKSAM",
     "TRTHABER",
     "HABER7",
     "BIRGUN",
-    "DUNYA",
     "AA",
     "CUMHURIYET",
     "YENISAFAK",
@@ -29,6 +28,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran'dan ABD ile müzakere açıklaması: Anlaşma ihtimali ortadan kalktı",
+      "ozet": "İran Ordusu Sözcüsü Tuğgeneral Muhammed Ekreminiya, ABD ile yakın zamanda müzakere yürütülmesi ve anlaşmaya varılması ihtimalinin ortadan kalktığını düşündüklerini açıkladı. Öte yandan İran, Hürmüz Boğazı'nda üç petro...",
+      "link": "https://www.dunya.com/dunya/irandan-abd-ile-muzakere-aciklamasi-anlasma-ihtimali-ortadan-kalkti-haberi-852286",
+      "tarih": "2026-12-26T12:26:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Petrolde 2027 beklentisi",
       "ozet": "Brent petrolün aylık ortalama varil fiyatı, Orta Doğu'da şubat sonunda başlayan savaşın etkisiyle 2026'da 66,60 dolardan 123,93 dolara kadar çıktı. Viyana Enerji Araştırmaları Enstitüsü Başkanı Fereydoun Barkeshli, 20...",
       "link": "https://www.haberturk.com/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak-3938013",
@@ -41,13 +47,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/turkiye-enerjide-tam-bagimsiz-olacak-bakan-bayraktardan-2040-vurgusu-iste-yeni-yol-haritasi-7730020",
       "tarih": "2026-12-26T10:21:12.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Hürmüz'de mayına çarpan petrol tankerinde patlama",
-      "ozet": "İran Ordusu Deniz Kuvvetleri Komutanlığı, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuzde-mayina-carpan-petrol-tankerinde-patlama/haber-1725541",
-      "tarih": "2026-12-26T09:29:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi",
@@ -97,20 +96,6 @@
       "link": "https://www.yenisafak.com/ekonomi/ikinci-el-icin-yeni-rota-olustu-araba-alacaklarin-tercihi-degisti-4885993",
       "tarih": "2026-12-26T06:17:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazının batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi-967932.html",
-      "tarih": "2026-12-25T21:01:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Altın, gümüş, petrol.... İşte 2026'da piyasalara damga vuran olaylar",
-      "ozet": "Küresel piyasalarda Orta Doğu'daki gerilim, enerji fiyatlarındaki hareketlilik ve merkez bankalarının para politikalarına ilişkin beklentiler belirleyici oldu. Türkiye'de ise TCMB'nin faiz kararları, rezerv...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/altin-gumus-petrol-iste-2026da-piyasalara-damga-vuran-olaylar-7729483",
-      "tarih": "2026-12-25T13:31:13.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Brent petrolde 2027 tahminleri",
