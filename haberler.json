@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-26T08:15:59.880Z",
+  "guncelleme": "2026-12-26T09:10:53.453Z",
   "kaynaklar": [
+    "HABER7",
+    "BIRGUN",
+    "DUNYA",
     "AA",
     "CUMHURIYET",
     "YENISAFAK",
     "EKONOMIM",
-    "DUNYA",
     "TRTHABER",
     "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
-    "BIRGUN",
     "TAKVIM"
   ],
   "beklenti": {
@@ -26,6 +27,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz Boğazı'nda 4 petrol tankeri deniz mayınlarına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nda kuralları ihlal ettiği iddia edilen 4 petrol tankerinin deniz mayınlarına çarparak patladığını ve gemilerde yangın çıktığını öne sürdü.",
+      "link": "https://www.haber7.com/dunya/haber/3688116-hurmuz-bogazinda-4-petrol-tankeri-deniz-mayinlarina-carpti",
+      "tarih": "2026-12-26T08:38:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "26 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "26 Aralık 2026 Cumartesi günü benzin, motorin ve LPG fiyatlarını araştıran araç sahipleri, İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlarını merak ediyor. Brent petrol, döviz kuru ve vergi düzenlemelerinin etkil...",
+      "link": "https://www.birgun.net/haber/26-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754127",
+      "tarih": "2026-12-26T08:30:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Brent petrolde düşüş beklentisi: Uzmanlar 2027 için rakam verdi",
+      "ozet": "Orta Doğu'daki savaşın etkisiyle 2026'da aylık ortalama 123 doların üzerine çıkan Brent petrolün yeni yılda daha düşük seviyelerde seyretmesi bekleniyor. Enerji uzmanları 2027 yılına ilişkin fiyat tahminlerini açıklar...",
+      "link": "https://www.dunya.com/ekonomi/brent-petrolde-dusus-beklentisi-uzmanlar-2027-icin-rakam-verdi-haberi-852271",
+      "tarih": "2026-12-26T08:05:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol piyasasında yeni yılda fiyatlarda düşüş, yatırımda verimlilik öne çıkacak",
       "ozet": "Küresel petrol piyasasında sert fiyat hareketlerine sahne olan 2026'nın ardından, yeni yılda Brent petrolün fiyatında düşüş, sektör yatırımlarında verimlilik ve yeni stratejiler öne çıkacak.",
@@ -192,13 +214,6 @@
       "ozet": "Türkiye'nin otomotiv sektöründe yerli üretim hedefleri kapsamında yeni bir model daha gündeme geldi. Togg'un ardından HABAŞ tarafından geliştirilen yerli otomobil projesinde çalışmalar devam ederken, aracın tanıtım ta...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/togg-sonrasi-yeni-yerli-otomobil-geliyor-uretimde-benzin-ve-hibrit-model-olacak-4882877",
       "tarih": "2026-12-25T06:15:00.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Kalkınma Yolu'na finansman imzası",
-      "ozet": "Türkiye ile Irak arasında Kalkınma Yolu Projesi’nin inşaat ve finansman detaylarını içeren mutabakat zaptı imzalandı. Projenin parası Irak’ın tahsis edeceği petrol gelirlerinden sağlanacak. İşi üstlenecek şirketler ha...",
-      "link": "https://www.yenisafak.com/ekonomi/kalkinma-yoluna-finansman-imzasi-4885873",
-      "tarih": "2026-12-25T01:00:00.000Z",
       "kaynak": "YENISAFAK"
     },
     {
