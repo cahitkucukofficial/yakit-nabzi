@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2026-12-27T05:29:36.287Z",
+  "guncelleme": "2026-12-27T06:14:36.720Z",
   "kaynaklar": [
+    "AKSAM",
+    "STAR",
     "SOZCU",
     "EKONOMIM",
     "DUNYA",
@@ -26,6 +28,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "EPDK 2027 lisans bedellerini belirledi! Elektrik üretiminde yeni ücret tarifesi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
+      "link": "https://www.aksam.com.tr/ekonomi/epdk-2027-lisans-bedellerini-belirledi-elektrik-uretiminde-yeni-ucret-tarifesi/haber-1725682",
+      "tarih": "2026-12-27T06:14:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "EPDK 2027 tarifesini belirledi! Elektrik piyasasında lisans ücretleri değişti",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
+      "link": "https://www.star.com.tr/ekonomi/epdk-2027-tarifesini-belirledi-elektrik-piyasasinda-lisans-ucretleri-degisti-haber-2062680/",
+      "tarih": "2026-12-27T06:08:00.000Z",
+      "kaynak": "STAR"
+    },
     {
       "baslik": "Uygulama 1 Ocak'ta başlıyor: Evde elektrikli aracını şarj edecekler yandı",
       "ozet": "EPDK'nın konut aboneleri için yıllık elektrik tüketim destek sınırını 4 bin kWh'den 3 bin kWh'ye indirme kararı 1 Ocak 2...",
@@ -60,13 +76,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "İran'dan ABD ile müzakere açıklaması: Anlaşma ihtimali ortadan kalktı",
-      "ozet": "İran Ordusu Sözcüsü Tuğgeneral Muhammed Ekreminiya, ABD ile yakın zamanda müzakere yürütülmesi ve anlaşmaya varılması ihtimalinin ortadan kalktığını düşündüklerini açıkladı. Öte yandan İran, Hürmüz Boğazı'nda üç petro...",
-      "link": "https://www.dunya.com/dunya/irandan-abd-ile-muzakere-aciklamasi-anlasma-ihtimali-ortadan-kalkti-haberi-852286",
-      "tarih": "2026-12-26T12:26:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Petrolde 2027 beklentisi",
