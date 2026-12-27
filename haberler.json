@@ -1,15 +1,17 @@
 {
-  "guncelleme": "2026-12-27T06:24:44.259Z",
+  "guncelleme": "2026-12-27T07:20:14.344Z",
   "kaynaklar": [
-    "STAR",
     "AKSAM",
-    "AA",
-    "BIRGUN",
-    "SOZCU",
-    "EKONOMIM",
     "DUNYA",
-    "TAKVIM",
+    "BIRGUN",
     "HABERTURK",
+    "SABAH",
+    "AA",
+    "EKONOMIM",
+    "SOZCU",
+    "HABER7",
+    "STAR",
+    "TAKVIM",
     "TRTHABER",
     "CUMHURIYET",
     "YENISAFAK",
@@ -29,11 +31,137 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran ordusu duyurdu: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
+      "ozet": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "link": "https://www.aksam.com.tr/dunya/iran-ordusu-duyurdu-hurmuz-bogazinda-2-petrol-tankeri-mayina-carpti/haber-1725700",
+      "tarih": "2026-12-27T07:06:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "OSB’lerin yeni elektrik dağıtım bedelleri açıklandı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedellerini belirledi.",
+      "link": "https://www.dunya.com/enerji/osblerin-yeni-elektrik-dagitim-bedelleri-aciklandi-haberi-852321",
+      "tarih": "2026-12-27T07:06:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Portakallar dalında kaldı: Üretici maliyetleri karşılayamıyor",
+      "ozet": "Aydın'ın Nazilli ilçesinde portakal üreticileri, artan işçilik, mazot ve gübre maliyetleri nedeniyle ürünlerini toplayamaz hale geldi. Geçen yıl 15 liradan alınan suluk portakalın bu yıl 2,5 liraya bile alıcı bulmakta...",
+      "link": "https://www.birgun.net/haber/portakallar-dalinda-kaldi-uretici-maliyetleri-karsilayamiyor-754273",
+      "tarih": "2026-12-27T07:02:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "EPDK, 2027 için uygulanacak yeni bedelleri açıkladı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösteren lisans sahiplerinin 2026 faaliyetleri için 2027'de ödeyeceği katılma payı oranını, elektrik piyasasında 2027 için lisans bedellerinii, e...",
+      "link": "https://www.haberturk.com/ekonomi/epdk-2027-icin-elektrikte-serbest-tuketici-limitini-belirledi-3938116",
+      "tarih": "2026-12-27T06:55:04.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "OSB'ler için elektrik dağıtım bedelleri açıklandı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedellerini belirledi.Devamı için tıklayınız",
+      "link": "https://www.sabah.com.tr/ekonomi/osbler-icin-elektrik-dagitim-bedelleri-aciklandi-7730554",
+      "tarih": "2026-12-27T06:48:52.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "BOTAŞ'ın 2027 doğalgaz iletim bedelleri belirlendi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi. EPDK'nın konuya ilişkin Kurul kararı, Resmi Gazete'd...",
+      "link": "https://www.haberturk.com/ekonomi/botas-in-2027-dogalgaz-iletim-bedelleri-belirlendi-3938120",
+      "tarih": "2026-12-27T06:48:35.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "OSB'ler ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedelleri belirlendi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgeleri için 2027'de uygulanacak elektrik dağıtım bedellerini belirledi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
+      "tarih": "2026-12-27T06:48:34.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "OSB'lerde 2027 elektrik tarifesi belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgelerinde 2027 yılında uygulanacak elektrik dağıtım bedellerini belirledi.",
+      "link": "https://www.aksam.com.tr/ekonomi/osblerde-2027-elektrik-tarifesi-belli-oldu/haber-1725695",
+      "tarih": "2026-12-27T06:47:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "EPDK, 2027 yılı enerji piyasası bedellerini belirledi",
+      "ozet": "EPDK, 2027 yılında uygulanacak elektrik dağıtım bedelleri ile şarj ağı, doğal gaz, petrol ve LPG piyasalarına ilişkin lisans, izin ve katılma payı düzenlemelerini açıkladı. Kurul kararları Resmi Gazete'de yayımlandı.",
+      "link": "https://www.ekonomim.com/ekonomi/osblerin-2027-yili-elektrik-dagitim-bedelleri-belirlendi-haberi-940053",
+      "tarih": "2026-12-27T06:45:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "EPDK'nin 2027 yılı petrol ve LPG piyasası lisans bedelleri belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027'de uygulanaca...",
+      "link": "https://www.sozcu.com.tr/epdk-nin-2027-yili-petrol-ve-lpg-piyasasi-lisans-bedelleri-belli-oldu-p393985",
+      "tarih": "2026-12-27T06:44:55.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "BOTAŞ'ın gelir tavanı yükseldi! 2027'de uygulanacak yeni rakam belli oldu",
+      "ozet": "EPDK’nin Resmi Gazete’de yayımlanan kararına göre BOTAŞ’ın 2027 gelir tavanı 37 milyar 566 milyon 893 bin 649 lira, 2026 tavanı ise 35 milyar 313 milyon 483 bin 334 lira olarak kayda geçti.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688308-botasin-gelir-tavani-yukseldi-2027de-uygulanacak-yeni-rakam-belli-oldu",
+      "tarih": "2026-12-27T06:41:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Doğal gazda 2027 tarifesi belli oldu! Lisans ve sertifika bedelleri açıklandı",
+      "ozet": "EPDK’nin Resmi Gazete’de yayımlanan kararına göre 1 Ocak 2027’de boru hattıyla iletim lisansı 21 milyon 260 bin lira, ithalat lisansı 2 milyon 838 bin lira olarak uygulanacak.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688305-dogal-gazda-2027-tarifesi-belli-oldu-lisans-ve-sertifika-bedelleri-aciklandi",
+      "tarih": "2026-12-27T06:38:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "EPDK 2027 şarj ağı işletmeci lisansı bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şarj ağı işletmeci lisansına ilişkin 2027'de uygulanacak lisans alma, lisans tadili ve lisans sureti çıkarma bedellerini belirledi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688304-epdk-2027-sarj-agi-isletmeci-lisansi-bedellerini-belirledi",
+      "tarih": "2026-12-27T06:36:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrol ve LPG sektöründe yeni yıl tarifesi! EPDK, 2027 ücretlerini açıkladı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027 yılında uygulanacak lisans ve izin bedellerini belirledi. Kurum, lisans sahiplerinin 2026 yılı faaliyetleri iç...",
+      "link": "https://www.aksam.com.tr/ekonomi/petrol-ve-lpg-sektorunde-yeni-yil-tarifesi-epdk-2027-ucretlerini-acikladi/haber-1725688",
+      "tarih": "2026-12-27T06:31:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Elektrik faturalarında yeni düzenleme! Devlet desteği devam edecek: 1 Ocak'ta başlıyor",
+      "ozet": "EPDK kararıyla 1 Ocak 2027’den itibaren yıllık 3 bin kilovatsaat kademe limiti uygulanacak; 820 lira ve üzeri fatura ödeyen konut aboneleri destek kapsamı dışında kalacak.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688302-elektrik-faturalarinda-yeni-duzenleme-devlet-destegi-devam-edecek-1-ocakta-basliyor",
+      "tarih": "2026-12-27T06:31:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "EPDK 2027 için lisans ve sertifika bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında 2027'de uygulanacak lisans ve sertifika bedelleri ile lisans sahiplerinin 2026 yılı faaliyetleri için 2027'de ödeyeceği yıllık lisans bedelini...Devamı iç...",
+      "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi-7730550",
+      "tarih": "2026-12-27T06:30:58.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "EPDK'den BOTAŞ'ın 2027 tarifesine onay! Doğal gaz iletim bedelleri belirlendi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi.",
+      "link": "https://www.aksam.com.tr/ekonomi/epdkden-botasin-2027-tarifesine-onay-dogal-gaz-iletim-bedelleri-belirlendi/haber-1725684",
+      "tarih": "2026-12-27T06:28:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
       "baslik": "BOTAŞ'ın yeni yıl tarifesi netleşti! Doğal gaz iletim bedelleri belli oldu",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi.",
       "link": "https://www.star.com.tr/ekonomi/botasin-yeni-yil-tarifesi-netlesti-dogal-gaz-iletim-bedelleri-belli-oldu-haber-2062683/",
       "tarih": "2026-12-27T06:21:00.000Z",
       "kaynak": "STAR"
+    },
+    {
+      "baslik": "BOTAŞ'ın 2027 tarifesi belli oldu: Doğalgaz iletim bedellerine yeni üst sınır",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), BOTAŞ'ın 2027 yılında uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi. Resmî Gazete'de yayımlanan karara göre şirketin gelir tavanı 35,3 milyar liradan 37,...",
+      "link": "https://www.birgun.net/haber/botas-in-2027-tarifesi-belli-oldu-dogalgaz-iletim-bedellerine-yeni-ust-sinir-754268",
+      "tarih": "2026-12-27T06:20:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "EPDK'den doğal gaz piyasasına yeni düzenleme! Katılma payı oranı açıklandı",
@@ -43,11 +171,11 @@
       "kaynak": "STAR"
     },
     {
-      "baslik": "EPDK 2027 lisans bedellerini belirledi! Elektrik üretiminde yeni ücret tarifesi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
-      "link": "https://www.aksam.com.tr/ekonomi/epdk-2027-lisans-bedellerini-belirledi-elektrik-uretiminde-yeni-ucret-tarifesi/haber-1725682",
-      "tarih": "2026-12-27T06:14:00.000Z",
-      "kaynak": "AKSAM"
+      "baslik": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
+      "ozet": "EPDK, petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027'de uygulanacak lisans ve izin bedelleri ile lisans sahiplerinin 2026 yılı faaliyetleri için 2027'de ödeyecekleri katılma payı oranlarını belirledi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi",
+      "tarih": "2026-12-27T06:20:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
@@ -55,6 +183,13 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153",
       "tarih": "2026-12-27T06:13:02.000Z",
       "kaynak": "AA"
+    },
+    {
+      "baslik": "Doğal gazda yeni bedeller belli oldu! EPDK kararı 1 Ocak'ta yürürlüğe girecek",
+      "ozet": "Yeni yıla sayılı günler kala Enerji Piyasası Düzenleme Kurumu (EPDK), BOTAŞ'ın 2027 yılında uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi. Resmi Gazete'de yayımlanan kararla şirketin gelir tavan...",
+      "link": "https://www.dunya.com/enerji/dogal-gazda-yeni-bedeller-belli-oldu-epdk-karari-1-ocakta-yururluge-girecek-haberi-852319",
+      "tarih": "2026-12-27T06:11:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "EPDK 2027 tarifesini belirledi! Elektrik piyasasında lisans ücretleri değişti",
@@ -173,118 +308,6 @@
       "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
       "tarih": "2026-12-25T07:45:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrol, Noel tatili nedeniyle 90,59 dolara tutuldu",
-      "ozet": "Brent petrolün varil fiyatı, Noel tatili nedeniyle 90,59 dolarda sabit kaldı.",
-      "link": "https://www.sozcu.com.tr/brent-petrol-noel-tatili-nedeniyle-90-59-dolara-tutuldu-p393558",
-      "tarih": "2026-12-25T07:04:33.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Doğal Gaz, elektrik ve akaryakıt cezalarına zam",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasaların...",
-      "link": "https://www.sozcu.com.tr/dogal-gaz-elektrik-ve-akaryakit-cezalarina-zam-p393556",
-      "tarih": "2026-12-25T07:00:39.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol fiyatları Hürmüz gerilimine rağmen yatay",
-      "ozet": "Hürmüz Boğazı'ndaki saldırıların hız kesmemesine rağmen petrol fiyatları yatay seyrini sürdürdü.",
-      "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
-      "tarih": "2026-12-25T06:56:12.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğalgaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
-      "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
-      "tarih": "2026-12-25T06:49:26.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
-      "tarih": "2026-12-25T06:23:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
-      "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
-      "tarih": "2026-12-24T10:30:34.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
-      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
-      "tarih": "2026-12-24T07:30:33.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Akaryakıt fiyatları ne kadar oldu, kaç TL? 24 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 24 Aralık 2026 Perşembe günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-24-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567666",
-      "tarih": "2026-12-24T06:11:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
-      "ozet": "Motorine gelen zammın ardından akaryakıt fiyatlarında yeni bir artış beklentisi gündeme geldi. Sektör kaynaklarına göre benzinin litre fiyatına 24 Aralık'tan itibaren zam yapılması bekleniyor.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
-      "tarih": "2026-12-23T06:55:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzine zam! Akaryakıt fiyatları ne kadar oldu, kaç TL? 23 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 23 Aralık 2026 Çarşamba günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-23-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567350",
-      "tarih": "2026-12-23T06:39:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
-      "ozet": "Motorine gelen yeni zam, akaryakıt fiyatlarını yeniden gündeme taşıdı. Bazı illerde litre fiyatı 92 TL sınırına yaklaşırken benzin ve LPG fiyatlarında değişiklik olmadı.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
-      "tarih": "2026-12-22T07:00:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
-      "ozet": "Motorinin litre fiyatına 22 Aralık Salı günü 3 lira 19 kuruş zam geldi. Gece yarısı pompaya yansıyan artışla Ankara ve İzmir’de motorinin litresi 90 lirayı aştı. İstanbul’un iki yakasında ise litre fiyatı 90 liranın a...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
-      "tarih": "2026-12-21T20:08:11.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorine bu gece yarısı zam bekleniyor: İşte güncel fiyatlar",
-      "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin kullanıcılarını üzecek yeni zam beklentisi gündeme geldi. Bu gece yarısından itibaren pompaya yansıması beklenen artışla birlikte İstanbul, Ankara ve İzmir'de günce...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
-      "tarih": "2026-12-21T09:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
-      "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
-      "tarih": "2026-12-20T11:04:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
-      "tarih": "2026-12-19T13:28:32.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 19 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatlarında 19 Aralık 2026 Cumartesi günü güncel rakamlar araç sahipleri tarafından yakından takip ediliyor. İstanbul, Ankara ve İzmir'de akaryakıtın litre fiyatı ne kadar oldu? İşte şehir şehi...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-19-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2566231",
-      "tarih": "2026-12-19T06:36:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
