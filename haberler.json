@@ -1,12 +1,14 @@
 {
-  "guncelleme": "2026-12-27T20:15:44.122Z",
+  "guncelleme": "2026-12-27T21:14:56.684Z",
   "kaynaklar": [
+    "EKONOMIM",
     "DUNYA",
+    "AA",
+    "HABER7",
     "CUMHURIYET",
     "BIRGUN",
     "HABERTURK",
     "TRTHABER",
-    "AA",
     "SOZCU",
     "TAKVIM",
     "YENISAFAK",
@@ -26,11 +28,32 @@
   "gundem": {},
   "haberler": [
     {
-      "baslik": "Hürmüz Boğazı’nda mayın alarmı: İki petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nda mayına çarpan iki petrol tankerinde patlama meydana geldiğini duyurdu. Tahran yönetimi, alternatif güney güzergahını kullanmaya çalışan gemilere yönelik yaptırım uyarı...",
-      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-mayin-alarmi-iki-petrol-tankerinde-patlama-haberi-852336",
-      "tarih": "2026-12-27T10:57:00.000Z",
+      "baslik": "2027 petrolde 'soğuma yılı' olacak",
+      "ozet": "Bu yıl petrol fiyatları yüzde 50 artış gösterdi. Ancak Ortadoğu'dan yapılan ihracatın normalleşmesi ve küresel arz fazlasının büyümesiyle Brent petrolde 2027 için 71-88 dolar aralığında tahminler öne çıkıyor. Ancak je...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/2027-petrolde-soguma-yili-olacak-haberi-940131",
+      "tarih": "2026-12-27T21:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
+      "ozet": "Petrol fiyatlarındaki gerileme, teknoloji hisselerinde yaşanan toparlanma ve kripto varlıkların kuantum bilgisayarlar karşısındaki güvenliğine ilişkin endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta so...",
+      "link": "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
+      "tarih": "2026-12-27T20:42:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Bitcoin yeniden 50 bin doların üzerine çıktı",
+      "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişelerin kısmen azalmasıyla iki buçuk hafta aradan sonra yeniden 50 bin doların üzerine çıktı.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
+      "tarih": "2026-12-27T20:37:42.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Çin'den yeni SUV hamlesi! 251 beygirlik model 825 bin TL'ye satışa çıktı",
+      "ozet": "Land Rover Defender'a benzerliğiyle dikkat çeken BAIC Xingtan 5X'in benzinli versiyonu Çin'de satışa sunuldu. Yaklaşık 5 metre uzunluğa sahip SUV, 251 beygir güç ve 390 Nm tork üretirken başlangıç fiyatı 825 bin TL oldu.",
+      "link": "https://www.haber7.com/ekonomi/haber/3688498-cinden-yeni-suv-hamlesi-251-beygirlik-model-825-bin-tlye-satisa-cikti",
+      "tarih": "2026-12-27T20:21:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
