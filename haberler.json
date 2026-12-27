@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-12-27T04:34:26.952Z",
+  "guncelleme": "2026-12-27T05:29:36.287Z",
   "kaynaklar": [
-    "DUNYA",
+    "SOZCU",
     "EKONOMIM",
+    "DUNYA",
     "TAKVIM",
     "HABERTURK",
     "TRTHABER",
@@ -10,8 +11,7 @@
     "AA",
     "CUMHURIYET",
     "YENISAFAK",
-    "BLOOMBERGHT",
-    "SOZCU"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -26,6 +26,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Uygulama 1 Ocak'ta başlıyor: Evde elektrikli aracını şarj edecekler yandı",
+      "ozet": "EPDK'nın konut aboneleri için yıllık elektrik tüketim destek sınırını 4 bin kWh'den 3 bin kWh'ye indirme kararı 1 Ocak 2...",
+      "link": "https://www.sozcu.com.tr/uygulama-1-ocak-ta-basliyor-evde-elektrikli-aracini-sarj-edecekler-yandi-p393955",
+      "tarih": "2026-12-27T04:59:40.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıta zam ya da indirim var mı? İşte 27 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
+      "tarih": "2026-12-27T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (27 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 27 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
