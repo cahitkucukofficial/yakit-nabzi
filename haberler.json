@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-27T08:18:02.676Z",
+  "guncelleme": "2026-12-27T09:13:11.778Z",
   "kaynaklar": [
     "CUMHURIYET",
     "BIRGUN",
     "HABERTURK",
     "TRTHABER",
-    "AKSAM",
     "DUNYA",
     "SABAH",
     "AA",
@@ -57,13 +56,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html",
       "tarih": "2026-12-27T07:18:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "İran ordusu duyurdu: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/iran-ordusu-duyurdu-hurmuz-bogazinda-2-petrol-tankeri-mayina-carpti/haber-1725700",
-      "tarih": "2026-12-27T07:06:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "OSB’lerin yeni elektrik dağıtım bedelleri açıklandı",
@@ -255,13 +247,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Petrol piyasasında yeni yılda fiyatlarda düşüş, yatırımda verimlilik öne çıkacak",
-      "ozet": "Küresel petrol piyasasında sert fiyat hareketlerine sahne olan 2026'nın ardından, yeni yılda Brent petrolün fiyatında düşüş, sektör yatırımlarında verimlilik ve yeni stratejiler öne çıkacak.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak/4171531",
-      "tarih": "2026-12-26T08:03:40.000Z",
-      "kaynak": "AA"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
@@ -290,13 +275,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Bitcoin yeniden 50 bin dolara göz kırptı",
-      "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine yönelik endişeler...",
-      "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolara-goz-kirpti-p393590",
-      "tarih": "2026-12-25T07:59:23.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
       "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
@@ -309,6 +287,27 @@
       "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
       "tarih": "2026-12-25T06:56:12.000Z",
       "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "EPDK, 2027'de uygulanacak idari para cezalarını yeniden belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğalgaz, petrol, sıvılaştırılmış petrol gazları (LPG) ve elektrik piyasalarında gelecek yıl uygulanacak idari para cezalarını yüzde 27,83 artırdı.",
+      "link": "https://www.bloomberght.com/epdk-2027-de-uygulanacak-idari-para-cezalarini-yeniden-belirledi-3798810",
+      "tarih": "2026-12-25T06:49:26.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
+      "tarih": "2026-12-25T06:23:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
+      "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
+      "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
