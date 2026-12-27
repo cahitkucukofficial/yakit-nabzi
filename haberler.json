@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-27T11:03:37.785Z",
+  "guncelleme": "2026-12-27T11:58:47.816Z",
   "kaynaklar": [
+    "DUNYA",
     "HABER7",
     "CUMHURIYET",
     "BIRGUN",
     "HABERTURK",
     "TRTHABER",
-    "DUNYA",
     "SABAH",
     "AA",
     "EKONOMIM",
@@ -30,8 +30,15 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Hürmüz Boğazı’nda mayın alarmı: İki petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı’nda mayına çarpan iki petrol tankerinde patlama meydana geldiğini duyurdu. Tahran yönetimi, alternatif güney güzergahını kullanmaya çalışan gemilere yönelik yaptırım uyarı...",
+      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-mayin-alarmi-iki-petrol-tankerinde-patlama-haberi-852336",
+      "tarih": "2026-12-27T10:57:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "İran duyurdu: Hürmüz'de 2 petrol tankerinde patlama",
-      "ozet": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın batısı ile Umman'a bağlı Ganem Adası'nın kuzeyinde mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısı ile Umman'a bağlı Ganem Adası'nın kuzeyinde mayına çarpan 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
       "link": "https://www.haber7.com/dunya/haber/3688376-iran-duyurdu-hurmuzde-2-petrol-tankerinde-patlama",
       "tarih": "2026-12-27T10:11:00.000Z",
       "kaynak": "HABER7"
@@ -121,34 +128,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "BOTAŞ'ın gelir tavanı yükseldi! 2027'de uygulanacak yeni rakam belli oldu",
-      "ozet": "EPDK’nin Resmi Gazete’de yayımlanan kararına göre BOTAŞ’ın 2027 gelir tavanı 37 milyar 566 milyon 893 bin 649 lira, 2026 tavanı ise 35 milyar 313 milyon 483 bin 334 lira olarak kayda geçti.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688308-botasin-gelir-tavani-yukseldi-2027de-uygulanacak-yeni-rakam-belli-oldu",
-      "tarih": "2026-12-27T06:41:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Doğal gazda 2027 tarifesi belli oldu! Lisans ve sertifika bedelleri açıklandı",
-      "ozet": "EPDK’nin Resmi Gazete’de yayımlanan kararına göre 1 Ocak 2027’de boru hattıyla iletim lisansı 21 milyon 260 bin lira, ithalat lisansı 2 milyon 838 bin lira olarak uygulanacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688305-dogal-gazda-2027-tarifesi-belli-oldu-lisans-ve-sertifika-bedelleri-aciklandi",
-      "tarih": "2026-12-27T06:38:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "EPDK 2027 şarj ağı işletmeci lisansı bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), şarj ağı işletmeci lisansına ilişkin 2027'de uygulanacak lisans alma, lisans tadili ve lisans sureti çıkarma bedellerini belirledi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688304-epdk-2027-sarj-agi-isletmeci-lisansi-bedellerini-belirledi",
-      "tarih": "2026-12-27T06:36:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Elektrik faturalarında yeni düzenleme! Devlet desteği devam edecek: 1 Ocak'ta başlıyor",
-      "ozet": "EPDK kararıyla 1 Ocak 2027’den itibaren yıllık 3 bin kilovatsaat kademe limiti uygulanacak; 820 lira ve üzeri fatura ödeyen konut aboneleri destek kapsamı dışında kalacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688302-elektrik-faturalarinda-yeni-duzenleme-devlet-destegi-devam-edecek-1-ocakta-basliyor",
-      "tarih": "2026-12-27T06:31:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "EPDK 2027 için lisans ve sertifika bedellerini belirledi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında 2027'de uygulanacak lisans ve sertifika bedelleri ile lisans sahiplerinin 2026 yılı faaliyetleri için 2027'de ödeyeceği yıllık lisans bedelini...Devamı iç...",
       "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi-7730550",
@@ -175,13 +154,6 @@
       "link": "https://www.star.com.tr/ekonomi/epdkden-dogal-gaz-piyasasina-yeni-duzenleme-katilma-payi-orani-aciklandi-haber-2062682/",
       "tarih": "2026-12-27T06:20:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "Elektrikten akaryakıta EPDK belirledi: Yeni yılda uygulanacak bedeller açıklandı",
-      "ozet": "EPDK, petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027'de uygulanacak lisans ve izin bedelleri ile lisans sahiplerinin 2026 yılı faaliyetleri için 2027'de ödeyecekleri katılma payı oranlarını belirledi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi",
-      "tarih": "2026-12-27T06:20:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
@@ -219,13 +191,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Akaryakıta zam ya da indirim var mı? İşte 27 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-zam-ya-da-indirim-var-mi-iste-27-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940040",
-      "tarih": "2026-12-27T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
@@ -238,13 +203,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrol-piyasasinda-yeni-yilda-fiyatlarda-dusus-yatirimda-verimlilik-one-cikacak-3938013",
       "tarih": "2026-12-26T11:04:57.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "26 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "26 Aralık 2026 Cumartesi günü benzin, motorin ve LPG fiyatlarını araştıran araç sahipleri, İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlarını merak ediyor. Brent petrol, döviz kuru ve vergi düzenlemelerinin etkil...",
-      "link": "https://www.birgun.net/haber/26-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754127",
-      "tarih": "2026-12-26T08:30:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -307,6 +265,48 @@
       "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
       "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
+      "tarih": "2026-12-24T07:30:33.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatları ne kadar oldu, kaç TL? 24 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 24 Aralık 2026 Perşembe günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-24-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567666",
+      "tarih": "2026-12-24T06:11:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
+      "ozet": "Motorine gelen zammın ardından akaryakıt fiyatlarında yeni bir artış beklentisi gündeme geldi. Sektör kaynaklarına göre benzinin litre fiyatına 24 Aralık'tan itibaren zam yapılması bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
+      "tarih": "2026-12-23T06:55:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam! Akaryakıt fiyatları ne kadar oldu, kaç TL? 23 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 23 Aralık 2026 Çarşamba günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-23-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567350",
+      "tarih": "2026-12-23T06:39:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorin fiyatlarına dev zam geldi: İşte güncel akaryakıt fiyatları",
+      "ozet": "Motorine gelen yeni zam, akaryakıt fiyatlarını yeniden gündeme taşıdı. Bazı illerde litre fiyatı 92 TL sınırına yaklaşırken benzin ve LPG fiyatlarında değişiklik olmadı.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorin-fiyatlarina-dev-zam-geldi-iste-guncel-akaryakit-fiyatlari-2567071",
+      "tarih": "2026-12-22T07:00:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
+      "ozet": "Motorinin litre fiyatına 22 Aralık Salı günü 3 lira 19 kuruş zam geldi. Gece yarısı pompaya yansıyan artışla Ankara ve İzmir’de motorinin litresi 90 lirayı aştı. İstanbul’un iki yakasında ise litre fiyatı 90 liranın a...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
+      "tarih": "2026-12-21T20:08:11.000Z",
       "kaynak": "TAKVIM"
     }
   ]
