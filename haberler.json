@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-27T06:14:36.720Z",
+  "guncelleme": "2026-12-27T06:24:44.259Z",
   "kaynaklar": [
-    "AKSAM",
     "STAR",
+    "AKSAM",
+    "AA",
+    "BIRGUN",
     "SOZCU",
     "EKONOMIM",
     "DUNYA",
     "TAKVIM",
     "HABERTURK",
     "TRTHABER",
-    "BIRGUN",
-    "AA",
     "CUMHURIYET",
     "YENISAFAK",
     "BLOOMBERGHT"
@@ -29,6 +29,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "BOTAŞ'ın yeni yıl tarifesi netleşti! Doğal gaz iletim bedelleri belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi.",
+      "link": "https://www.star.com.tr/ekonomi/botasin-yeni-yil-tarifesi-netlesti-dogal-gaz-iletim-bedelleri-belli-oldu-haber-2062683/",
+      "tarih": "2026-12-27T06:21:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "EPDK'den doğal gaz piyasasına yeni düzenleme! Katılma payı oranı açıklandı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösteren lisans sahiplerinin 2026 faaliyetleri için 2027'de ödeyeceği katılma payı oranını belirledi.",
+      "link": "https://www.star.com.tr/ekonomi/epdkden-dogal-gaz-piyasasina-yeni-duzenleme-katilma-payi-orani-aciklandi-haber-2062682/",
+      "tarih": "2026-12-27T06:20:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
       "baslik": "EPDK 2027 lisans bedellerini belirledi! Elektrik üretiminde yeni ücret tarifesi",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
       "link": "https://www.aksam.com.tr/ekonomi/epdk-2027-lisans-bedellerini-belirledi-elektrik-uretiminde-yeni-ucret-tarifesi/haber-1725682",
@@ -36,11 +50,25 @@
       "kaynak": "AKSAM"
     },
     {
+      "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153",
+      "tarih": "2026-12-27T06:13:02.000Z",
+      "kaynak": "AA"
+    },
+    {
       "baslik": "EPDK 2027 tarifesini belirledi! Elektrik piyasasında lisans ücretleri değişti",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
       "link": "https://www.star.com.tr/ekonomi/epdk-2027-tarifesini-belirledi-elektrik-piyasasinda-lisans-ucretleri-degisti-haber-2062680/",
       "tarih": "2026-12-27T06:08:00.000Z",
       "kaynak": "STAR"
+    },
+    {
+      "baslik": "EPDK açıkladı: Elektrik piyasasında 2027 lisans bedelleri belli oldu",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027 yılında uygulanacak ön lisans, lisans alma, yenileme ve yıllık lisans bedellerini belirledi. Resmî Gazete'de yayımlanan karara göre üretim lisansı bed...",
+      "link": "https://www.birgun.net/haber/epdk-acikladi-elektrik-piyasasinda-2027-lisans-bedelleri-belli-oldu-754266",
+      "tarih": "2026-12-27T06:07:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Uygulama 1 Ocak'ta başlıyor: Evde elektrikli aracını şarj edecekler yandı",
