@@ -1,10 +1,12 @@
 {
-  "guncelleme": "2026-12-27T07:20:14.344Z",
+  "guncelleme": "2026-12-27T08:18:02.676Z",
   "kaynaklar": [
-    "AKSAM",
-    "DUNYA",
+    "CUMHURIYET",
     "BIRGUN",
     "HABERTURK",
+    "TRTHABER",
+    "AKSAM",
+    "DUNYA",
     "SABAH",
     "AA",
     "EKONOMIM",
@@ -12,8 +14,6 @@
     "HABER7",
     "STAR",
     "TAKVIM",
-    "TRTHABER",
-    "CUMHURIYET",
     "YENISAFAK",
     "BLOOMBERGHT"
   ],
@@ -31,8 +31,36 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
+      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
+      "tarih": "2026-12-27T07:58:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "İran duyurdu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankerinde patlama",
+      "ozet": "İran Ordusu, Hürmüz Boğazı'nın doğusunda iki petrol tankerinin mayına çarpması sonucu patlama meydana geldiğini duyurdu. Tahran yönetimi, ABD'nin gemilerin güvenliğini sağlayamayacağını savundu.",
+      "link": "https://www.birgun.net/haber/iran-duyurdu-hurmuz-bogazi-nda-mayina-carpan-2-petrol-tankerinde-patlama-754283",
+      "tarih": "2026-12-27T07:55:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "EPDK, 2027 için uygulanacak yeni limit ve bedelleri açıkladı",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğalgaz piyasasında faaliyet gösteren lisans sahiplerinin 2026 faaliyetleri için 2027'de ödeyeceği katılma payı oranını, elektrik piyasasında 2027 için lisans bedellerinii, el...",
+      "link": "https://www.haberturk.com/ekonomi/epdk-2027-icin-elektrikte-serbest-tuketici-limitini-belirledi-3938116",
+      "tarih": "2026-12-27T07:18:02.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "İran: Hürmüz'de mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968018.html",
+      "tarih": "2026-12-27T07:18:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
       "baslik": "İran ordusu duyurdu: Hürmüz Boğazı'nda 2 petrol tankeri mayına çarptı",
-      "ozet": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankerinde patlama meydana geldiğini bildirdi.",
       "link": "https://www.aksam.com.tr/dunya/iran-ordusu-duyurdu-hurmuz-bogazinda-2-petrol-tankeri-mayina-carpti/haber-1725700",
       "tarih": "2026-12-27T07:06:00.000Z",
       "kaynak": "AKSAM"
@@ -50,13 +78,6 @@
       "link": "https://www.birgun.net/haber/portakallar-dalinda-kaldi-uretici-maliyetleri-karsilayamiyor-754273",
       "tarih": "2026-12-27T07:02:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "EPDK, 2027 için uygulanacak yeni bedelleri açıkladı",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), doğal gaz piyasasında faaliyet gösteren lisans sahiplerinin 2026 faaliyetleri için 2027'de ödeyeceği katılma payı oranını, elektrik piyasasında 2027 için lisans bedellerinii, e...",
-      "link": "https://www.haberturk.com/ekonomi/epdk-2027-icin-elektrikte-serbest-tuketici-limitini-belirledi-3938116",
-      "tarih": "2026-12-27T06:55:04.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "OSB'ler için elektrik dağıtım bedelleri açıklandı",
@@ -78,13 +99,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/osbler-ve-endustri-bolgeleri-icin-2027de-uygulanacak-elektrik-dagitim-bedelleri-belirlendi/4172178",
       "tarih": "2026-12-27T06:48:34.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "OSB'lerde 2027 elektrik tarifesi belli oldu",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Türkiye genelindeki organize sanayi bölgeleri (OSB) ve endüstri bölgelerinde 2027 yılında uygulanacak elektrik dağıtım bedellerini belirledi.",
-      "link": "https://www.aksam.com.tr/ekonomi/osblerde-2027-elektrik-tarifesi-belli-oldu/haber-1725695",
-      "tarih": "2026-12-27T06:47:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "EPDK, 2027 yılı enerji piyasası bedellerini belirledi",
@@ -122,13 +136,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Petrol ve LPG sektöründe yeni yıl tarifesi! EPDK, 2027 ücretlerini açıkladı",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), petrol ve sıvılaştırılmış petrol gazları (LPG) piyasalarında 2027 yılında uygulanacak lisans ve izin bedellerini belirledi. Kurum, lisans sahiplerinin 2026 yılı faaliyetleri iç...",
-      "link": "https://www.aksam.com.tr/ekonomi/petrol-ve-lpg-sektorunde-yeni-yil-tarifesi-epdk-2027-ucretlerini-acikladi/haber-1725688",
-      "tarih": "2026-12-27T06:31:00.000Z",
-      "kaynak": "AKSAM"
-    },
-    {
       "baslik": "Elektrik faturalarında yeni düzenleme! Devlet desteği devam edecek: 1 Ocak'ta başlıyor",
       "ozet": "EPDK kararıyla 1 Ocak 2027’den itibaren yıllık 3 bin kilovatsaat kademe limiti uygulanacak; 820 lira ve üzeri fatura ödeyen konut aboneleri destek kapsamı dışında kalacak.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688302-elektrik-faturalarinda-yeni-duzenleme-devlet-destegi-devam-edecek-1-ocakta-basliyor",
@@ -141,13 +148,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/epdk-2027-icin-lisans-ve-sertifika-bedellerini-belirledi-7730550",
       "tarih": "2026-12-27T06:30:58.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "EPDK'den BOTAŞ'ın 2027 tarifesine onay! Doğal gaz iletim bedelleri belirlendi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi.",
-      "link": "https://www.aksam.com.tr/ekonomi/epdkden-botasin-2027-tarifesine-onay-dogal-gaz-iletim-bedelleri-belirlendi/haber-1725684",
-      "tarih": "2026-12-27T06:28:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "BOTAŞ'ın yeni yıl tarifesi netleşti! Doğal gaz iletim bedelleri belli oldu",
@@ -248,13 +248,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan 1 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Ordusu Deniz Kuvvetleri Komutanlığı, Hürmüz Boğazı'nın doğusunda mayına çarpan bir petrol tankerinde patlama meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-1-petrol-tankerinde-patlama-meydana-geldi-967969.html",
-      "tarih": "2026-12-26T09:22:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "26 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
       "ozet": "26 Aralık 2026 Cumartesi günü benzin, motorin ve LPG fiyatlarını araştıran araç sahipleri, İstanbul, Ankara ve İzmir'deki güncel pompa fiyatlarını merak ediyor. Brent petrol, döviz kuru ve vergi düzenlemelerinin etkil...",
       "link": "https://www.birgun.net/haber/26-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754127",
@@ -309,6 +302,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
       "tarih": "2026-12-25T07:45:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol fiyatları Hürmüz gerilimine rağmen yatay",
+      "ozet": "Hürmüz Boğazı'ndaki saldırıların hız kesmemesine rağmen petrol fiyatları yatay seyrini sürdürdü.",
+      "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
+      "tarih": "2026-12-25T06:56:12.000Z",
+      "kaynak": "BLOOMBERGHT"
     }
   ]
 }
