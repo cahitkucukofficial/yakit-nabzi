@@ -1,12 +1,13 @@
 {
-  "guncelleme": "2026-12-28T08:17:38.975Z",
+  "guncelleme": "2026-12-28T09:13:03.049Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "HABER7",
+    "BIRGUN",
     "DUNYA",
     "SOZCU",
     "TRTHABER",
     "YENISAFAK",
-    "HABER7",
-    "BIRGUN",
     "BLOOMBERGHT",
     "HABERTURK",
     "AA",
@@ -26,6 +27,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Küba gerilimi piyasaları sarstı: ABD vadelileri düşüşte, petrolde yukarı yönlü hareket",
+      "ozet": "ABD Başkanı Donald Trump’ın Küba’ya askeri bir saldırı düzenlendiğini duyurması, haftanın ilk gününde küresel piyasalarda risk algısını aniden yukarı çekti. Jeopolitik tansiyonun tırmanmasıyla birlikte yatırımcılar gü...",
+      "link": "https://www.ekonomim.com/finans/haberler/kuba-gerilimi-piyasalari-sarsti-abd-vadelileri-dususte-petrolde-yukari-yonlu-hareket-haberi-940227",
+      "tarih": "2026-12-28T09:08:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Endonezya’da motosikletliye çarpmamak isteyen LPG yüklü kamyon tarlaya daldı",
+      "ozet": "Endonezya’da LPG tüpü yüklü bir kamyonun sürücüsü, karşı yönden gelen motosikletliye çarpmamak için ani manevra yapınca yoldan çıkarak tarlaya daldı.",
+      "link": "https://www.haber7.com/dunya/haber/3688604-endonezyada-motosikletliye-carpmamak-isteyen-lpg-yuklu-kamyon-tarlaya-daldi",
+      "tarih": "2026-12-28T09:07:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "ABD ile Küba arasındaki 67 yıllık hesaplaşmanın perde arkası",
+      "ozet": "1959 Devrimi'nden bu yana ABD'nin ekonomik ambargosu, siyasi müdahaleleri, askeri tehditleri ve diplomatik baskılarıyla karşı karşıya kalan Küba, bağımsızlık ve egemenlik mücadelesini sürdürüyor. Domuzlar Körfezi Çıka...",
+      "link": "https://www.ekonomim.com/dunya/abd-ile-kuba-arasindaki-67-yillik-hesaplasmanin-perde-arkasi-haberi-940225",
+      "tarih": "2026-12-28T09:01:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Küresel piyasalarda bu kez Küba endişesi başladı!",
+      "ozet": "ABD'nin Küba'ya yönelik askeri hamlesi, petrol fiyatlarındaki yükseliş ve küresel piyasalardaki satış baskısına yeni bir belirsizlik ekledi. Yatırımcıların odağı Karayipler'e çevrildi.",
+      "link": "https://www.ekonomim.com/ekonomi/kuresel-piyasalarda-bu-kez-kuba-endisesi-basladi-haberi-940216",
+      "tarih": "2026-12-28T08:36:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Muğla’da bir yılda 197 proje için ÇED duyurusu: 18 maden projesinde süreç başladı, 16’sı iptal edildi",
+      "ozet": "Muğla’da 2026 yılı boyunca 197 proje için ÇED duyurusu yayımlandı. Maden ve petrol-doğal gaz kategorilerinde 53 projenin kaydedildiği kentte, 18 maden projesi için süreç başlatılırken 16 proje iptal edildi veya iade e...",
+      "link": "https://www.birgun.net/haber/muglada-bir-yilda-197-proje-icin-ced-duyurusu-18-maden-projesinde-surec-basladi-16si-iptal-edildi-754444",
+      "tarih": "2026-12-28T07:44:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Petrol haftaya yükselişle başladı: Gözler ABD-İran hattında",
       "ozet": "Brent petrolün varil fiyatı, haftanın ilk işlem gününde yüzde 0,08 artışla 90,88 dolara yükseldi. ABD ile İran arasında doğrudan müzakere ihtimali ve küresel arz fazlası beklentisi fiyatları baskılarken, Orta Doğu’dak...",
@@ -104,13 +140,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Petrol fiyatlarında savaş ve arz fazlası ikilemi",
-      "ozet": "ABD-İran çatışmasına ilişkin belirsizlik ve Hürmüz Boğazı'nda ticari gemilere yönelik yeni saldırılar arz endişelerini canlı tutarken, küresel arz fazlası beklentileri petrol fiyatlarını baskılıyor. Brent petrolün var...",
-      "link": "https://www.dunya.com/ekonomi/petrol-fiyatlarinda-savas-ve-arz-fazlasi-ikilemi-haberi-852387",
-      "tarih": "2026-12-28T05:12:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Bitcoin 50 bin doların üzerini test etti",
       "ozet": "Bitcoin, Noel haftasında hızlanan alımlarla 50 bin 250 dolara kadar yükselerek yaklaşık iki haftanın en yüksek seviyesini gördü. Ancak bu seviyenin üzerinde kalıcılık sağlayamayan kripto para, yeniden 48 bin dolar ban...",
       "link": "https://www.haberturk.com/ekonomi/bitcoin-50-bin-dolarin-uzerini-test-etti-3938277",
@@ -130,13 +159,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
       "tarih": "2026-12-27T20:37:42.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Çin'den yeni SUV hamlesi! 251 beygirlik model 825 bin TL'ye satışa çıktı",
-      "ozet": "Land Rover Defender'a benzerliğiyle dikkat çeken BAIC Xingtan 5X'in benzinli versiyonu Çin'de satışa sunuldu. Yaklaşık 5 metre uzunluğa sahip SUV, 251 beygir güç ve 390 Nm tork üretirken başlangıç fiyatı 825 bin TL oldu.",
-      "link": "https://www.haber7.com/ekonomi/haber/3688498-cinden-yeni-suv-hamlesi-251-beygirlik-model-825-bin-tlye-satisa-cikti",
-      "tarih": "2026-12-27T20:21:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
@@ -195,20 +217,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "EPDK elektrik piyasasında 2027 için lisans bedellerini belirledi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027'de uygulanacak ön lisans ve lisans alma, yıllık lisans, lisans yenileme, ön lisans ve lisans tadili ile ön lisans ve lisans sureti çıkarma bedellerini...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdk-elektrik-piyasasinda-2027-icin-lisans-bedellerini-belirledi/4172153",
-      "tarih": "2026-12-27T06:13:02.000Z",
-      "kaynak": "AA"
-    },
-    {
-      "baslik": "EPDK açıkladı: Elektrik piyasasında 2027 lisans bedelleri belli oldu",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik piyasasında 2027 yılında uygulanacak ön lisans, lisans alma, yenileme ve yıllık lisans bedellerini belirledi. Resmî Gazete'de yayımlanan karara göre üretim lisansı bed...",
-      "link": "https://www.birgun.net/haber/epdk-acikladi-elektrik-piyasasinda-2027-lisans-bedelleri-belli-oldu-754266",
-      "tarih": "2026-12-27T06:07:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Uygulama 1 Ocak'ta başlıyor: Evde elektrikli aracını şarj edecekler yandı",
       "ozet": "EPDK'nın konut aboneleri için yıllık elektrik tüketim destek sınırını 4 bin kWh'den 3 bin kWh'ye indirme kararı 1 Ocak 2...",
       "link": "https://www.sozcu.com.tr/uygulama-1-ocak-ta-basliyor-evde-elektrikli-aracini-sarj-edecekler-yandi-p393955",
@@ -235,13 +243,6 @@
       "link": "https://www.yenisafak.com/ekonomi/ikinci-el-icin-yeni-rota-olustu-araba-alacaklarin-tercihi-degisti-4885993",
       "tarih": "2026-12-26T06:17:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrolde 2027 tahminleri",
-      "ozet": "Brent petrolde dikkatler 2027'de jeopolitik gelişmelerde olacak. İşte yılın son bölümünde kurumların 2027 yılına ilişkin Brent petrol tahminleri...",
-      "link": "https://www.bloomberght.com/brent-petrolde-2027-tahminleri-3798958",
-      "tarih": "2026-12-25T12:29:02.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
