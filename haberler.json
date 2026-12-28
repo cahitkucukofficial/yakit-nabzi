@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-28T18:25:14.948Z",
+  "guncelleme": "2026-12-28T19:20:48.934Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "TRTHABER",
     "BIRGUN",
@@ -25,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?",
+      "ozet": "ABD'nin Küba'ya yönelik askeri saldırısı, yılın son işlem haftasında küresel piyasalarda risk algısını artırdı. Petrol fiyatları ilk yükselişini geri verirken altın, gümüş ve kripto paralarda satış baskısı derinleşti....",
+      "link": "https://www.ekonomim.com/ekonomi/abd-kubayi-vurdu-piyasalar-yon-degistirdi-hangi-yatirim-araci-nasil-etkilendi-haberi-940311",
+      "tarih": "2026-12-28T19:09:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "2027'de altın yeniden parlayacak mı?",
       "ozet": "Rekor seviyesinden yüzde 38 gerileyen altın, 2027'de kayıplarını telafi edebilir. Petrol fiyatları, doların seyri ve merkez bankalarının alımları, 5 bin dolara giden yolda belirleyici olacak.",
