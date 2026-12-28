@@ -281,7 +281,7 @@ const DESTEK_EPOSTA = "destek@hudhudapps.com";
 //   Android: "https://play.google.com/store/apps/details?id=PAKET_KIMLIGI"
 const STORE_URL_IOS = "";
 const STORE_URL_ANDROID = "";
-const GIZLILIK_URL = "https://www.hudhudapps.com/#gizlilik";
+const GIZLILIK_URL = "https://www.hudhudapps.com/yakit-nabzi-gizlilik.html?lang=" + t("tr", "en");
 
 function normalizeFuel(f) {
   const veriVar = typeof f.today === "number" && typeof f.yesterday === "number";
