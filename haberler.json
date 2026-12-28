@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2026-12-28T19:20:48.934Z",
+  "guncelleme": "2026-12-28T20:15:59.810Z",
   "kaynaklar": [
     "EKONOMIM",
+    "DUNYA",
     "HABER7",
     "TRTHABER",
     "BIRGUN",
@@ -26,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD Enerji Bakanı açıkladı: Küba çevresindeki sular neden kritik?",
+      "ozet": "ABD Enerji Bakanı Chris Wright, Küba çevresindeki suların ülkenin enerji güvenliği açısından kritik öneme sahip olduğunu belirterek, ABD'nin petrol, LPG ve LNG ihracatının büyük bölümünün bu güzergâhtan geçtiğini söyl...",
+      "link": "https://www.ekonomim.com/dunya/abd-enerji-bakani-acikladi-kuba-cevresindeki-sular-neden-kritik-haberi-940315",
+      "tarih": "2026-12-28T19:50:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "ABD Enerji Bakanı Wright'tan Küba mesajı: Enerji güvenliği için kritik konumda",
+      "ozet": "ABD Enerji Bakanı Chris Wright, Küba'yı çevreleyen deniz yollarının petrol, LPG ve LNG ihracatı açısından stratejik öneme sahip olduğunu belirterek, bu güzergahların ABD'nin enerji güvenliğinde önemli rol oynadığını b...",
+      "link": "https://www.dunya.com/dunya/abd-enerji-bakani-wrighttan-kuba-mesaji-enerji-guvenligi-icin-kritik-konumda-haberi-852481",
+      "tarih": "2026-12-28T19:40:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?",
       "ozet": "ABD'nin Küba'ya yönelik askeri saldırısı, yılın son işlem haftasında küresel piyasalarda risk algısını artırdı. Petrol fiyatları ilk yükselişini geri verirken altın, gümüş ve kripto paralarda satış baskısı derinleşti....",
