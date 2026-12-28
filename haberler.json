@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-28T05:32:00.533Z",
+  "guncelleme": "2026-12-28T06:27:04.644Z",
   "kaynaklar": [
+    "BIRGUN",
     "EKONOMIM",
     "BLOOMBERGHT",
     "DUNYA",
@@ -10,7 +11,6 @@
     "HABER7",
     "SABAH",
     "CUMHURIYET",
-    "BIRGUN",
     "TAKVIM",
     "YENISAFAK"
   ],
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz’de gerilim petrol fiyatlarını yükseltti: Brent 91 dolar seviyesinde",
+      "ozet": "Basra Körfezi’nde tanker saldırılarının sürmesi ve Orta Doğu’da gerilimin tırmanması petrol fiyatlarını yeniden yukarı taşıdı. Brent petrol varil başına 91 dolar civarında işlem görürken İran, Hürmüz Boğazı’ndaki sald...",
+      "link": "https://www.birgun.net/haber/hurmuzde-gerilim-petrol-fiyatlarini-yukseltti-brent-91-dolar-seviyesinde-754410",
+      "tarih": "2026-12-28T05:49:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "ABD-İran temasları petrolde arz endişelerini hafifletti",
       "ozet": "ABD'nin İran ile doğrudan müzakerelere başlama yönündeki adımı, Ortadoğu'daki tansiyonun düşebileceği ve petrol arzında yaşanan sorunların azalabileceği beklentilerini artırdı. Noel tatili nedeniyle işlem hacminin düş...",
@@ -82,13 +89,6 @@
       "link": "https://www.ekonomim.com/sektorler/enerji/2027-petrolde-soguma-yili-olacak-haberi-940131",
       "tarih": "2026-12-27T21:00:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Bitcoin'de kritik eşik aşıldı: Yeniden 50 bin doların üzerine çıktı",
-      "ozet": "Petrol fiyatlarındaki gerileme, teknoloji hisselerinde yaşanan toparlanma ve kripto varlıkların kuantum bilgisayarlar karşısındaki güvenliğine ilişkin endişelerin hafiflemesi Bitcoin'e alım getirdi. İki buçuk hafta so...",
-      "link": "https://www.dunya.com/ekonomi/bitcoinde-kritik-esik-asildi-yeniden-50-bin-dolarin-uzerine-cikti-haberi-852376",
-      "tarih": "2026-12-27T20:42:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Bitcoin yeniden 50 bin doların üzerine çıktı",
@@ -231,13 +231,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Petrol fiyatları Hürmüz gerilimine rağmen yatay",
-      "ozet": "Hürmüz Boğazı'ndaki saldırıların hız kesmemesine rağmen petrol fiyatları yatay seyrini sürdürdü.",
-      "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
-      "tarih": "2026-12-25T06:56:12.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
@@ -306,6 +299,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
       "tarih": "2026-12-20T11:04:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
+      "tarih": "2026-12-19T13:28:32.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
