@@ -1,12 +1,13 @@
 {
-  "guncelleme": "2026-12-28T10:08:18.678Z",
+  "guncelleme": "2026-12-28T11:03:29.178Z",
   "kaynaklar": [
+    "AKSAM",
+    "TRTHABER",
+    "DUNYA",
     "EKONOMIM",
     "HABER7",
     "BIRGUN",
-    "DUNYA",
     "SOZCU",
-    "TRTHABER",
     "YENISAFAK",
     "BLOOMBERGHT",
     "HABERTURK",
@@ -27,6 +28,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Hürmüz yakınlarında 2 petrol tankeri patladı",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısında ve Umman'a ait Hasab kentinin kuzeyinde petrol transferi yapan iki petrol tankerinin deniz mayınına çarparak patladığını açıkladı.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-yakinlarinda-2-petrol-tankeri-patladi/haber-1725966",
+      "tarih": "2026-12-28T10:41:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının batısında ve Ummana ait Hasab kentinin kuzeyinde petrol transferi yapan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968134.html",
+      "tarih": "2026-12-28T10:41:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "ABD'nin Küba'ya saldırısı piyasaları hareketlendirdi: Petrol yükseldi, Bitcoin ve altın geriledi",
+      "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik saldırı açıklamasının ardından küresel piyasalarda hareketlilik yaşandı. Petrol fiyatları yaklaşık yüzde 1 yükselirken Bitcoin ve altın değer kaybetti. Küba'nın küresel petr...",
+      "link": "https://www.dunya.com/ekonomi/abdnin-kubaya-saldirisi-piyasalari-hareketlendirdi-petrol-yukseldi-bitcoin-ve-altin-geriledi-haberi-852431",
+      "tarih": "2026-12-28T10:22:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Küba gerilimi piyasaları sarstı: ABD vadelileri düşüşte, petrolde yukarı yönlü hareket",
       "ozet": "ABD Başkanı Donald Trump’ın Küba’ya askeri bir saldırı düzenlendiğini duyurması, haftanın ilk gününde küresel piyasalarda risk algısını aniden yukarı çekti. Jeopolitik tansiyonun tırmanmasıyla birlikte yatırımcılar gü...",
@@ -63,13 +85,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Petrol haftaya yükselişle başladı: Gözler ABD-İran hattında",
-      "ozet": "Brent petrolün varil fiyatı, haftanın ilk işlem gününde yüzde 0,08 artışla 90,88 dolara yükseldi. ABD ile İran arasında doğrudan müzakere ihtimali ve küresel arz fazlası beklentisi fiyatları baskılarken, Orta Doğu’dak...",
-      "link": "https://www.dunya.com/enerji/petrol-haftaya-yukselisle-basladi-gozler-abd-iran-hattinda-haberi-852406",
-      "tarih": "2026-12-28T07:15:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Brent petrolün varili 90,88 dolara yükseldi",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,88 dolar seviyesinde bulunuyor.",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-90-88-dolara-yukseldi-p394261",
@@ -96,20 +111,6 @@
       "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9088-dolardan-islem-goruyor-968086.html",
       "tarih": "2026-12-28T06:38:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Brent petrolün varili 90,88 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,88 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688539-brent-petrolun-varili-9088-dolardan-islem-goruyor",
-      "tarih": "2026-12-28T06:35:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Benzin ve motorinde 90 TL alarmı! 4 büyük şehirde güncel fiyatlar belli oldu",
-      "ozet": "Orta Doğu’daki arz endişeleri ve Hürmüz Boğazı saldırılarıyla varili 91 dolara yaklaşan petrol, 28 Aralık 2026’da motorini Ankara’da 90,30 TL’ye, İzmir’de 90,60 TL’ye taşıdı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688537-benzin-ve-motorinde-90-tl-alarmi-4-buyuk-sehirde-guncel-fiyatlar-belli-oldu",
-      "tarih": "2026-12-28T06:33:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrolde 2021’den bu yana bir ilk: Brent 88 doları gördü",
