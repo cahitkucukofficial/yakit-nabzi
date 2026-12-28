@@ -1,9 +1,8 @@
 {
-  "guncelleme": "2026-12-28T16:34:45.290Z",
+  "guncelleme": "2026-12-28T17:29:59.680Z",
   "kaynaklar": [
     "HABER7",
     "TRTHABER",
-    "DUNYA",
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
@@ -27,6 +26,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "2027'de altın yeniden parlayacak mı?",
+      "ozet": "Rekor seviyesinden yüzde 38 gerileyen altın, 2027'de kayıplarını telafi edebilir. Petrol fiyatları, doların seyri ve merkez bankalarının alımları, 5 bin dolara giden yolda belirleyici olacak.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688726-2027de-altin-yeniden-parlayacak-mi",
+      "tarih": "2026-12-28T16:50:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Hürmüz'de sıcak saatler:  2 petrol tankerinde patlama!",
       "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın batısı ile Umman'ın Hasab kenti kuzeyinde ABD hava desteğiyle izinsiz güzergahı kullanan biri 2 milyon varillik süper tanker 2 petrol tankerinin mayına çarparak patladığını d...",
       "link": "https://www.haber7.com/dunya/haber/3688706-hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama",
@@ -46,13 +52,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-968134.html",
       "tarih": "2026-12-28T10:41:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "ABD'nin Küba'ya saldırısı piyasaları hareketlendirdi: Petrol yükseldi, Bitcoin ve altın geriledi",
-      "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik saldırı açıklamasının ardından küresel piyasalarda hareketlilik yaşandı. Petrol fiyatları yaklaşık yüzde 1 yükselirken Bitcoin ve altın değer kaybetti. Küba'nın küresel petr...",
-      "link": "https://www.dunya.com/ekonomi/abdnin-kubaya-saldirisi-piyasalari-hareketlendirdi-petrol-yukseldi-bitcoin-ve-altin-geriledi-haberi-852431",
-      "tarih": "2026-12-28T10:22:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Muğla’da bir yılda 197 proje için ÇED duyurusu: 18 maden projesinde süreç başladı, 16’sı iptal edildi",
