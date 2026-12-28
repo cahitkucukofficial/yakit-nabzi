@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-28T20:15:59.810Z",
+  "guncelleme": "2026-12-28T21:15:08.788Z",
   "kaynaklar": [
+    "HABER7",
     "EKONOMIM",
     "DUNYA",
-    "HABER7",
     "TRTHABER",
     "BIRGUN",
     "SOZCU",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD Küba'yı vurdu, altın ve kriptoda düşüş derinleşti",
+      "ozet": "Yılın son işlem haftasında ABD'nin Küba'ya yönelik saldırısı küresel piyasalarda risk algısını yükseltti. Petrol fiyatları ilk yükseliş kazancını geri verirken altın, gümüş ve kripto paralarda satış baskısı arttı. Dol...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688755-abd-kubayi-vurdu-altin-ve-kriptoda-dusus-derinlesti",
+      "tarih": "2026-12-28T21:01:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "ABD Enerji Bakanı açıkladı: Küba çevresindeki sular neden kritik?",
       "ozet": "ABD Enerji Bakanı Chris Wright, Küba çevresindeki suların ülkenin enerji güvenliği açısından kritik öneme sahip olduğunu belirterek, ABD'nin petrol, LPG ve LNG ihracatının büyük bölümünün bu güzergâhtan geçtiğini söyl...",
