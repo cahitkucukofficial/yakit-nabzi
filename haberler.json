@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-28T03:41:27.867Z",
+  "guncelleme": "2026-12-28T04:36:45.763Z",
   "kaynaklar": [
-    "EKONOMIM",
     "DUNYA",
+    "EKONOMIM",
     "AA",
     "HABER7",
+    "SABAH",
     "CUMHURIYET",
     "BIRGUN",
     "HABERTURK",
@@ -26,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (28 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 28 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-28-aralik-2026-haberi-852384",
+      "tarih": "2026-12-28T04:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "2027 petrolde 'soğuma yılı' olacak",
       "ozet": "Bu yıl petrol fiyatları yüzde 50 artış gösterdi. Ancak Ortadoğu'dan yapılan ihracatın normalleşmesi ve küresel arz fazlasının büyümesiyle Brent petrolde 2027 için 71-88 dolar aralığında tahminler öne çıkıyor. Ancak je...",
@@ -53,6 +61,13 @@
       "link": "https://www.haber7.com/ekonomi/haber/3688498-cinden-yeni-suv-hamlesi-251-beygirlik-model-825-bin-tlye-satisa-cikti",
       "tarih": "2026-12-27T20:21:00.000Z",
       "kaynak": "HABER7"
+    },
+    {
+      "baslik": "2027’ye ne taşıyoruz?",
+      "ozet": "2026 yılının son haftasına giriyoruz. Geride bıraktığımız yılın bilançosunu çıkaracağımız, 2027'ye ilişkin beklentileri daha çok konuşacağımız bir hafta olacak. Büyüme, enflasyon, faiz, petrol ve altın...Devamı için t...",
+      "link": "https://www.sabah.com.tr/yazarlar/ozlemdoganer/2026/12/28/2027ye-ne-tasiyoruz",
+      "tarih": "2026-12-27T17:19:05.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
