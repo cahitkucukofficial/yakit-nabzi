@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-28T12:54:08.792Z",
+  "guncelleme": "2026-12-28T13:49:07.179Z",
   "kaynaklar": [
+    "HABER7",
     "TRTHABER",
     "DUNYA",
-    "HABER7",
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Küba krizi petrol piyasasını alarma geçirdi! Brent petrolde 90 dolar eşiği aşıldı",
+      "ozet": "Venezuela ve İran’ın ardından Küba’yı hedef alan ABD adımı sonrası TSİ 10.28’de Brent 90,59, ABD ham petrolü 80,97 dolardan işlem gördü; Nasdaq vadelileri yüzde 0,6, S&P 500 yüzde 0,4 düştü.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688679-kuba-krizi-petrol-piyasasini-alarma-gecirdi-brent-petrolde-90-dolar-esigi-asildi",
+      "tarih": "2026-12-28T13:20:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının batısında ve Ummana ait Hasab kentinin kuzeyinde petrol transferi yapan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
