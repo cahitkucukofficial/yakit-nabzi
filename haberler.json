@@ -1,7 +1,6 @@
 {
-  "guncelleme": "2026-12-28T11:03:29.178Z",
+  "guncelleme": "2026-12-28T11:58:43.559Z",
   "kaynaklar": [
-    "AKSAM",
     "TRTHABER",
     "DUNYA",
     "EKONOMIM",
@@ -28,13 +27,6 @@
   },
   "gundem": {},
   "haberler": [
-    {
-      "baslik": "Hürmüz yakınlarında 2 petrol tankeri patladı",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın batısında ve Umman'a ait Hasab kentinin kuzeyinde petrol transferi yapan iki petrol tankerinin deniz mayınına çarparak patladığını açıkladı.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-yakinlarinda-2-petrol-tankeri-patladi/haber-1725966",
-      "tarih": "2026-12-28T10:41:00.000Z",
-      "kaynak": "AKSAM"
-    },
     {
       "baslik": "İran: Hürmüz Boğazında mayına çarpan 2 petrol tankerinde patlama meydana geldi",
       "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazının batısında ve Ummana ait Hasab kentinin kuzeyinde petrol transferi yapan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
@@ -71,13 +63,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Küresel piyasalarda bu kez Küba endişesi başladı!",
-      "ozet": "ABD'nin Küba'ya yönelik askeri hamlesi, petrol fiyatlarındaki yükseliş ve küresel piyasalardaki satış baskısına yeni bir belirsizlik ekledi. Yatırımcıların odağı Karayipler'e çevrildi.",
-      "link": "https://www.ekonomim.com/ekonomi/kuresel-piyasalarda-bu-kez-kuba-endisesi-basladi-haberi-940216",
-      "tarih": "2026-12-28T08:36:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Muğla’da bir yılda 197 proje için ÇED duyurusu: 18 maden projesinde süreç başladı, 16’sı iptal edildi",
       "ozet": "Muğla’da 2026 yılı boyunca 197 proje için ÇED duyurusu yayımlandı. Maden ve petrol-doğal gaz kategorilerinde 53 projenin kaydedildiği kentte, 18 maden projesi için süreç başlatılırken 16 proje iptal edildi veya iade e...",
       "link": "https://www.birgun.net/haber/muglada-bir-yilda-197-proje-icin-ced-duyurusu-18-maden-projesinde-surec-basladi-16si-iptal-edildi-754444",
@@ -92,25 +77,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "İran: Hürmüz Boğazı'nda mayına çarpan 3 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda mayına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-mayina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968088.html",
-      "tarih": "2026-12-28T06:47:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Akaryakıtta kritik eşik geçildi: İşte 28 Aralık 2026 güncel benzin motorin ve LPG Fiyatları",
       "ozet": "Hürmüz Boğazı’ndaki saldırılar ve küresel arz endişeleriyle 91 dolar bandına yerleşen petrol, yurt içinde pompa fiyatlarını yukarı taşıdı. 28 Aralık 2026 itibarıyla motorinin litresi Ankara ve İzmir’de 90 TL’yi geçti.",
       "link": "https://www.yenisafak.com/ekonomi/akaryakitta-kritik-esik-gecildi-28-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-4886583",
       "tarih": "2026-12-28T06:45:59.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrolün varili 90,88 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,88 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-9088-dolardan-islem-goruyor-968086.html",
-      "tarih": "2026-12-28T06:38:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Petrolde 2021’den bu yana bir ilk: Brent 88 doları gördü",
@@ -167,13 +138,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
       "tarih": "2026-12-27T07:58:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "BOTAŞ'ın 2027 doğalgaz iletim bedelleri belirlendi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), Boru Hatları ile Petrol Taşıma AŞ'nin (BOTAŞ) 2027'de uygulayacağı doğal gaz iletim bedellerinin üst sınırlarını belirledi. EPDK'nın konuya ilişkin Kurul kararı, Resmi Gazete'd...",
-      "link": "https://www.haberturk.com/ekonomi/botas-in-2027-dogalgaz-iletim-bedelleri-belirlendi-3938120",
-      "tarih": "2026-12-27T06:48:35.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "EPDK'nin 2027 yılı petrol ve LPG piyasası lisans bedelleri belli oldu",
