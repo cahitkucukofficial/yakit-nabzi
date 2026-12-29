@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-29T05:32:13.501Z",
+  "guncelleme": "2026-12-29T06:27:25.150Z",
   "kaynaklar": [
-    "EKONOMIM",
-    "SOZCU",
-    "DUNYA",
     "HABER7",
+    "EKONOMIM",
+    "DUNYA",
+    "SOZCU",
     "BIRGUN",
     "YENISAFAK",
     "BLOOMBERGHT",
@@ -27,11 +27,39 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Akaryakıtta yılın son haftası! 29 Aralık benzin, motorin ve LPG fiyatları belli oldu",
+      "ozet": "Yılın son haftasına girerken akaryakıtta yeni zam ya da indirim beklenmezken, son artışın görüldüğü benzinin ardından 29 Aralık 2026 tarifelerinde İstanbul’da motorin 89.00-89.20 TL, Ankara’da 90.30 TL, İzmir’de 90.50...",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688785-akaryakitta-yilin-son-haftasi-29-aralik-benzin-motorin-ve-lpg-fiyatlari-belli-oldu",
+      "tarih": "2026-12-29T06:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Küresel piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
+      "ozet": "ABD'nin Küba'ya yönelik askeri saldırısı ve küresel çapta artan jeopolitik gerilimler piyasalarda risk iştahını baskılarken, Wall Street düşüşle kapanırken Asya borsaları olası misilleme endişelerinin azalmasıyla pozi...",
+      "link": "https://www.ekonomim.com/finans/haberler/borsa/kuresel-piyasalar-jeopolitik-ve-ticari-gerilimlerle-karisik-seyrediyor-haberi-940375",
+      "tarih": "2026-12-29T06:16:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Trump yeni cephe açtı, piyasaların dengesi değişti! Altın ve petrol yükselişte",
+      "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik saldırı düzenlendiğini duyurması ve yeni saldırıların olabileceğini söylemesi küresel piyasalarda risk iştahını azalttı. Çip ihracatına ilişkin kısıtlamalar da ABD-Çin ticar...",
+      "link": "https://www.dunya.com/ekonomi/trump-yeni-cephe-acti-piyasalarin-dengesi-degisti-altin-ve-petrol-yukseliste-haberi-852501",
+      "tarih": "2026-12-29T06:04:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Petrol fiyatlarında Hürmüz etkisi: 2021'den bu yana en güçlü yıllık yükselişine hazırlanıyor",
       "ozet": "Petrol fiyatları, Hürmüz Boğazı çevresinde gemilere yönelik saldırıların sürmesi ve ABD-İran arasındaki müzakerelerde ilerleme sağlanamaması nedeniyle yeniden yükselişe geçti. Küresel petrol arzına ilişkin endişeler B...",
       "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361",
       "tarih": "2026-12-29T05:21:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrol arzındaki kesinti ambargo yıllarını aştı, 2027 beklentisi belli oldu",
+      "ozet": "BBVA Research, 2026’daki petrol arzı kesintisinin 1970’ler ve 1980’lerdeki ambargoları aştığını, stratejik rezervlerin kullanıma açılması ve üretimin artırılması gibi adımların fiyatlardaki yükselişi sınırladığını bel...",
+      "link": "https://www.dunya.com/enerji/petrol-arzindaki-kesinti-ambargo-yillarini-asti-2027-beklentisi-belli-oldu-haberi-852498",
+      "tarih": "2026-12-29T05:13:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "ABD ve Küba gerildi: Altın gümüş ve petrol nasıl etkilendi?",
@@ -48,9 +76,9 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "baslik": "Tarih verildi: Akaryakıta önce indirim, sonra zam! İşte 29 Aralık 2026 güncel akaryakıt fiyatları",
       "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-29-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940353",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/tarih-verildi-akaryakita-once-indirim-sonra-zam-iste-29-aralik-2026-guncel-akaryakit-fiyatlari-galeri-940353",
       "tarih": "2026-12-29T04:40:00.000Z",
       "kaynak": "EKONOMIM"
     },
@@ -69,13 +97,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "ABD Enerji Bakanı Wright'tan Küba mesajı: Enerji güvenliği için kritik konumda",
-      "ozet": "ABD Enerji Bakanı Chris Wright, Küba'yı çevreleyen deniz yollarının petrol, LPG ve LNG ihracatı açısından stratejik öneme sahip olduğunu belirterek, bu güzergahların ABD'nin enerji güvenliğinde önemli rol oynadığını b...",
-      "link": "https://www.dunya.com/dunya/abd-enerji-bakani-wrighttan-kuba-mesaji-enerji-guvenligi-icin-kritik-konumda-haberi-852481",
-      "tarih": "2026-12-28T19:40:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "2027'de altın yeniden parlayacak mı?",
       "ozet": "Rekor seviyesinden yüzde 38 gerileyen altın, 2027'de kayıplarını telafi edebilir. Petrol fiyatları, doların seyri ve merkez bankalarının alımları, 5 bin dolara giden yolda belirleyici olacak.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688726-2027de-altin-yeniden-parlayacak-mi",
@@ -87,13 +108,6 @@
       "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın batısı ile Umman'ın Hasab kenti kuzeyinde ABD hava desteğiyle izinsiz güzergahı kullanan biri 2 milyon varillik süper tanker 2 petrol tankerinin mayına çarparak patladığını d...",
       "link": "https://www.haber7.com/dunya/haber/3688706-hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama",
       "tarih": "2026-12-28T14:35:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Küba krizi petrol piyasasını alarma geçirdi! Brent petrolde 90 dolar eşiği aşıldı",
-      "ozet": "Venezuela ve İran’ın ardından Küba’yı hedef alan ABD adımı sonrası TSİ 10.28’de Brent 90,59, ABD ham petrolü 80,97 dolardan işlem gördü; Nasdaq vadelileri yüzde 0,6, S&P 500 yüzde 0,4 düştü.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688679-kuba-krizi-petrol-piyasasini-alarma-gecirdi-brent-petrolde-90-dolar-esigi-asildi",
-      "tarih": "2026-12-28T13:20:00.000Z",
       "kaynak": "HABER7"
     },
     {
