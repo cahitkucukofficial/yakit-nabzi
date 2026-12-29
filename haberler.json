@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-29T14:44:40.998Z",
+  "guncelleme": "2026-12-29T15:40:03.562Z",
   "kaynaklar": [
-    "AA",
+    "HABER7",
     "BLOOMBERGHT",
+    "DUNYA",
+    "AA",
     "CUMHURIYET",
     "TRTHABER",
-    "HABER7",
-    "DUNYA",
     "SOZCU",
     "SABAH",
-    "STAR",
     "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
@@ -28,6 +27,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Rusya'nın petrol gelirleri hedefin tam 1 trilyon altında kalacak!",
+      "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688994-rusyanin-petrol-gelirleri-hedefin-tam-1-trilyon-altinda-kalacak",
+      "tarih": "2026-12-29T15:17:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "İran, enerji sektörünü fonlarla finanse etmeye hazırlanıyor",
+      "ozet": "İran, deniz ablukası nedeniyle gerileyen petrol gelirlerine karşı enerji projelerini vatandaşların yatırımlarıyla finanse etmeye hazırlanıyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı fonlara 100 dolardan...",
+      "link": "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170",
+      "tarih": "2026-12-29T15:14:52.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
+      "ozet": "Rusya'nın petrol ve doğal gaz gelirlerinde 2026 yılı bütçe hedefi tutmadı. Maliye Bakanı Anton Siluanov, enerji gelirlerinin öngörülen seviyenin 1 trilyon ruble altında kalacağını açıklarken, petrol ve doğal gaz dışı ...",
+      "link": "https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561",
+      "tarih": "2026-12-29T14:32:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
       "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
@@ -78,20 +98,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Türkiye'de elektrikli araç sayısı yarım milyonu aştı: 2027 için ilk tahmin geldi",
-      "ozet": "EPDK Başkanı Mustafa Yılmaz, Türkiye'de elektrikli araç sayısının kasım ayında yıllık yüzde 48 artışla 520 bin 918'e ulaştığını açıkladı. Şarj istasyonlarındaki elektrik tüketimi ise yüzde 79,6 arttı. Yılmaz, 2027'nin...",
-      "link": "https://www.dunya.com/sektorler/otomotiv/turkiyede-elektrikli-arac-sayisi-yarim-milyonu-asti-2027-icin-ilk-tahmin-geldi-haberi-852538",
-      "tarih": "2026-12-29T10:51:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "İşten çıkarılınca çay şirketi kurdu: Eski maaşına ulaşması 7 yıl sürdü",
-      "ozet": "Avustralya'da petrol sektöründe mühendis olarak çalışırken işten çıkarılan Mona Webb, annesinin hazırladığı bitkisel çaylardan ilham alarak kendi markasını kurdu. İlk iki yılında kâr edemeyen girişimci, yedinci yılınd...",
-      "link": "https://www.dunya.com/ekonomi/isten-cikarilinca-cay-sirketi-kurdu-eski-maasina-ulasmasi-7-yil-surdu-haberi-852537",
-      "tarih": "2026-12-29T10:47:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Benzin ve motorinde yeni ÖTV planı",
       "ozet": "Hazine ve Maliye Bakanlığı tarafından ocak ayı başında son 6 aylık yurt içi üretici fiyat endeksi artışı oranında otomat...",
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
@@ -99,25 +105,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "İran, petrol ihracatını artırmak için büyükelçiliklerini devreye sokacak",
-      "ozet": "İran Dışişleri Bakanı Abbas Arakçi, petrol ihracatının artırılması ve enerji sektörünün ihtiyaçlarının karşılanması için yurt dışındaki büyükelçiliklerin devreye gireceğini söyledi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-petrol-ihracatini-artirmak-icin-buyukelciliklerini-devreye-sokacak-968268.html",
-      "tarih": "2026-12-29T09:46:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
       "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
       "tarih": "2026-12-29T09:34:07.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Yollarda yarım milyondan fazla elektrikli araç! Şarj noktası sayısı 50 bin 694 oldu",
-      "ozet": "EPDK Başkanı Mustafa Yılmaz, kasım ayında Türkiye'de elektrikli araç sayısının 520 bin 918'e ulaştığını açıkladı. Elektrikli araçlara hizmet veren şarj noktalarının sayısı ise 50 bin 694 olarak kayıtlara geçti.",
-      "link": "https://www.star.com.tr/ekonomi/yollarda-yarim-milyondan-fazla-elektrikli-arac-sarj-noktasi-sayisi-50-bin-694-oldu-haber-2063058/",
-      "tarih": "2026-12-29T07:56:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
