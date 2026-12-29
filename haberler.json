@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2026-12-29T10:08:20.567Z",
+  "guncelleme": "2026-12-29T11:03:32.214Z",
   "kaynaklar": [
+    "HABER7",
+    "DUNYA",
+    "SOZCU",
     "TRTHABER",
     "EKONOMIM",
     "SABAH",
-    "HABER7",
     "STAR",
-    "DUNYA",
     "BIRGUN",
     "CUMHURIYET",
     "HABERTURK",
-    "SOZCU",
     "BLOOMBERGHT",
     "YENISAFAK",
     "TAKVIM"
@@ -28,6 +28,34 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran'dan Umman Denizi açıklaması: 2 yabancı tekneye el koyduk!",
+      "ozet": "İran Sınır Muhafızları, Umman Denizi'nde Çabahar açıklarında 60 bin litre kaçak motorin taşıyan 2 yabancı tekneye el koydu, 39 kişiyi gözaltına aldı. Tekne ve mürettebatın uyruğu açıklanmadı.",
+      "link": "https://www.haber7.com/dunya/haber/3688902-irandan-umman-denizi-aciklamasi-2-yabanci-tekneye-el-koyduk",
+      "tarih": "2026-12-29T10:53:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Türkiye'de elektrikli araç sayısı yarım milyonu aştı: 2027 için ilk tahmin geldi",
+      "ozet": "EPDK Başkanı Mustafa Yılmaz, Türkiye'de elektrikli araç sayısının kasım ayında yıllık yüzde 48 artışla 520 bin 918'e ulaştığını açıkladı. Şarj istasyonlarındaki elektrik tüketimi ise yüzde 79,6 arttı. Yılmaz, 2027'nin...",
+      "link": "https://www.dunya.com/sektorler/otomotiv/turkiyede-elektrikli-arac-sayisi-yarim-milyonu-asti-2027-icin-ilk-tahmin-geldi-haberi-852538",
+      "tarih": "2026-12-29T10:51:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İşten çıkarılınca çay şirketi kurdu: Eski maaşına ulaşması 7 yıl sürdü",
+      "ozet": "Avustralya'da petrol sektöründe mühendis olarak çalışırken işten çıkarılan Mona Webb, annesinin hazırladığı bitkisel çaylardan ilham alarak kendi markasını kurdu. İlk iki yılında kâr edemeyen girişimci, yedinci yılınd...",
+      "link": "https://www.dunya.com/ekonomi/isten-cikarilinca-cay-sirketi-kurdu-eski-maasina-ulasmasi-7-yil-surdu-haberi-852537",
+      "tarih": "2026-12-29T10:47:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Benzin ve motorinde yeni ÖTV planı",
+      "ozet": "Hazine ve Maliye Bakanlığı tarafından ocak ayı başında son 6 aylık yurt içi üretici fiyat endeksi artışı oranında otomat...",
+      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
+      "tarih": "2026-12-29T10:29:15.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "İran, petrol ihracatını artırmak için büyükelçiliklerini devreye sokacak",
       "ozet": "İran Dışişleri Bakanı Abbas Arakçi, petrol ihracatının artırılması ve enerji sektörünün ihtiyaçlarının karşılanması için yurt dışındaki büyükelçiliklerin devreye gireceğini söyledi.",
@@ -83,20 +111,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html",
       "tarih": "2026-12-29T07:54:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Brent petrolde 2027 hesabı arz fazlasına takıldı",
-      "ozet": "Uluslararası finans kuruluşlarının 2027 yılına ilişkin Brent petrol projeksiyonları, fiyat oluşumunda arz-talep dengesinin belirleyici olmaya devam edeceğine işaret ediyor. Goldman Sachs ve Barclays yıllık ortalamayı ...",
-      "link": "https://www.ekonomim.com/ekonomi/brent-petrolde-2027-hesabi-arz-fazlasina-takildi-haberi-940421",
-      "tarih": "2026-12-29T07:47:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı",
-      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırıların sürmesi ve ABD-İran müzakerelerindeki çıkmaz petrol fiyatlarını yeniden yükselişe geçirdi. 91 doları aşan Brent petrol, yılbaşından bu yana yüzde 48,58 değer kazanarak...",
-      "link": "https://www.dunya.com/finans/emtia/petrolde-yuzde-48i-asan-yukselis-analistlerden-yeni-fiyat-sicramasi-uyarisi-haberi-852510",
-      "tarih": "2026-12-29T07:35:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
@@ -197,13 +211,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Bitcoin 50 bin doların üzerini test etti",
-      "ozet": "Bitcoin, Noel haftasında hızlanan alımlarla 50 bin 250 dolara kadar yükselerek yaklaşık iki haftanın en yüksek seviyesini gördü. Ancak bu seviyenin üzerinde kalıcılık sağlayamayan kripto para, yeniden 48 bin dolar ban...",
-      "link": "https://www.haberturk.com/ekonomi/bitcoin-50-bin-dolarin-uzerini-test-etti-3938277",
-      "tarih": "2026-12-28T04:59:17.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
       "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
@@ -300,13 +307,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
       "tarih": "2026-12-21T09:56:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
-      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
-      "tarih": "2026-12-19T13:28:32.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
