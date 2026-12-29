@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-29T09:27:13.583Z",
+  "guncelleme": "2026-12-29T10:08:20.567Z",
   "kaynaklar": [
+    "TRTHABER",
     "EKONOMIM",
+    "SABAH",
     "HABER7",
     "STAR",
-    "TRTHABER",
     "DUNYA",
     "BIRGUN",
     "CUMHURIYET",
@@ -27,6 +28,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran, petrol ihracatını artırmak için büyükelçiliklerini devreye sokacak",
+      "ozet": "İran Dışişleri Bakanı Abbas Arakçi, petrol ihracatının artırılması ve enerji sektörünün ihtiyaçlarının karşılanması için yurt dışındaki büyükelçiliklerin devreye gireceğini söyledi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-petrol-ihracatini-artirmak-icin-buyukelciliklerini-devreye-sokacak-968268.html",
+      "tarih": "2026-12-29T09:46:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "İran savaşı İngiltere'de yakıt maliyetlerini 13 milyar sterlin artırdı",
+      "ozet": "İran savaşı, İngiltere'de sürücülerin yakıt maliyetlerini ağırlaştırdı. RAC Foundation tarafından yapılan analize göre, savaşın başlamasından bu yana İngiltere'deki sürücüler benzin ve dizel için toplam 13 milyar ster...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/iran-savasi-ingilterede-yakit-maliyetlerini-13-milyar-sterlin-artirdi-haberi-940455",
+      "tarih": "2026-12-29T09:37:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
+      "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
+      "tarih": "2026-12-29T09:34:07.000Z",
+      "kaynak": "SABAH"
+    },
     {
       "baslik": "ABD'nin saldırdığı Küba hangi yer altı kaynaklarına sahip? İşte öne çıkan 4 maden",
       "ozet": "ABD ile Küba arasında yaşanan gerilimin ardından ülkenin yer altı kaynakları ve madencilik potansiyeli yeniden gündeme geldi. Nikel, kobalt, çinko ve kurşun başta olmak üzere zengin maden yataklarına sahip Küba'nın ma...",
@@ -112,13 +134,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "İran: Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html",
-      "tarih": "2026-12-29T06:56:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Petrol fiyatlarında yükseliş",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,89 dolar seviyesinde bulunuyor",
       "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-yukselis-3938562",
@@ -145,20 +160,6 @@
       "link": "https://www.bloomberght.com/petrol-diplomasinin-cikmaza-girmesiyle-yukseldi-3799108",
       "tarih": "2026-12-29T06:20:59.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Akaryakıtta yılın son haftası! 29 Aralık benzin, motorin ve LPG fiyatları belli oldu",
-      "ozet": "Yılın son haftasına girerken akaryakıtta yeni zam ya da indirim beklenmezken, son artışın görüldüğü benzinin ardından 29 Aralık 2026 tarifelerinde İstanbul’da motorin 89.00-89.20 TL, Ankara’da 90.30 TL, İzmir’de 90.50...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688785-akaryakitta-yilin-son-haftasi-29-aralik-benzin-motorin-ve-lpg-fiyatlari-belli-oldu",
-      "tarih": "2026-12-29T06:17:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Trump yeni cephe açtı, piyasaların dengesi değişti! Altın ve petrol yükselişte",
-      "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik saldırı düzenlendiğini duyurması ve yeni saldırıların olabileceğini söylemesi küresel piyasalarda risk iştahını azalttı. Çip ihracatına ilişkin kısıtlamalar da ABD-Çin ticar...",
-      "link": "https://www.dunya.com/ekonomi/trump-yeni-cephe-acti-piyasalarin-dengesi-degisti-altin-ve-petrol-yukseliste-haberi-852501",
-      "tarih": "2026-12-29T06:04:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "ABD ve Küba gerildi: Altın gümüş ve petrol nasıl etkilendi?",
