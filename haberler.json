@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2026-12-29T13:49:17.491Z",
+  "guncelleme": "2026-12-29T14:44:40.998Z",
   "kaynaklar": [
+    "AA",
+    "BLOOMBERGHT",
     "CUMHURIYET",
+    "TRTHABER",
     "HABER7",
     "DUNYA",
     "SOZCU",
-    "TRTHABER",
     "SABAH",
     "STAR",
     "BIRGUN",
     "HABERTURK",
-    "BLOOMBERGHT",
     "YENISAFAK",
     "TAKVIM"
   ],
@@ -27,6 +28,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
+      "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
+      "tarih": "2026-12-29T14:29:06.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
+      "ozet": "ABD'nin uyguladığı deniz ablukası nedeniyle petrol ihracatı büyük oranda düşen İran, enerji sektörünün finansmanına kaynak sağlamak amacıyla ham petrolü Enerji Borsası üzerinden fona dönüştürerek vatandaşların yatırım...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
+      "tarih": "2026-12-29T13:57:55.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda gerilim dinmiyor",
+      "ozet": "İngiltere Deniz Ticaret Örgütü, Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerine mühimmat isabet etmesi sonucu yangın çıktığını bildirdi.",
+      "link": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
+      "tarih": "2026-12-29T13:56:49.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
+      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
+      "tarih": "2026-12-29T13:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "İran, ABD'nin ablukası nedeniyle düşen petrol ihracatını halka açıyor",
+      "ozet": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-abdnin-ablukasi-nedeniyle-dusen-petrol-ihracatini-halka-aciyor-968309.html",
+      "tarih": "2026-12-29T13:42:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
       "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
@@ -75,13 +111,6 @@
       "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
       "tarih": "2026-12-29T09:34:07.000Z",
       "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Gram altında tarihi eşik! '2027 sonunda 9 bin TL görülebilir'",
-      "ozet": "Altın ve petrolde 2027 senaryosunu açıklayan Doç. Dr. Yüksel Okşak, gram altında 9 bin TL, ons altında ise 4 bin 700 dolar seviyesine işaret ederek yatırımcıların merak ettiği kritik tahminleri paylaştı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688865-gram-altinda-tarihi-esik-2027-sonunda-9-bin-tl-gorulebilir",
-      "tarih": "2026-12-29T09:19:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Yollarda yarım milyondan fazla elektrikli araç! Şarj noktası sayısı 50 bin 694 oldu",
