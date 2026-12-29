@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-29T18:25:42.101Z",
+  "guncelleme": "2026-12-29T19:20:52.442Z",
   "kaynaklar": [
+    "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "HABER7",
@@ -9,7 +10,6 @@
     "CUMHURIYET",
     "SOZCU",
     "SABAH",
-    "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
     "TAKVIM"
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Tankerin kuralları ihlal ettiği ifade edilen açıklamada olayın ayrıntılarına ilişkin bilgi paylaşılmadı.",
+      "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nda-deniz-mayinina-carpan-petrol-tankeri-alev-aldi-754750",
+      "tarih": "2026-12-29T18:01:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri deniz mayınına çarparak alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
