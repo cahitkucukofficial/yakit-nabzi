@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2026-12-29T08:42:15.154Z",
+  "guncelleme": "2026-12-29T09:27:13.583Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABER7",
     "STAR",
     "TRTHABER",
-    "EKONOMIM",
     "DUNYA",
     "BIRGUN",
     "CUMHURIYET",
@@ -27,6 +27,20 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "ABD'nin saldırdığı Küba hangi yer altı kaynaklarına sahip? İşte öne çıkan 4 maden",
+      "ozet": "ABD ile Küba arasında yaşanan gerilimin ardından ülkenin yer altı kaynakları ve madencilik potansiyeli yeniden gündeme geldi. Nikel, kobalt, çinko ve kurşun başta olmak üzere zengin maden yataklarına sahip Küba'nın ma...",
+      "link": "https://www.ekonomim.com/dunya/abdnin-saldirdigi-kuba-hangi-yer-alti-kaynaklarina-sahip-iste-one-cikan-4-maden-haberi-940451",
+      "tarih": "2026-12-29T09:24:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Gram altında tarihi eşik! '2027 sonunda 9 bin TL görülebilir'",
+      "ozet": "Altın ve petrolde 2027 senaryosunu açıklayan Doç. Dr. Yüksel Okşak, gram altında 9 bin TL, ons altında ise 4 bin 700 dolar seviyesine işaret ederek yatırımcıların merak ettiği kritik tahminleri paylaştı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688865-gram-altinda-tarihi-esik-2027-sonunda-9-bin-tl-gorulebilir",
+      "tarih": "2026-12-29T09:19:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
       "ozet": "Türkiye’de elektrikli araç kullanımının ve bununla eş zamanlı olarak şarj altyapısının her geçen gün hızla genişlediğini belirten EPDK Başkanı Mustafa Yılmaz, şarj hizmeti piyasasına ilişkin önemli verileri paylaştı.",
@@ -112,13 +126,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "BBVA Research'den petrol fiyatları için arz fazlası uyarısı",
-      "ozet": "Küresel petrol piyasasında 2026 yılında yaşanan sert dalgalanmaların ardından gözler 2027 yılına çevrildi. BBVA , Orta Doğu'daki jeopolitik riskler devam etse de petrol arzının yeniden talebin üzerine çıkabileceğini v...",
-      "link": "https://www.ekonomim.com/ekonomi/bbva-researchden-petrol-fiyatlari-icin-arz-fazlasi-uyarisi-haberi-940387",
-      "tarih": "2026-12-29T06:48:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Evde elektrikli araç şarj edenlerin hesabı değişiyor: İşte 2027'de gelecek yeni fatura",
       "ozet": "EPDK'nın mesken abonelerinde yıllık tüketim sınırını 4.000 kWh'den 3.000 kWh'ye düşürmesiyle birlikte 6,5 milyon aboneni...",
       "link": "https://www.sozcu.com.tr/evde-elektrikli-arac-sarj-edenlerin-hesabi-degisiyor-iste-2027-de-gelecek-yeni-fatura-p394536",
@@ -154,13 +161,6 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Petrol arzındaki kesinti ambargo yıllarını aştı, 2027 beklentisi belli oldu",
-      "ozet": "BBVA Research, 2026’daki petrol arzı kesintisinin 1970’ler ve 1980’lerdeki ambargoları aştığını, stratejik rezervlerin kullanıma açılması ve üretimin artırılması gibi adımların fiyatlardaki yükselişi sınırladığını bel...",
-      "link": "https://www.dunya.com/enerji/petrol-arzindaki-kesinti-ambargo-yillarini-asti-2027-beklentisi-belli-oldu-haberi-852498",
-      "tarih": "2026-12-29T05:13:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "ABD ve Küba gerildi: Altın gümüş ve petrol nasıl etkilendi?",
       "ozet": "Doların yükselişinin frenlenmesiyle altın ve gümüş salı günü kayıplarının bir bölümünü geri aldı. Petrol fiyatlarında is...",
       "link": "https://www.sozcu.com.tr/abd-ve-kuba-gerildi-altin-gumus-ve-petrol-nasil-etkilendi-p394498",
@@ -173,13 +173,6 @@
       "link": "https://www.sozcu.com.tr/820-tl-sinirini-gecenin-elektrik-faturasi-iki-katina-cikacak-p394492",
       "tarih": "2026-12-29T04:41:42.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD Küba'yı vurdu, altın ve kriptoda düşüş derinleşti",
-      "ozet": "Yılın son işlem haftasında ABD'nin Küba'ya yönelik saldırısı küresel piyasalarda risk algısını yükseltti. Petrol fiyatları ilk yükseliş kazancını geri verirken altın, gümüş ve kripto paralarda satış baskısı arttı. Dol...",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688755-abd-kubayi-vurdu-altin-ve-kriptoda-dusus-derinlesti",
-      "tarih": "2026-12-28T21:01:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Brent petrolün varili 90,88 dolara yükseldi",
@@ -306,6 +299,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
       "tarih": "2026-12-21T09:56:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine 22 Aralık'ta 3,19 TL'ye varan zam beklentisi: Ankara ve İzmir'de litre fiyatı 90 TL'yi aşabilir",
+      "ozet": "Akaryakıt fiyatlarında yeni zam beklentisi gündeme geldi. ÖTV düzenlemesi nedeniyle beklenen indirimin pompaya yansımadığı motorinde bu kez 3,19 TL'ye varan artış öngörülüyor. Gözler 22 Aralık Salı gününe çevrilirken ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/19/motorine-zam-kapida-22-aralikta-pompada-90-tl-siniri-asilabilir",
+      "tarih": "2026-12-19T13:28:32.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
