@@ -1,12 +1,12 @@
 {
-  "guncelleme": "2026-12-29T17:30:32.468Z",
+  "guncelleme": "2026-12-29T18:25:42.101Z",
   "kaynaklar": [
+    "TRTHABER",
     "BLOOMBERGHT",
     "HABER7",
     "DUNYA",
     "AA",
     "CUMHURIYET",
-    "TRTHABER",
     "SOZCU",
     "SABAH",
     "BIRGUN",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri deniz mayınına çarparak alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-968336.html",
+      "tarih": "2026-12-29T17:55:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
       "ozet": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı. Siluanov, enerji dışı gelirlerin ise tahminleri aştığını...",
