@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-29T11:58:42.092Z",
+  "guncelleme": "2026-12-29T12:54:07.907Z",
   "kaynaklar": [
+    "CUMHURIYET",
     "HABER7",
     "DUNYA",
     "SOZCU",
     "TRTHABER",
-    "EKONOMIM",
     "SABAH",
     "STAR",
     "BIRGUN",
-    "CUMHURIYET",
     "HABERTURK",
     "BLOOMBERGHT",
     "YENISAFAK",
@@ -28,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
+      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
+      "tarih": "2026-12-29T12:43:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
     {
       "baslik": "İran'dan Umman Denizi açıklaması: 2 yabancı tekneye el koyduk!",
       "ozet": "İran Sınır Muhafızları, Umman Denizi'nde Çabahar açıklarında 60 bin litre kaçak motorin taşıyan 2 yabancı tekneye el koydu, 39 kişiyi gözaltına aldı. Tekne ve mürettebatın uyruğu açıklanmadı.",
@@ -64,13 +70,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "İran savaşı İngiltere'de yakıt maliyetlerini 13 milyar sterlin artırdı",
-      "ozet": "İran savaşı, İngiltere'de sürücülerin yakıt maliyetlerini ağırlaştırdı. RAC Foundation tarafından yapılan analize göre, savaşın başlamasından bu yana İngiltere'deki sürücüler benzin ve dizel için toplam 13 milyar ster...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/iran-savasi-ingilterede-yakit-maliyetlerini-13-milyar-sterlin-artirdi-haberi-940455",
-      "tarih": "2026-12-29T09:37:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
       "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
@@ -78,24 +77,10 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "ABD'nin saldırdığı Küba hangi yer altı kaynaklarına sahip? İşte öne çıkan 4 maden",
-      "ozet": "ABD ile Küba arasında yaşanan gerilimin ardından ülkenin yer altı kaynakları ve madencilik potansiyeli yeniden gündeme geldi. Nikel, kobalt, çinko ve kurşun başta olmak üzere zengin maden yataklarına sahip Küba'nın ma...",
-      "link": "https://www.ekonomim.com/dunya/abdnin-saldirdigi-kuba-hangi-yer-alti-kaynaklarina-sahip-iste-one-cikan-4-maden-haberi-940451",
-      "tarih": "2026-12-29T09:24:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Gram altında tarihi eşik! '2027 sonunda 9 bin TL görülebilir'",
       "ozet": "Altın ve petrolde 2027 senaryosunu açıklayan Doç. Dr. Yüksel Okşak, gram altında 9 bin TL, ons altında ise 4 bin 700 dolar seviyesine işaret ederek yatırımcıların merak ettiği kritik tahminleri paylaştı.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688865-gram-altinda-tarihi-esik-2027-sonunda-9-bin-tl-gorulebilir",
       "tarih": "2026-12-29T09:19:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
-      "ozet": "Türkiye’de elektrikli araç kullanımının ve bununla eş zamanlı olarak şarj altyapısının her geçen gün hızla genişlediğini belirten EPDK Başkanı Mustafa Yılmaz, şarj hizmeti piyasasına ilişkin önemli verileri paylaştı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688845-elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor",
-      "tarih": "2026-12-29T08:13:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -111,13 +96,6 @@
       "link": "https://www.birgun.net/haber/29-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754635",
       "tarih": "2026-12-29T07:33:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Küba’ya \"İHA\" kılıfıyla bombardıman!",
-      "ozet": "ABD, petrol ablukası ve Raul Castro iddianamesinin ardından F-35'lerle Küba'yı vurmuştu. \"Yeni savaş yok\" vaadine rağmen 1 yılda 3 cephe daha açan Trump'ın Küba saldırısı ile ABD son 75 yılda 21 ülkeye saldırmış oldu.",
-      "link": "https://www.haber7.com/dunya/haber/3688828-kubaya-iha-kilifiyla-bombardiman",
-      "tarih": "2026-12-29T07:31:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Petrol piyasasında saldırı baskısı: Brent 90 doları aştı",
