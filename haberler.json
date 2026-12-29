@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-29T15:40:03.562Z",
+  "guncelleme": "2026-12-29T16:35:13.317Z",
   "kaynaklar": [
-    "HABER7",
     "BLOOMBERGHT",
+    "HABER7",
     "DUNYA",
     "AA",
     "CUMHURIYET",
@@ -27,6 +27,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
+      "ozet": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı. Siluanov, enerji dışı gelirlerin ise tahminleri aştığını...",
+      "link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
+      "tarih": "2026-12-29T15:53:48.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Rusya'nın petrol gelirleri hedefin tam 1 trilyon altında kalacak!",
       "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
@@ -179,13 +186,6 @@
       "ozet": "Hürmüz Boğazı’ndaki saldırılar ve küresel arz endişeleriyle 91 dolar bandına yerleşen petrol, yurt içinde pompa fiyatlarını yukarı taşıdı. 28 Aralık 2026 itibarıyla motorinin litresi Ankara ve İzmir’de 90 TL’yi geçti.",
       "link": "https://www.yenisafak.com/ekonomi/akaryakitta-kritik-esik-gecildi-28-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-4886583",
       "tarih": "2026-12-28T06:45:59.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrolde 2021’den bu yana bir ilk: Brent 88 doları gördü",
-      "ozet": "Küresel enerji hatlarındaki gerilim ve Hürmüz Boğazı’nda artan tanker saldırıları petrol fiyatlarını yukarı taşıdı. WTI 81 dolar, Türkiye’nin baz aldığı Brent petrol ise 88 dolar bandına tırmanarak son 5 yılın en büyü...",
-      "link": "https://www.yenisafak.com/ekonomi/petrolde-2021den-bu-yana-bir-ilk-brent-88-dolari-gordu-4886573",
-      "tarih": "2026-12-28T06:30:07.000Z",
       "kaynak": "YENISAFAK"
     },
     {
