@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-29T04:37:07.090Z",
+  "guncelleme": "2026-12-29T05:32:13.501Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "SOZCU",
     "DUNYA",
     "HABER7",
-    "EKONOMIM",
     "BIRGUN",
-    "SOZCU",
     "YENISAFAK",
     "BLOOMBERGHT",
     "HABERTURK",
@@ -27,6 +27,34 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Petrol fiyatlarında Hürmüz etkisi: 2021'den bu yana en güçlü yıllık yükselişine hazırlanıyor",
+      "ozet": "Petrol fiyatları, Hürmüz Boğazı çevresinde gemilere yönelik saldırıların sürmesi ve ABD-İran arasındaki müzakerelerde ilerleme sağlanamaması nedeniyle yeniden yükselişe geçti. Küresel petrol arzına ilişkin endişeler B...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361",
+      "tarih": "2026-12-29T05:21:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "ABD ve Küba gerildi: Altın gümüş ve petrol nasıl etkilendi?",
+      "ozet": "Doların yükselişinin frenlenmesiyle altın ve gümüş salı günü kayıplarının bir bölümünü geri aldı. Petrol fiyatlarında is...",
+      "link": "https://www.sozcu.com.tr/abd-ve-kuba-gerildi-altin-gumus-ve-petrol-nasil-etkilendi-p394498",
+      "tarih": "2026-12-29T05:08:55.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "820 TL sınırını geçenin elektrik faturası iki katına çıkacak",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) kararıyla 1 Ocak 2027'den itibaren konutlarda yıllık 3 bin kilovatsaat sınırı uy...",
+      "link": "https://www.sozcu.com.tr/820-tl-sinirini-gecenin-elektrik-faturasi-iki-katina-cikacak-p394492",
+      "tarih": "2026-12-29T04:41:42.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum: İşte 29 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakit-fiyatlarinda-son-durum-iste-29-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940353",
+      "tarih": "2026-12-29T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Petrol fiyatları yükselişte! Hürmüz Boğazı’nda arz endişesi büyüyor",
       "ozet": "Petrol fiyatları, Hürmüz Boğazı’nda tankerlere yönelik saldırıların Körfez bölgesindeki arz risklerini artırmasıyla Asya işlemlerinde yükseldi. ABD’nin Küba’ya yönelik hava saldırılarının piyasalar üzerindeki etkisi a...",
       "link": "https://www.dunya.com/enerji/petrol-fiyatlari-yukseliste-hurmuz-bogazinda-arz-endisesi-buyuyor-haberi-852487",
@@ -41,25 +69,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "ABD Enerji Bakanı açıkladı: Küba çevresindeki sular neden kritik?",
-      "ozet": "ABD Enerji Bakanı Chris Wright, Küba çevresindeki suların ülkenin enerji güvenliği açısından kritik öneme sahip olduğunu belirterek, ABD'nin petrol, LPG ve LNG ihracatının büyük bölümünün bu güzergâhtan geçtiğini söyl...",
-      "link": "https://www.ekonomim.com/dunya/abd-enerji-bakani-acikladi-kuba-cevresindeki-sular-neden-kritik-haberi-940315",
-      "tarih": "2026-12-28T19:50:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "ABD Enerji Bakanı Wright'tan Küba mesajı: Enerji güvenliği için kritik konumda",
       "ozet": "ABD Enerji Bakanı Chris Wright, Küba'yı çevreleyen deniz yollarının petrol, LPG ve LNG ihracatı açısından stratejik öneme sahip olduğunu belirterek, bu güzergahların ABD'nin enerji güvenliğinde önemli rol oynadığını b...",
       "link": "https://www.dunya.com/dunya/abd-enerji-bakani-wrighttan-kuba-mesaji-enerji-guvenligi-icin-kritik-konumda-haberi-852481",
       "tarih": "2026-12-28T19:40:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "ABD Küba'yı vurdu, piyasalar yön değiştirdi: Hangi yatırım aracı nasıl etkilendi?",
-      "ozet": "ABD'nin Küba'ya yönelik askeri saldırısı, yılın son işlem haftasında küresel piyasalarda risk algısını artırdı. Petrol fiyatları ilk yükselişini geri verirken altın, gümüş ve kripto paralarda satış baskısı derinleşti....",
-      "link": "https://www.ekonomim.com/ekonomi/abd-kubayi-vurdu-piyasalar-yon-degistirdi-hangi-yatirim-araci-nasil-etkilendi-haberi-940311",
-      "tarih": "2026-12-28T19:09:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "2027'de altın yeniden parlayacak mı?",
@@ -73,6 +87,13 @@
       "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın batısı ile Umman'ın Hasab kenti kuzeyinde ABD hava desteğiyle izinsiz güzergahı kullanan biri 2 milyon varillik süper tanker 2 petrol tankerinin mayına çarparak patladığını d...",
       "link": "https://www.haber7.com/dunya/haber/3688706-hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama",
       "tarih": "2026-12-28T14:35:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Küba krizi petrol piyasasını alarma geçirdi! Brent petrolde 90 dolar eşiği aşıldı",
+      "ozet": "Venezuela ve İran’ın ardından Küba’yı hedef alan ABD adımı sonrası TSİ 10.28’de Brent 90,59, ABD ham petrolü 80,97 dolardan işlem gördü; Nasdaq vadelileri yüzde 0,6, S&P 500 yüzde 0,4 düştü.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688679-kuba-krizi-petrol-piyasasini-alarma-gecirdi-brent-petrolde-90-dolar-esigi-asildi",
+      "tarih": "2026-12-28T13:20:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -102,20 +123,6 @@
       "link": "https://www.yenisafak.com/ekonomi/petrolde-2021den-bu-yana-bir-ilk-brent-88-dolari-gordu-4886573",
       "tarih": "2026-12-28T06:30:07.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "28 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "28 Aralık 2026 Pazartesi günü güncel akaryakıt fiyatlarını takip eden araç sahipleri, benzin, motorin ve LPG litre fiyatlarında yeni bir değişiklik olup olmadığını araştırıyor. Aralık ayının son haftasında motorine 22...",
-      "link": "https://www.birgun.net/haber/28-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754416",
-      "tarih": "2026-12-28T06:22:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Hürmüz’de gerilim petrol fiyatlarını yükseltti: Brent 91 dolar seviyesinde",
-      "ozet": "Basra Körfezi’nde tanker saldırılarının sürmesi ve Orta Doğu’da gerilimin tırmanması petrol fiyatlarını yeniden yukarı taşıdı. Brent petrol varil başına 91 dolar civarında işlem görürken İran, Hürmüz Boğazı’ndaki sald...",
-      "link": "https://www.birgun.net/haber/hurmuzde-gerilim-petrol-fiyatlarini-yukseltti-brent-91-dolar-seviyesinde-754410",
-      "tarih": "2026-12-28T05:49:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Petrolde Hürmüz'deki gelişmeler izleniyor",
