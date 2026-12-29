@@ -1,16 +1,15 @@
 {
-  "guncelleme": "2026-12-29T21:15:20.140Z",
+  "guncelleme": "2026-12-29T22:10:32.156Z",
   "kaynaklar": [
     "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
     "HABER7",
-    "DUNYA",
     "AA",
     "CUMHURIYET",
     "SOZCU",
+    "SABAH",
     "HABERTURK",
-    "YENISAFAK",
     "TAKVIM"
   ],
   "beklenti": {
@@ -62,13 +61,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Rusya'nın petrol ve gaz geliri düştü: Bütçede 1 trilyon rublelik açık",
-      "ozet": "Rusya'nın petrol ve doğal gaz gelirlerinde 2026 yılı bütçe hedefi tutmadı. Maliye Bakanı Anton Siluanov, enerji gelirlerinin öngörülen seviyenin 1 trilyon ruble altında kalacağını açıklarken, petrol ve doğal gaz dışı ...",
-      "link": "https://www.dunya.com/dunya/rusyanin-petrol-ve-gaz-geliri-dustu-butcede-1-trilyon-rublelik-acik-haberi-852561",
-      "tarih": "2026-12-29T14:32:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Rusya'nın petrol ve doğal gaz gelirleri hedefin 1 trilyon ruble altında kalacak",
       "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
@@ -116,6 +108,13 @@
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
       "tarih": "2026-12-29T10:29:15.000Z",
       "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
+      "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
+      "tarih": "2026-12-29T09:34:07.000Z",
+      "kaynak": "SABAH"
     },
     {
       "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
@@ -179,13 +178,6 @@
       "link": "https://www.sozcu.com.tr/820-tl-sinirini-gecenin-elektrik-faturasi-iki-katina-cikacak-p394492",
       "tarih": "2026-12-29T04:41:42.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Akaryakıtta kritik eşik geçildi: İşte 28 Aralık 2026 güncel benzin motorin ve LPG Fiyatları",
-      "ozet": "Hürmüz Boğazı’ndaki saldırılar ve küresel arz endişeleriyle 91 dolar bandına yerleşen petrol, yurt içinde pompa fiyatlarını yukarı taşıdı. 28 Aralık 2026 itibarıyla motorinin litresi Ankara ve İzmir’de 90 TL’yi geçti.",
-      "link": "https://www.yenisafak.com/ekonomi/akaryakitta-kritik-esik-gecildi-28-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-4886583",
-      "tarih": "2026-12-28T06:45:59.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
