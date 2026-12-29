@@ -1,16 +1,18 @@
 {
-  "guncelleme": "2026-12-29T06:27:25.150Z",
+  "guncelleme": "2026-12-29T07:22:34.463Z",
   "kaynaklar": [
+    "CUMHURIYET",
     "HABER7",
+    "AKSAM",
+    "TRTHABER",
+    "HABERTURK",
     "EKONOMIM",
-    "DUNYA",
     "SOZCU",
+    "BLOOMBERGHT",
+    "DUNYA",
     "BIRGUN",
     "YENISAFAK",
-    "BLOOMBERGHT",
-    "HABERTURK",
     "AA",
-    "CUMHURIYET",
     "TAKVIM"
   ],
   "beklenti": {
@@ -26,6 +28,69 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
+      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
+      "tarih": "2026-12-29T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 90,89 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,89 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688811-brent-petrolun-varili-9089-dolardan-islem-goruyor",
+      "tarih": "2026-12-29T07:01:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda tanker alarmı! 3 gemide patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-tanker-alarmi-3-gemide-patlama-meydana-geldi/haber-1726141",
+      "tarih": "2026-12-29T06:59:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "İran: Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi-968220.html",
+      "tarih": "2026-12-29T06:56:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol fiyatlarında yükseliş",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,89 dolar seviyesinde bulunuyor",
+      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-yukselis-3938562",
+      "tarih": "2026-12-29T06:54:16.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "BBVA Research'den petrol fiyatları için arz fazlası uyarısı",
+      "ozet": "Küresel petrol piyasasında 2026 yılında yaşanan sert dalgalanmaların ardından gözler 2027 yılına çevrildi. BBVA , Orta Doğu'daki jeopolitik riskler devam etse de petrol arzının yeniden talebin üzerine çıkabileceğini v...",
+      "link": "https://www.ekonomim.com/ekonomi/bbva-researchden-petrol-fiyatlari-icin-arz-fazlasi-uyarisi-haberi-940387",
+      "tarih": "2026-12-29T06:48:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Evde elektrikli araç şarj edenlerin hesabı değişiyor: İşte 2027'de gelecek yeni fatura",
+      "ozet": "EPDK'nın mesken abonelerinde yıllık tüketim sınırını 4.000 kWh'den 3.000 kWh'ye düşürmesiyle birlikte 6,5 milyon aboneni...",
+      "link": "https://www.sozcu.com.tr/evde-elektrikli-arac-sarj-edenlerin-hesabi-degisiyor-iste-2027-de-gelecek-yeni-fatura-p394536",
+      "tarih": "2026-12-29T06:34:58.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
+      "ozet": "Petrol fiyatları, küresel piyasayı sarsan 10 aylık savaşın ardından ABD ile İran arasındaki diplomatik görüşmelerin çıkmaza girmesiyle arttı.",
+      "link": "https://www.bloomberght.com/petrol-diplomasinin-cikmaza-girmesiyle-yukseldi-3799108",
+      "tarih": "2026-12-29T06:20:59.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Akaryakıtta yılın son haftası! 29 Aralık benzin, motorin ve LPG fiyatları belli oldu",
       "ozet": "Yılın son haftasına girerken akaryakıtta yeni zam ya da indirim beklenmezken, son artışın görüldüğü benzinin ardından 29 Aralık 2026 tarifelerinde İstanbul’da motorin 89.00-89.20 TL, Ankara’da 90.30 TL, İzmir’de 90.50...",
@@ -76,13 +141,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Tarih verildi: Akaryakıta önce indirim, sonra zam! İşte 29 Aralık 2026 güncel akaryakıt fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/tarih-verildi-akaryakita-once-indirim-sonra-zam-iste-29-aralik-2026-guncel-akaryakit-fiyatlari-galeri-940353",
-      "tarih": "2026-12-29T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Petrol fiyatları yükselişte! Hürmüz Boğazı’nda arz endişesi büyüyor",
       "ozet": "Petrol fiyatları, Hürmüz Boğazı’nda tankerlere yönelik saldırıların Körfez bölgesindeki arz risklerini artırmasıyla Asya işlemlerinde yükseldi. ABD’nin Küba’ya yönelik hava saldırılarının piyasalar üzerindeki etkisi a...",
       "link": "https://www.dunya.com/enerji/petrol-fiyatlari-yukseliste-hurmuz-bogazinda-arz-endisesi-buyuyor-haberi-852487",
@@ -94,20 +152,6 @@
       "ozet": "Yılın son işlem haftasında ABD'nin Küba'ya yönelik saldırısı küresel piyasalarda risk algısını yükseltti. Petrol fiyatları ilk yükseliş kazancını geri verirken altın, gümüş ve kripto paralarda satış baskısı arttı. Dol...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688755-abd-kubayi-vurdu-altin-ve-kriptoda-dusus-derinlesti",
       "tarih": "2026-12-28T21:01:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "2027'de altın yeniden parlayacak mı?",
-      "ozet": "Rekor seviyesinden yüzde 38 gerileyen altın, 2027'de kayıplarını telafi edebilir. Petrol fiyatları, doların seyri ve merkez bankalarının alımları, 5 bin dolara giden yolda belirleyici olacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688726-2027de-altin-yeniden-parlayacak-mi",
-      "tarih": "2026-12-28T16:50:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Hürmüz'de sıcak saatler:  2 petrol tankerinde patlama!",
-      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nın batısı ile Umman'ın Hasab kenti kuzeyinde ABD hava desteğiyle izinsiz güzergahı kullanan biri 2 milyon varillik süper tanker 2 petrol tankerinin mayına çarparak patladığını d...",
-      "link": "https://www.haber7.com/dunya/haber/3688706-hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama",
-      "tarih": "2026-12-28T14:35:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -137,13 +181,6 @@
       "link": "https://www.yenisafak.com/ekonomi/petrolde-2021den-bu-yana-bir-ilk-brent-88-dolari-gordu-4886573",
       "tarih": "2026-12-28T06:30:07.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Petrolde Hürmüz'deki gelişmeler izleniyor",
-      "ozet": "Hürmüz Boğazı bölgesindeki tanker saldırılarının devam etmesi ve Orta Doğu genelinde gerilimin yükselmesiyle petrol fiyatları erken saatlerdeki düşüşünü silerek dengelendi.",
-      "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gelismeler-izleniyor-3799002",
-      "tarih": "2026-12-28T05:24:08.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Bitcoin 50 bin doların üzerini test etti",
@@ -262,13 +299,6 @@
       "ozet": "Akaryakıt fiyatlarında hareketlilik sürerken motorin kullanıcılarını üzecek yeni zam beklentisi gündeme geldi. Bu gece yarısından itibaren pompaya yansıması beklenen artışla birlikte İstanbul, Ankara ve İzmir'de günce...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-bu-gece-yarisi-zam-bekleniyor-iste-guncel-fiyatlar-2566821",
       "tarih": "2026-12-21T09:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Resmi Gazete'de yayımlandı! Konutlardaki doğalgazda limit kararı belli oldu",
-      "ozet": "EPDK, 2027 yılında konutlarda uygulanacak doğalgaz serbest tüketici limitini 75 bin standart metreküp olarak korudu. Kurum ayrıca Opet ve Akpet'in bazı iletim ve depolama tarifelerinde değişikliğe gitti.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-konutlardaki-dogalgazda-limit-karari-belli-oldu-2566565",
-      "tarih": "2026-12-20T11:04:00.000Z",
       "kaynak": "CUMHURIYET"
     },
     {
