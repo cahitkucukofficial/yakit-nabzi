@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2026-12-29T07:31:17.727Z",
+  "guncelleme": "2026-12-29T08:42:15.154Z",
   "kaynaklar": [
+    "HABER7",
+    "STAR",
+    "TRTHABER",
+    "EKONOMIM",
+    "DUNYA",
     "BIRGUN",
     "CUMHURIYET",
-    "HABER7",
-    "AKSAM",
-    "TRTHABER",
     "HABERTURK",
-    "EKONOMIM",
     "SOZCU",
     "BLOOMBERGHT",
-    "DUNYA",
     "YENISAFAK",
-    "AA",
     "TAKVIM"
   ],
   "beklenti": {
@@ -28,6 +27,55 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
+      "ozet": "Türkiye’de elektrikli araç kullanımının ve bununla eş zamanlı olarak şarj altyapısının her geçen gün hızla genişlediğini belirten EPDK Başkanı Mustafa Yılmaz, şarj hizmeti piyasasına ilişkin önemli verileri paylaştı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3688845-elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor",
+      "tarih": "2026-12-29T08:13:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Yollarda yarım milyondan fazla elektrikli araç! Şarj noktası sayısı 50 bin 694 oldu",
+      "ozet": "EPDK Başkanı Mustafa Yılmaz, kasım ayında Türkiye'de elektrikli araç sayısının 520 bin 918'e ulaştığını açıkladı. Elektrikli araçlara hizmet veren şarj noktalarının sayısı ise 50 bin 694 olarak kayıtlara geçti.",
+      "link": "https://www.star.com.tr/ekonomi/yollarda-yarim-milyondan-fazla-elektrikli-arac-sarj-noktasi-sayisi-50-bin-694-oldu-haber-2063058/",
+      "tarih": "2026-12-29T07:56:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
+      "ozet": "EPDK Başkanı Mustafa Yılmaz, Kasım ayında Türkiyede elektrikli araç sayısının 520 bin 918e ulaştığını, bu araçlara hizmet veren şarj noktası sayısının ise 50 bin 694 olduğunu açıkladı.",
+      "link": "https://www.trthaber.com/haber/ekonomi/elektrikli-araclara-50-bin-694-sarj-noktasi-hizmet-veriyor-968237.html",
+      "tarih": "2026-12-29T07:54:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Brent petrolde 2027 hesabı arz fazlasına takıldı",
+      "ozet": "Uluslararası finans kuruluşlarının 2027 yılına ilişkin Brent petrol projeksiyonları, fiyat oluşumunda arz-talep dengesinin belirleyici olmaya devam edeceğine işaret ediyor. Goldman Sachs ve Barclays yıllık ortalamayı ...",
+      "link": "https://www.ekonomim.com/ekonomi/brent-petrolde-2027-hesabi-arz-fazlasina-takildi-haberi-940421",
+      "tarih": "2026-12-29T07:47:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrolde yüzde 48'i aşan yükseliş: Analistlerden yeni fiyat sıçraması uyarısı",
+      "ozet": "Hürmüz Boğazı'nda tankerlere yönelik saldırıların sürmesi ve ABD-İran müzakerelerindeki çıkmaz petrol fiyatlarını yeniden yükselişe geçirdi. 91 doları aşan Brent petrol, yılbaşından bu yana yüzde 48,58 değer kazanarak...",
+      "link": "https://www.dunya.com/finans/emtia/petrolde-yuzde-48i-asan-yukselis-analistlerden-yeni-fiyat-sicramasi-uyarisi-haberi-852510",
+      "tarih": "2026-12-29T07:35:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
+      "ozet": "29 Aralık 2026 güncel akaryakıt fiyatları araç sahiplerinin gündeminde yer alıyor. İstanbul, Ankara ve İzmir'de benzin, motorin ve LPG litre fiyatları belli olurken yeni yılın ilk günleri için dikkat çeken bir beklent...",
+      "link": "https://www.birgun.net/haber/29-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754635",
+      "tarih": "2026-12-29T07:33:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
+      "baslik": "Küba’ya \"İHA\" kılıfıyla bombardıman!",
+      "ozet": "ABD, petrol ablukası ve Raul Castro iddianamesinin ardından F-35'lerle Küba'yı vurmuştu. \"Yeni savaş yok\" vaadine rağmen 1 yılda 3 cephe daha açan Trump'ın Küba saldırısı ile ABD son 75 yılda 21 ülkeye saldırmış oldu.",
+      "link": "https://www.haber7.com/dunya/haber/3688828-kubaya-iha-kilifiyla-bombardiman",
+      "tarih": "2026-12-29T07:31:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Petrol piyasasında saldırı baskısı: Brent 90 doları aştı",
       "ozet": "Brent petrol, Hürmüz Boğazı’ndaki gemilere yönelik saldırılar ve ABD-İran arasındaki görüşme belirsizliğiyle 91 doların üzerine çıktı. Bölgedeki kırılganlığın fiyatlarda ani yükselişlere yol açabileceği belirtilirken,...",
@@ -48,13 +96,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688811-brent-petrolun-varili-9089-dolardan-islem-goruyor",
       "tarih": "2026-12-29T07:01:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda tanker alarmı! 3 gemide patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldiğini bildirdi.",
-      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-tanker-alarmi-3-gemide-patlama-meydana-geldi/haber-1726141",
-      "tarih": "2026-12-29T06:59:00.000Z",
-      "kaynak": "AKSAM"
     },
     {
       "baslik": "İran: Hürmüz Boğazı'nda deniz mayınlarına çarpan 3 petrol tankerinde patlama meydana geldi",
@@ -106,25 +147,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Küresel piyasalar jeopolitik ve ticari gerilimlerle karışık seyrediyor",
-      "ozet": "ABD'nin Küba'ya yönelik askeri saldırısı ve küresel çapta artan jeopolitik gerilimler piyasalarda risk iştahını baskılarken, Wall Street düşüşle kapanırken Asya borsaları olası misilleme endişelerinin azalmasıyla pozi...",
-      "link": "https://www.ekonomim.com/finans/haberler/borsa/kuresel-piyasalar-jeopolitik-ve-ticari-gerilimlerle-karisik-seyrediyor-haberi-940375",
-      "tarih": "2026-12-29T06:16:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Trump yeni cephe açtı, piyasaların dengesi değişti! Altın ve petrol yükselişte",
       "ozet": "ABD Başkanı Donald Trump'ın Küba'ya yönelik saldırı düzenlendiğini duyurması ve yeni saldırıların olabileceğini söylemesi küresel piyasalarda risk iştahını azalttı. Çip ihracatına ilişkin kısıtlamalar da ABD-Çin ticar...",
       "link": "https://www.dunya.com/ekonomi/trump-yeni-cephe-acti-piyasalarin-dengesi-degisti-altin-ve-petrol-yukseliste-haberi-852501",
       "tarih": "2026-12-29T06:04:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol fiyatlarında Hürmüz etkisi: 2021'den bu yana en güçlü yıllık yükselişine hazırlanıyor",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı çevresinde gemilere yönelik saldırıların sürmesi ve ABD-İran arasındaki müzakerelerde ilerleme sağlanamaması nedeniyle yeniden yükselişe geçti. Küresel petrol arzına ilişkin endişeler B...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-hurmuz-etkisi-2021den-bu-yana-en-guclu-yillik-yukselisine-hazirlaniyor-haberi-940361",
-      "tarih": "2026-12-29T05:21:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol arzındaki kesinti ambargo yıllarını aştı, 2027 beklentisi belli oldu",
@@ -148,25 +175,11 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Petrol fiyatları yükselişte! Hürmüz Boğazı’nda arz endişesi büyüyor",
-      "ozet": "Petrol fiyatları, Hürmüz Boğazı’nda tankerlere yönelik saldırıların Körfez bölgesindeki arz risklerini artırmasıyla Asya işlemlerinde yükseldi. ABD’nin Küba’ya yönelik hava saldırılarının piyasalar üzerindeki etkisi a...",
-      "link": "https://www.dunya.com/enerji/petrol-fiyatlari-yukseliste-hurmuz-bogazinda-arz-endisesi-buyuyor-haberi-852487",
-      "tarih": "2026-12-29T04:21:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "ABD Küba'yı vurdu, altın ve kriptoda düşüş derinleşti",
       "ozet": "Yılın son işlem haftasında ABD'nin Küba'ya yönelik saldırısı küresel piyasalarda risk algısını yükseltti. Petrol fiyatları ilk yükseliş kazancını geri verirken altın, gümüş ve kripto paralarda satış baskısı arttı. Dol...",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3688755-abd-kubayi-vurdu-altin-ve-kriptoda-dusus-derinlesti",
       "tarih": "2026-12-28T21:01:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Muğla’da bir yılda 197 proje için ÇED duyurusu: 18 maden projesinde süreç başladı, 16’sı iptal edildi",
-      "ozet": "Muğla’da 2026 yılı boyunca 197 proje için ÇED duyurusu yayımlandı. Maden ve petrol-doğal gaz kategorilerinde 53 projenin kaydedildiği kentte, 18 maden projesi için süreç başlatılırken 16 proje iptal edildi veya iade e...",
-      "link": "https://www.birgun.net/haber/muglada-bir-yilda-197-proje-icin-ced-duyurusu-18-maden-projesinde-surec-basladi-16si-iptal-edildi-754444",
-      "tarih": "2026-12-28T07:44:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Brent petrolün varili 90,88 dolara yükseldi",
@@ -195,20 +208,6 @@
       "link": "https://www.haberturk.com/ekonomi/bitcoin-50-bin-dolarin-uzerini-test-etti-3938277",
       "tarih": "2026-12-28T04:59:17.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Bitcoin yeniden 50 bin doların üzerine çıktı",
-      "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişeler...",
-      "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti-p394202",
-      "tarih": "2026-12-28T04:53:56.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Bitcoin yeniden 50 bin doların üzerine çıktı",
-      "ozet": "Bitcoin, düşen petrol fiyatları, teknoloji hisselerindeki toparlanma ve kripto varlıkların güvenliğine ilişkin endişelerin kısmen azalmasıyla iki buçuk hafta aradan sonra yeniden 50 bin doların üzerine çıktı.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-yeniden-50-bin-dolarin-uzerine-cikti/4172761",
-      "tarih": "2026-12-27T20:37:42.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
