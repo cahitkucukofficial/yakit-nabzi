@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-29T03:41:31.364Z",
+  "guncelleme": "2026-12-29T04:37:07.090Z",
   "kaynaklar": [
+    "DUNYA",
     "HABER7",
     "EKONOMIM",
-    "DUNYA",
     "BIRGUN",
     "SOZCU",
     "YENISAFAK",
@@ -26,6 +26,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol fiyatları yükselişte! Hürmüz Boğazı’nda arz endişesi büyüyor",
+      "ozet": "Petrol fiyatları, Hürmüz Boğazı’nda tankerlere yönelik saldırıların Körfez bölgesindeki arz risklerini artırmasıyla Asya işlemlerinde yükseldi. ABD’nin Küba’ya yönelik hava saldırılarının piyasalar üzerindeki etkisi a...",
+      "link": "https://www.dunya.com/enerji/petrol-fiyatlari-yukseliste-hurmuz-bogazinda-arz-endisesi-buyuyor-haberi-852487",
+      "tarih": "2026-12-29T04:21:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "ABD Küba'yı vurdu, altın ve kriptoda düşüş derinleşti",
       "ozet": "Yılın son işlem haftasında ABD'nin Küba'ya yönelik saldırısı küresel piyasalarda risk algısını yükseltti. Petrol fiyatları ilk yükseliş kazancını geri verirken altın, gümüş ve kripto paralarda satış baskısı arttı. Dol...",
