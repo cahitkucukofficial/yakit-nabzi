@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-30T07:22:43.348Z",
+  "guncelleme": "2026-12-30T08:17:59.150Z",
   "kaynaklar": [
     "DUNYA",
-    "BIRGUN",
+    "TAKVIM",
+    "CUMHURIYET",
     "EKONOMIM",
+    "BIRGUN",
     "SOZCU",
     "YENISAFAK",
     "HABER7",
-    "CUMHURIYET",
     "TRTHABER",
     "BLOOMBERGHT",
     "AA",
-    "HABERTURK",
-    "TAKVIM"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -20,13 +20,28 @@
       "direction": "dusus",
       "amount": 3.26,
       "tarih": "2027-01-01",
-      "tarihDurumu": "belirsiz",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 3,
       "tarihAdaylari": [
         "2027-01-01"
       ],
-      "dogrulayanKaynakSayisi": 2,
+      "dogrulayanKaynakSayisi": 5,
       "kaynaklar": [
+        {
+          "kaynak": "DUNYA",
+          "kaynakLink": "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640",
+          "tarih": null
+        },
+        {
+          "kaynak": "TAKVIM",
+          "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
+          "tarih": "2027-01-01"
+        },
+        {
+          "kaynak": "EKONOMIM",
+          "kaynakLink": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
+          "tarih": "2027-01-01"
+        },
         {
           "kaynak": "BIRGUN",
           "kaynakLink": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
@@ -38,9 +53,9 @@
           "tarih": "2027-01-01"
         }
       ],
-      "kaynakBaslik": "Saat verildi: Motorine büyük indirim geliyor",
-      "kaynak": "BIRGUN",
-      "kaynakLink": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818"
+      "kaynakBaslik": "Motorine gece yarısı indirim beklentisi! İşte 3 büyük ilde yeni fiyatlar",
+      "kaynak": "TAKVIM",
+      "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar"
     },
     "benzin": {
       "expected": false
@@ -53,9 +68,9 @@
     "benzin": {
       "yon": "dusus",
       "baslik": "Saat verildi: Motorine büyük indirim geliyor",
-      "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
-      "kaynak": "BIRGUN",
-      "tarih": "2026-12-30T06:55:00.000Z"
+      "link": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
+      "kaynak": "EKONOMIM",
+      "tarih": "2026-12-30T07:19:00.000Z"
     },
     "lpg": {
       "yon": "dusus",
@@ -66,6 +81,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorine indirim geliyor: Litre fiyatı 90 TL’nin altına inecek",
+      "ozet": "Motorinin litre fiyatında yarından itibaren geçerli olmak üzere 3 lira 26 kuruş indirim yapılması bekleniyor. İndirimin ardından motorinin litre fiyatı Türkiye genelinde 90 TL’nin altına gerileyecek.",
+      "link": "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640",
+      "tarih": "2026-12-30T08:08:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Motorine gece yarısı indirim beklentisi! İşte 3 büyük ilde yeni fiyatlar",
+      "ozet": "Akaryakıt fiyatlarında yıl sonu hareketliliği başladı. Sektör kaynaklarına göre motorinin litre fiyatında bu gece yarısından itibaren 3,26 TL indirim bekleniyor. Benzin fiyatlarında ise değişiklik öngörülmüyor. İşte İ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
+      "tarih": "2026-12-30T07:49:57.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
+      "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
+      "tarih": "2026-12-30T07:25:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Saat verildi: Motorine büyük indirim geliyor",
+      "ozet": "Motorinin litre fiyatına bu gece yarısından itibaren 3 lira 26 kuruş indirim yapılması bekleniyor. Küresel piyasalarda motorinin ton fiyatındaki gerileme indirimi beraberinde getirirken, benzinde ise herhangi bir fiya...",
+      "link": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
+      "tarih": "2026-12-30T07:19:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
@@ -186,20 +229,6 @@
       "kaynak": "TRTHABER"
     },
     {
-      "baslik": "Petrol piyasasında gerilim tırmanıyor: Fiyatlar geriledi",
-      "ozet": "Petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin üzerinde arttığını gösteren verilerin ardından düşüşünü sürdürdü. Suudi Arabistan'daki enerji tesislerine yönelik Husi saldırıları ve ABD'nin Küba'ya yönel...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-dusus-suruyor-abd-stoklarindaki-artis-fiyatlari-baskiladi-haberi-940609",
-      "tarih": "2026-12-30T05:12:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Aralık 2026)",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 30 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
-      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607",
-      "tarih": "2026-12-30T04:39:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankeri alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Tankerin kuralları ihlal ettiği ifade edilen açıklamada olayın ayrıntılarına ilişkin bilgi paylaşılmadı.",
       "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nda-deniz-mayinina-carpan-petrol-tankeri-alev-aldi-754750",
@@ -225,13 +254,6 @@
       "ozet": "Rusya Başbakan Yardımcısı ve Maliye Bakanı Anton Siluanov, ülkesinin petrol ve doğal gazdan elde ettiği bütçe gelirlerinin bu yıl hedefin 1 trilyon ruble (yaklaşık 12,1 milyar dolar) altında kalacağını bildirdi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/rusyanin-petrol-ve-dogal-gaz-gelirleri-hedefin-1-trilyon-ruble-altinda-kalacak/4174828",
       "tarih": "2026-12-29T14:29:06.000Z",
-      "kaynak": "AA"
-    },
-    {
-      "baslik": "ABD'nin deniz ablukası nedeniyle ihracı düşen İran, ham petrolü fon olarak halka satmaya hazırlanıyor",
-      "ozet": "ABD'nin uyguladığı deniz ablukası nedeniyle petrol ihracatı büyük oranda düşen İran, enerji sektörünün finansmanına kaynak sağlamak amacıyla ham petrolü Enerji Borsası üzerinden fona dönüştürerek vatandaşların yatırım...",
-      "link": "https://www.aa.com.tr/tr/ekonomi/abdnin-deniz-ablukasi-nedeniyle-ihraci-dusen-iran-ham-petrolu-fon-olarak-halka-satmaya-hazirlaniyor/4174790",
-      "tarih": "2026-12-29T13:57:55.000Z",
       "kaynak": "AA"
     },
     {
@@ -261,13 +283,6 @@
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
       "tarih": "2026-12-29T10:29:15.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
-      "ozet": "29 Aralık 2026 güncel akaryakıt fiyatları araç sahiplerinin gündeminde yer alıyor. İstanbul, Ankara ve İzmir'de benzin, motorin ve LPG litre fiyatları belli olurken yeni yılın ilk günleri için dikkat çeken bir beklent...",
-      "link": "https://www.birgun.net/haber/29-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754635",
-      "tarih": "2026-12-29T07:33:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
