@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-30T13:49:20.040Z",
+  "guncelleme": "2026-12-30T14:44:31.550Z",
   "kaynaklar": [
+    "SOZCU",
+    "BLOOMBERGHT",
     "EKONOMIM",
     "YENISAFAK",
     "TAKVIM",
     "CUMHURIYET",
-    "BIRGUN",
-    "SOZCU",
-    "BLOOMBERGHT"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -66,6 +66,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Benzinli otomobilleri gözden çıkardılar: Teşvik sona erdi",
+      "ozet": "Çin Ulusal Kalkınma ve Reform Komisyonu (NDRC) ile Çin Maliye Bakanlığı’nın duyurduğu düzenlemeyle ülkede geleneksel ben...",
+      "link": "https://www.sozcu.com.tr/benzinli-otomobilleri-gozden-cikardilar-tesvik-sona-erdi-p394980",
+      "tarih": "2026-12-30T13:54:28.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
+      "ozet": "Enerji Piyasası Düzenleme Kurulu (EPDK), Gün Öncesi Piyasası'nda 4 bin 500 TL/MWh olan tavan fiyatı 7 bin 500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6 bin TL/MWh'e yükseltti. Yeni fiyat limitleri 1 Ocak 2027'den iti...",
+      "link": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+      "tarih": "2026-12-30T13:45:03.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Çin, benzinli araçları teşvik programından çıkardı",
       "ozet": "Çin, 2027 yılına ilişkin otomobil destek paketini duyurdu. Yeni düzenlemeyle benzinli araçlar teşvik programı dışında bırakılırken, elektrikli ve şarj edilebilir hibrit otomobillere sağlanan desteklerin kapsamı genişl...",
@@ -141,20 +155,6 @@
       "ozet": "Petrol fiyatları, yatırımcıların Hürmüz'de gerilimin devam etmesine rağmen ABD ham petrol stoklarında ciddi artış sinyallerini fiyatlamasıyla düşüşe geçti.",
       "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204",
       "tarih": "2026-12-30T05:38:01.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Tankerin kuralları ihlal ettiği ifade edilen açıklamada olayın ayrıntılarına ilişkin bilgi paylaşılmadı.",
-      "link": "https://www.birgun.net/haber/iran-ordusu-hurmuz-bogazi-nda-deniz-mayinina-carpan-petrol-tankeri-alev-aldi-754750",
-      "tarih": "2026-12-29T18:01:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Rusya'nın petrol ve doğalgaz gelirleri hedefin gerisinde",
-      "ozet": "Rusya Maliye Bakanı Anton Siluanov, bu yıl petrol ve doğalgaz gelirlerinin bütçe hedefinin yaklaşık 12,1 milyar dolar altında kalmasını beklediklerini açıkladı. Siluanov, enerji dışı gelirlerin ise tahminleri aştığını...",
-      "link": "https://www.bloomberght.com/rusya-nin-petrol-ve-dogalgaz-gelirleri-hedefin-gerisinde-3799179",
-      "tarih": "2026-12-29T15:53:48.000Z",
       "kaynak": "BLOOMBERGHT"
     },
     {
