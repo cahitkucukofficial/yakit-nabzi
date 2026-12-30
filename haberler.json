@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T12:53:53.932Z",
+  "guncelleme": "2026-12-30T13:49:20.040Z",
   "kaynaklar": [
     "EKONOMIM",
     "YENISAFAK",
@@ -7,8 +7,7 @@
     "CUMHURIYET",
     "BIRGUN",
     "SOZCU",
-    "BLOOMBERGHT",
-    "HABERTURK"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -185,13 +184,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol fiyatlarında yükseliş",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 90,89 dolar seviyesinde bulunuyor",
-      "link": "https://www.haberturk.com/ekonomi/petrol-fiyatlarinda-yukselis-3938562",
-      "tarih": "2026-12-29T06:54:16.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
