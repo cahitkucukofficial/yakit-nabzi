@@ -1,15 +1,14 @@
 {
-  "guncelleme": "2026-12-30T22:10:09.220Z",
+  "guncelleme": "2026-12-30T23:05:17.053Z",
   "kaynaklar": [
+    "EKONOMIM",
     "HABERTURK",
     "HABER7",
     "BLOOMBERGHT",
-    "EKONOMIM",
     "SOZCU",
     "YENISAFAK",
     "TAKVIM",
-    "CUMHURIYET",
-    "BIRGUN"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -46,6 +45,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi: 4 Ocak'ta yürürlüğe girecek",
+      "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlenirken akaryakıt ürünlerini de kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması kararla...",
+      "link": "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
+      "tarih": "2026-12-30T22:54:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Küresel enerjide dengeleri değiştiren 2026",
       "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
@@ -108,13 +114,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
       "tarih": "2026-12-30T07:25:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Saat verildi: Motorine büyük indirim geliyor",
-      "ozet": "Küresel piyasalarda motorin fiyatlarının gerilemesiyle akaryakıtta indirim beklentisi oluştu. Sektör kaynaklarına göre motorinin litre fiyatına bu gece yarısından itibaren 3 lira 26 kuruş indirim yapılacak. Benzin fiy...",
-      "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
-      "tarih": "2026-12-30T06:55:00.000Z",
-      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Brent petrol 88 dolara geriledi",
