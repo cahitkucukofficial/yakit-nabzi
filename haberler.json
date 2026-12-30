@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-30T17:12:29.754Z",
+  "guncelleme": "2026-12-30T17:30:12.198Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
     "EKONOMIM",
     "SOZCU",
-    "BLOOMBERGHT",
     "YENISAFAK",
     "TAKVIM",
     "CUMHURIYET",
@@ -66,6 +66,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
+      "ozet": "Rusya'da Ukrayna'nın rafinerilere yönelik saldırılarının yol açtığı arz sıkıntısı nedeniyle benzin ve motorin fiyatları son bir yılda yüzde 16 ila 18 artarak enflasyonun iki katını aştı.",
+      "link": "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265",
+      "tarih": "2026-12-30T17:10:04.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
       "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye ...",
