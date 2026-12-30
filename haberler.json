@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-30T21:15:07.400Z",
+  "guncelleme": "2026-12-30T22:10:09.220Z",
   "kaynaklar": [
+    "HABERTURK",
     "HABER7",
     "BLOOMBERGHT",
     "EKONOMIM",
@@ -12,36 +13,7 @@
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 3.26,
-      "tarih": "2027-01-01",
-      "tarihDurumu": "belirsiz",
-      "tarihDogrulayanSayisi": 2,
-      "tarihAdaylari": [
-        "2027-01-01"
-      ],
-      "dogrulayanKaynakSayisi": 3,
-      "kaynaklar": [
-        {
-          "kaynak": "TAKVIM",
-          "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
-          "tarih": "2027-01-01"
-        },
-        {
-          "kaynak": "BIRGUN",
-          "kaynakLink": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
-          "tarih": "2027-01-01"
-        },
-        {
-          "kaynak": "YENISAFAK",
-          "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154",
-          "tarih": "2027-01-01"
-        }
-      ],
-      "kaynakBaslik": "Motorine gece yarısı indirim beklentisi! İşte 3 büyük ilde yeni fiyatlar",
-      "kaynak": "TAKVIM",
-      "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -51,6 +23,13 @@
     }
   },
   "gundem": {
+    "motorin": {
+      "yon": "dusus",
+      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
+      "kaynak": "CUMHURIYET",
+      "tarih": "2026-12-30T07:25:00.000Z"
+    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Akaryakıtta yılın son indirimi: Gece yarısı tabelalar değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
@@ -68,10 +47,17 @@
   },
   "haberler": [
     {
+      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
+      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
+      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
+      "tarih": "2026-12-30T21:07:22.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "Komşu ülkeden sınır kararı! Başbakan Zeydi'den kritik hamle",
       "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzluk ve petrol kaçakçılığıyla mücadele politikaları kapsamında, ülkedeki tüm sınır kapılarının merkezi hükümete bağlı Sınır Kapıları Kurumu tarafından yönetileceği bildirildi.",
       "link": "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
-      "tarih": "2026-12-30T20:41:00.000Z",
+      "tarih": "2026-12-30T21:05:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -110,9 +96,9 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Motorine gece yarısı indirim beklentisi! İşte 3 büyük ilde yeni fiyatlar",
-      "ozet": "Akaryakıt fiyatlarında yıl sonu hareketliliği başladı. Sektör kaynaklarına göre motorinin litre fiyatında bu gece yarısından itibaren 3,26 TL indirim bekleniyor. Benzin fiyatlarında ise değişiklik öngörülmüyor. İşte İ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
+      "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
+      "ozet": "Akaryakıt tabelalarında aşağı yönlü güncelleme gerçekleşti. Motorinin litre fiyatına 3,10 TL indirim geldi ve yeni fiyatlar pompaya yansıdı. Küresel ölçekte motorin fiyatlarında yaşanan gevşemenin pompa satışlarına ya...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
       "tarih": "2026-12-30T07:49:57.000Z",
       "kaynak": "TAKVIM"
     },
