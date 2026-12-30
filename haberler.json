@@ -1,14 +1,17 @@
 {
-  "guncelleme": "2026-12-30T04:37:08.596Z",
+  "guncelleme": "2026-12-30T05:32:18.426Z",
   "kaynaklar": [
+    "TRTHABER",
+    "EKONOMIM",
+    "AKSAM",
     "DUNYA",
     "BIRGUN",
-    "TRTHABER",
     "BLOOMBERGHT",
     "HABER7",
     "AA",
     "CUMHURIYET",
     "SOZCU",
+    "SABAH",
     "HABERTURK",
     "TAKVIM"
   ],
@@ -25,6 +28,41 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısında iki petrol tankerinde meydana gelen patlamanın ardından yangın çıktığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html",
+      "tarih": "2026-12-30T05:18:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Petrol piyasasında gerilim tırmanıyor: Fiyatlar geriledi",
+      "ozet": "Petrol fiyatları, ABD'de ham petrol stoklarının beklentilerin üzerinde arttığını gösteren verilerin ardından düşüşünü sürdürdü. Suudi Arabistan'daki enerji tesislerine yönelik Husi saldırıları ve ABD'nin Küba'ya yönel...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/petrolde-dusus-suruyor-abd-stoklarindaki-artis-fiyatlari-baskiladi-haberi-940609",
+      "tarih": "2026-12-30T05:12:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama",
+      "ozet": "İran Devrim Muhafızları, Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldiğini duyurdu.",
+      "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-2-petrol-tankerinde-patlama/haber-1726378",
+      "tarih": "2026-12-30T04:43:00.000Z",
+      "kaynak": "AKSAM"
+    },
+    {
+      "baslik": "Akaryakıta indirim bekleniyor: İşte 30 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-30-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940600",
+      "tarih": "2026-12-30T04:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Aralık 2026)",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 30 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
+      "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607",
+      "tarih": "2026-12-30T04:39:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Petrol fiyatlarında stok baskısı: Jeopolitik gerilim düşüşü durduramadı",
       "ozet": "Petrol fiyatları, ABD ham petrol stoklarında artışa işaret eden verilerin ardından erken işlemlerde geriledi. Suudi Arabistan’daki enerji tesislerine yönelik saldırılar ve ABD’nin Küba’ya askeri müdahalesi fiyatlara s...",
@@ -110,6 +148,13 @@
       "kaynak": "SOZCU"
     },
     {
+      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
+      "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
+      "tarih": "2026-12-29T09:34:07.000Z",
+      "kaynak": "SABAH"
+    },
+    {
       "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
       "ozet": "29 Aralık 2026 güncel akaryakıt fiyatları araç sahiplerinin gündeminde yer alıyor. İstanbul, Ankara ve İzmir'de benzin, motorin ve LPG litre fiyatları belli olurken yeni yılın ilk günleri için dikkat çeken bir beklent...",
       "link": "https://www.birgun.net/haber/29-aralik-2026-benzin-motorin-lpg-fiyatlari-indirim-veya-zam-var-mi-guncel-akaryakit-fiyatlari-754635",
@@ -150,13 +195,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
       "tarih": "2026-12-29T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Petrol, diplomasinin çıkmaza girmesiyle yükseldi",
-      "ozet": "Petrol fiyatları, küresel piyasayı sarsan 10 aylık savaşın ardından ABD ile İran arasındaki diplomatik görüşmelerin çıkmaza girmesiyle arttı.",
-      "link": "https://www.bloomberght.com/petrol-diplomasinin-cikmaza-girmesiyle-yukseldi-3799108",
-      "tarih": "2026-12-29T06:20:59.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "ABD ve Küba gerildi: Altın gümüş ve petrol nasıl etkilendi?",
