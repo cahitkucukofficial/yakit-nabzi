@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-30T14:44:31.550Z",
+  "guncelleme": "2026-12-30T15:39:41.820Z",
   "kaynaklar": [
+    "EKONOMIM",
     "SOZCU",
     "BLOOMBERGHT",
-    "EKONOMIM",
     "YENISAFAK",
     "TAKVIM",
     "CUMHURIYET",
@@ -67,6 +67,13 @@
   },
   "haberler": [
     {
+      "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
+      "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye ...",
+      "link": "https://www.ekonomim.com/dunya/bir-savas-dunyayi-nasil-degistirdi-2026da-iranin-yarattigi-kuresel-etki-haberi-940759",
+      "tarih": "2026-12-30T14:43:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Benzinli otomobilleri gözden çıkardılar: Teşvik sona erdi",
       "ozet": "Çin Ulusal Kalkınma ve Reform Komisyonu (NDRC) ile Çin Maliye Bakanlığı’nın duyurduğu düzenlemeyle ülkede geleneksel ben...",
       "link": "https://www.sozcu.com.tr/benzinli-otomobilleri-gozden-cikardilar-tesvik-sona-erdi-p394980",
@@ -79,13 +86,6 @@
       "link": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
       "tarih": "2026-12-30T13:45:03.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Çin, benzinli araçları teşvik programından çıkardı",
-      "ozet": "Çin, 2027 yılına ilişkin otomobil destek paketini duyurdu. Yeni düzenlemeyle benzinli araçlar teşvik programı dışında bırakılırken, elektrikli ve şarj edilebilir hibrit otomobillere sağlanan desteklerin kapsamı genişl...",
-      "link": "https://www.ekonomim.com/dunya/cin-benzinli-araclari-tesvik-programindan-cikardi-haberi-940711",
-      "tarih": "2026-12-30T10:35:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Türkiye’de elektrikli otomobil sayısı patladı: Bir yılda yüzde 48 arttı",
@@ -170,13 +170,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
       "tarih": "2026-12-29T12:43:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin ve motorinde yeni ÖTV planı",
-      "ozet": "Hazine ve Maliye Bakanlığı tarafından ocak ayı başında son 6 aylık yurt içi üretici fiyat endeksi artışı oranında otomat...",
-      "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
-      "tarih": "2026-12-29T10:29:15.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
