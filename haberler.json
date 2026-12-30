@@ -1,9 +1,9 @@
 {
-  "guncelleme": "2026-12-30T23:05:17.053Z",
+  "guncelleme": "2026-12-30T23:52:33.943Z",
   "kaynaklar": [
+    "HABER7",
     "EKONOMIM",
     "HABERTURK",
-    "HABER7",
     "BLOOMBERGHT",
     "SOZCU",
     "YENISAFAK",
@@ -22,13 +22,6 @@
     }
   },
   "gundem": {
-    "motorin": {
-      "yon": "dusus",
-      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
-      "kaynak": "CUMHURIYET",
-      "tarih": "2026-12-30T07:25:00.000Z"
-    },
     "benzin": {
       "yon": "dusus",
       "baslik": "Akaryakıtta yılın son indirimi: Gece yarısı tabelalar değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
@@ -45,6 +38,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi! Resmi Gazete'de yayımlandı",
+      "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 TL olarak belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689330-benzin-motorin-ve-sigarada-otv-duzenlemesi-resmi-gazetede-yayimlandi",
+      "tarih": "2026-12-30T23:29:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi: 4 Ocak'ta yürürlüğe girecek",
       "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlenirken akaryakıt ürünlerini de kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması kararla...",
