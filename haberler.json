@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2026-12-30T03:41:59.613Z",
+  "guncelleme": "2026-12-30T04:37:08.596Z",
   "kaynaklar": [
+    "DUNYA",
     "BIRGUN",
     "TRTHABER",
     "BLOOMBERGHT",
@@ -8,7 +9,6 @@
     "AA",
     "CUMHURIYET",
     "SOZCU",
-    "SABAH",
     "HABERTURK",
     "TAKVIM"
   ],
@@ -25,6 +25,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Petrol fiyatlarında stok baskısı: Jeopolitik gerilim düşüşü durduramadı",
+      "ozet": "Petrol fiyatları, ABD ham petrol stoklarında artışa işaret eden verilerin ardından erken işlemlerde geriledi. Suudi Arabistan’daki enerji tesislerine yönelik saldırılar ve ABD’nin Küba’ya askeri müdahalesi fiyatlara s...",
+      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-stok-baskisi-jeopolitik-gerilim-dususu-durduramadi-haberi-852605",
+      "tarih": "2026-12-30T04:16:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankeri alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda bir petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu. Tankerin kuralları ihlal ettiği ifade edilen açıklamada olayın ayrıntılarına ilişkin bilgi paylaşılmadı.",
@@ -101,13 +108,6 @@
       "link": "https://www.sozcu.com.tr/benzin-ve-motorinde-yeni-otv-plani-p394642",
       "tarih": "2026-12-29T10:29:15.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Türkiye'de elektrikli araç sayısı 520 bini aştı! Şarj tüketiminde yüzde 79,6 artış",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK) Başkanı Mustafa Yılmaz, elektrikli araç piyasasına işaret ederek \"Türkiye'deki elektrikli araç sayısının yüzde 48, bu araçlara hizmet veren toplam şarj noktası sayısının...Devam...",
-      "link": "https://www.sabah.com.tr/ekonomi/turkiyede-elektrikli-arac-sayisi-520-bini-asti-sarj-tuketiminde-yuzde-796-artis-7731994",
-      "tarih": "2026-12-29T09:34:07.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "29 Aralık 2026 Benzin, Motorin, LPG Fiyatları: İndirim veya Zam Var mı? Güncel Akaryakıt Fiyatları",
