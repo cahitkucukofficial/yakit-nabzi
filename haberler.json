@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T11:03:31.681Z",
+  "guncelleme": "2026-12-30T11:58:47.300Z",
   "kaynaklar": [
     "EKONOMIM",
     "YENISAFAK",
@@ -22,13 +22,8 @@
       "tarihAdaylari": [
         "2027-01-01"
       ],
-      "dogrulayanKaynakSayisi": 4,
+      "dogrulayanKaynakSayisi": 3,
       "kaynaklar": [
-        {
-          "kaynak": "DUNYA",
-          "kaynakLink": "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640",
-          "tarih": null
-        },
         {
           "kaynak": "TAKVIM",
           "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
@@ -107,13 +102,6 @@
       "link": "https://www.ekonomim.com/sirketler/astor-sarj-kasim-ayi-elektrik-tuketiminde-turkiyenin-ucuncu-buyuk-sarj-agi-oldu-haberi-940680",
       "tarih": "2026-12-30T08:23:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Motorine indirim geliyor: Litre fiyatı 90 TL’nin altına inecek",
-      "ozet": "Motorinin litre fiyatında yarından itibaren geçerli olmak üzere 3 lira 26 kuruş indirim yapılması bekleniyor. İndirimin ardından motorinin litre fiyatı Türkiye genelinde 90 TL’nin altına gerileyecek.",
-      "link": "https://www.dunya.com/enerji/motorine-indirim-geliyor-litre-fiyati-90-tlnin-altina-inecek-haberi-852640",
-      "tarih": "2026-12-30T08:08:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Motorine gece yarısı indirim beklentisi! İşte 3 büyük ilde yeni fiyatlar",
@@ -197,13 +185,6 @@
       "ozet": "İran, deniz ablukası nedeniyle gerileyen petrol gelirlerine karşı enerji projelerini vatandaşların yatırımlarıyla finanse etmeye hazırlanıyor. Ulusal Kalkınma Fonu bünyesinde kurulacak döviz bazlı fonlara 100 dolardan...",
       "link": "https://www.bloomberght.com/iran-enerji-sektorunu-fonlarla-finanse-etmeye-hazirlaniyor-3799170",
       "tarih": "2026-12-29T15:14:52.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Hürmüz Boğazı'nda gerilim dinmiyor",
-      "ozet": "İngiltere Deniz Ticaret Örgütü, Hürmüz Boğazı'ndan çıkış yapan bir petrol tankerine mühimmat isabet etmesi sonucu yangın çıktığını bildirdi.",
-      "link": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
-      "tarih": "2026-12-29T13:56:49.000Z",
       "kaynak": "BLOOMBERGHT"
     },
     {
