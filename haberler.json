@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30T09:13:15.555Z",
+  "guncelleme": "2026-12-30T10:08:20.145Z",
   "kaynaklar": [
     "YENISAFAK",
     "EKONOMIM",
@@ -9,7 +9,6 @@
     "BIRGUN",
     "SOZCU",
     "HABER7",
-    "TRTHABER",
     "BLOOMBERGHT",
     "HABERTURK"
   ],
@@ -151,13 +150,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Çin'den otomobilde radikal karar: Teşvik dönemi bitiyor",
-      "ozet": "Çin, otomotiv sektöründe 2027 yılında uygulanacak yeni teşvik paketini açıkladı. Benzinli otomobiller devlet desteği kapsamından çıkarılırken dört yıl önce sona erdirilen doğrudan satın alma teşvikleri yeniden devreye...",
-      "link": "https://www.dunya.com/sektorler/otomotiv/cinden-otomobilde-radikal-karar-tesvik-donemi-bitiyor-haberi-852626",
-      "tarih": "2026-12-30T06:50:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Brent petrol 88 dolara geriledi",
       "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
       "link": "https://www.sozcu.com.tr/brent-petrol-88-dolara-geriledi-p394823",
@@ -186,27 +178,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Trump’tan dünyaya meydan okuma: Ne izin isteriz ne özür dileriz",
-      "ozet": "Mar-a-Lago'da konuşan Trump, \"Yeni Monroe Doktrini için izin istemeyiz, özür dilemeyiz\" dedi. Venezuela'da 65 milyar varil petrolün 'güvenceye' alındığını belirten Trump, Küba'nın silahlarının İran'dan gelmiş olabilec...",
-      "link": "https://www.haber7.com/dunya/haber/3689079-trumptan-dunyaya-meydan-okuma-ne-izin-isteriz-ne-ozur-dileriz",
-      "tarih": "2026-12-30T06:19:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8850-dolardan-islem-goruyor-968387.html",
-      "tarih": "2026-12-30T06:17:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "Müjdeli haber geldi: Akaryakıta indirim bekleniyor!",
-      "ozet": "Araç sahiplerine yeni yıl müjdesi geldi. 1 Ocak tarihinde motorin fiyatlarında 2 TL'ye yakın indirim bekleniyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689074-mujdeli-haber-geldi-akaryakita-indirim-bekleniyor",
-      "tarih": "2026-12-30T06:11:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Petrol piyasasında 2027 arz fazlası beklentisi: Brent 90 doların altına geriledi",
       "ozet": "Petrol fiyatları, ABD stoklarındaki artış ve 2027’de küresel arz fazlası beklentisiyle geriledi. Orta Doğu’da gemilere yönelik saldırılar sürerken Brent petrolün varil fiyatı 89 doların altına, Batı Teksas türü ham pe...",
       "link": "https://www.birgun.net/haber/petrol-piyasasinda-2027-arz-fazlasi-beklentisi-brent-90-dolarin-altina-geriledi-754800",
@@ -226,13 +197,6 @@
       "link": "https://www.bloomberght.com/petrolde-hurmuz-deki-gerilime-ragmen-abd-stoklari-one-cikti-3799204",
       "tarih": "2026-12-30T05:38:01.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısında iki petrol tankerinde meydana gelen patlamanın ardından yangın çıktığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-968380.html",
-      "tarih": "2026-12-30T05:18:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda deniz mayınına çarpan petrol tankeri alev aldı",
@@ -298,13 +262,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Evde elektrikli araç şarj edenlerin hesabı değişiyor: İşte 2027'de gelecek yeni fatura",
-      "ozet": "EPDK'nın mesken abonelerinde yıllık tüketim sınırını 4.000 kWh'den 3.000 kWh'ye düşürmesiyle birlikte 6,5 milyon aboneni...",
-      "link": "https://www.sozcu.com.tr/evde-elektrikli-arac-sarj-edenlerin-hesabi-degisiyor-iste-2027-de-gelecek-yeni-fatura-p394536",
-      "tarih": "2026-12-29T06:34:58.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
@@ -358,6 +315,41 @@
       "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
       "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
+      "tarih": "2026-12-24T07:30:33.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Akaryakıt fiyatları ne kadar oldu, kaç TL? 24 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 24 Aralık 2026 Perşembe günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-24-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567666",
+      "tarih": "2026-12-24T06:11:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorinin ardından benzine zam yolda: Tabelalar ne zaman değişecek?",
+      "ozet": "Motorine gelen zammın ardından akaryakıt fiyatlarında yeni bir artış beklentisi gündeme geldi. Sektör kaynaklarına göre benzinin litre fiyatına 24 Aralık'tan itibaren zam yapılması bekleniyor.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorinin-ardindan-benzine-zam-yolda-tabelalar-ne-zaman-degisecek-2567359",
+      "tarih": "2026-12-23T06:55:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzine zam! Akaryakıt fiyatları ne kadar oldu, kaç TL? 23 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 23 Aralık 2026 Çarşamba günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün be...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzine-zam-akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-23-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567350",
+      "tarih": "2026-12-23T06:39:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine 3,19 TL zam geldi! İki büyükşehirde litre fiyatı 90 TL’yi aştı",
+      "ozet": "Motorinin litre fiyatına 22 Aralık Salı günü 3 lira 19 kuruş zam geldi. Gece yarısı pompaya yansıyan artışla Ankara ve İzmir’de motorinin litresi 90 lirayı aştı. İstanbul’un iki yakasında ise litre fiyatı 90 liranın a...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/21/motorine-bu-gece-315-tl-zam-bekleniyor-iki-buyuksehirde-litre-fiyati-90-tlyi-asabilir",
+      "tarih": "2026-12-21T20:08:11.000Z",
       "kaynak": "TAKVIM"
     }
   ]
