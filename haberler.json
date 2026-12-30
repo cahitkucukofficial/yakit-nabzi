@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-30T06:57:19.117Z",
+  "guncelleme": "2026-12-30T07:22:43.348Z",
   "kaynaklar": [
-    "EKONOMIM",
     "DUNYA",
+    "BIRGUN",
+    "EKONOMIM",
     "SOZCU",
     "YENISAFAK",
     "HABER7",
     "CUMHURIYET",
     "TRTHABER",
-    "BIRGUN",
     "BLOOMBERGHT",
     "AA",
     "HABERTURK",
@@ -20,22 +20,27 @@
       "direction": "dusus",
       "amount": 3.26,
       "tarih": "2027-01-01",
-      "tarihDurumu": "tek-kaynak",
+      "tarihDurumu": "belirsiz",
       "tarihDogrulayanSayisi": 1,
       "tarihAdaylari": [
         "2027-01-01"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "BIRGUN",
+          "kaynakLink": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
+          "tarih": "2027-01-01"
+        },
         {
           "kaynak": "YENISAFAK",
           "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154",
           "tarih": "2027-01-01"
         }
       ],
-      "kaynakBaslik": "Akaryakıtta yılın son indirimi: Gece yarısı tabelalar değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
-      "kaynak": "YENISAFAK",
-      "kaynakLink": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154"
+      "kaynakBaslik": "Saat verildi: Motorine büyük indirim geliyor",
+      "kaynak": "BIRGUN",
+      "kaynakLink": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818"
     },
     "benzin": {
       "expected": false
@@ -47,10 +52,10 @@
   "gundem": {
     "benzin": {
       "yon": "dusus",
-      "baslik": "Akaryakıtta yılın son indirimi: Gece yarısı tabelalar değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
-      "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154",
-      "kaynak": "YENISAFAK",
-      "tarih": "2026-12-30T06:40:30.000Z"
+      "baslik": "Saat verildi: Motorine büyük indirim geliyor",
+      "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
+      "kaynak": "BIRGUN",
+      "tarih": "2026-12-30T06:55:00.000Z"
     },
     "lpg": {
       "yon": "dusus",
@@ -61,6 +66,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
+      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
+      "link": "https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631",
+      "tarih": "2026-12-30T07:15:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Saat verildi: Motorine büyük indirim geliyor",
+      "ozet": "Küresel piyasalarda motorin fiyatlarının gerilemesiyle akaryakıtta indirim beklentisi oluştu. Sektör kaynaklarına göre motorinin litre fiyatına bu gece yarısından itibaren 3 lira 26 kuruş indirim yapılacak. Benzin fiy...",
+      "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
+      "tarih": "2026-12-30T06:55:00.000Z",
+      "kaynak": "BIRGUN"
+    },
     {
       "baslik": "Husiler Suudi Arabistan'daki dev enerji tesislerine ve havalimanına ateş açtı",
       "ozet": "Yemen'deki Husiler, Suudi Arabistan'da enerji depolama tesisleri, bir Aramco pompa istasyonu ve Abha Uluslararası Havalimanı'nı hedef aldıklarını duyurdu. Askeri sözcü Yahya Seri operasyonların Yemen'deki petrol tesis...",
@@ -174,24 +193,10 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Akaryakıta indirim bekleniyor: İşte 30 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-bekleniyor-iste-30-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940600",
-      "tarih": "2026-12-30T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Akaryakıt fiyatlarında son durum! Benzin, motorin ve LPG'ye zam, indirim var mı? (30 Aralık 2026)",
       "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. 30 Aralık 2026 benzin, motorin (mazot) fiyatları ne kadar, güncel akaryakıt fiyatları kaç...",
       "link": "https://www.dunya.com/enerji/akaryakit-fiyatlarinda-son-durum-benzin-motorin-ve-lpgye-zam-indirim-var-mi-30-aralik-2026-haberi-852607",
       "tarih": "2026-12-30T04:39:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrol fiyatlarında stok baskısı: Jeopolitik gerilim düşüşü durduramadı",
-      "ozet": "Petrol fiyatları, ABD ham petrol stoklarında artışa işaret eden verilerin ardından erken işlemlerde geriledi. Suudi Arabistan’daki enerji tesislerine yönelik saldırılar ve ABD’nin Küba’ya askeri müdahalesi fiyatlara s...",
-      "link": "https://www.dunya.com/enerji/petrol-fiyatlarinda-stok-baskisi-jeopolitik-gerilim-dususu-durduramadi-haberi-852605",
-      "tarih": "2026-12-30T04:16:00.000Z",
       "kaynak": "DUNYA"
     },
     {
@@ -265,13 +270,6 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Petrol piyasasında saldırı baskısı: Brent 90 doları aştı",
-      "ozet": "Brent petrol, Hürmüz Boğazı’ndaki gemilere yönelik saldırılar ve ABD-İran arasındaki görüşme belirsizliğiyle 91 doların üzerine çıktı. Bölgedeki kırılganlığın fiyatlarda ani yükselişlere yol açabileceği belirtilirken,...",
-      "link": "https://www.birgun.net/haber/petrol-piyasasinda-saldiri-baskisi-brent-90-dolari-asti-754623",
-      "tarih": "2026-12-29T07:07:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
       "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
@@ -340,6 +338,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
       "tarih": "2026-12-25T06:23:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
+      "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
+      "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
