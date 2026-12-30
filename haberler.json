@@ -1,14 +1,13 @@
 {
-  "guncelleme": "2026-12-30T10:08:20.145Z",
+  "guncelleme": "2026-12-30T11:03:31.681Z",
   "kaynaklar": [
-    "YENISAFAK",
     "EKONOMIM",
+    "YENISAFAK",
     "DUNYA",
     "TAKVIM",
     "CUMHURIYET",
     "BIRGUN",
     "SOZCU",
-    "HABER7",
     "BLOOMBERGHT",
     "HABERTURK"
   ],
@@ -18,12 +17,12 @@
       "direction": "dusus",
       "amount": 3.26,
       "tarih": "2027-01-01",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
+      "tarihDurumu": "belirsiz",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2027-01-01"
       ],
-      "dogrulayanKaynakSayisi": 5,
+      "dogrulayanKaynakSayisi": 4,
       "kaynaklar": [
         {
           "kaynak": "DUNYA",
@@ -33,11 +32,6 @@
         {
           "kaynak": "TAKVIM",
           "kaynakLink": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorinde-326-tl-indirim-beklentisi-ve-yeni-fiyatlar",
-          "tarih": "2027-01-01"
-        },
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
           "tarih": "2027-01-01"
         },
         {
@@ -66,9 +60,9 @@
     "benzin": {
       "yon": "dusus",
       "baslik": "Saat verildi: Motorine büyük indirim geliyor",
-      "link": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
-      "kaynak": "EKONOMIM",
-      "tarih": "2026-12-30T07:19:00.000Z"
+      "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
+      "kaynak": "BIRGUN",
+      "tarih": "2026-12-30T06:55:00.000Z"
     },
     "lpg": {
       "yon": "dusus",
@@ -79,6 +73,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Çin, benzinli araçları teşvik programından çıkardı",
+      "ozet": "Çin, 2027 yılına ilişkin otomobil destek paketini duyurdu. Yeni düzenlemeyle benzinli araçlar teşvik programı dışında bırakılırken, elektrikli ve şarj edilebilir hibrit otomobillere sağlanan desteklerin kapsamı genişl...",
+      "link": "https://www.ekonomim.com/dunya/cin-benzinli-araclari-tesvik-programindan-cikardi-haberi-940711",
+      "tarih": "2026-12-30T10:35:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Türkiye’de elektrikli otomobil sayısı patladı: Bir yılda yüzde 48 arttı",
       "ozet": "EPDK verilerine göre Türkiye’deki elektrikli otomobil sayısı kasım ayı itibarıyla 520 bin 918’e ulaştı. Şarj soketi sayısının 50 bini aştığı ülkede, yalnızca kasım ayında 3,3 milyondan fazla şarj işlemi gerçekleştirildi.",
@@ -130,20 +131,6 @@
     },
     {
       "baslik": "Saat verildi: Motorine büyük indirim geliyor",
-      "ozet": "Motorinin litre fiyatına bu gece yarısından itibaren 3 lira 26 kuruş indirim yapılması bekleniyor. Küresel piyasalarda motorinin ton fiyatındaki gerileme indirimi beraberinde getirirken, benzinde ise herhangi bir fiya...",
-      "link": "https://www.ekonomim.com/ekonomi/saat-verildi-motorine-buyuk-indirim-geliyor-haberi-940654",
-      "tarih": "2026-12-30T07:19:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
-      "link": "https://www.dunya.com/enerji/brent-petrolun-varili-8850-dolardan-islem-goruyor-haberi-852631",
-      "tarih": "2026-12-30T07:15:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Saat verildi: Motorine büyük indirim geliyor",
       "ozet": "Küresel piyasalarda motorin fiyatlarının gerilemesiyle akaryakıtta indirim beklentisi oluştu. Sektör kaynaklarına göre motorinin litre fiyatına bu gece yarısından itibaren 3 lira 26 kuruş indirim yapılacak. Benzin fiy...",
       "link": "https://www.birgun.net/haber/saat-verildi-motorine-buyuk-indirim-geliyor-754818",
       "tarih": "2026-12-30T06:55:00.000Z",
@@ -162,13 +149,6 @@
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154",
       "tarih": "2026-12-30T06:40:30.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Brent petrolün varili 88,50 dolardan işlem görüyor",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689093-brent-petrolun-varili-8850-dolardan-islem-goruyor",
-      "tarih": "2026-12-30T06:35:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
