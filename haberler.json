@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T15:39:18.712Z",
+  "guncelleme": "2026-12-31T16:35:05.071Z",
   "kaynaklar": [
     "EKONOMIM",
     "TRTHABER",
@@ -7,7 +7,6 @@
     "HABER7",
     "AA",
     "HABERTURK",
-    "DUNYA",
     "TAKVIM",
     "BLOOMBERGHT",
     "SOZCU",
@@ -128,25 +127,11 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Fiyatlar yüzde 6'ya yakın yükseldi",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir hava saldırısı düzenlemeyi değerlendirdiği yönündeki haberler petrol piyasalarını hareketlendirdi. Brent petrol 89,31 dolara, ABD ham petrolü ise 80,88 d...",
-      "link": "https://www.dunya.com/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-fiyatlar-yuzde-6ya-yakin-yukseldi-haberi-852755",
-      "tarih": "2026-12-31T10:55:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu: Benzin, motorin ve LPG zammına 6 aylık fren! Resmi Gazete’de yayımlandı",
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıt kararı Resmi Gazete'de yayımlandı. Cumhurbaşkanı Kararı ile 2027'nin ocak-haziran döneminde uygulanması gereken otomatik ÖTV artışı durduruldu. Düzenlemeyle benzinde li...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/akaryakitta-otomatik-otv-artisi-durduruldu",
       "tarih": "2026-12-31T10:35:14.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Hürmüz Boğazı’nda savaşın 10 aylık faturası: Gemi trafiği yüzde 81 azaldı",
-      "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarıyla başlayan savaşın üzerinden geçen 10 ayda Hürmüz Boğazı’ndaki gemi trafiği, savaş öncesi seviyenin yüzde 81 altında kaldı. Günlük ortalama gemi geçişi 129’dan 24,3’e geril...",
-      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-savasin-10-aylik-faturasi-gemi-trafigi-yuzde-81-azaldi-haberi-852754",
-      "tarih": "2026-12-31T10:34:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "İstikameti Berat Albayrak çizdi! Türkiye enerjide vites yükseltiyor: Karadeniz gazında ve Akkuyu'da yeni hedef",
@@ -329,6 +314,20 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+      "tarih": "2026-12-26T06:22:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
+      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
+      "tarih": "2026-12-25T08:26:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
