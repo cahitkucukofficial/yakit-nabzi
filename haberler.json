@@ -1,46 +1,22 @@
 {
-  "guncelleme": "2026-12-31T07:22:42.670Z",
+  "guncelleme": "2026-12-31T08:17:48.290Z",
   "kaynaklar": [
-    "SABAH",
+    "EKONOMIM",
+    "SOZCU",
     "CUMHURIYET",
     "HABER7",
-    "EKONOMIM",
+    "SABAH",
     "TRTHABER",
     "YENISAFAK",
     "DUNYA",
     "BLOOMBERGHT",
-    "SOZCU",
     "BIRGUN",
     "HABERTURK",
     "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
-      "expected": true,
-      "direction": "dusus",
-      "amount": 1.8,
-      "tarih": "2027-01-01",
-      "tarihDurumu": "teyitli",
-      "tarihDogrulayanSayisi": 3,
-      "tarihAdaylari": [
-        "2027-01-01"
-      ],
-      "dogrulayanKaynakSayisi": 2,
-      "kaynaklar": [
-        {
-          "kaynak": "YENISAFAK",
-          "kaynakLink": "https://www.yenisafak.com/ekonomi/son-dakika-bir-indirim-daha-geliyor-benzin-motorin-ve-lpg-fiyatlari-4887427",
-          "tarih": null
-        },
-        {
-          "kaynak": "EKONOMIM",
-          "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-yeni-bir-indirim-geliyor-tarih-belli-oldu-haberi-940837",
-          "tarih": "2027-01-01"
-        }
-      ],
-      "kaynakBaslik": "Motorine yeni bir indirim geliyor: Tarih belli oldu",
-      "kaynak": "EKONOMIM",
-      "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-yeni-bir-indirim-geliyor-tarih-belli-oldu-haberi-940837"
+      "expected": false
     },
     "benzin": {
       "expected": false
@@ -50,6 +26,13 @@
     }
   },
   "gundem": {
+    "motorin": {
+      "yon": "artis",
+      "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
+      "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
+      "kaynak": "SOZCU",
+      "tarih": "2026-12-31T05:29:22.000Z"
+    },
     "benzin": {
       "yon": "artis",
       "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
@@ -66,6 +49,41 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran duyurdu: Hürmüz Boğazı’nda 7 tanker mayına çarptı",
+      "ozet": "İran Devrim Muhafızları Ordusu, dün saat 23.30’dan 02.00’a kadar 7 petrol tankerinin Hürmüz Boğazı’nda mayına çarptığını bildirdi.",
+      "link": "https://www.ekonomim.com/dunya/iran-duyurdu-hurmuz-bogazinda-7-tanker-mayina-carpti-haberi-940886",
+      "tarih": "2026-12-31T08:00:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran ordusundan son 24 saatte yanan altıncı tanker açıklaması",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı alanda ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını açıkladı. Bu olayla birlikte aynı bölgede son 24 saatte yangın çıkan tanker sayısı 6'ya yük...",
+      "link": "https://www.ekonomim.com/dunya/iran-ordusundan-son-24-saatte-yanan-altinci-tanker-aciklamasi-haberi-940881",
+      "tarih": "2026-12-31T07:40:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Brent petrolün varili 87 dolara yükseldi",
+      "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
+      "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-dolara-yukseldi-p395143",
+      "tarih": "2026-12-31T07:35:24.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Elektrik ve doğalgaz abonelik ücretleri değişti: 2027 tarifeleri belli oldu",
+      "ozet": "EPDK’nin 2027 yılında elektrik ve doğalgaz piyasalarında uygulanacak yeni tarife ve ücretleri belli oldu. Abonelikten bağlantı ve güvence bedellerine kadar birçok kalemde değişikliğe gidilirken elektrik piyasasındaki ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-2569495",
+      "tarih": "2026-12-31T07:31:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Elektrik ve doğalgazda 2027 tarifesi açıklandı! İşte yeni abonelik ve güvence bedelleri",
+      "ozet": "EPDK’nın 1 Ocak 2027’de yürürlüğe girecek kararlarıyla doğalgaz abone bağlantı tavanı 10.492 TL, mesken elektrik güvence bedeli 342 TL/kW oldu; tüm hizmet kalemlerine KDV dâhil edilmeyecek.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri",
+      "tarih": "2026-12-31T07:31:00.000Z",
+      "kaynak": "HABER7"
+    },
     {
       "baslik": "Petrol 2027'ye yükselişle giriyor! Orta Doğu'da çifte gerilim fiyatları uçurdu",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiği iddiası ve Husilerin Suudi Arabistan'daki enerji tesislerini hedef alması petrol piyasalarını hareketlendirdi. Brent petrol...Devamı i...",
@@ -130,32 +148,11 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Motorine yeni bir indirim geliyor: Tarih belli oldu",
-      "ozet": "Sektör kaynaklarından alınan bilgilere göre, motorinin litre fiyatına 1 Ocak 2027 itibarıyla 1,80 liralık indirim yapılması öngörülüyor.",
-      "link": "https://www.ekonomim.com/ekonomi/motorine-yeni-bir-indirim-geliyor-tarih-belli-oldu-haberi-940837",
-      "tarih": "2026-12-31T06:12:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
       "ozet": "Küresel piyasalar yılın son işlem gününde Fed'in faiz artırımına devam edeceğine ilişkin endişeler, jeopolitik gerilimler ve siber saldırı risklerinin gölgesinde yön arıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez...",
       "link": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-gunu-hareketli-dolar-21-ayin-zirvesinde-bakirda-sert-yukselis-haberi-852725",
       "tarih": "2026-12-31T06:11:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Elektrik ve doğalgazda yeni yıl tarifesi belli oldu! İşte ödenecek ücretler",
-      "ozet": "EPDK, 1 Ocak 2027'den itibaren geçerli olacak elektrik ve doğalgaz abonelik ücretlerini belirledi. Doğalgaz bağlantı bedeli 10 bin 492 TL'ye yükselirken meskenlerde elektrik güvence bedeli kilovat başına...Devamı için...",
-      "link": "https://www.sabah.com.tr/ekonomi/elektrik-ve-dogalgazda-yeni-yil-tarifesi-belli-oldu-iste-odenecek-ucretler-7733347",
-      "tarih": "2026-12-31T06:10:02.000Z",
-      "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu",
-      "ozet": "Akaryakıt ürünlerinde ocak-haziran 2027 döneminde uygulanması gereken otomatik Özel Tüketim Vergisi (ÖTV) artışı durduruldu. Ocak-haziran 2027 dönemini kapsayan kararla benzin ve motorinde yaklaşık 2 liralık fiyat art...",
-      "link": "https://www.ekonomim.com/ekonomi/akaryakitta-otomatik-otv-artisi-durduruldu-haberi-940835",
-      "tarih": "2026-12-31T06:07:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Motorinde tabela değişti! Depo doldurmanın maliyeti düştü",
@@ -211,20 +208,6 @@
       "ozet": "Alman bankacılık devi Deutsche Bank'tan 2027 yılına ilişkin dikkat çeken tahminler geldi. Ons altında yaklaşık 1.000 dolarlık yükseliş öngören banka, değerli metali destekleyecek üç önemli faktöre işaret etti. Bakır f...",
       "link": "https://www.dunya.com/foto-galeri/ekonomi/deutsche-banktan-carpici-altin-tahmini-hem-rakam-hem-tarih-verdi-galeri-852716",
       "tarih": "2026-12-31T05:16:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
-      "ozet": "Petrol fiyatları, Husilerin Suudi Arabistan’a yönelik saldırılarını artırmasının ardından yılın son işlem gününde yüzde 2’nin üzerinde yükseldi. Bölgedeki enerji tesislerinin hedef alınması, küresel petrol arzına iliş...",
-      "link": "https://www.dunya.com/enerji/petrolde-yilin-son-gununde-sert-yukselis-orta-doguda-gerilim-tirmaniyor-haberi-852710",
-      "tarih": "2026-12-31T04:28:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Akaryakıtta yeni vergi düzenlemesi: Otomatik ÖTV artışı uygulanmayacak",
-      "ozet": "Akaryakıt ve diğer petrol ürünlerinde 2027 yılının ocak-haziran döneminde otomatik ÖTV artışı uygulanmayacak. Resmi Gazete’de yayımlanan Cumhurbaşkanı Kararı, 4 Ocak’ta yürürlüğe girecek.",
-      "link": "https://www.dunya.com/ekonomi/akaryakitta-yeni-vergi-duzenlemesi-otomatik-otv-artisi-uygulanmayacak-haberi-852708",
-      "tarih": "2026-12-31T04:16:00.000Z",
       "kaynak": "DUNYA"
     },
     {
