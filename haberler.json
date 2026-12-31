@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-31T00:55:47.970Z",
+  "guncelleme": "2026-12-31T01:51:07.098Z",
   "kaynaklar": [
+    "SOZCU",
     "HABER7",
     "EKONOMIM",
     "HABERTURK",
     "BLOOMBERGHT",
-    "SOZCU",
     "YENISAFAK",
     "TAKVIM",
     "CUMHURIYET"
@@ -39,8 +39,15 @@
   },
   "haberler": [
     {
+      "baslik": "Akaryakıtta yılın son gününde tabelalar değişti",
+      "ozet": "Motorinin litre fiyatına yapılan 3 lira 26 kuruşluk indirim 31 Aralık itibarıyla pompaya yansıdı. İndirim sonrası motori...",
+      "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
+      "tarih": "2026-12-31T01:33:05.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
       "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi! Resmi Gazete'de yayımlandı",
-      "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı yüzde 40, maktu vergi tutarı 28,05 TL olarak belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
+      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı kararlarıyla tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689330-benzin-motorin-ve-sigarada-otv-duzenlemesi-resmi-gazetede-yayimlandi",
       "tarih": "2026-12-30T23:29:00.000Z",
       "kaynak": "HABER7"
