@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-31T06:59:42.000Z",
+  "guncelleme": "2026-12-31T07:22:42.670Z",
   "kaynaklar": [
-    "TRTHABER",
+    "SABAH",
     "CUMHURIYET",
     "HABER7",
-    "YENISAFAK",
     "EKONOMIM",
+    "TRTHABER",
+    "YENISAFAK",
     "DUNYA",
-    "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
     "BIRGUN",
@@ -66,6 +66,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol 2027'ye yükselişle giriyor! Orta Doğu'da çifte gerilim fiyatları uçurdu",
+      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiği iddiası ve Husilerin Suudi Arabistan'daki enerji tesislerini hedef alması petrol piyasalarını hareketlendirdi. Brent petrol...Devamı i...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrol-2027ye-yukselisle-giriyor-orta-doguda-cifte-gerilim-fiyatlari-ucurdu-7733394",
+      "tarih": "2026-12-31T07:05:13.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarında zam önlemi: Benzin, motorin ve LPG için yeni karar",
+      "ozet": "Akaryakıt ve tütün ürünlerine yönelik ÖTV düzenlemesi Resmi Gazete’de yayımlandı. Sigarada vergi oranı düşürülürken maktu vergi tutarı artırıldı; akaryakıtta ise yılın ilk yarısında otomatik ÖTV artışına gidilmeyecek....",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-zam-onlemi-benzin-motorin-ve-lpg-icin-yeni-karar-2569481",
+      "tarih": "2026-12-31T07:01:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
+      "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
+      "tarih": "2026-12-31T06:58:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "ABD'nin ticari ham petrol stokları 5 milyon varil arttı",
+      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 5 milyon varil arttı.",
+      "link": "https://www.ekonomim.com/emtia/abdnin-ticari-ham-petrol-stoklari-5-milyon-varil-artti-haberi-940865",
+      "tarih": "2026-12-31T06:53:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
       "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
@@ -165,25 +193,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Akaryakıt fiyatlarına 6 aylık ÖTV freni! Benzin ve motorinde yeni fiyatlar belli oldu",
-      "ozet": "Benzin, motorin ve LPG fiyatlarını ilgilendiren ÖTV düzenlemesi Resmî Gazete'de yayımlandı. 2027 yılının ilk 6 ayında akaryakıt vergilerine Yİ-ÜFE kaynaklı otomatik artış yapılmayacak. Aynı zamanda motorinin...Devamı ...",
-      "link": "https://www.sabah.com.tr/ekonomi/akaryakit-fiyatlarina-6-aylik-otv-freni-benzin-ve-motorinde-yeni-fiyatlar-belli-oldu-7733319",
-      "tarih": "2026-12-31T05:33:56.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
       "ozet": "Resmî Gazete'de yayımlanan 12186 sayılı Cumhurbaşkanı Kararı ile benzin, motorin ve LPG'de 2027 yılının ilk altı ayında ...",
       "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
       "tarih": "2026-12-31T05:29:22.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Petrol fiyatlarında yılın son gününde sert yükseliş: Orta Doğu'da çifte gerilim fiyatları uçurdu",
-      "ozet": "Petrol fiyatları, 2026'nın son işlem gününde Orta Doğu'da tırmanan jeopolitik gerilimin etkisiyle sert yükseldi. ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiği yönündeki haberler ve...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/petrol-fiyatlarinda-yilin-son-gununde-sert-yukselis-orta-doguda-cifte-gerilim-fiyatlari-ucurdu-haberi-940824",
-      "tarih": "2026-12-31T05:21:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Elektrik ve doğal gazda yeni dönem: Abonelik ve tüm işlem ücretleri değişti",
@@ -198,20 +212,6 @@
       "link": "https://www.dunya.com/foto-galeri/ekonomi/deutsche-banktan-carpici-altin-tahmini-hem-rakam-hem-tarih-verdi-galeri-852716",
       "tarih": "2026-12-31T05:16:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "EPDK yeni yıl tarifelerini duyurdu: Elektrik ve doğal gazda ücretler değişiyor",
-      "ozet": "EPDK, 1 Ocak 2027 itibarıyla uygulanacak elektrik ve doğal gaz abonelik, bağlantı ve güvence bedellerine ilişkin yeni tarifeleri açıkladı. Düzenlemeyle birlikte doğal gaz bağlantı ücreti 10 bin TL seviyesini aşarken, ...",
-      "link": "https://www.ekonomim.com/ekonomi/epdk-yeni-yil-tarifelerini-duyurdu-elektrik-ve-dogal-gazda-ucretler-degisiyor-haberi-940820",
-      "tarih": "2026-12-31T05:04:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Akaryakıta indirim geldi: İşte 31 Aralık 2026 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Brent petrol fiyatlarındaki hareketlilik, döviz kurundaki dalgalanmalar ve vergi artışları, akaryakıt fiyatları üzerinde doğrudan etkili oluyor. Bu gelişmeler, vatandaşların “Benzin ne kadar oldu?”, “Motorin litre fiy...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/akaryakita-indirim-geldi-iste-31-aralik-2026-guncel-benzin-motorin-ve-lpg-fiyatlari-galeri-940815",
-      "tarih": "2026-12-31T04:40:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
@@ -319,13 +319,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Akaryakıt fiyatlarında gece yarısı tabelalar değişiyor",
-      "ozet": "Petrol fiyatlarındaki hareketlilik akaryakıt fiyatlarına doğrudan etki ediyor. Bu gece yarısı motorinin litre fiyatında ...",
-      "link": "https://www.sozcu.com.tr/akaryakit-fiyatlarinda-gece-yarisi-tabelalar-degisiyor-p394806",
-      "tarih": "2026-12-30T05:50:04.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
       "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
@@ -344,6 +337,13 @@
       "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
