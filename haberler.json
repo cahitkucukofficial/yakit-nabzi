@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T20:15:31.252Z",
+  "guncelleme": "2026-12-31T21:14:40.649Z",
   "kaynaklar": [
     "STAR",
     "DUNYA",
@@ -36,13 +36,6 @@
       "tarih": "2026-12-31T05:29:22.000Z"
     },
     "benzin": {
-      "yon": "artis",
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
-      "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
-      "kaynak": "SOZCU",
-      "tarih": "2026-12-31T05:29:22.000Z"
-    },
-    "lpg": {
       "yon": "artis",
       "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
       "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
@@ -136,13 +129,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-968644.html",
-      "tarih": "2026-12-31T14:15:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Avrupa gazı ve petrol piyasalarında 2026 rallisi: Hürmüz gerilimi fiyatları taşıyacak mı?",
       "ozet": "Avrupa doğal gaz fiyatları 2026 yılını %130’u aşan sıçramayla kapatmaya hazırlanırken, Hürmüz Boğazı çevresindeki askeri gerilim enerji risk primini tırmandırıyor. Brent petrol %40’ın üzerinde yıllık kazançla 88 dolar...",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-gazi-ve-petrol-piyasalarinda-2026-rallisi-hurmuz-gerilimi-fiyatlari-tasiyacak-mi-haberi-940975",
@@ -175,13 +161,6 @@
       "ozet": "Çin yönetimi, 2024’te başlattığı tüketim teşvik programını 2027’de sürdürecek ancak beyaz eşya, akıllı telefon ve benzinli araçları kapsam dışına çıkaracak. Zayıf perakende satışlar, üreticilerin ihracata yönelerek kü...",
       "link": "https://www.ekonomim.com/kuresel-ekonomi/cinde-tuketim-tesvikleri-daraltiliyor-ic-talep-zayifligi-deflasyon-baskisini-derinlestiriyor-haberi-940963",
       "tarih": "2026-12-31T12:48:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine ulaşıl...",
-      "link": "https://www.ekonomim.com/ekonomi/bakan-bayraktardan-enerji-aciklamasi-turkiye-uretimde-vites-yukseltiyor-haberi-940955",
-      "tarih": "2026-12-31T12:13:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -329,6 +308,20 @@
       "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
       "tarih": "2026-12-29T12:43:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
+      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
+      "tarih": "2026-12-29T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
