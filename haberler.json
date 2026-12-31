@@ -1,8 +1,9 @@
 {
-  "guncelleme": "2026-12-31T19:20:22.281Z",
+  "guncelleme": "2026-12-31T20:15:31.252Z",
   "kaynaklar": [
     "STAR",
     "DUNYA",
+    "BIRGUN",
     "SOZCU",
     "TRTHABER",
     "HABERTURK",
@@ -13,8 +14,7 @@
     "HABER7",
     "TAKVIM",
     "BLOOMBERGHT",
-    "CUMHURIYET",
-    "BIRGUN"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -64,6 +64,13 @@
       "link": "https://www.dunya.com/enerji/elektrik-sayaclarinda-yeni-donem-epdk-alim-sartlarini-belirledi-haberi-852800",
       "tarih": "2026-12-31T18:22:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "EPDK'den akıllı sayaç düzenlemesi",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu'nun elektrik dağıtım şirketlerinin yapacakları akıllı sayaç satın alma işlemlerine ilişkin usul ve esaslarını belirlediği kararı Resmi Gazete'de yayımlandı.",
+      "link": "https://www.birgun.net/haber/epdk-den-akilli-sayac-duzenlemesi-755121",
+      "tarih": "2026-12-31T18:14:00.000Z",
+      "kaynak": "BIRGUN"
     },
     {
       "baslik": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
@@ -162,13 +169,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
       "tarih": "2026-12-31T13:39:08.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
-      "link": "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html",
-      "tarih": "2026-12-31T13:35:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
