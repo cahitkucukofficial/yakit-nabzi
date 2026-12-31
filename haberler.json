@@ -1,10 +1,11 @@
 {
-  "guncelleme": "2026-12-31T03:41:20.081Z",
+  "guncelleme": "2026-12-31T04:36:39.049Z",
   "kaynaklar": [
+    "DUNYA",
+    "HABERTURK",
     "SOZCU",
     "HABER7",
     "EKONOMIM",
-    "HABERTURK",
     "BLOOMBERGHT",
     "YENISAFAK",
     "TAKVIM",
@@ -39,6 +40,34 @@
   },
   "haberler": [
     {
+      "baslik": "Petrolde yılın son gününde sert yükseliş! Orta Doğu’da gerilim tırmanıyor",
+      "ozet": "Petrol fiyatları, Husilerin Suudi Arabistan’a yönelik saldırılarını artırmasının ardından yılın son işlem gününde yüzde 2’nin üzerinde yükseldi. Bölgedeki enerji tesislerinin hedef alınması, küresel petrol arzına iliş...",
+      "link": "https://www.dunya.com/enerji/petrolde-yilin-son-gununde-sert-yukselis-orta-doguda-gerilim-tirmaniyor-haberi-852710",
+      "tarih": "2026-12-31T04:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Akaryakıtta yeni vergi düzenlemesi: Otomatik ÖTV artışı uygulanmayacak",
+      "ozet": "Akaryakıt ve diğer petrol ürünlerinde 2027 yılının ocak-haziran döneminde otomatik ÖTV artışı uygulanmayacak. Resmi Gazete’de yayımlanan Cumhurbaşkanı Kararı, 4 Ocak’ta yürürlüğe girecek.",
+      "link": "https://www.dunya.com/ekonomi/akaryakitta-yeni-vergi-duzenlemesi-otomatik-otv-artisi-uygulanmayacak-haberi-852708",
+      "tarih": "2026-12-31T04:16:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "2027'de ekonomide neler bekleniyor?",
+      "ozet": "ABD ve İsrail seçimlerinin ardından İran'a saldırılarda yumuşama bekleniyor. Bu ise petrolü 2027 fiyatlarının altına çekecek ancak 2025 fiyatları zor. ABD başta küresel faiz oranlarında yükseliş sürecek. İçeride petro...",
+      "link": "https://www.haberturk.com/ekonomi/petrolde-dusus-rahatlatacak-kuresel-faiz-artisi-ve-doviz-rezervi-endise-kaynagi-3938459",
+      "tarih": "2026-12-31T04:10:07.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
+      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
+      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
+      "tarih": "2026-12-31T04:06:24.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "Akaryakıtta yılın son gününde tabelalar değişti",
       "ozet": "Motorinin litre fiyatına yapılan 3 lira 26 kuruşluk indirim 31 Aralık itibarıyla pompaya yansıdı. İndirim sonrası motori...",
       "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
@@ -60,13 +89,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
-      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
-      "tarih": "2026-12-30T21:07:22.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "Komşu ülkeden sınır kararı! Başbakan Zeydi'den kritik hamle",
       "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzluk ve petrol kaçakçılığıyla mücadele politikaları kapsamında, ülkedeki tüm sınır kapılarının merkezi hükümete bağlı Sınır Kapıları Kurumu tarafından yönetileceği bildirildi.",
       "link": "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
@@ -79,13 +101,6 @@
       "link": "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265",
       "tarih": "2026-12-30T17:10:04.000Z",
       "kaynak": "BLOOMBERGHT"
-    },
-    {
-      "baslik": "Bir savaş dünyayı nasıl değiştirdi? 2026'da İran'ın yarattığı küresel etki",
-      "ozet": "2026 yılında yaşanan İran savaşı, Orta Doğu'daki dengelerin ötesine geçerek küresel enerji piyasalarını, uluslararası ticareti ve diplomatik ilişkileri etkiledi. Hürmüz Boğazı'ndaki gelişmeler petrol arzından nakliye ...",
-      "link": "https://www.ekonomim.com/dunya/bir-savas-dunyayi-nasil-degistirdi-2026da-iranin-yarattigi-kuresel-etki-haberi-940759",
-      "tarih": "2026-12-30T14:43:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Benzinli otomobilleri gözden çıkardılar: Teşvik sona erdi",
