@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2026-12-31T14:44:22.720Z",
+  "guncelleme": "2026-12-31T15:39:18.712Z",
   "kaynaklar": [
-    "TRTHABER",
     "EKONOMIM",
+    "TRTHABER",
     "SABAH",
     "HABER7",
     "AA",
@@ -50,6 +50,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Kakao yılı kayıpla kapatmaya hazırlanıyor",
+      "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde i...",
+      "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
+      "tarih": "2026-12-31T14:50:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
@@ -322,13 +329,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
-      "tarih": "2026-12-26T06:22:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
