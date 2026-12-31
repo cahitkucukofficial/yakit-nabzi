@@ -1,17 +1,17 @@
 {
-  "guncelleme": "2026-12-31T09:13:10.757Z",
+  "guncelleme": "2026-12-31T10:08:27.262Z",
   "kaynaklar": [
+    "SABAH",
+    "TAKVIM",
     "EKONOMIM",
+    "BLOOMBERGHT",
     "SOZCU",
     "CUMHURIYET",
     "HABER7",
     "TRTHABER",
     "YENISAFAK",
-    "DUNYA",
-    "BLOOMBERGHT",
     "BIRGUN",
-    "HABERTURK",
-    "TAKVIM"
+    "HABERTURK"
   ],
   "beklenti": {
     "motorin": {
@@ -48,6 +48,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Türkiye enerjide yeni rekorlara imza attı! Bakan Bayraktar 2027 hedeflerini duyurdu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2026 yılında enerji ve madencilik alanında elde ettiği kazanımları değerlendirdi. Karadeniz'de doğal gaz, Gabar'da petrol üretiminde önemli...Devamı iç...",
+      "link": "https://www.sabah.com.tr/ekonomi/turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedeflerini-duyurdu-7733525",
+      "tarih": "2026-12-31T09:41:03.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Türkiye enerjide vites yükseltiyor: Karadeniz gazı 8 milyon haneye ulaşacak",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye’nin 2027 enerji hedeflerini açıkladı. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin varilin üzerine çık...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/turkiyenin-2027-yili-enerji-hedefleri-ve-yeni-uretim-hamleleri",
+      "tarih": "2026-12-31T09:20:00.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Küresel tahvil piyasalarında satış baskısı: Getiri eğrisi yukarı yönlü fiyatlanıyor",
+      "ozet": "Düşük likidite ve yıl sonu pozisyon ayarlamalarıyla ABD 30 yıllık tahvil getirisi %5,569 ile 11 haftanın zirvesine çıktı. Brent petrolün 87,96 dolara tırmanması ve Fed’den ilave sıkılaşma beklentisi sabit getirili men...",
+      "link": "https://www.ekonomim.com/finans/haberler/kuresel-tahvil-piyasalarinda-satis-baskisi-getiri-egrisi-yukari-yonlu-fiyatlaniyor-haberi-940913",
+      "tarih": "2026-12-31T09:19:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
+      "ozet": "2027'de Karadeniz'deki doğalgaz üretimi günlük 20 milyon metreküpe, Şırnak'taki petrol üretimi de 100 bin varilin üzerine çıkacak. Türkiye'nin 70 yıllık hayali olan nükleer enerji, 2027'de gerçeğe dönüşürken ilk kez d...",
+      "link": "https://www.bloomberght.com/enerji-bakani-bayraktar-yeni-yil-hedeflerini-acikladi-3799333",
+      "tarih": "2026-12-31T09:15:21.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Siber saldırıdan petrol krizine kadar yatırımcıların gözü bu risklerde",
       "ozet": "Küresel piyasalar, 2027 yılına jeopolitik gerilimler, enerji arzında yaşanabilecek kesintiler, siber saldırılar ve ABD-Çin arasındaki teknoloji rekabetinin gölgesinde giriyor. 2026'da İran savaşı nedeniyle petrol fiya...",
@@ -133,20 +161,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
-      "ozet": "Küresel piyasalar yılın son işlem gününde Fed'in faiz artırımına devam edeceğine ilişkin endişeler, jeopolitik gerilimler ve siber saldırı risklerinin gölgesinde yön arıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez...",
-      "link": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-gunu-hareketli-dolar-21-ayin-zirvesinde-bakirda-sert-yukselis-haberi-852725",
-      "tarih": "2026-12-31T06:11:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Motorinde tabela değişti! Depo doldurmanın maliyeti düştü",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorinin litre fiyatına yapılan 3,26 liralık indirim pompaya yansıdı. İndirimle birlikte...",
-      "link": "https://www.dunya.com/enerji/motorinde-tabela-degisti-depo-doldurmanin-maliyeti-dustu-haberi-852722",
-      "tarih": "2026-12-31T06:02:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "İran gerilimi petrolü yükseltti",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik askeri saldırıları yeniden başlatmayı değerlendirdiğine ilişkin haberler petrol fiyatlarınıyüzde 4 artırdı.",
       "link": "https://www.bloomberght.com/iran-gerilimi-petrolu-yukseltti-3799301",
@@ -201,13 +215,6 @@
       "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
       "tarih": "2026-12-31T04:06:24.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi! Resmi Gazete'de yayımlandı",
-      "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı kararlarıyla tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689330-benzin-motorin-ve-sigarada-otv-duzenlemesi-resmi-gazetede-yayimlandi",
-      "tarih": "2026-12-30T23:29:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
@@ -319,13 +326,6 @@
       "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
       "tarih": "2026-12-25T08:26:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
-      "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
-      "tarih": "2026-12-25T07:45:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
