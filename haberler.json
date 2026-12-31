@@ -1,11 +1,11 @@
 {
-  "guncelleme": "2026-12-31T13:48:55.963Z",
+  "guncelleme": "2026-12-31T14:44:22.720Z",
   "kaynaklar": [
-    "HABER7",
-    "AA",
     "TRTHABER",
     "EKONOMIM",
     "SABAH",
+    "HABER7",
+    "AA",
     "HABERTURK",
     "DUNYA",
     "TAKVIM",
@@ -50,6 +50,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye izinsiz giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi-968644.html",
+      "tarih": "2026-12-31T14:15:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Avrupa gazı ve petrol piyasalarında 2026 rallisi: Hürmüz gerilimi fiyatları taşıyacak mı?",
+      "ozet": "Avrupa doğal gaz fiyatları 2026 yılını %130’u aşan sıçramayla kapatmaya hazırlanırken, Hürmüz Boğazı çevresindeki askeri gerilim enerji risk primini tırmandırıyor. Brent petrol %40’ın üzerinde yıllık kazançla 88 dolar...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-gazi-ve-petrol-piyasalarinda-2026-rallisi-hurmuz-gerilimi-fiyatlari-tasiyacak-mi-haberi-940975",
+      "tarih": "2026-12-31T14:01:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrolde yüzde 5'lik yükseliş! Orta Doğu'da artan arz endişeleri etkili oldu",
+      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/petrolde-yuzde-5lik-yukselis-orta-doguda-artan-arz-endiseleri-etkili-oldu-7733690",
+      "tarih": "2026-12-31T13:55:53.000Z",
+      "kaynak": "SABAH"
+    },
     {
       "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
       "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
@@ -119,13 +140,6 @@
       "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-savasin-10-aylik-faturasi-gemi-trafigi-yuzde-81-azaldi-haberi-852754",
       "tarih": "2026-12-31T10:34:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
-      "ozet": "Japonya merkezli MUFG, petrol fiyatlarının 2026'yı yüzde 43 yükselişle tamamlamaya hazırlandığını belirtti. Banka, düşük küresel stoklar ve devam eden jeopolitik gerilimlerin 2027'de petrol fiyatlarında yeni sert yüks...",
-      "link": "https://www.ekonomim.com/emtia/japon-bankacilik-devinden-petrol-fiyatlari-icin-2027-uyarisi-yeni-sicramalar-kapida-haberi-940929",
-      "tarih": "2026-12-31T10:17:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "İstikameti Berat Albayrak çizdi! Türkiye enerjide vites yükseltiyor: Karadeniz gazında ve Akkuyu'da yeni hedef",
@@ -314,20 +328,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
       "tarih": "2026-12-26T06:22:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
-      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
-      "tarih": "2026-12-25T08:26:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
-      "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
-      "tarih": "2026-12-25T07:45:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
