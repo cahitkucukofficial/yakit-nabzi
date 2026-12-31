@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2026-12-31T17:30:01.626Z",
+  "guncelleme": "2026-12-31T18:25:18.093Z",
   "kaynaklar": [
+    "SOZCU",
+    "TRTHABER",
+    "HABERTURK",
     "AA",
     "STAR",
     "YENISAFAK",
     "DUNYA",
-    "TRTHABER",
     "EKONOMIM",
     "SABAH",
     "HABER7",
-    "HABERTURK",
     "TAKVIM",
     "BLOOMBERGHT",
-    "SOZCU",
     "CUMHURIYET",
     "BIRGUN"
   ],
@@ -52,6 +52,27 @@
   },
   "haberler": [
     {
+      "baslik": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar petrol sahasında günlük üretimin 86 bin 600 varile ulaşarak ...",
+      "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
+      "tarih": "2026-12-31T17:46:06.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda gün içinde 4 petrol tankerinde patlama meydana geldi",
+      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısı ile Umman'a ait Ganem Adası'nın kuzeyinde gün içinde 4 petrol tankerinde patlama ve yangın meydana geldiğini duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html",
+      "tarih": "2026-12-31T17:42:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
+      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi.",
+      "link": "https://www.haberturk.com/ekonomi/epdk-den-akilli-sayac-alimlarina-iliskin-duzenleme-3939282",
+      "tarih": "2026-12-31T17:31:00.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
       "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
@@ -66,23 +87,23 @@
       "kaynak": "STAR"
     },
     {
-      "baslik": "Gabar'da petrol üretiminde yeni rekor",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varil ile rekor kırdığını bildirdi",
-      "link": "https://www.yenisafak.com/ekonomi/gabarda-petrol-uretiminde-yeni-rekor-4887586",
+      "baslik": "Yılın son gününde Gabar'dan gelen haber gündem oldu: Üretim zirveye çıktı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
+      "link": "https://www.yenisafak.com/ekonomi/gabarda-gunluk-petrol-uretimi-ne-kadar-oldu-bakan-bayraktar-duyurdu-4887586",
       "tarih": "2026-12-31T16:44:51.000Z",
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Bakan Bayraktar'dan 2027 mesajı: Enerjide yeni müjdeler geliyor",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerjide dışa bağımlılığını sona erdirmek için yürütülen çalışmaların hız kazanacağını belirtti. Uluslararası yatırımlara ilişkin dikkat çeken açıklama...",
-      "link": "https://www.dunya.com/enerji/bakan-bayraktardan-2027-mesaji-enerjide-yeni-mujdeler-geliyor-haberi-852791",
+      "baslik": "Bakan Bayraktar duyurdu: Gabar'da petrol üretiminde yeni rekor",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin yılın en yüksek seviyesine ulaştığını açıkladı. Türkiye'nin enerji alanındaki hedeflerine ilişkin değerlendirmelerde bulunan Ba...",
+      "link": "https://www.dunya.com/enerji/bakan-bayraktar-duyurdu-gabarda-petrol-uretiminde-yeni-rekor-haberi-852791",
       "tarih": "2026-12-31T16:40:00.000Z",
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varil ile rekor kırdığını bildirdi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-gabarda-gunluk-petrol-uretimi-86-bin-600-varil-ile-rekor-kirdi/4177315",
+      "baslik": "Gabar'da günlük petrol üretimi 86 bin 600 varile ulaştı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
       "tarih": "2026-12-31T16:36:55.000Z",
       "kaynak": "AA"
     },
@@ -234,13 +255,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Küresel piyasalarda yılın son işlem gününde risk iştahı düşük",
-      "ozet": "Fed'in yeni faiz artırımlarına açık kapı bırakması ve teknoloji sektörüne ilişkin endişeler küresel piyasalarda risk iştahını baskılıyor. Asya borsaları yılın son işlem gününde gerilerken, jeopolitik gerilimlerin etki...",
-      "link": "https://www.bloomberght.com/kuresel-piyasalarda-yilin-son-islem-gununde-risk-istahi-dusuk-3799298",
-      "tarih": "2026-12-31T05:37:58.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Akaryakıtta çifte indirim: Tabelalar bir kez daha değişecek",
       "ozet": "Motorinin litre fiyatına yapılan 3 lira 26 kuruşluk indirim 31 Aralık itibarıyla pompaya yansıdıktan sonra motorinde bir...",
       "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
@@ -315,20 +329,6 @@
       "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
       "tarih": "2026-12-29T13:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
-      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
-      "tarih": "2026-12-29T12:43:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
-      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
-      "tarih": "2026-12-29T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
