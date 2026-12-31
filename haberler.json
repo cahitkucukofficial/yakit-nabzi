@@ -1,14 +1,14 @@
 {
-  "guncelleme": "2026-12-31T10:08:27.262Z",
+  "guncelleme": "2026-12-31T11:03:21.160Z",
   "kaynaklar": [
-    "SABAH",
+    "DUNYA",
     "TAKVIM",
     "EKONOMIM",
+    "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
     "CUMHURIYET",
     "HABER7",
-    "TRTHABER",
     "YENISAFAK",
     "BIRGUN",
     "HABERTURK"
@@ -49,6 +49,34 @@
   },
   "haberler": [
     {
+      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Fiyatlar yüzde 6'ya yakın yükseldi",
+      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir hava saldırısı düzenlemeyi değerlendirdiği yönündeki haberler petrol piyasalarını hareketlendirdi. Brent petrol 89,31 dolara, ABD ham petrolü ise 80,88 d...",
+      "link": "https://www.dunya.com/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-fiyatlar-yuzde-6ya-yakin-yukseldi-haberi-852755",
+      "tarih": "2026-12-31T10:55:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu: Benzin, motorin ve LPG zammına 6 aylık fren! Resmi Gazete’de yayımlandı",
+      "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıt kararı Resmi Gazete'de yayımlandı. Cumhurbaşkanı Kararı ile 2027'nin ocak-haziran döneminde uygulanması gereken otomatik ÖTV artışı durduruldu. Düzenlemeyle benzinde li...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/akaryakitta-otomatik-otv-artisi-durduruldu",
+      "tarih": "2026-12-31T10:35:14.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Hürmüz Boğazı’nda savaşın 10 aylık faturası: Gemi trafiği yüzde 81 azaldı",
+      "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarıyla başlayan savaşın üzerinden geçen 10 ayda Hürmüz Boğazı’ndaki gemi trafiği, savaş öncesi seviyenin yüzde 81 altında kaldı. Günlük ortalama gemi geçişi 129’dan 24,3’e geril...",
+      "link": "https://www.dunya.com/dunya/hurmuz-bogazinda-savasin-10-aylik-faturasi-gemi-trafigi-yuzde-81-azaldi-haberi-852754",
+      "tarih": "2026-12-31T10:34:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Japon bankacılık devinden petrol fiyatları için 2027 uyarısı: Yeni sıçramalar kapıda",
+      "ozet": "Japonya merkezli MUFG, petrol fiyatlarının 2026'yı yüzde 43 yükselişle tamamlamaya hazırlandığını belirtti. Banka, düşük küresel stoklar ve devam eden jeopolitik gerilimlerin 2027'de petrol fiyatlarında yeni sert yüks...",
+      "link": "https://www.ekonomim.com/emtia/japon-bankacilik-devinden-petrol-fiyatlari-icin-2027-uyarisi-yeni-sicramalar-kapida-haberi-940929",
+      "tarih": "2026-12-31T10:17:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "Türkiye enerjide yeni rekorlara imza attı! Bakan Bayraktar 2027 hedeflerini duyurdu",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2026 yılında enerji ve madencilik alanında elde ettiği kazanımları değerlendirdi. Karadeniz'de doğal gaz, Gabar'da petrol üretiminde önemli...Devamı iç...",
       "link": "https://www.sabah.com.tr/ekonomi/turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedeflerini-duyurdu-7733525",
@@ -56,8 +84,8 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "Türkiye enerjide vites yükseltiyor: Karadeniz gazı 8 milyon haneye ulaşacak",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye’nin 2027 enerji hedeflerini açıkladı. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin varilin üzerine çık...",
+      "baslik": "İstikameti Berat Albayrak çizdi! Türkiye enerjide vites yükseltiyor: Karadeniz gazında ve Akkuyu'da yeni hedef",
+      "ozet": "Berat Albayrak'ın mimarı olduğu \"Milli Enerji ve Maden Politikası\" ile Türkiye 2027'de yeni ufuklara yelken açtı. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin varil...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/turkiyenin-2027-yili-enerji-hedefleri-ve-yeni-uretim-hamleleri",
       "tarih": "2026-12-31T09:20:00.000Z",
       "kaynak": "TAKVIM"
@@ -88,13 +116,6 @@
       "ozet": "İran Devrim Muhafızları Ordusu, dün saat 23.30’dan 02.00’a kadar 7 petrol tankerinin Hürmüz Boğazı’nda mayına çarptığını bildirdi.",
       "link": "https://www.ekonomim.com/dunya/iran-duyurdu-hurmuz-bogazinda-7-tanker-mayina-carpti-haberi-940886",
       "tarih": "2026-12-31T08:00:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran ordusundan son 24 saatte yanan altıncı tanker açıklaması",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusunda yasaklı alanda ilerleyen bir petrol tankerinin deniz mayınına çarparak alev aldığını açıkladı. Bu olayla birlikte aynı bölgede son 24 saatte yangın çıkan tanker sayısı 6'ya yük...",
-      "link": "https://www.ekonomim.com/dunya/iran-ordusundan-son-24-saatte-yanan-altinci-tanker-aciklamasi-haberi-940881",
-      "tarih": "2026-12-31T07:40:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -133,25 +154,11 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
-      "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
-      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8768-dolardan-islem-goruyor-968564.html",
-      "tarih": "2026-12-31T06:47:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 31 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
       "ozet": "Akaryakıt fiyatlarında 2026 yılının son gününde tabela değişti. Motorinin litre fiyatına 3 lira 10 kuruş indirim uygulanırken araç sahipleri benzin, motorin ve LPG fiyatlarını araştırmaya başladı. Peki, 31 Aralık 2026...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-31-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569475",
       "tarih": "2026-12-31T06:40:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Depoyu çakmakla kontrol etti, Akaryakıt istasyonunda yangın çıkardı",
-      "ozet": "Avcılar’da motosikletine benzin alan sürücü, depo içine bakmak için çakmağı çakınca motosiklet alev aldı.",
-      "link": "https://www.haber7.com/3sayfa/haber/3689365-depoyu-cakmakla-kontrol-etti-akaryakit-istasyonunda-yangin-cikardi",
-      "tarih": "2026-12-31T06:34:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Üst üste ikinci indirim! Tabelalar yılın ilk günü yine değişecek: İşte yeni fiyatlar",
@@ -162,7 +169,7 @@
     },
     {
       "baslik": "İran gerilimi petrolü yükseltti",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik askeri saldırıları yeniden başlatmayı değerlendirdiğine ilişkin haberler petrol fiyatlarınıyüzde 4 artırdı.",
+      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik askeri saldırıları yeniden başlatmayı değerlendirdiğine ilişkin haberler petrol fiyatlarını yüzde 6 artırdı.",
       "link": "https://www.bloomberght.com/iran-gerilimi-petrolu-yukseltti-3799301",
       "tarih": "2026-12-31T05:59:33.000Z",
       "kaynak": "BLOOMBERGHT"
@@ -229,13 +236,6 @@
       "link": "https://www.sozcu.com.tr/benzinli-otomobilleri-gozden-cikardilar-tesvik-sona-erdi-p394980",
       "tarih": "2026-12-30T13:54:28.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "EPDK, Gün Öncesi Piyasası'nda elektrik tavan fiyatını yüzde 66,7 artırdı",
-      "ozet": "Enerji Piyasası Düzenleme Kurulu (EPDK), Gün Öncesi Piyasası'nda 4 bin 500 TL/MWh olan tavan fiyatı 7 bin 500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6 bin TL/MWh'e yükseltti. Yeni fiyat limitleri 1 Ocak 2027'den iti...",
-      "link": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
-      "tarih": "2026-12-30T13:45:03.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Türkiye’de elektrikli otomobil sayısı patladı: Bir yılda yüzde 48 arttı",
