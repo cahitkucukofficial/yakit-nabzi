@@ -1,8 +1,11 @@
 {
-  "guncelleme": "2026-12-31T12:53:49.413Z",
+  "guncelleme": "2026-12-31T13:48:55.963Z",
   "kaynaklar": [
-    "SABAH",
+    "HABER7",
+    "AA",
+    "TRTHABER",
     "EKONOMIM",
+    "SABAH",
     "HABERTURK",
     "DUNYA",
     "TAKVIM",
@@ -47,6 +50,34 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689506-petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi",
+      "tarih": "2026-12-31T13:42:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
+      "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
+      "tarih": "2026-12-31T13:39:08.000Z",
+      "kaynak": "AA"
+    },
+    {
+      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
+      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
+      "link": "https://www.trthaber.com/haber/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi-968638.html",
+      "tarih": "2026-12-31T13:35:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Çin’de tüketim teşvikleri daraltılıyor: İç talep zayıflığı deflasyon baskısını derinleştiriyor",
+      "ozet": "Çin yönetimi, 2024’te başlattığı tüketim teşvik programını 2027’de sürdürecek ancak beyaz eşya, akıllı telefon ve benzinli araçları kapsam dışına çıkaracak. Zayıf perakende satışlar, üreticilerin ihracata yönelerek kü...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/cinde-tuketim-tesvikleri-daraltiliyor-ic-talep-zayifligi-deflasyon-baskisini-derinlestiriyor-haberi-940963",
+      "tarih": "2026-12-31T12:48:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir askeri operasyonu değerlendirdiği iddiası, küresel petrol piyasalarında sert yükselişe neden oldu. Brent petrolün varil fiyatı 89,32 dolara,...Devamı içi...",
@@ -102,13 +133,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/turkiyenin-2027-yili-enerji-hedefleri-ve-yeni-uretim-hamleleri",
       "tarih": "2026-12-31T09:20:00.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Küresel tahvil piyasalarında satış baskısı: Getiri eğrisi yukarı yönlü fiyatlanıyor",
-      "ozet": "Düşük likidite ve yıl sonu pozisyon ayarlamalarıyla ABD 30 yıllık tahvil getirisi %5,569 ile 11 haftanın zirvesine çıktı. Brent petrolün 87,96 dolara tırmanması ve Fed’den ilave sıkılaşma beklentisi sabit getirili men...",
-      "link": "https://www.ekonomim.com/finans/haberler/kuresel-tahvil-piyasalarinda-satis-baskisi-getiri-egrisi-yukari-yonlu-fiyatlaniyor-haberi-940913",
-      "tarih": "2026-12-31T09:19:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
@@ -305,27 +329,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
       "tarih": "2026-12-25T07:45:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
-      "tarih": "2026-12-25T06:23:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
-      "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
-      "tarih": "2026-12-24T10:30:34.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
-      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
-      "tarih": "2026-12-24T07:30:33.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
