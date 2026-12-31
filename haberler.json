@@ -1,17 +1,18 @@
 {
-  "guncelleme": "2026-12-31T06:27:18.209Z",
+  "guncelleme": "2026-12-31T06:59:42.000Z",
   "kaynaklar": [
+    "TRTHABER",
+    "CUMHURIYET",
+    "HABER7",
+    "YENISAFAK",
     "EKONOMIM",
-    "SABAH",
     "DUNYA",
+    "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
     "BIRGUN",
     "HABERTURK",
-    "HABER7",
-    "YENISAFAK",
-    "TAKVIM",
-    "CUMHURIYET"
+    "TAKVIM"
   ],
   "beklenti": {
     "motorin": {
@@ -19,13 +20,18 @@
       "direction": "dusus",
       "amount": 1.8,
       "tarih": "2027-01-01",
-      "tarihDurumu": "tek-kaynak",
+      "tarihDurumu": "teyitli",
       "tarihDogrulayanSayisi": 3,
       "tarihAdaylari": [
         "2027-01-01"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
+        {
+          "kaynak": "YENISAFAK",
+          "kaynakLink": "https://www.yenisafak.com/ekonomi/son-dakika-bir-indirim-daha-geliyor-benzin-motorin-ve-lpg-fiyatlari-4887427",
+          "tarih": null
+        },
         {
           "kaynak": "EKONOMIM",
           "kaynakLink": "https://www.ekonomim.com/ekonomi/motorine-yeni-bir-indirim-geliyor-tarih-belli-oldu-haberi-940837",
@@ -61,6 +67,34 @@
   },
   "haberler": [
     {
+      "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
+      "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
+      "link": "https://www.trthaber.com/haber/dunya/brent-petrolun-varili-8768-dolardan-islem-goruyor-968564.html",
+      "tarih": "2026-12-31T06:47:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 31 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Akaryakıt fiyatlarında 2026 yılının son gününde tabela değişti. Motorinin litre fiyatına 3 lira 10 kuruş indirim uygulanırken araç sahipleri benzin, motorin ve LPG fiyatlarını araştırmaya başladı. Peki, 31 Aralık 2026...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-31-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569475",
+      "tarih": "2026-12-31T06:40:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Depoyu çakmakla kontrol etti, Akaryakıt istasyonunda yangın çıkardı",
+      "ozet": "Avcılar’da motosikletine benzin alan sürücü, depo içine bakmak için çakmağı çakınca motosiklet alev aldı.",
+      "link": "https://www.haber7.com/3sayfa/haber/3689365-depoyu-cakmakla-kontrol-etti-akaryakit-istasyonunda-yangin-cikardi",
+      "tarih": "2026-12-31T06:34:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
+      "baslik": "Üst üste ikinci indirim! Tabelalar yılın ilk günü yine değişecek: İşte yeni fiyatlar",
+      "ozet": "Yılın son gününde motorine yansıyan 3,26 liralık indirimin ardından bir indirim haberi daha geldi. Litre fiyatına yapılacak 1,80 liralık yeni indirimle birlikte motorinin İstanbul’da 84,30 liraya, Ankara’da 85,40 lira...",
+      "link": "https://www.yenisafak.com/ekonomi/son-dakika-bir-indirim-daha-geliyor-benzin-motorin-ve-lpg-fiyatlari-4887427",
+      "tarih": "2026-12-31T06:31:17.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
       "baslik": "Küresel piyasalarda yılın son işlem gününde yön arayışı öne çıkıyor",
       "ozet": "Küresel piyasalar, Fed'in faiz artırım beklentileri, jeopolitik gerilimler ve yapay zeka sektörüne yönelik endişelerin gölgesinde yılın son işlem gününe yön arayışıyla başladı. Düşük işlem hacminin öne çıktığı piyasal...",
       "link": "https://www.ekonomim.com/finans/haberler/borsa/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor-haberi-940838",
@@ -73,6 +107,13 @@
       "link": "https://www.ekonomim.com/ekonomi/motorine-yeni-bir-indirim-geliyor-tarih-belli-oldu-haberi-940837",
       "tarih": "2026-12-31T06:12:00.000Z",
       "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
+      "ozet": "Küresel piyasalar yılın son işlem gününde Fed'in faiz artırımına devam edeceğine ilişkin endişeler, jeopolitik gerilimler ve siber saldırı risklerinin gölgesinde yön arıyor. Dolar endeksi Mart 2025'ten bu yana ilk kez...",
+      "link": "https://www.dunya.com/ekonomi/piyasalarda-yilin-son-gunu-hareketli-dolar-21-ayin-zirvesinde-bakirda-sert-yukselis-haberi-852725",
+      "tarih": "2026-12-31T06:11:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Elektrik ve doğalgazda yeni yıl tarifesi belli oldu! İşte ödenecek ücretler",
@@ -208,13 +249,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Benzin, motorin ve sigarada ÖTV düzenlemesi: 4 Ocak'ta yürürlüğe girecek",
-      "ozet": "Cumhurbaşkanı kararlarıyla sigara ve bazı tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlenirken akaryakıt ürünlerini de kapsayan otomatik ÖTV artışının 2027'nin ilk altı ayında uygulanmaması kararla...",
-      "link": "https://www.ekonomim.com/ekonomi/benzin-motorin-ve-sigarada-otv-duzenlemesi-4-ocakta-yururluge-girecek-haberi-940807",
-      "tarih": "2026-12-30T22:54:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Komşu ülkeden sınır kararı! Başbakan Zeydi'den kritik hamle",
       "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzluk ve petrol kaçakçılığıyla mücadele politikaları kapsamında, ülkedeki tüm sınır kapılarının merkezi hükümete bağlı Sınır Kapıları Kurumu tarafından yönetileceği bildirildi.",
       "link": "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
@@ -310,34 +344,6 @@
       "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
-      "tarih": "2026-12-29T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
-      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
-      "tarih": "2026-12-27T07:58:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
-      "tarih": "2026-12-26T13:41:16.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
-      "tarih": "2026-12-26T06:22:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
