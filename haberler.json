@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2026-12-31T18:25:18.093Z",
+  "guncelleme": "2026-12-31T19:20:22.281Z",
   "kaynaklar": [
+    "STAR",
+    "DUNYA",
     "SOZCU",
     "TRTHABER",
     "HABERTURK",
     "AA",
-    "STAR",
     "YENISAFAK",
-    "DUNYA",
     "EKONOMIM",
     "SABAH",
     "HABER7",
@@ -52,6 +52,20 @@
   },
   "haberler": [
     {
+      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
+      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
+      "tarih": "2026-12-31T18:24:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
+      "ozet": "EPDK, Milli Akıllı Sayaç Sistemi kapsamında elektrik dağıtım şirketlerinin gerçekleştireceği alımlara yönelik yeni kuralları açıkladı. Resmi Gazete'de yayımlanan düzenlemeyle ihalelere katılım koşulları, fiyat sınırla...",
+      "link": "https://www.dunya.com/enerji/elektrik-sayaclarinda-yeni-donem-epdk-alim-sartlarini-belirledi-haberi-852800",
+      "tarih": "2026-12-31T18:22:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar petrol sahasında günlük üretimin 86 bin 600 varile ulaşarak ...",
       "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
@@ -78,13 +92,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
       "tarih": "2026-12-31T17:18:43.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
-      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
-      "tarih": "2026-12-31T16:56:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Yılın son gününde Gabar'dan gelen haber gündem oldu: Üretim zirveye çıktı",
@@ -171,13 +178,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir askeri operasyonu değerlendirdiği iddiası, küresel petrol piyasalarında sert yükselişe neden oldu. Brent petrolün varil fiyatı 89,32 dolara,...Devamı içi...",
-      "link": "https://www.sabah.com.tr/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wtida-yuzde-6ya-yakin-yukselis-7733614",
-      "tarih": "2026-12-31T12:13:15.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine ulaşıl...",
       "link": "https://www.ekonomim.com/ekonomi/bakan-bayraktardan-enerji-aciklamasi-turkiye-uretimde-vites-yukseltiyor-haberi-940955",
@@ -246,13 +246,6 @@
       "link": "https://www.yenisafak.com/ekonomi/son-dakika-bir-indirim-daha-geliyor-benzin-motorin-ve-lpg-fiyatlari-4887427",
       "tarih": "2026-12-31T06:31:17.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "İran gerilimi petrolü yükseltti",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik askeri saldırıları yeniden başlatmayı değerlendirdiğine ilişkin haberler petrol fiyatlarını yüzde 6 artırdı.",
-      "link": "https://www.bloomberght.com/iran-gerilimi-petrolu-yukseltti-3799301",
-      "tarih": "2026-12-31T05:59:33.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Akaryakıtta çifte indirim: Tabelalar bir kez daha değişecek",
@@ -329,6 +322,13 @@
       "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
       "tarih": "2026-12-29T13:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
+      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
+      "tarih": "2026-12-29T12:43:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
