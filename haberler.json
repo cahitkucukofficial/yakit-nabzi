@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2026-12-31T11:58:40.249Z",
+  "guncelleme": "2026-12-31T12:53:49.413Z",
   "kaynaklar": [
+    "SABAH",
+    "EKONOMIM",
+    "HABERTURK",
     "DUNYA",
     "TAKVIM",
-    "EKONOMIM",
-    "SABAH",
     "BLOOMBERGHT",
     "SOZCU",
     "CUMHURIYET",
-    "HABER7",
     "YENISAFAK",
-    "BIRGUN",
-    "HABERTURK"
+    "BIRGUN"
   ],
   "beklenti": {
     "motorin": {
@@ -49,6 +48,27 @@
   },
   "haberler": [
     {
+      "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Brent ve WTI'da yüzde 6'ya yakın yükseliş",
+      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir askeri operasyonu değerlendirdiği iddiası, küresel petrol piyasalarında sert yükselişe neden oldu. Brent petrolün varil fiyatı 89,32 dolara,...Devamı içi...",
+      "link": "https://www.sabah.com.tr/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-brent-ve-wtida-yuzde-6ya-yakin-yukselis-7733614",
+      "tarih": "2026-12-31T12:13:15.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan enerji açıklaması, Türkiye üretimde vites yükseltiyor",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2027 yılı enerji hedeflerini açıkladı. Karadeniz'de günlük 20 milyon metreküp doğal gaz, Şırnak'ta ise 100 bin varilin üzerinde petrol üretimine ulaşıl...",
+      "link": "https://www.ekonomim.com/ekonomi/bakan-bayraktardan-enerji-aciklamasi-turkiye-uretimde-vites-yukseltiyor-haberi-940955",
+      "tarih": "2026-12-31T12:13:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
+      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
+      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
+      "tarih": "2026-12-31T12:04:05.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
       "baslik": "İran'a yeni saldırı iddiası petrolü uçurdu! Fiyatlar yüzde 6'ya yakın yükseldi",
       "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni ve kapsamlı bir hava saldırısı düzenlemeyi değerlendirdiği yönündeki haberler petrol piyasalarını hareketlendirdi. Brent petrol 89,31 dolara, ABD ham petrolü ise 80,88 d...",
       "link": "https://www.dunya.com/ekonomi/irana-yeni-saldiri-iddiasi-petrolu-ucurdu-fiyatlar-yuzde-6ya-yakin-yukseldi-haberi-852755",
@@ -77,15 +97,8 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Türkiye enerjide yeni rekorlara imza attı! Bakan Bayraktar 2027 hedeflerini duyurdu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin 2026 yılında enerji ve madencilik alanında elde ettiği kazanımları değerlendirdi. Karadeniz'de doğal gaz, Gabar'da petrol üretiminde önemli...Devamı iç...",
-      "link": "https://www.sabah.com.tr/ekonomi/turkiye-enerjide-yeni-rekorlara-imza-atti-bakan-bayraktar-2027-hedeflerini-duyurdu-7733525",
-      "tarih": "2026-12-31T09:41:03.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "İstikameti Berat Albayrak çizdi! Türkiye enerjide vites yükseltiyor: Karadeniz gazında ve Akkuyu'da yeni hedef",
-      "ozet": "Berat Albayrak'ın mimarı olduğu \"Milli Enerji ve Maden Politikası\" ile Türkiye 2027'de yeni ufuklara yelken açtı. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin varil...",
+      "ozet": "Berat Albayrak'ın mimarı olduğu \"Milli Enerji ve Maden Politikası\" ile Türkiye 2027'de yeni ufuklara yelken açıyor. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin var...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/turkiyenin-2027-yili-enerji-hedefleri-ve-yeni-uretim-hamleleri",
       "tarih": "2026-12-31T09:20:00.000Z",
       "kaynak": "TAKVIM"
@@ -117,13 +130,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-2569495",
       "tarih": "2026-12-31T07:31:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Elektrik ve doğalgazda 2027 tarifesi açıklandı! İşte yeni abonelik ve güvence bedelleri",
-      "ozet": "EPDK’nın 1 Ocak 2027’de yürürlüğe girecek kararlarıyla doğalgaz abone bağlantı tavanı 10.492 TL, mesken elektrik güvence bedeli 342 TL/kW oldu; tüm hizmet kalemlerine KDV dâhil edilmeyecek.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri",
-      "tarih": "2026-12-31T07:31:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Akaryakıt fiyatlarında zam önlemi: Benzin, motorin ve LPG için yeni karar",
@@ -194,20 +200,6 @@
       "link": "https://www.haberturk.com/ekonomi/petrolde-dusus-rahatlatacak-kuresel-faiz-artisi-ve-doviz-rezervi-endise-kaynagi-3938459",
       "tarih": "2026-12-31T04:10:07.000Z",
       "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
-      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
-      "tarih": "2026-12-31T04:06:24.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
-      "baslik": "Rusya'da akaryakıt fiyatları enflasyonu ikiye katladı",
-      "ozet": "Rusya'da Ukrayna'nın rafinerilere yönelik saldırılarının yol açtığı arz sıkıntısı nedeniyle benzin ve motorin fiyatları son bir yılda yüzde 16 ila 18 artarak enflasyonun iki katını aştı.",
-      "link": "https://www.bloomberght.com/rusya-da-akaryakit-fiyatlari-enflasyonu-ikiye-katladi-3799265",
-      "tarih": "2026-12-30T17:10:04.000Z",
-      "kaynak": "BLOOMBERGHT"
     },
     {
       "baslik": "Benzinli otomobilleri gözden çıkardılar: Teşvik sona erdi",
@@ -326,6 +318,13 @@
       "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
       "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Kalkınma Yolu Projesi'nde tarihi imza! Petrol gelirleri Türkiye'de toplanacak: İlk kazmayı Başkan Erdoğan vuracak",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu Projesi kapsamında inşaat ve finansman detaylarını içeren mutabakat zaptının imzalandığını duyurdu. Anlaşmayla birlikte Irak'ın tahsis edeceği ham petrol ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/kalkinma-yolu-projesinde-tarihi-imza-petrol-gelirleri-turkiyede-toplanacak",
+      "tarih": "2026-12-24T07:30:33.000Z",
       "kaynak": "TAKVIM"
     }
   ]
