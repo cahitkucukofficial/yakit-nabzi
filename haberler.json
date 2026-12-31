@@ -1,11 +1,10 @@
 {
-  "guncelleme": "2026-12-31T08:17:48.290Z",
+  "guncelleme": "2026-12-31T09:13:10.757Z",
   "kaynaklar": [
     "EKONOMIM",
     "SOZCU",
     "CUMHURIYET",
     "HABER7",
-    "SABAH",
     "TRTHABER",
     "YENISAFAK",
     "DUNYA",
@@ -50,6 +49,13 @@
   },
   "haberler": [
     {
+      "baslik": "Siber saldırıdan petrol krizine kadar yatırımcıların gözü bu risklerde",
+      "ozet": "Küresel piyasalar, 2027 yılına jeopolitik gerilimler, enerji arzında yaşanabilecek kesintiler, siber saldırılar ve ABD-Çin arasındaki teknoloji rekabetinin gölgesinde giriyor. 2026'da İran savaşı nedeniyle petrol fiya...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/siber-saldiridan-petrol-krizine-kadar-yatirimcilarin-gozu-bu-risklerde-haberi-940896",
+      "tarih": "2026-12-31T08:07:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "İran duyurdu: Hürmüz Boğazı’nda 7 tanker mayına çarptı",
       "ozet": "İran Devrim Muhafızları Ordusu, dün saat 23.30’dan 02.00’a kadar 7 petrol tankerinin Hürmüz Boğazı’nda mayına çarptığını bildirdi.",
       "link": "https://www.ekonomim.com/dunya/iran-duyurdu-hurmuz-bogazinda-7-tanker-mayina-carpti-haberi-940886",
@@ -85,13 +91,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Petrol 2027'ye yükselişle giriyor! Orta Doğu'da çifte gerilim fiyatları uçurdu",
-      "ozet": "ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiği iddiası ve Husilerin Suudi Arabistan'daki enerji tesislerini hedef alması petrol piyasalarını hareketlendirdi. Brent petrol...Devamı i...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrol-2027ye-yukselisle-giriyor-orta-doguda-cifte-gerilim-fiyatlari-ucurdu-7733394",
-      "tarih": "2026-12-31T07:05:13.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Akaryakıt fiyatlarında zam önlemi: Benzin, motorin ve LPG için yeni karar",
       "ozet": "Akaryakıt ve tütün ürünlerine yönelik ÖTV düzenlemesi Resmi Gazete’de yayımlandı. Sigarada vergi oranı düşürülürken maktu vergi tutarı artırıldı; akaryakıtta ise yılın ilk yarısında otomatik ÖTV artışına gidilmeyecek....",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-zam-onlemi-benzin-motorin-ve-lpg-icin-yeni-karar-2569481",
@@ -104,13 +103,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
       "tarih": "2026-12-31T06:58:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "ABD'nin ticari ham petrol stokları 5 milyon varil arttı",
-      "ozet": "ABD'nin ticari ham petrol stokları, geçen hafta önceki haftaya göre yaklaşık 5 milyon varil arttı.",
-      "link": "https://www.ekonomim.com/emtia/abdnin-ticari-ham-petrol-stoklari-5-milyon-varil-artti-haberi-940865",
-      "tarih": "2026-12-31T06:53:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
@@ -139,13 +131,6 @@
       "link": "https://www.yenisafak.com/ekonomi/son-dakika-bir-indirim-daha-geliyor-benzin-motorin-ve-lpg-fiyatlari-4887427",
       "tarih": "2026-12-31T06:31:17.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Küresel piyasalarda yılın son işlem gününde yön arayışı öne çıkıyor",
-      "ozet": "Küresel piyasalar, Fed'in faiz artırım beklentileri, jeopolitik gerilimler ve yapay zeka sektörüne yönelik endişelerin gölgesinde yılın son işlem gününe yön arayışıyla başladı. Düşük işlem hacminin öne çıktığı piyasal...",
-      "link": "https://www.ekonomim.com/finans/haberler/borsa/kuresel-piyasalarda-yilin-son-islem-gununde-yon-arayisi-one-cikiyor-haberi-940838",
-      "tarih": "2026-12-31T06:18:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Piyasalarda yılın son günü hareketli! Dolar 21 ayın zirvesinde, bakırda sert yükseliş",
@@ -204,13 +189,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Deutsche Bank'tan çarpıcı altın tahmini! Hem rakam hem tarih verdi",
-      "ozet": "Alman bankacılık devi Deutsche Bank'tan 2027 yılına ilişkin dikkat çeken tahminler geldi. Ons altında yaklaşık 1.000 dolarlık yükseliş öngören banka, değerli metali destekleyecek üç önemli faktöre işaret etti. Bakır f...",
-      "link": "https://www.dunya.com/foto-galeri/ekonomi/deutsche-banktan-carpici-altin-tahmini-hem-rakam-hem-tarih-verdi-galeri-852716",
-      "tarih": "2026-12-31T05:16:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "2027'de ekonomide neler bekleniyor?",
       "ozet": "ABD ve İsrail seçimlerinin ardından İran'a saldırılarda yumuşama bekleniyor. Bu ise petrolü 2027 fiyatlarının altına çekecek ancak 2025 fiyatları zor. ABD başta küresel faiz oranlarında yükseliş sürecek. İçeride petro...",
       "link": "https://www.haberturk.com/ekonomi/petrolde-dusus-rahatlatacak-kuresel-faiz-artisi-ve-doviz-rezervi-endise-kaynagi-3938459",
@@ -229,13 +207,6 @@
       "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanı kararlarıyla tütün ürünlerinde ÖTV oranı ile maktu vergi tutarı yeniden belirlendi. Benzin, motorin ve LPG’de ise 2027’nin ilk 6 ayında otomatik ÖTV artışı uygulanmayacak.",
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689330-benzin-motorin-ve-sigarada-otv-duzenlemesi-resmi-gazetede-yayimlandi",
       "tarih": "2026-12-30T23:29:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Komşu ülkeden sınır kararı! Başbakan Zeydi'den kritik hamle",
-      "ozet": "Irak'ta Başbakan Ali ez-Zeydi'nin yolsuzluk ve petrol kaçakçılığıyla mücadele politikaları kapsamında, ülkedeki tüm sınır kapılarının merkezi hükümete bağlı Sınır Kapıları Kurumu tarafından yönetileceği bildirildi.",
-      "link": "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
-      "tarih": "2026-12-30T21:05:00.000Z",
       "kaynak": "HABER7"
     },
     {
@@ -281,13 +252,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Brent petrol 88 dolara geriledi",
-      "ozet": "Brent petrolün şubat vadeli varil fiyatı, uluslararası piyasalarda 88,50 dolar seviyesinde bulunuyor.",
-      "link": "https://www.sozcu.com.tr/brent-petrol-88-dolara-geriledi-p394823",
-      "tarih": "2026-12-30T06:42:47.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Akaryakıtta yılın son indirimi: Gece yarısı tabelalar değişecek İşte il il güncel benzin motorin ve LPG fiyatları",
       "ozet": "Akaryakıt fiyatlarında yılın son gününde araç sahiplerini sevindirecek indirim bekleniyor. 31 Aralık Perşembe gece yarısından itibaren motorinin litre fiyatında 3 lira 26 kuruşluk düşüş öngörülürken, sürücüler güncel ...",
       "link": "https://www.yenisafak.com/galeri/ekonomi/akaryakitta-yilin-son-indirimi-gece-yarisi-tabelalar-degisecek-iste-il-il-guncel-benzin-motorin-ve-lpg-fiyatlari-4887154",
@@ -327,6 +291,41 @@
       "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
       "tarih": "2026-12-29T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
+      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
+      "tarih": "2026-12-27T07:58:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
+      "tarih": "2026-12-26T13:41:16.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+      "tarih": "2026-12-26T06:22:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
+      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
+      "tarih": "2026-12-25T08:26:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
+      "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
+      "tarih": "2026-12-25T07:45:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
