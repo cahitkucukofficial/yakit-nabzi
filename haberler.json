@@ -1,9 +1,10 @@
 {
-  "guncelleme": "2026-12-31T17:25:33.315Z",
+  "guncelleme": "2026-12-31T17:30:01.626Z",
   "kaynaklar": [
     "AA",
     "STAR",
     "YENISAFAK",
+    "DUNYA",
     "TRTHABER",
     "EKONOMIM",
     "SABAH",
@@ -70,6 +71,13 @@
       "link": "https://www.yenisafak.com/ekonomi/gabarda-petrol-uretiminde-yeni-rekor-4887586",
       "tarih": "2026-12-31T16:44:51.000Z",
       "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan 2027 mesajı: Enerjide yeni müjdeler geliyor",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerjide dışa bağımlılığını sona erdirmek için yürütülen çalışmaların hız kazanacağını belirtti. Uluslararası yatırımlara ilişkin dikkat çeken açıklama...",
+      "link": "https://www.dunya.com/enerji/bakan-bayraktardan-2027-mesaji-enerjide-yeni-mujdeler-geliyor-haberi-852791",
+      "tarih": "2026-12-31T16:40:00.000Z",
+      "kaynak": "DUNYA"
     },
     {
       "baslik": "Bakan Bayraktar: Gabar'da günlük petrol üretimi 86 bin 600 varil ile rekor kırdı",
@@ -321,13 +329,6 @@
       "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
-      "tarih": "2026-12-29T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
