@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-31T11:03:21.160Z",
+  "guncelleme": "2026-12-31T11:58:40.249Z",
   "kaynaklar": [
     "DUNYA",
     "TAKVIM",
@@ -105,20 +105,6 @@
       "kaynak": "BLOOMBERGHT"
     },
     {
-      "baslik": "Siber saldırıdan petrol krizine kadar yatırımcıların gözü bu risklerde",
-      "ozet": "Küresel piyasalar, 2027 yılına jeopolitik gerilimler, enerji arzında yaşanabilecek kesintiler, siber saldırılar ve ABD-Çin arasındaki teknoloji rekabetinin gölgesinde giriyor. 2026'da İran savaşı nedeniyle petrol fiya...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/siber-saldiridan-petrol-krizine-kadar-yatirimcilarin-gozu-bu-risklerde-haberi-940896",
-      "tarih": "2026-12-31T08:07:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran duyurdu: Hürmüz Boğazı’nda 7 tanker mayına çarptı",
-      "ozet": "İran Devrim Muhafızları Ordusu, dün saat 23.30’dan 02.00’a kadar 7 petrol tankerinin Hürmüz Boğazı’nda mayına çarptığını bildirdi.",
-      "link": "https://www.ekonomim.com/dunya/iran-duyurdu-hurmuz-bogazinda-7-tanker-mayina-carpti-haberi-940886",
-      "tarih": "2026-12-31T08:00:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
       "baslik": "Brent petrolün varili 87 dolara yükseldi",
       "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
       "link": "https://www.sozcu.com.tr/brent-petrolun-varili-87-dolara-yukseldi-p395143",
@@ -145,13 +131,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-zam-onlemi-benzin-motorin-ve-lpg-icin-yeni-karar-2569481",
       "tarih": "2026-12-31T07:01:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Brent petrolün varili 87,68 dolardan işlem görüyor",
-      "ozet": "Brent petrolün mart vadeli varil fiyatı, uluslararası piyasalarda 87,68 dolar seviyesinde bulunuyor.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
-      "tarih": "2026-12-31T06:58:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 31 Aralık 2026 Perşembe İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
@@ -327,6 +306,27 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
       "tarih": "2026-12-25T08:26:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Altın fiyatları ne kadar olacak? Dev bankalar 2027 için tahminlerini açıkladı",
+      "ozet": "Noel tatili öncesindeki son işlem gününde altın fiyatlarında yaşanan toparlanma kalıcı olmadı. Uluslararası yatırım bankalarının 2027 yılına ilişkin yükseliş beklentileri korunurken ABD'de enflasyon, faiz politikası v...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/altin-fiyatlari-ne-kadar-olacak-dev-bankalar-2027-icin-tahminlerini-acikladi-2567972",
+      "tarih": "2026-12-25T07:45:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 25 Aralık 2026 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 25 Aralık 2026 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzin...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-25-aralik-2026-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567946",
+      "tarih": "2026-12-25T06:23:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğal gazda dondurucu fark: Avrupa’da 1000, Türkiye'de 210 dolar! Osmangazi Kulesi’nde ilk gaz yanacak",
+      "ozet": "Bakan Alparslan Bayraktar ABD’den alınan sıvılaştırılmış doğal gaz ve faturalara sağlanan devlet desteğine ilişkin çarpıcı rakamlar paylaştı. Amerikan piyasasında 110 dolar olan gazın Avrupa’da 1000 dolar seviyesinde ...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/24/bakan-bayraktardan-dogal-gaz-fatura-destegi-aciklamasi",
+      "tarih": "2026-12-24T10:30:34.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
