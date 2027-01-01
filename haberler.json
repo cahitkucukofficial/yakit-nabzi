@@ -1,17 +1,16 @@
 {
-  "guncelleme": "2027-01-01T10:06:57.303Z",
+  "guncelleme": "2027-01-01T11:02:25.080Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "HABERTURK",
+    "BIRGUN",
     "TRTHABER",
     "STAR",
     "DUNYA",
-    "SOZCU",
-    "HABERTURK",
-    "EKONOMIM",
     "AA",
+    "SOZCU",
     "YENISAFAK",
-    "SABAH",
     "CUMHURIYET",
-    "BIRGUN",
     "HABER7",
     "TAKVIM",
     "BLOOMBERGHT"
@@ -52,6 +51,27 @@
   },
   "haberler": [
     {
+      "baslik": "1,2 milyon aracı ilgilendiriyor: Motor ve elektrikli araçlar için yeni zorunluluk",
+      "ozet": "1 Ocak 2027 tarihinden itibaren, motor hacmi 50 cc ve altında olan benzinli motorlu bisikletler ile motor gücü 4 kilovata kadar olan elektrikli araçlar için trafik sigortası yaptırma zorunluluğu başladı.",
+      "link": "https://www.ekonomim.com/ekonomi/12-milyon-araci-ilgilendiriyor-motor-ve-elektrikli-araclar-icin-yeni-zorunluluk-haberi-941064",
+      "tarih": "2027-01-01T10:54:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Motorine indirim, benzine zam",
+      "ozet": "Yeni yılın ilk gününde motorine indirim geldi, benzine ise zam yapıldı. Yeni fiyatlar bugün itibarıyla pompaya yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
+      "tarih": "2027-01-01T10:07:35.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Yeni yılın ilk gününde akaryakıt fiyatları: Benzine zam, motorine indirim",
+      "ozet": "2027'nin ilk gününde akaryakıtta tabela değişti. Motorinin litre fiyatına 1 lira 60 kuruş indirim yapılırken benzine 10 kuruş zam geldi.",
+      "link": "https://www.birgun.net/haber/yeni-yilin-ilk-gununde-akaryakit-fiyatlari-benzine-zam-motorine-indirim-755195",
+      "tarih": "2027-01-01T09:54:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
       "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
@@ -71,6 +91,13 @@
       "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
       "tarih": "2027-01-01T09:28:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
+      "tarih": "2027-01-01T09:27:18.000Z",
+      "kaynak": "AA"
     },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
@@ -101,13 +128,6 @@
       "kaynak": "SOZCU"
     },
     {
-      "baslik": "Motorine indirim, benzine zam",
-      "ozet": "Yeni yılın ilk gününde motorine indirim geldi, benzine ise zam yapıldı. Yeni fiyatlar bugün itibarıyla pompaya yansıdı",
-      "link": "https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
-      "tarih": "2027-01-01T08:31:14.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
       "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html",
@@ -134,27 +154,6 @@
       "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-tam-4-tl-birden-dusecek-4887686",
       "tarih": "2027-01-01T07:15:53.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
-      "ozet": "1 Ocak 2027 itibarıyla 50 cc ve altındaki benzinli motorlu bisikletler ile belirli teknik özellikleri taşıyan elektrikli modeller için zorunlu trafik sigortası dönemi başladı. Yaklaşık 2 milyon araç sahibini...Devamı ...",
-      "link": "https://www.sabah.com.tr/ekonomi/50-cc-ve-alti-motosiklet-sahipleri-dikkat-zorunlu-trafik-sigortasi-donemi-basladi-primlerde-yuzde-40-indirim-7734143",
-      "tarih": "2027-01-01T06:44:33.000Z",
-      "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Akaryakıtta tabela değişti! Motorine indirim, benzine zam",
-      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorine 1,60 lira indirim, benzine 10 kuruş zam geldi. LPG fiyatları ise değişmedi. 1 Oc...",
-      "link": "https://www.dunya.com/enerji/akaryakitta-tabela-degisti-motorine-indirim-benzine-zam-haberi-852824",
-      "tarih": "2027-01-01T06:41:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Gabar yeni yıla rekorla girdi! Bakan Bayraktar açıkladı: Günlük 100 bin varile ramak kaldı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2027 yılının ilk saatlerinde Şırnak'taki petrol sahasına bağlanarak üretimde ulaşılan son rakamı açıkladı. Günlük 86 bin 600 varillik üretimle 100...Devamı için tı...",
-      "link": "https://www.sabah.com.tr/ekonomi/gabar-yeni-yila-rekorla-girdi-bakan-bayraktar-acikladi-gunluk-100-bin-varile-ramak-kaldi-7734139",
-      "tarih": "2027-01-01T06:38:13.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "1,2 milyon sürücüyü yakından ilgilendiriyor: Yeni dönem bugün başladı indirimli tarife devrede",
