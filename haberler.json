@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2027-01-01T04:36:12.970Z",
+  "guncelleme": "2027-01-01T05:31:31.913Z",
   "kaynaklar": [
+    "SABAH",
     "DUNYA",
-    "STAR",
     "BIRGUN",
     "SOZCU",
     "TRTHABER",
@@ -10,7 +10,6 @@
     "AA",
     "YENISAFAK",
     "EKONOMIM",
-    "SABAH",
     "HABER7",
     "TAKVIM",
     "BLOOMBERGHT",
@@ -38,18 +37,18 @@
   },
   "haberler": [
     {
+      "baslik": "SON DAKİKA | Akaryakıtta peş peşe indirim! Araç sahipleri dikkat: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
+      "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindiren gelişmeler yaşanıyor. Motorinin litre fiyatına 1 Ocak 2027 saat 00.01 itibarıyla geçerli olmak üzere 1,80 TL indirim kesinleşti. LPG otogaz fiyatlarında...Devamı için...",
+      "link": "https://www.sabah.com.tr/ekonomi/son-dakika-akaryakitta-pes-pese-indirim-arac-sahipleri-dikkat-1-ocak-2027-guncel-benzin-motorin-ve-lpg-fiyatlari-7734122",
+      "tarih": "2027-01-01T05:17:01.000Z",
+      "kaynak": "SABAH"
+    },
+    {
       "baslik": "New York borsası 2026'nın son işlem gününde düşüşle kapandı",
       "ozet": "New York borsası, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberlerin ardından petrol fiyatlarında yaşanan yükselişin enflasyon endişelerini artırması ve tahvil faiz...",
       "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-2026nin-son-islem-gununde-dususle-kapandi-haberi-852808",
       "tarih": "2026-12-31T22:07:00.000Z",
       "kaynak": "DUNYA"
-    },
-    {
-      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
-      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
-      "tarih": "2026-12-31T18:24:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
@@ -101,13 +100,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Bakan Bayraktar duyurdu: Gabar'da petrol üretiminde yeni rekor",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'daki günlük petrol üretiminin yılın en yüksek seviyesine ulaştığını açıkladı. Türkiye'nin enerji alanındaki hedeflerine ilişkin değerlendirmelerde bulunan Ba...",
-      "link": "https://www.dunya.com/enerji/bakan-bayraktar-duyurdu-gabarda-petrol-uretiminde-yeni-rekor-haberi-852791",
-      "tarih": "2026-12-31T16:40:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Gabar'da günlük petrol üretimi 86 bin 600 varile ulaştı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
       "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
@@ -127,13 +119,6 @@
       "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-gazi-ve-petrol-piyasalarinda-2026-rallisi-hurmuz-gerilimi-fiyatlari-tasiyacak-mi-haberi-940975",
       "tarih": "2026-12-31T14:01:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrolde yüzde 5'lik yükseliş! Orta Doğu'da artan arz endişeleri etkili oldu",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde...Devamı içi...",
-      "link": "https://www.sabah.com.tr/ekonomi/petrolde-yuzde-5lik-yukselis-orta-doguda-artan-arz-endiseleri-etkili-oldu-7733690",
-      "tarih": "2026-12-31T13:55:53.000Z",
-      "kaynak": "SABAH"
     },
     {
       "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
@@ -316,6 +301,20 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+      "tarih": "2026-12-26T06:22:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
+      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
+      "tarih": "2026-12-25T08:26:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
