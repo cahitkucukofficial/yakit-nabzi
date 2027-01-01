@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T09:11:49.385Z",
+  "guncelleme": "2027-01-01T10:06:57.303Z",
   "kaynaklar": [
     "TRTHABER",
     "STAR",
@@ -51,6 +51,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
+      "tarih": "2027-01-01T09:45:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Karadeniz'de üretim ikiye katlanacak! Hedef günde 1 milyon varil",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
+      "link": "https://www.star.com.tr/ekonomi/karadenizde-uretim-ikiye-katlanacak-hedef-gunde-1-milyon-varil-haber-2063687/",
+      "tarih": "2027-01-01T09:42:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2027 yılında Karadeniz’de doğal gaz üretiminin iki katına çıkarılacağını, Gabar’da ise günlük 100 bin varil petrol üretiminin hedeflendiğini açıkladı. Yurt içi ve ...",
+      "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
+      "tarih": "2027-01-01T09:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
       "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla b...",
@@ -220,13 +241,6 @@
       "kaynak": "HABER7"
     },
     {
-      "baslik": "Küresel enerjide dengeleri değiştiren 2026",
-      "ozet": "Türkiye ve dünyada yılın ilk yarısında enerji sektörü önemli gelişmelere sahne oldu. 2026, İran Savaşı ve Hürmüz Boğazı'nda yaşanan krizle küresel enerji piyasaları açısından bir kırılma yılına dönüştü. Birleşik Arap ...",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-enerjide-dengeleri-degistiren-yil-2026-3939055",
-      "tarih": "2026-12-31T12:04:05.000Z",
-      "kaynak": "HABERTURK"
-    },
-    {
       "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu: Benzin, motorin ve LPG zammına 6 aylık fren! Resmi Gazete’de yayımlandı",
       "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıt kararı Resmi Gazete'de yayımlandı. Cumhurbaşkanı Kararı ile 2027'nin ocak-haziran döneminde uygulanması gereken otomatik ÖTV artışı durduruldu. Düzenlemeyle benzinde li...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/akaryakitta-otomatik-otv-artisi-durduruldu",
@@ -288,20 +302,6 @@
       "link": "https://www.birgun.net/haber/akaryakitta-2027-nin-ilk-zammina-fren-otv-artisi-uygulanmayacak-755026",
       "tarih": "2026-12-31T05:35:00.000Z",
       "kaynak": "BIRGUN"
-    },
-    {
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
-      "ozet": "Resmî Gazete'de yayımlanan 12186 sayılı Cumhurbaşkanı Kararı ile benzin, motorin ve LPG'de 2027 yılının ilk altı ayında ...",
-      "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
-      "tarih": "2026-12-31T05:29:22.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Elektrik ve doğal gazda yeni dönem: Abonelik ve tüm işlem ücretleri değişti",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), 1 Ocak 2027 itibarıyla yürürlüğe girecek elektrik ve doğal gaz bağlantı, güvenc...",
-      "link": "https://www.sozcu.com.tr/elektrik-ve-dogal-gazda-yeni-donem-abonelik-ve-tum-islem-ucretleri-degisti-p395088",
-      "tarih": "2026-12-31T05:19:54.000Z",
-      "kaynak": "SOZCU"
     },
     {
       "baslik": "2027'de ekonomide neler bekleniyor?",
