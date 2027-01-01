@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T07:25:15.991Z",
+  "guncelleme": "2027-01-01T08:16:40.413Z",
   "kaynaklar": [
     "YENISAFAK",
     "SABAH",
@@ -114,13 +114,6 @@
       "kaynak": "SABAH"
     },
     {
-      "baslik": "New York borsası 2026'nın son işlem gününde düşüşle kapandı",
-      "ozet": "New York borsası, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberlerin ardından petrol fiyatlarında yaşanan yükselişin enflasyon endişelerini artırması ve tahvil faiz...",
-      "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-2026nin-son-islem-gununde-dususle-kapandi-haberi-852808",
-      "tarih": "2026-12-31T22:07:00.000Z",
-      "kaynak": "DUNYA"
-    },
-    {
       "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
       "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
@@ -168,13 +161,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
       "tarih": "2026-12-31T16:36:55.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Kakao yılı kayıpla kapatmaya hazırlanıyor",
-      "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde i...",
-      "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
-      "tarih": "2026-12-31T14:50:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
@@ -254,13 +240,6 @@
       "kaynak": "YENISAFAK"
     },
     {
-      "baslik": "Akaryakıtta çifte indirim: Tabelalar bir kez daha değişecek",
-      "ozet": "Motorinin litre fiyatına yapılan 3 lira 26 kuruşluk indirim 31 Aralık itibarıyla pompaya yansıdıktan sonra motorinde bir...",
-      "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
-      "tarih": "2026-12-31T05:37:05.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Akaryakıtta 2027'nin ilk zammına fren: ÖTV artışı uygulanmayacak",
       "ozet": "Akaryakıtta 2027'nin ilk yarısında uygulanması gereken otomatik ÖTV artışı durduruldu. Kararla benzinde 2 lira, motorinde 1,96 lira, LPG'de 78 kuruşluk zam önlendi. Düzenleme nedeniyle aylık yaklaşık 6,9 milyar liralı...",
       "link": "https://www.birgun.net/haber/akaryakitta-2027-nin-ilk-zammina-fren-otv-artisi-uygulanmayacak-755026",
@@ -329,6 +308,27 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
+      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
+      "tarih": "2026-12-27T07:58:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
+      "tarih": "2026-12-26T13:41:16.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
