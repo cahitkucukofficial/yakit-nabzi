@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2027-01-01T11:02:25.080Z",
+  "guncelleme": "2027-01-01T11:57:13.693Z",
   "kaynaklar": [
+    "TAKVIM",
+    "YENISAFAK",
     "EKONOMIM",
     "HABERTURK",
     "BIRGUN",
@@ -9,10 +11,8 @@
     "DUNYA",
     "AA",
     "SOZCU",
-    "YENISAFAK",
     "CUMHURIYET",
     "HABER7",
-    "TAKVIM",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -50,6 +50,20 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Berat Albayrak'ın milli enerji vizyonu sınırları aştı! 2026 yılında Türkiye dört kıtada sahada",
+      "ozet": "Başkan Recep Tayyip Erdoğan'ın liderliğinde Berat Albayrak'ın 6 Nisan 2017'de açıkladığı Milli Enerji ve Maden Politikası, Türkiye'nin küresel enerji hamlelerinin temelini oluşturdu. Albayrak'ın Enerji ve Tabii Kaynak...",
+      "link": "https://www.takvim.com.tr/guncel/2027/01/01/berat-albayrakin-milli-enerji-vizyonu-2026da-sinirlari-asti",
+      "tarih": "2027-01-01T11:56:12.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Gabar'da rekor, Karadeniz'de üretim atağı: Türkiye enerjide sınırları aştı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
+      "link": "https://www.yenisafak.com/ekonomi/gabarda-rekor-karadenizde-uretim-atagi-turkiye-enerjide-sinirlari-asti-4887733",
+      "tarih": "2027-01-01T11:33:06.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "1,2 milyon aracı ilgilendiriyor: Motor ve elektrikli araçlar için yeni zorunluluk",
       "ozet": "1 Ocak 2027 tarihinden itibaren, motor hacmi 50 cc ve altında olan benzinli motorlu bisikletler ile motor gücü 4 kilovata kadar olan elektrikli araçlar için trafik sigortası yaptırma zorunluluğu başladı.",
@@ -175,20 +189,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
       "tarih": "2027-01-01T06:06:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Motorine indirim, benzine zam: 2027'nin ilk gününde akaryakıt fiyatları değişti",
-      "ozet": "Akaryakıt fiyatlarında 2027'nin ilk gününde tabela değişti. Motorinin litre fiyatına indirim yapılırken benzine zam geldi. Yeni fiyatlar pompaya yansırken araç sahipleri güncel benzin ve motorin fiyatlarını araştırmay...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/motorine-indirim-benzine-zam-2027nin-ilk-gununde-akaryakit-fiyatlari-degisti-galeri-941021",
-      "tarih": "2027-01-01T05:39:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
-      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
-      "tarih": "2026-12-31T18:24:00.000Z",
-      "kaynak": "STAR"
     },
     {
       "baslik": "EPDK'den akıllı sayaç düzenlemesi",
