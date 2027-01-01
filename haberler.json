@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T20:13:58.319Z",
+  "guncelleme": "2027-01-01T21:13:08.887Z",
   "kaynaklar": [
     "HABERTURK",
     "SOZCU",
@@ -9,7 +9,6 @@
     "HABER7",
     "TRTHABER",
     "STAR",
-    "DUNYA",
     "AA",
     "CUMHURIYET"
   ],
@@ -117,13 +116,6 @@
       "link": "https://www.star.com.tr/ekonomi/karadenizde-uretim-ikiye-katlanacak-hedef-gunde-1-milyon-varil-haber-2063687/",
       "tarih": "2027-01-01T09:42:00.000Z",
       "kaynak": "STAR"
-    },
-    {
-      "baslik": "Bayraktar’dan 2027 enerji hedefi: Günlük 1 milyon varil üretim",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2027 yılında Karadeniz’de doğal gaz üretiminin iki katına çıkarılacağını, Gabar’da ise günlük 100 bin varil petrol üretiminin hedeflendiğini açıkladı. Yurt içi ve ...",
-      "link": "https://www.dunya.com/enerji/bayraktardan-2027-enerji-hedefi-gunluk-1-milyon-varil-uretim-haberi-852845",
-      "tarih": "2027-01-01T09:28:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
@@ -327,6 +319,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
       "tarih": "2026-12-27T07:58:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
+      "tarih": "2026-12-26T13:41:16.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
