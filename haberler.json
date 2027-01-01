@@ -1,7 +1,8 @@
 {
-  "guncelleme": "2027-01-01T00:55:29.498Z",
+  "guncelleme": "2027-01-01T01:50:24.709Z",
   "kaynaklar": [
     "DUNYA",
+    "STAR",
     "BIRGUN",
     "SOZCU",
     "TRTHABER",
@@ -42,6 +43,13 @@
       "link": "https://www.dunya.com/finans/borsa/new-york-borsasi-2026nin-son-islem-gununde-dususle-kapandi-haberi-852808",
       "tarih": "2026-12-31T22:07:00.000Z",
       "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
+      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
+      "tarih": "2026-12-31T18:24:00.000Z",
+      "kaynak": "STAR"
     },
     {
       "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
@@ -252,13 +260,6 @@
       "link": "https://www.sozcu.com.tr/benzinli-otomobilleri-gozden-cikardilar-tesvik-sona-erdi-p394980",
       "tarih": "2026-12-30T13:54:28.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "Türkiye’de elektrikli otomobil sayısı patladı: Bir yılda yüzde 48 arttı",
-      "ozet": "EPDK verilerine göre Türkiye’deki elektrikli otomobil sayısı kasım ayı itibarıyla 520 bin 918’e ulaştı. Şarj soketi sayısının 50 bini aştığı ülkede, yalnızca kasım ayında 3,3 milyondan fazla şarj işlemi gerçekleştirildi.",
-      "link": "https://www.yenisafak.com/ekonomi/turkiyede-elektrikli-otomobil-firtinasi-rakamlar-aciklandi-goren-inanamadi-4887199",
-      "tarih": "2026-12-30T08:50:37.000Z",
-      "kaynak": "YENISAFAK"
     },
     {
       "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
