@@ -1,19 +1,19 @@
 {
-  "guncelleme": "2027-01-01T05:31:31.913Z",
+  "guncelleme": "2027-01-01T06:26:30.560Z",
   "kaynaklar": [
+    "SOZCU",
+    "CUMHURIYET",
+    "EKONOMIM",
     "SABAH",
     "DUNYA",
+    "STAR",
     "BIRGUN",
-    "SOZCU",
-    "TRTHABER",
     "HABERTURK",
     "AA",
     "YENISAFAK",
-    "EKONOMIM",
     "HABER7",
     "TAKVIM",
-    "BLOOMBERGHT",
-    "CUMHURIYET"
+    "BLOOMBERGHT"
   ],
   "beklenti": {
     "motorin": {
@@ -27,15 +27,50 @@
     }
   },
   "gundem": {
-    "benzin": {
-      "yon": "artis",
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi, 1 Ocak 2027'de akaryakıt zammı uygulanacak mı?",
-      "link": "https://www.sozcu.com.tr/akaryakita-otv-zammi-gelecek-mi-1-ocak-2027-de-akaryakit-zammi-uygulanacak-mi-p395093",
+    "motorin": {
+      "yon": "belirsiz",
+      "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
+      "link": "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
       "kaynak": "SOZCU",
-      "tarih": "2026-12-31T05:29:22.000Z"
+      "tarih": "2027-01-01T06:17:41.000Z"
+    },
+    "benzin": {
+      "yon": "belirsiz",
+      "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
+      "link": "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
+      "kaynak": "SOZCU",
+      "tarih": "2027-01-01T06:17:41.000Z"
+    },
+    "lpg": {
+      "yon": "belirsiz",
+      "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
+      "link": "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
+      "kaynak": "SOZCU",
+      "tarih": "2027-01-01T06:17:41.000Z"
     }
   },
   "haberler": [
+    {
+      "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
+      "ozet": "Yeni yılın ilk gününde akaryakıt fiyatlarında değişikliğe gidildi. Motorine indirim, benzine zam gelirken LPG fiyatları ...",
+      "link": "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
+      "tarih": "2027-01-01T06:17:41.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Motorine indirim benzine zam! Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 1 Ocak 2027 Cuma İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 1 Ocak 2027 Cuma günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün benzine, ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
+      "tarih": "2027-01-01T06:06:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Motorine indirim, benzine zam: 2027'nin ilk gününde akaryakıt fiyatları değişti",
+      "ozet": "Akaryakıt fiyatlarında 2027'nin ilk gününde tabela değişti. Motorinin litre fiyatına indirim yapılırken benzine zam geldi. Yeni fiyatlar pompaya yansırken araç sahipleri güncel benzin ve motorin fiyatlarını araştırmay...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/motorine-indirim-benzine-zam-2027nin-ilk-gununde-akaryakit-fiyatlari-degisti-galeri-941021",
+      "tarih": "2027-01-01T05:39:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "SON DAKİKA | Akaryakıtta peş peşe indirim! Araç sahipleri dikkat: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
       "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindiren gelişmeler yaşanıyor. Motorinin litre fiyatına 1 Ocak 2027 saat 00.01 itibarıyla geçerli olmak üzere 1,80 TL indirim kesinleşti. LPG otogaz fiyatlarında...Devamı için...",
@@ -51,11 +86,11 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "Elektrik sayaçlarında yeni dönem: EPDK alım şartlarını belirledi",
-      "ozet": "EPDK, Milli Akıllı Sayaç Sistemi kapsamında elektrik dağıtım şirketlerinin gerçekleştireceği alımlara yönelik yeni kuralları açıkladı. Resmi Gazete'de yayımlanan düzenlemeyle ihalelere katılım koşulları, fiyat sınırla...",
-      "link": "https://www.dunya.com/enerji/elektrik-sayaclarinda-yeni-donem-epdk-alim-sartlarini-belirledi-haberi-852800",
-      "tarih": "2026-12-31T18:22:00.000Z",
-      "kaynak": "DUNYA"
+      "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
+      "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
+      "tarih": "2026-12-31T18:24:00.000Z",
+      "kaynak": "STAR"
     },
     {
       "baslik": "EPDK'den akıllı sayaç düzenlemesi",
@@ -70,13 +105,6 @@
       "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
       "tarih": "2026-12-31T17:46:06.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları: Hürmüz Boğazı'nda gün içinde 4 petrol tankerinde patlama meydana geldi",
-      "ozet": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nın doğu ve batısı ile Umman'a ait Ganem Adası'nın kuzeyinde gün içinde 4 petrol tankerinde patlama ve yangın meydana geldiğini duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html",
-      "tarih": "2026-12-31T17:42:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
@@ -111,13 +139,6 @@
       "ozet": "Yılın son gününde küresel emtia piyasaları ikiye bölündü. Kakao yılı %13,33 kayıpla kapatmaya yönelirken, Brent petrol 88,93 dolara tırmandı. ABD’nin gümrük vergisi kararıyla bakır %11,11 sıçradı, değerli metallerde i...",
       "link": "https://www.ekonomim.com/emtia/kakao-yili-kayipla-kapatmaya-hazirlaniyor-haberi-940986",
       "tarih": "2026-12-31T14:50:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Avrupa gazı ve petrol piyasalarında 2026 rallisi: Hürmüz gerilimi fiyatları taşıyacak mı?",
-      "ozet": "Avrupa doğal gaz fiyatları 2026 yılını %130’u aşan sıçramayla kapatmaya hazırlanırken, Hürmüz Boğazı çevresindeki askeri gerilim enerji risk primini tırmandırıyor. Brent petrol %40’ın üzerinde yıllık kazançla 88 dolar...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/avrupa-gazi-ve-petrol-piyasalarinda-2026-rallisi-hurmuz-gerilimi-fiyatlari-tasiyacak-mi-haberi-940975",
-      "tarih": "2026-12-31T14:01:00.000Z",
       "kaynak": "EKONOMIM"
     },
     {
@@ -307,13 +328,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
       "tarih": "2026-12-26T06:22:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Doğalgazdan elektriğe yeni ceza dönemi: Rakamlar belli oldu",
-      "ozet": "Enerji piyasalarında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi. Doğalgazdan elektriğe, petrolden LPG'ye kadar dört piyasayı kapsayan düzenlemeyle ihlaller için uygulanacak yaptırımların yeni sını...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/dogalgazdan-elektrige-yeni-ceza-donemi-rakamlar-belli-oldu-2567984",
-      "tarih": "2026-12-25T08:26:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
