@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2027-01-01T12:52:21.048Z",
+  "guncelleme": "2027-01-01T13:47:28.818Z",
   "kaynaklar": [
+    "HABERTURK",
+    "SOZCU",
     "TAKVIM",
     "YENISAFAK",
     "EKONOMIM",
-    "HABERTURK",
     "BIRGUN",
     "TRTHABER",
     "STAR",
     "DUNYA",
     "AA",
-    "SOZCU",
     "CUMHURIYET",
     "HABER7",
     "BLOOMBERGHT"
@@ -50,6 +50,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Bakan Bayraktar'dan yeni keşif mesajı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarına hem yurt içinde hem yurt dışında kararlılıkla devam edeceğini söyledi. Bayraktar, \"Karadeniz'den netice aldık, başka co...",
+      "link": "https://www.haberturk.com/ekonomi/bayraktar-karadeniz-den-netice-aldik-baska-cografyalarda-da-alacagiz-3939447",
+      "tarih": "2027-01-01T13:28:39.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Zorunlu trafik sigortası uygulaması başladı",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla b...",
+      "link": "https://www.haberturk.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-3939445",
+      "tarih": "2027-01-01T13:18:19.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "Bakan Bayraktar: Petrol ve doğal gaz aramaları sürecek",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde v...",
+      "link": "https://www.sozcu.com.tr/bakan-bayraktar-petrol-ve-dogal-gaz-aramalari-surecek-p395490",
+      "tarih": "2027-01-01T12:56:28.000Z",
+      "kaynak": "SOZCU"
+    },
     {
       "baslik": "Berat Albayrak'ın milli enerji vizyonu sınırları aştı! 2026 yılında Türkiye dört kıtada sahada",
       "ozet": "Başkan Recep Tayyip Erdoğan'ın liderliğinde Berat Albayrak'ın 6 Nisan 2017'de açıkladığı Milli Enerji ve Maden Politikası, Türkiye'nin küresel enerji hamlelerinin temelini oluşturdu. Albayrak'ın Enerji ve Tabii Kaynak...",
@@ -147,13 +168,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html",
       "tarih": "2027-01-01T08:31:00.000Z",
       "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "İndirim bitti, akaryakıtta zam dalgası başladı: Benzin istasyonlarında uzun kuyruklar oluştu",
-      "ozet": "Almanya'da devletin akaryakıt vergilerinde sağladığı indirimin yıl sonunda sona ermesi, benzin istasyonlarında yoğunluğa neden oldu. İndirimden son kez yararlanmak isteyen sürücüler istasyonlara akın ederken birçok no...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/indirim-bitti-akaryakitta-zam-dalgasi-basladi-benzin-istasyonlarinda-uzun-kuyruklar-olustu-haberi-941041",
-      "tarih": "2027-01-01T08:20:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
@@ -314,20 +328,6 @@
       "ozet": "Benzin, motorin ve LPG fiyatları 30 Aralık 2026 Çarşamba günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu ...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
       "tarih": "2026-12-30T06:20:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
-      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
-      "tarih": "2026-12-29T13:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
-      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
-      "tarih": "2026-12-29T12:43:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
