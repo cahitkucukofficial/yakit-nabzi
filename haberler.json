@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T13:47:28.818Z",
+  "guncelleme": "2027-01-01T14:42:37.977Z",
   "kaynaklar": [
     "HABERTURK",
     "SOZCU",
@@ -7,12 +7,12 @@
     "YENISAFAK",
     "EKONOMIM",
     "BIRGUN",
+    "HABER7",
     "TRTHABER",
     "STAR",
     "DUNYA",
     "AA",
     "CUMHURIYET",
-    "HABER7",
     "BLOOMBERGHT"
   ],
   "beklenti": {
@@ -107,6 +107,13 @@
       "kaynak": "BIRGUN"
     },
     {
+      "baslik": "Yeni petrol ve doğal gaz müjdeleri gelebilir! Bakan Bayraktar 2027'yi işaret etti",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye’nin yurt içi ve yurt dışındaki petrol ve doğal gaz arama faaliyetlerini sürdüreceğini belirterek günlük 1 milyon varil üretim hedefini açıkladı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689672-yeni-petrol-ve-dogal-gaz-mujdeleri-gelebilir-bakan-bayraktar-2027yi-isaret-etti",
+      "tarih": "2027-01-01T09:47:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
       "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
@@ -149,6 +156,13 @@
       "kaynak": "STAR"
     },
     {
+      "baslik": "Türkiye’den enerji diplomasisinde dev hamle! ABD’den Çin’e anlaşma yağmuru",
+      "ozet": "Türkiye, 2026 yılında enerji ve madencilikte uluslararası işbirliklerini genişletti. Petrol, doğal gaz, yenilenebilir enerji, nükleer teknoloji ve kritik mineraller alanında çok sayıda anlaşma imzalandı.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689655-turkiyeden-enerji-diplomasisinde-dev-hamle-abdden-cine-anlasma-yagmuru",
+      "tarih": "2027-01-01T08:42:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
       "ozet": "50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak 2027 itibarıyla başladı. Yaklaşık 1,2 milyon aracı ilgilendiren düzen...",
       "link": "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
@@ -161,13 +175,6 @@
       "link": "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400",
       "tarih": "2027-01-01T08:35:55.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
-      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html",
-      "tarih": "2027-01-01T08:31:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
@@ -245,13 +252,6 @@
       "link": "https://www.aa.com.tr/tr/ekonomi/gabarda-gunluk-petrol-uretimi-86-bin-600-varile-ulasti/4177315",
       "tarih": "2026-12-31T16:36:55.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689506-petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi",
-      "tarih": "2026-12-31T13:42:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu: Benzin, motorin ve LPG zammına 6 aylık fren! Resmi Gazete’de yayımlandı",
