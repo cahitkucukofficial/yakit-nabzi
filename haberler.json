@@ -1,16 +1,17 @@
 {
-  "guncelleme": "2027-01-01T08:16:40.413Z",
+  "guncelleme": "2027-01-01T09:11:49.385Z",
   "kaynaklar": [
-    "YENISAFAK",
-    "SABAH",
+    "TRTHABER",
+    "STAR",
     "DUNYA",
     "SOZCU",
-    "CUMHURIYET",
-    "EKONOMIM",
-    "STAR",
-    "BIRGUN",
     "HABERTURK",
+    "EKONOMIM",
     "AA",
+    "YENISAFAK",
+    "SABAH",
+    "CUMHURIYET",
+    "BIRGUN",
     "HABER7",
     "TAKVIM",
     "BLOOMBERGHT"
@@ -50,6 +51,62 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla b...",
+      "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
+      "tarih": "2027-01-01T08:56:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Türkiye 2026'da enerji haritasını yeniden çizdi! Dört kıtada petrol, gaz ve maden anlaşmalarına imza atıldı",
+      "ozet": "Türkiye, 2026 yılında enerji ve madencilik alanında dört kıtada imzaladığı anlaşmalarla arz güvenliğini güçlendirirken üretim kapasitesini de artırdı. TPAO ve BOTAŞ'ın uluslararası petrol, doğal gaz ve LNG hamlelerini...",
+      "link": "https://www.star.com.tr/ekonomi/turkiye-2026da-enerji-haritasini-yeniden-cizdi-dort-kitada-petrol-gaz-ve-maden-anlasmalari-haber-2063674/",
+      "tarih": "2027-01-01T08:50:00.000Z",
+      "kaynak": "STAR"
+    },
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
+      "ozet": "50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak 2027 itibarıyla başladı. Yaklaşık 1,2 milyon aracı ilgilendiren düzen...",
+      "link": "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
+      "tarih": "2027-01-01T08:39:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Trafikte yeni dönem başladı: O motosikletlere sigorta şartı geldi!",
+      "ozet": "Karayolları Trafik Kanunu’ndaki değişiklikle beraber 50 cc benzinli ve 4 kW elektrikli motorlar için sigorta muafiyeti k...",
+      "link": "https://www.sozcu.com.tr/trafikte-yeni-donem-basladi-o-motosikletlere-sigorta-sarti-geldi-p395400",
+      "tarih": "2027-01-01T08:35:55.000Z",
+      "kaynak": "SOZCU"
+    },
+    {
+      "baslik": "Motorine indirim, benzine zam",
+      "ozet": "Yeni yılın ilk gününde motorine indirim geldi, benzine ise zam yapıldı. Yeni fiyatlar bugün itibarıyla pompaya yansıdı",
+      "link": "https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
+      "tarih": "2027-01-01T08:31:14.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "İran ordusu: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
+      "ozet": "İran ordusu, Hürmüz Boğazı'nın doğusundaki yasaklı bölgeye giren 2 petrol tankerinin deniz mayınına çarparak alev aldığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-968745.html",
+      "tarih": "2027-01-01T08:31:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "İndirim bitti, akaryakıtta zam dalgası başladı: Benzin istasyonlarında uzun kuyruklar oluştu",
+      "ozet": "Almanya'da devletin akaryakıt vergilerinde sağladığı indirimin yıl sonunda sona ermesi, benzin istasyonlarında yoğunluğa neden oldu. İndirimden son kez yararlanmak isteyen sürücüler istasyonlara akın ederken birçok no...",
+      "link": "https://www.ekonomim.com/kuresel-ekonomi/indirim-bitti-akaryakitta-zam-dalgasi-basladi-benzin-istasyonlarinda-uzun-kuyruklar-olustu-haberi-941041",
+      "tarih": "2027-01-01T08:20:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
+      "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla b...",
+      "link": "https://www.aa.com.tr/tr/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi/4177735",
+      "tarih": "2027-01-01T08:08:37.000Z",
+      "kaynak": "AA"
+    },
     {
       "baslik": "Akaryakıt fiyatlarında çifte indirim: Tam 4 TL birden düşecek",
       "ozet": "Akaryakıt tabelalarında yeni yılın ilk gününde hareketlilik yaşanıyor. Bugün itibarıyla motorin fiyatlarında indirim uygulanırken, otogaz kullanıcıları için de yüksek oranlı bir düşüşün tarihi belli oldu.",
@@ -107,13 +164,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "SON DAKİKA | Akaryakıtta peş peşe indirim! Araç sahipleri dikkat: 1 Ocak 2027 güncel benzin, motorin ve LPG fiyatları",
-      "ozet": "Akaryakıt fiyatlarında araç sahiplerini sevindiren gelişmeler yaşanıyor. Motorinin litre fiyatına 1 Ocak 2027 saat 00.01 itibarıyla geçerli olmak üzere 1,80 TL indirim kesinleşti. LPG otogaz fiyatlarında...Devamı için...",
-      "link": "https://www.sabah.com.tr/ekonomi/son-dakika-akaryakitta-pes-pese-indirim-arac-sahipleri-dikkat-1-ocak-2027-guncel-benzin-motorin-ve-lpg-fiyatlari-7734122",
-      "tarih": "2027-01-01T05:17:01.000Z",
-      "kaynak": "SABAH"
-    },
-    {
       "baslik": "Gabar'da çıta yükseldi: Bakan Bayraktar tüm zamanların rekorunu duyurdu",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminde tüm zamanların en yüksek seviyesine ulaşıldığını duyurdu. Sahadaki yeni üretim rakamı, yılın son gününde dikkat çekti.",
       "link": "https://www.star.com.tr/ekonomi/gabarda-cita-yukseldi-bakan-bayraktar-tum-zamanlarin-rekorunu-duyurdu-haber-2063591/",
@@ -168,13 +218,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689506-petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi",
       "tarih": "2026-12-31T13:42:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Petrol fiyatları, Orta Doğu'da artan arz endişeleriyle yüzde 5 yükseldi",
-      "ozet": "Petrol fiyatları, ABD Başkanı Donald Trump'ın İran'a yönelik yeni askeri saldırıları değerlendirdiğine ilişkin haberler ve Husilerin Suudi Arabistan'daki enerji altyapısını hedef alan saldırılarıyla yüzde 5 yükseldi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi/4177119",
-      "tarih": "2026-12-31T13:39:08.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Küresel enerjide dengeleri değiştiren 2026",
@@ -287,48 +330,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
       "tarih": "2026-12-30T06:20:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
-      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
-      "tarih": "2026-12-29T13:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
-      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
-      "tarih": "2026-12-29T12:43:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
-      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
-      "tarih": "2026-12-29T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
-      "tarih": "2026-12-29T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
-      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
-      "tarih": "2026-12-27T07:58:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
-      "tarih": "2026-12-26T13:41:16.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
