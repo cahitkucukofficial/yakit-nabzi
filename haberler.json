@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2027-01-01T06:26:30.560Z",
+  "guncelleme": "2027-01-01T07:21:35.748Z",
   "kaynaklar": [
+    "YENISAFAK",
+    "SABAH",
+    "DUNYA",
     "SOZCU",
     "CUMHURIYET",
     "EKONOMIM",
-    "SABAH",
-    "DUNYA",
     "STAR",
     "BIRGUN",
     "HABERTURK",
     "AA",
-    "YENISAFAK",
     "HABER7",
     "TAKVIM",
     "BLOOMBERGHT"
@@ -50,6 +50,41 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Akaryakıt fiyatlarında çifte indirim: Tam 4 TL birden düşecek",
+      "ozet": "Akaryakıt tabelalarında yeni yılın ilk gününde hareketlilik yaşanıyor. Bugün itibarıyla motorin fiyatlarında indirim uygulanırken, otogaz kullanıcıları için de yüksek oranlı bir düşüşün tarihi belli oldu.",
+      "link": "https://www.yenisafak.com/ekonomi/akaryakit-fiyatlarinda-cifte-indirim-tam-4-tl-birden-dusecek-4887686",
+      "tarih": "2027-01-01T07:15:53.000Z",
+      "kaynak": "YENISAFAK"
+    },
+    {
+      "baslik": "50 cc ve altı motosiklet sahipleri dikkat! Zorunlu trafik sigortası dönemi başladı: Primlerde yüzde 40 indirim...",
+      "ozet": "1 Ocak 2027 itibarıyla 50 cc ve altındaki benzinli motorlu bisikletler ile belirli teknik özellikleri taşıyan elektrikli modeller için zorunlu trafik sigortası dönemi başladı. Yaklaşık 2 milyon araç sahibini...Devamı ...",
+      "link": "https://www.sabah.com.tr/ekonomi/50-cc-ve-alti-motosiklet-sahipleri-dikkat-zorunlu-trafik-sigortasi-donemi-basladi-primlerde-yuzde-40-indirim-7734143",
+      "tarih": "2027-01-01T06:44:33.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Akaryakıtta tabela değişti! Motorine indirim, benzine zam",
+      "ozet": "Döviz kuru ve petrol fiyatlarındaki hareketlilik ile vergilere yapılan zamlar akaryakıt fiyatlarını da etkilemeye devam ediyor. Motorine 1,60 lira indirim, benzine 10 kuruş zam geldi. LPG fiyatları ise değişmedi. 1 Oc...",
+      "link": "https://www.dunya.com/enerji/akaryakitta-tabela-degisti-motorine-indirim-benzine-zam-haberi-852824",
+      "tarih": "2027-01-01T06:41:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "Gabar yeni yıla rekorla girdi! Bakan Bayraktar açıkladı: Günlük 100 bin varile ramak kaldı",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 2027 yılının ilk saatlerinde Şırnak'taki petrol sahasına bağlanarak üretimde ulaşılan son rakamı açıkladı. Günlük 86 bin 600 varillik üretimle 100...Devamı için tı...",
+      "link": "https://www.sabah.com.tr/ekonomi/gabar-yeni-yila-rekorla-girdi-bakan-bayraktar-acikladi-gunluk-100-bin-varile-ramak-kaldi-7734139",
+      "tarih": "2027-01-01T06:38:13.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "1,2 milyon sürücüyü yakından ilgilendiriyor: Yeni dönem bugün başladı indirimli tarife devrede",
+      "ozet": "1 Ocak 2027 itibarıyla 50 cc ve altı benzinli motorlu bisikletler ile 4 kW'a kadar elektrikli araçlarda zorunlu trafik sigortası uygulaması yürürlüğe girdi. Yaklaşık 1,2 milyon aracı kapsayan yeni dönemde elektrikli m...",
+      "link": "https://www.yenisafak.com/ekonomi/bugun-basladi-12-milyon-kisiyi-ilgilendiriyor-yaptirmadan-yola-cikmayin-yuzde-40-indirim-var-4887678",
+      "tarih": "2027-01-01T06:37:40.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
       "ozet": "Yeni yılın ilk gününde akaryakıt fiyatlarında değişikliğe gidildi. Motorine indirim, benzine zam gelirken LPG fiyatları ...",
@@ -254,13 +289,6 @@
       "kaynak": "HABERTURK"
     },
     {
-      "baslik": "Benzinli otomobilleri gözden çıkardılar: Teşvik sona erdi",
-      "ozet": "Çin Ulusal Kalkınma ve Reform Komisyonu (NDRC) ile Çin Maliye Bakanlığı’nın duyurduğu düzenlemeyle ülkede geleneksel ben...",
-      "link": "https://www.sozcu.com.tr/benzinli-otomobilleri-gozden-cikardilar-tesvik-sona-erdi-p394980",
-      "tarih": "2026-12-30T13:54:28.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
       "ozet": "Akaryakıt tabelalarında aşağı yönlü güncelleme gerçekleşti. Motorinin litre fiyatına 3,10 TL indirim geldi ve yeni fiyatlar pompaya yansıdı. Küresel ölçekte motorin fiyatlarında yaşanan gevşemenin pompa satışlarına ya...",
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
@@ -300,34 +328,6 @@
       "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
       "tarih": "2026-12-29T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
-      "tarih": "2026-12-29T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
-      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
-      "tarih": "2026-12-27T07:58:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
-      "tarih": "2026-12-26T13:41:16.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
-      "tarih": "2026-12-26T06:22:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
