@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T14:42:37.977Z",
+  "guncelleme": "2027-01-01T15:37:45.904Z",
   "kaynaklar": [
     "HABERTURK",
     "SOZCU",
@@ -142,13 +142,6 @@
       "kaynak": "AA"
     },
     {
-      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası uygulaması başladı",
-      "ozet": "Ekonomik olması dolayısıyla çok sayıda kişinin tercih ettiği 50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletlerde zorunlu trafik sigortası uygulaması bugün itibarıyla b...",
-      "link": "https://www.trthaber.com/haber/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-uygulamasi-basladi-968751.html",
-      "tarih": "2027-01-01T08:56:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Türkiye 2026'da enerji haritasını yeniden çizdi! Dört kıtada petrol, gaz ve maden anlaşmalarına imza atıldı",
       "ozet": "Türkiye, 2026 yılında enerji ve madencilik alanında dört kıtada imzaladığı anlaşmalarla arz güvenliğini güçlendirirken üretim kapasitesini de artırdı. TPAO ve BOTAŞ'ın uluslararası petrol, doğal gaz ve LNG hamlelerini...",
       "link": "https://www.star.com.tr/ekonomi/turkiye-2026da-enerji-haritasini-yeniden-cizdi-dort-kitada-petrol-gaz-ve-maden-anlasmalari-haber-2063674/",
@@ -161,13 +154,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689655-turkiyeden-enerji-diplomasisinde-dev-hamle-abdden-cine-anlasma-yagmuru",
       "tarih": "2027-01-01T08:42:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Motorlu bisikletlerde zorunlu trafik sigortası başladı: İşte 2027 sigorta ücretleri",
-      "ozet": "50 cc ve altındaki benzinli motorlu bisikletler ile 4 kilovata kadar elektrikli motorlu bisikletler için zorunlu trafik sigortası uygulaması 1 Ocak 2027 itibarıyla başladı. Yaklaşık 1,2 milyon aracı ilgilendiren düzen...",
-      "link": "https://www.dunya.com/ekonomi/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-basladi-iste-2027-sigorta-ucretleri-haberi-852838",
-      "tarih": "2027-01-01T08:39:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "Trafikte yeni dönem başladı: O motosikletlere sigorta şartı geldi!",
@@ -328,6 +314,20 @@
       "ozet": "Benzin, motorin ve LPG fiyatları 30 Aralık 2026 Çarşamba günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu ...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
       "tarih": "2026-12-30T06:20:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
+      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
+      "tarih": "2026-12-29T13:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
+      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
+      "tarih": "2026-12-29T12:43:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
