@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T21:13:08.887Z",
+  "guncelleme": "2027-01-01T22:08:14.516Z",
   "kaynaklar": [
     "HABERTURK",
     "SOZCU",
@@ -7,7 +7,6 @@
     "YENISAFAK",
     "BIRGUN",
     "HABER7",
-    "TRTHABER",
     "STAR",
     "AA",
     "CUMHURIYET"
@@ -102,13 +101,6 @@
       "link": "https://ekonomi.haber7.com/ekonomi/haber/3689672-yeni-petrol-ve-dogal-gaz-mujdeleri-gelebilir-bakan-bayraktar-2027yi-isaret-etti",
       "tarih": "2027-01-01T09:47:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
-      "tarih": "2027-01-01T09:45:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Karadeniz'de üretim ikiye katlanacak! Hedef günde 1 milyon varil",
@@ -326,6 +318,13 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
+      "tarih": "2026-12-26T06:22:00.000Z",
+      "kaynak": "CUMHURIYET"
     }
   ]
 }
