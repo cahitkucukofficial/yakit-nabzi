@@ -1,19 +1,17 @@
 {
-  "guncelleme": "2027-01-01T15:37:45.904Z",
+  "guncelleme": "2027-01-01T16:32:51.463Z",
   "kaynaklar": [
     "HABERTURK",
     "SOZCU",
     "TAKVIM",
     "YENISAFAK",
-    "EKONOMIM",
     "BIRGUN",
     "HABER7",
     "TRTHABER",
     "STAR",
     "DUNYA",
     "AA",
-    "CUMHURIYET",
-    "BLOOMBERGHT"
+    "CUMHURIYET"
   ],
   "beklenti": {
     "motorin": {
@@ -84,13 +82,6 @@
       "link": "https://www.yenisafak.com/ekonomi/gabarda-rekor-karadenizde-uretim-atagi-turkiye-enerjide-sinirlari-asti-4887733",
       "tarih": "2027-01-01T11:33:06.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "1,2 milyon aracı ilgilendiriyor: Motor ve elektrikli araçlar için yeni zorunluluk",
-      "ozet": "1 Ocak 2027 tarihinden itibaren, motor hacmi 50 cc ve altında olan benzinli motorlu bisikletler ile motor gücü 4 kilovata kadar olan elektrikli araçlar için trafik sigortası yaptırma zorunluluğu başladı.",
-      "link": "https://www.ekonomim.com/ekonomi/12-milyon-araci-ilgilendiriyor-motor-ve-elektrikli-araclar-icin-yeni-zorunluluk-haberi-941064",
-      "tarih": "2027-01-01T10:54:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Motorine indirim, benzine zam",
@@ -254,13 +245,6 @@
       "kaynak": "TAKVIM"
     },
     {
-      "baslik": "Enerji Bakanı Bayraktar enerjide yeni yıl hedeflerini açıkladı",
-      "ozet": "2027'de Karadeniz'deki doğalgaz üretimi günlük 20 milyon metreküpe, Şırnak'taki petrol üretimi de 100 bin varilin üzerine çıkacak. Türkiye'nin 70 yıllık hayali olan nükleer enerji, 2027'de gerçeğe dönüşürken ilk kez d...",
-      "link": "https://www.bloomberght.com/enerji-bakani-bayraktar-yeni-yil-hedeflerini-acikladi-3799333",
-      "tarih": "2026-12-31T09:15:21.000Z",
-      "kaynak": "BLOOMBERGHT"
-    },
-    {
       "baslik": "Elektrik ve doğalgaz abonelik ücretleri değişti: 2027 tarifeleri belli oldu",
       "ozet": "EPDK’nin 2027 yılında elektrik ve doğalgaz piyasalarında uygulanacak yeni tarife ve ücretleri belli oldu. Abonelikten bağlantı ve güvence bedellerine kadar birçok kalemde değişikliğe gidilirken elektrik piyasasındaki ...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-2569495",
@@ -328,6 +312,20 @@
       "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
       "tarih": "2026-12-29T12:43:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
+      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
+      "tarih": "2026-12-29T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
