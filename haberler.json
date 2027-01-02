@@ -1,8 +1,8 @@
 {
-  "guncelleme": "2027-01-02T12:51:04.801Z",
+  "guncelleme": "2027-01-02T13:46:12.726Z",
   "kaynaklar": [
-    "EKONOMIM",
     "TRTHABER",
+    "EKONOMIM",
     "SABAH",
     "DUNYA",
     "CUMHURIYET",
@@ -66,6 +66,13 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "İran'dan petrol tankerlerine uyarı: Bir saat içinde uzaklaşın",
+      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri Komutanlığı, Basra Körfezi ve Umman Denizi'ndeki iskelelerde bulunan tüm petrol tankerlerine bulundukları yerlerden uzaklaşmaları için bir saat süre tanındığını duyurdu.",
+      "link": "https://www.trthaber.com/haber/dunya/irandan-petrol-tankerlerine-uyari-bir-saat-icinde-uzaklasin-969009.html",
+      "tarih": "2027-01-02T13:11:00.000Z",
+      "kaynak": "TRTHABER"
+    },
     {
       "baslik": "Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!",
       "ozet": "Türkiye Ziraat Odaları Birliği (TZOB) verilerine göre, 2026 yılında marketlerde takip edilen 41 ürünün 35'inde fiyat artışı yaşandı. Yılın zam şampiyonu yüzde 255,7 ile karnabahar olurken, aralık ayında üretici ile ma...",
@@ -338,13 +345,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
       "tarih": "2026-12-30T07:49:57.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
-      "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
-      "tarih": "2026-12-30T07:25:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
