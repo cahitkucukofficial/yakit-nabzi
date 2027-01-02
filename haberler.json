@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2027-01-02T18:22:54.063Z",
+  "guncelleme": "2027-01-02T19:18:05.684Z",
   "kaynaklar": [
+    "CUMHURIYET",
     "TRTHABER",
+    "BIRGUN",
     "BLOOMBERGHT",
     "AA",
     "DUNYA",
     "TAKVIM",
     "EKONOMIM",
-    "CUMHURIYET",
     "HABER7",
     "SABAH",
-    "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
     "SOZCU"
@@ -72,6 +72,27 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran Meclis Başkanı Kalibaf: 'Küresel petrol taban fiyatı 130 dolara çıkacak'",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, petrol fiyatlarının 130 dolara yükseleceğini belirterek “Çökmekte olan imparatorluğu ve onun hizmetçileri için 2027 yılını unutulmaz hale getirmeyi merakla bekliyorum” ifade...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/iran-meclis-baskani-kalibaf-kuresel-petrol-taban-fiyati-130-dolara-cikacak-2570182",
+      "tarih": "2027-01-02T18:42:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "İran Meclis Başkanı: Petrol taban fiyatı 130 dolar seviyesine çıkacak",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD ve İsrailin İrana yönelik saldırılarının ardından, küresel petrol taban fiyatının 130 dolara çıkacağını ve 160 dolardan fazlasını hedefleyeceklerini savundu.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-meclis-baskani-petrol-taban-fiyati-130-dolar-seviyesine-cikacak-969083.html",
+      "tarih": "2027-01-02T18:33:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "İran Meclis Başkanı Kalibaf: \"Küresel petrol taban fiyatı 130 dolara çıkacak\"",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, petrol fiyatlarının 130 dolara yükseleceğini belirterek “Çökmekte olan imparatorluğu ve onun hizmetçileri için 2027 yılını unutulmaz hale getirmeyi merakla bekliyorum” ifade...",
+      "link": "https://www.birgun.net/haber/iran-meclis-baskani-kalibaf-kuresel-petrol-taban-fiyati-130-dolara-cikacak-755379",
+      "tarih": "2027-01-02T18:09:00.000Z",
+      "kaynak": "BIRGUN"
+    },
+    {
       "baslik": "Irakın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu",
       "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları ile Tahran yönetiminin misillemeleri sürerken Irak Petrol Pazarlama Şirketinin SOMO, güney limanlarında petrol yükleme ve boşaltma işlemlerini durdurduğu bildirildi.",
       "link": "https://www.trthaber.com/haber/dunya/irakin-guney-limanlarinda-petrol-yukleme-ve-bosaltma-islemleri-durduruldu-969077.html",
@@ -100,8 +121,8 @@
       "kaynak": "DUNYA"
     },
     {
-      "baslik": "ABD ve İsrail’in İran’a saldırıları sonrası piyasalarda kritik hafta! Katar iki limanı durdurdu",
-      "ozet": "ABD ve İsrail’in 2 Ocak 2027’de İran’a düzenlediği saldırıların ardından Katar’da iki limanda faaliyetler durdu. Tankerlere limanları terk etme talimatı verildi. Petrolde 100 dolar ihtimali gündeme gelirken altında gü...",
+      "baslik": "İran’a saldırı sonrası petrolde 100 dolar uyarısı! Benzin, motorin ve altın fiyatları nasıl etkilenir?",
+      "ozet": "ABD ve İsrail’in 2 Ocak 2027’de İran’a düzenlediği saldırıların ardından Irak’ın güneyindeki başlıca terminallerden petrol ihracatı durdu. Katar da iki limanda faaliyetleri askıya aldı. Petrol için 100 doların üzerind...",
       "link": "https://www.takvim.com.tr/ekonomi/2027/01/02/abd-ve-israilin-irana-saldirilari-sonrasi-piyasalarda-kritik-hafta-katar-iki-limani-durdurdu",
       "tarih": "2027-01-02T17:12:19.000Z",
       "kaynak": "TAKVIM"
@@ -329,27 +350,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/akaryakitta-otomatik-otv-artisi-durduruldu",
       "tarih": "2026-12-31T10:35:14.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "İstikameti Berat Albayrak çizdi! Türkiye enerjide vites yükseltiyor: Karadeniz gazında ve Akkuyu'da yeni hedef",
-      "ozet": "Berat Albayrak'ın mimarı olduğu \"Milli Enerji ve Maden Politikası\" ile Türkiye 2027'de yeni ufuklara yelken açıyor. Karadeniz’de günlük doğal gaz üretiminin 20 milyon metreküpe, Şırnak’ta petrol üretiminin 100 bin var...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/turkiyenin-2027-yili-enerji-hedefleri-ve-yeni-uretim-hamleleri",
-      "tarih": "2026-12-31T09:20:00.000Z",
-      "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Elektrik ve doğalgaz abonelik ücretleri değişti: 2027 tarifeleri belli oldu",
-      "ozet": "EPDK’nin 2027 yılında elektrik ve doğalgaz piyasalarında uygulanacak yeni tarife ve ücretleri belli oldu. Abonelikten bağlantı ve güvence bedellerine kadar birçok kalemde değişikliğe gidilirken elektrik piyasasındaki ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-ve-dogalgaz-abonelik-ucretleri-degisti-2027-tarifeleri-belli-oldu-2569495",
-      "tarih": "2026-12-31T07:31:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarında zam önlemi: Benzin, motorin ve LPG için yeni karar",
-      "ozet": "Akaryakıt ve tütün ürünlerine yönelik ÖTV düzenlemesi Resmi Gazete’de yayımlandı. Sigarada vergi oranı düşürülürken maktu vergi tutarı artırıldı; akaryakıtta ise yılın ilk yarısında otomatik ÖTV artışına gidilmeyecek....",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-zam-onlemi-benzin-motorin-ve-lpg-icin-yeni-karar-2569481",
-      "tarih": "2026-12-31T07:01:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
