@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01T13:39:53.499Z",
+  "guncelleme": "2027-01-02T12:14:23.429Z",
   "brent": "90,26",
   "brentOncekiKapanis": "95,66",
   "usdTry": "51,84",
@@ -8,7 +8,7 @@
   "brentOncekiSayi": 95.66,
   "usdTrySayi": 51.8364,
   "usdTryOncekiSayi": 50.8289,
-  "brent7GunSayi": 90.80000305175781,
-  "usdTry7GunSayi": 51.616798400878906,
+  "brent7GunSayi": 90.1500015258789,
+  "usdTry7GunSayi": 51.64799880981445,
   "kaynak": "Yahoo Finance (BZ=F, TRY=X)"
 }
