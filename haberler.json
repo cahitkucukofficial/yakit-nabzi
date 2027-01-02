@@ -1,6 +1,7 @@
 {
-  "guncelleme": "2027-01-02T11:55:54.798Z",
+  "guncelleme": "2027-01-02T12:51:04.801Z",
   "kaynaklar": [
+    "EKONOMIM",
     "TRTHABER",
     "SABAH",
     "DUNYA",
@@ -63,16 +64,29 @@
       "kaynakLink": "https://www.sabah.com.tr/ekonomi/arac-sahipleri-dikkat-akaryakit-fiyatlarinda-yeni-degisiklik-kapida-lpgye-4-tl-indirim-bekleniyor-7734890"
     }
   },
-  "gundem": {
-    "benzin": {
-      "yon": "belirsiz",
-      "baslik": "2027'nin ilk gününde akaryakıt tabelaları değişti",
-      "link": "https://www.sozcu.com.tr/2027-nin-ilk-gununde-akaryakit-tabelalari-degisti-p395358",
-      "kaynak": "SOZCU",
-      "tarih": "2027-01-01T06:17:41.000Z"
-    }
-  },
+  "gundem": {},
   "haberler": [
+    {
+      "baslik": "Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!",
+      "ozet": "Türkiye Ziraat Odaları Birliği (TZOB) verilerine göre, 2026 yılında marketlerde takip edilen 41 ürünün 35'inde fiyat artışı yaşandı. Yılın zam şampiyonu yüzde 255,7 ile karnabahar olurken, aralık ayında üretici ile ma...",
+      "link": "https://www.ekonomim.com/ekonomi/tarladan-markete-fiyat-ucurumu-fark-yuzde-618i-asti-haberi-941234",
+      "tarih": "2027-01-02T11:59:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran'dan petrokimya altyapısına yönelik saldırı tehdidi",
+      "ozet": "İran Devrim Muhafızları Ordusu: ABD, petrokimya tesisi ve rafineriyi hedef alarak petrol rafinerileri ile petrokimya altyapısına yönelik saldırıların önünü açtı. Bu saldırılara karşılık verilecek",
+      "link": "https://www.trthaber.com/haber/dunya/irandan-petrokimya-altyapisina-yonelik-saldiri-tehdidi-968988.html",
+      "tarih": "2027-01-02T11:58:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Bloomberg analizi! İran savaşı petrolü uçurabilir: 130 dolar senaryosu masada",
+      "ozet": "ABD ve İsrail’in İran’a yönelik saldırılarını yeniden başlatması, küresel enerji piyasalarında yeni bir fiyat şoku endişesini gündeme getirdi. Bloomberg uzmanları, çatışmaların genişlemesi halinde petrolün varil fiyat...",
+      "link": "https://www.ekonomim.com/sektorler/enerji/bloomberg-analizi-iran-savasi-petrolu-ucurabilir-130-dolar-senaryosu-masada-haberi-941233",
+      "tarih": "2027-01-02T11:55:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "Huzistan Valiliği: ABD ve İsrail, Abadan Petrol Rafinerisi'ne saldırdı",
       "ozet": "İranın Huzistan eyaleti valiliği, Abadan Petrol Rafinerisinin ABD ve İsrail saldırılarının hedefi olduğunu duyurdu.",
@@ -277,13 +291,6 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar petrol sahasında günlük üretimin 86 bin 600 varile ulaşarak ...",
-      "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
-      "tarih": "2026-12-31T17:46:06.000Z",
-      "kaynak": "SOZCU"
-    },
-    {
       "baslik": "Yılın son gününde Gabar'dan gelen haber gündem oldu: Üretim zirveye çıktı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
       "link": "https://www.yenisafak.com/ekonomi/gabarda-gunluk-petrol-uretimi-ne-kadar-oldu-bakan-bayraktar-duyurdu-4887586",
@@ -337,20 +344,6 @@
       "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
       "tarih": "2026-12-30T07:25:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 30 Aralık 2026 Çarşamba günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
-      "tarih": "2026-12-30T06:20:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
-      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
-      "tarih": "2026-12-29T13:56:00.000Z",
       "kaynak": "CUMHURIYET"
     }
   ]
