@@ -1,10 +1,10 @@
 {
-  "guncelleme": "2027-01-02T00:53:50.269Z",
+  "guncelleme": "2027-01-02T01:49:20.923Z",
   "kaynaklar": [
+    "YENISAFAK",
     "HABERTURK",
     "SOZCU",
     "TAKVIM",
-    "YENISAFAK",
     "BIRGUN",
     "HABER7",
     "STAR",
@@ -46,6 +46,13 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "2026 enerjide diplomasi yılı oldu",
+      "ozet": "Türkiye, 2026'da petrol ve doğal gaz aramadan LNG tedarikine, yenilenebilir enerjiden nükleer teknolojiye ve kritik minerallere kadar geniş bir alanda uluslararası anlaşmalara imza atarak enerji arz güvenliğini ve yat...",
+      "link": "https://www.yenisafak.com/ekonomi/2026-enerjide-diplomasi-yili-oldu-4887839",
+      "tarih": "2027-01-02T01:00:00.000Z",
+      "kaynak": "YENISAFAK"
+    },
     {
       "baslik": "Bakan Bayraktar'dan yeni keşif mesajı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarına hem yurt içinde hem yurt dışında kararlılıkla devam edeceğini söyledi. Bayraktar, \"Karadeniz'den netice aldık, başka co...",
@@ -318,13 +325,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
       "tarih": "2026-12-26T13:41:16.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 26 Aralık 2026 Cumartesi İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları araç sahipleri tarafından yakından takip ediliyor. 26 Aralık 2026 Cumartesi günü İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatlarının ne kadar olduğu merak ediliyor. Peki, bugün b...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-26-aralik-2026-cumartesi-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568176",
-      "tarih": "2026-12-26T06:22:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
