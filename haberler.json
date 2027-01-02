@@ -1,6 +1,8 @@
 {
-  "guncelleme": "2027-01-02T19:18:05.684Z",
+  "guncelleme": "2027-01-02T20:13:13.925Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "HABERTURK",
     "CUMHURIYET",
     "TRTHABER",
     "BIRGUN",
@@ -8,10 +10,8 @@
     "AA",
     "DUNYA",
     "TAKVIM",
-    "EKONOMIM",
     "HABER7",
     "SABAH",
-    "HABERTURK",
     "YENISAFAK",
     "SOZCU"
   ],
@@ -71,6 +71,27 @@
   },
   "gundem": {},
   "haberler": [
+    {
+      "baslik": "Irak’ın güney limanlarında petrol yükleme ve boşaltma işlemleri durduruldu",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları ile Tahran yönetiminin misillemeleri sürerken Irak Petrol Pazarlama Şirketinin (SOMO), güney limanlarında petrol yükleme ve boşaltma işlemlerini durdurdu.",
+      "link": "https://www.ekonomim.com/dunya/irakin-guney-limanlarinda-petrol-yukleme-ve-bosaltma-islemleri-durduruldu-haberi-941287",
+      "tarih": "2027-01-02T19:29:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Kalibaf'tan petrol fiyatı için 160 dolar çıkışı",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından petrol piyasalarına ilişkin yeni bir açıklama geldi. İran Meclis Başkanı Muhammed Bakır Kalibaf, küresel petrol fiyatının 130 dolara yükseleceğini öne sürerken 1...",
+      "link": "https://www.haberturk.com/ekonomi/iran-meclis-baskani-saldirilarin-ardindan-kuresel-petrol-fiyatlarina-iliskin-tahminini-paylasti-3939702",
+      "tarih": "2027-01-02T19:19:52.000Z",
+      "kaynak": "HABERTURK"
+    },
+    {
+      "baslik": "İran'dan küresel piyasaları sarsacak tehdit: Petrol fiyatlarını 160 doların üzerine çıkarmayı hedefleyeceğiz",
+      "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, ABD ve İsrail'in saldırılarının ardından petrol fiyatlarının en az 130 dolara çıkacağını söyledi. Kalibaf İran'ın hedefinin ise petrol fiyatlarını 160 doların üzerine çıkarm...",
+      "link": "https://www.ekonomim.com/ekonomi/irandan-kuresel-piyasalari-sarsacak-tehdit-petrol-fiyatlarini-160-dolarin-uzerine-cikarmayi-hedefleyecegiz-haberi-941286",
+      "tarih": "2027-01-02T19:10:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
     {
       "baslik": "İran Meclis Başkanı Kalibaf: 'Küresel petrol taban fiyatı 130 dolara çıkacak'",
       "ozet": "İran Meclis Başkanı Muhammed Bakır Kalibaf, petrol fiyatlarının 130 dolara yükseleceğini belirterek “Çökmekte olan imparatorluğu ve onun hizmetçileri için 2027 yılını unutulmaz hale getirmeyi merakla bekliyorum” ifade...",
@@ -161,13 +182,6 @@
       "link": "https://www.haber7.com/dunya/haber/3689948-son-dakika-korfez-icin-bir-saat-sure-vermisti-arakci-bogazi-kapattik",
       "tarih": "2027-01-02T13:41:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!",
-      "ozet": "Türkiye Ziraat Odaları Birliği (TZOB) verilerine göre, 2026 yılında marketlerde takip edilen 41 ürünün 35'inde fiyat artışı yaşandı. Yılın zam şampiyonu yüzde 255,7 ile karnabahar olurken, aralık ayında üretici ile ma...",
-      "link": "https://www.ekonomim.com/ekonomi/tarladan-markete-fiyat-ucurumu-fark-yuzde-618i-asti-haberi-941234",
-      "tarih": "2027-01-02T11:59:00.000Z",
-      "kaynak": "EKONOMIM"
     },
     {
       "baslik": "Araç sahipleri dikkat! Akaryakıt fiyatlarında yeni değişiklik kapıda: LPG'ye 4 TL indirim bekleniyor",
@@ -336,20 +350,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-indirim-benzine-zam-benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-1-ocak-2027-cuma-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569723",
       "tarih": "2027-01-01T06:06:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Yılın son gününde Gabar'dan gelen haber gündem oldu: Üretim zirveye çıktı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar'da günlük petrol üretiminin 86 bin 600 varili aşarak yılın rekor seviyesine ulaştığını bildirdi.",
-      "link": "https://www.yenisafak.com/ekonomi/gabarda-gunluk-petrol-uretimi-ne-kadar-oldu-bakan-bayraktar-duyurdu-4887586",
-      "tarih": "2026-12-31T16:44:51.000Z",
-      "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Akaryakıtta otomatik ÖTV artışı durduruldu: Benzin, motorin ve LPG zammına 6 aylık fren! Resmi Gazete’de yayımlandı",
-      "ozet": "Milyonlarca araç sahibini ilgilendiren akaryakıt kararı Resmi Gazete'de yayımlandı. Cumhurbaşkanı Kararı ile 2027'nin ocak-haziran döneminde uygulanması gereken otomatik ÖTV artışı durduruldu. Düzenlemeyle benzinde li...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/31/akaryakitta-otomatik-otv-artisi-durduruldu",
-      "tarih": "2026-12-31T10:35:14.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
