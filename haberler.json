@@ -1,16 +1,16 @@
 {
-  "guncelleme": "2027-01-02T10:05:42.107Z",
+  "guncelleme": "2027-01-02T11:00:48.006Z",
   "kaynaklar": [
+    "DUNYA",
+    "CUMHURIYET",
+    "BLOOMBERGHT",
     "SABAH",
     "BIRGUN",
     "TRTHABER",
-    "BLOOMBERGHT",
     "HABERTURK",
-    "CUMHURIYET",
     "YENISAFAK",
     "SOZCU",
     "EKONOMIM",
-    "DUNYA",
     "TAKVIM",
     "HABER7",
     "AA"
@@ -50,6 +50,27 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "Körfez'de enerji alarmı: İran'dan tankerlere yasak, QatarEnergy'den faaliyetleri durdurma kararı",
+      "ozet": "Spot: ABD ve İsrail'in İran'a yönelik saldırılarının ardından küresel enerji arzına ilişkin endişeler büyüyor. İran, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasını yasaklarken, dünya...",
+      "link": "https://www.dunya.com/enerji/korfezde-enerji-alarmi-irandan-tankerlere-yasak-qatarenergyden-faaliyetleri-durdurma-karari-haberi-852919",
+      "tarih": "2027-01-02T10:54:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
+      "baslik": "İran saldırısının ilk piyasa faturası: Hafta sonu işlemlerinde petrol yükseldi, Bitcoin 47 bin doların altına indi",
+      "ozet": "Tatil ve hafta sonu nedeniyle borsalar kapalıyken alternatif piyasalarda tansiyon yükseldi. Petrol türevleri yüzde 7 ile 9'un üzerinde prim yaparken Bitcoin 47 bin doların altına indi; asıl tablo pazartesi günü netleş...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/iran-saldirisinin-ilk-piyasa-faturasi-hafta-sonu-islemlerinde-petrol-yukseldi-bitcoin-47-bin-dolarin-altina-indi-2570054",
+      "tarih": "2027-01-02T10:15:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Kripto türev platformlarında petrol kontratları sert yükseldi",
+      "ozet": "ABD ve İsrail'in İran'a yönelik yeni saldırılarının ardından kripto türev platformu Hyperliquid'de işlem gören petrol bağlantılı kontratlarda sert yükselişler yaşandı.",
+      "link": "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444",
+      "tarih": "2027-01-02T10:05:30.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
     {
       "baslik": "Avrupa'da elektrikli otomobil yarışı kızıştı! Benzinli ve dizel otomobil satışları geriledi: İşte en çok tercih edilen modeller...",
       "ozet": "Avrupa otomotiv pazarında elektrikli otomobillere yönelik talep 2026 yılında da artışını sürdürdü. Ocak-kasım döneminde Tesla Model Y, 203 bin 64 adetlik tescille model bazında ilk sırada yer alırken Tesla...Devamı iç...",
@@ -133,13 +154,6 @@
       "link": "https://www.ekonomim.com/kuresel-ekonomi/finans-dunyasinin-2027-ongoruleri-hangi-piyasada-ne-bekleniyor-haberi-941179",
       "tarih": "2027-01-02T07:11:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
-      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları yeniden başlatması, küresel enerji piyasalarında arz endişelerini artırdı. ABD tipi ham petrolün (WTI) fiyatı, hafta sonu işlemlerinde yüzde 8'e yakın yükseldi. 2026 yılını ...",
-      "link": "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892",
-      "tarih": "2027-01-02T05:28:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "2026 enerjide diplomasi yılı oldu",
@@ -315,20 +329,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
       "tarih": "2026-12-30T07:49:57.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
-      "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
-      "tarih": "2026-12-30T07:25:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 30 Aralık 2026 Çarşamba günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
-      "tarih": "2026-12-30T06:20:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
