@@ -1,6 +1,10 @@
 {
-  "guncelleme": "2027-01-02T05:29:48.667Z",
+  "guncelleme": "2027-01-02T06:25:06.831Z",
   "kaynaklar": [
+    "EKONOMIM",
+    "TRTHABER",
+    "SABAH",
+    "DUNYA",
     "YENISAFAK",
     "HABERTURK",
     "SOZCU",
@@ -46,6 +50,48 @@
     }
   },
   "haberler": [
+    {
+      "baslik": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak",
+      "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını açıkladı.",
+      "link": "https://www.ekonomim.com/dunya/irandan-petrol-tankerlerine-yasak-karari-uymayan-terminaller-hedef-alinacak-haberi-941166",
+      "tarih": "2027-01-02T06:19:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
+      "ozet": "",
+      "link": "https://www.ekonomim.com/kose-yazisi/petrolun-kaderi-hurmuz-bogazinda-fiyatlar-100-dolari-asar-mi/941165",
+      "tarih": "2027-01-02T06:09:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "İran Devrim Muhafızları, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladığını duyurdu",
+      "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını bildirdi.",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html",
+      "tarih": "2027-01-02T05:53:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "SON DAKİKA | Petrolde yükseliş hızlandı! Hürmüz Boğazı endişesi fiyatları tetikledi:Brent ne kadar oldu?",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel enerji piyasalarında arz endişelerini yeniden gündeme taşıdı. Hafta sonu işlemlerinde WTI tipi ham petrolün fiyatı yüzde 8'e yakın yükselirken, 2026...Devamı için t...",
+      "link": "https://www.sabah.com.tr/ekonomi/son-dakika-petrolde-yukselis-hizlandi-hurmuz-bogazi-endisesi-fiyatlari-tetikledibrent-ne-kadar-oldu-7734731",
+      "tarih": "2027-01-02T05:46:07.000Z",
+      "kaynak": "SABAH"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
+      "ozet": "Yeni yılın ilk günlerinde araç sahipleri benzin, motorin ve LPG fiyatlarındaki değişimleri yakından takip ediyor. 2 Ocak 2027 Cumartesi günü akaryakıta zam veya indirim gelip gelmediği merak edilirken İstanbul, Ankara...",
+      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-degisti-mi-iste-2-ocak-guncel-akaryakit-fiyatlari-galeri-941160",
+      "tarih": "2027-01-02T05:36:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
+      "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları yeniden başlatması, küresel enerji piyasalarında arz endişelerini artırdı. ABD tipi ham petrolün (WTI) fiyatı, hafta sonu işlemlerinde yüzde 8'e yakın yükseldi. 2026 yılını ...",
+      "link": "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892",
+      "tarih": "2027-01-02T05:28:00.000Z",
+      "kaynak": "DUNYA"
+    },
     {
       "baslik": "2026 enerjide diplomasi yılı oldu",
       "ozet": "Türkiye, 2026'da petrol ve doğal gaz aramadan LNG tedarikine, yenilenebilir enerjiden nükleer teknolojiye ve kritik minerallere kadar geniş bir alanda uluslararası anlaşmalara imza atarak enerji arz güvenliğini ve yat...",
@@ -283,48 +329,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
       "tarih": "2026-12-30T06:20:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
-      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
-      "tarih": "2026-12-29T13:56:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
-      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
-      "tarih": "2026-12-29T12:43:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
-      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
-      "tarih": "2026-12-29T07:03:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
-      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
-      "tarih": "2026-12-29T06:27:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
-      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
-      "tarih": "2026-12-27T07:58:00.000Z",
-      "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
-      "tarih": "2026-12-26T13:41:16.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
