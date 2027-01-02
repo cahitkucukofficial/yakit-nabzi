@@ -1,18 +1,17 @@
 {
-  "guncelleme": "2027-01-02T16:32:02.960Z",
+  "guncelleme": "2027-01-02T17:27:26.373Z",
   "kaynaklar": [
+    "TAKVIM",
+    "EKONOMIM",
     "DUNYA",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABER7",
-    "TRTHABER",
-    "EKONOMIM",
     "SABAH",
     "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
     "SOZCU",
-    "TAKVIM",
     "AA"
   ],
   "beklenti": {
@@ -72,6 +71,20 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "ABD ve İsrail’in İran’a saldırıları sonrası piyasalarda kritik hafta! Katar iki limanı durdurdu",
+      "ozet": "ABD ve İsrail’in 2 Ocak 2027’de İran’a düzenlediği saldırıların ardından Katar’da iki limanda faaliyetler durdu. Tankerlere limanları terk etme talimatı verildi. Petrolde 100 dolar ihtimali gündeme gelirken altında gü...",
+      "link": "https://www.takvim.com.tr/ekonomi/2027/01/02/abd-ve-israilin-irana-saldirilari-sonrasi-piyasalarda-kritik-hafta-katar-iki-limani-durdurdu",
+      "tarih": "2027-01-02T17:12:19.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "İran, 6 petrol ve 2 LNG tankerini vurdu, görüntüleri paylaştı",
+      "ozet": "İran Devrim Muhafızları Ordusu, ABD ve İsrail’in saldırılarına misilleme olarak düzenlenen saldırılara ait görüntüleri paylaştı. Devrim Muhafızları, 6 petrol ve 2 LNG tankerini hedef aldığını açıkladı.",
+      "link": "https://www.ekonomim.com/dunya/iran-6-petrol-ve-2-lng-tankerini-vurdu-goruntuleri-paylasti-haberi-941277",
+      "tarih": "2027-01-02T16:26:00.000Z",
+      "kaynak": "EKONOMIM"
+    },
+    {
       "baslik": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi",
       "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları sonrası piyasalarda pazartesi açılışına ilişkin beklentiler şekillenmeye başladı. Hafta sonu işlemlerinde petrol fiyatları sert yükselirken güvenli liman olarak görülen altı...",
       "link": "https://www.dunya.com/foto-galeri/ekonomi/iran-savasi-sonrasi-altinda-ters-kose-pazartesi-oncesi-ilk-sinyal-geldi-galeri-852933",
@@ -98,13 +111,6 @@
       "link": "https://www.haber7.com/dunya/haber/3689948-son-dakika-korfez-icin-bir-saat-sure-vermisti-arakci-bogazi-kapattik",
       "tarih": "2027-01-02T13:41:00.000Z",
       "kaynak": "HABER7"
-    },
-    {
-      "baslik": "İran'dan petrol tankerlerine uyarı: Bir saat içinde uzaklaşın",
-      "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri Komutanlığı, Basra Körfezi ve Umman Denizi'ndeki iskelelerde bulunan tüm petrol tankerlerine bulundukları yerlerden uzaklaşmaları için bir saat süre tanındığını duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/irandan-petrol-tankerlerine-uyari-bir-saat-icinde-uzaklasin-969009.html",
-      "tarih": "2027-01-02T13:11:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Tarladan markete fiyat uçurumu: Fark yüzde 618'i aştı!",
@@ -343,13 +349,6 @@
       "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
       "tarih": "2026-12-30T07:49:57.000Z",
       "kaynak": "TAKVIM"
-    },
-    {
-      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
-      "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
-      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
-      "tarih": "2026-12-30T07:25:00.000Z",
-      "kaynak": "CUMHURIYET"
     }
   ]
 }
