@@ -1,18 +1,18 @@
 {
-  "guncelleme": "2027-01-02T13:46:12.726Z",
+  "guncelleme": "2027-01-02T14:41:49.568Z",
   "kaynaklar": [
+    "BLOOMBERGHT",
+    "CUMHURIYET",
+    "HABER7",
     "TRTHABER",
     "EKONOMIM",
     "SABAH",
     "DUNYA",
-    "CUMHURIYET",
-    "BLOOMBERGHT",
     "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
     "SOZCU",
     "TAKVIM",
-    "HABER7",
     "AA"
   ],
   "beklenti": {
@@ -21,16 +21,21 @@
       "direction": "artis",
       "amount": 1.66,
       "tarih": "2027-01-05",
-      "tarihDurumu": "tek-kaynak",
-      "tarihDogrulayanSayisi": 1,
+      "tarihDurumu": "teyitli",
+      "tarihDogrulayanSayisi": 2,
       "tarihAdaylari": [
         "2027-01-05"
       ],
-      "dogrulayanKaynakSayisi": 1,
+      "dogrulayanKaynakSayisi": 2,
       "kaynaklar": [
         {
           "kaynak": "SABAH",
           "kaynakLink": "https://www.sabah.com.tr/ekonomi/arac-sahipleri-dikkat-akaryakit-fiyatlarinda-yeni-degisiklik-kapida-lpgye-4-tl-indirim-bekleniyor-7734890",
+          "tarih": "2027-01-05"
+        },
+        {
+          "kaynak": "HABER7",
+          "kaynakLink": "https://ekonomi.haber7.com/ekonomi/haber/3689898-motorinde-indirim-sevinci-bitti-5-tl-dustu-simdi-zam-geliyor",
           "tarih": "2027-01-05"
         }
       ],
@@ -67,6 +72,27 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "Küresel hisse senetlerinde yapay zekâ damgası",
+      "ozet": "2025'in son günlerinde küresel hisse senedi piyasalarının masasında üç dosya duruyordu: ABD ile Çin arasındaki ticaret savaşının seyri, yapay zekânın hisse performanslarına etkisi ve merkez bankalarının faiz indirim p...",
+      "link": "https://www.bloomberght.com/kuresel-hisse-senetlerinde-yapay-zek-damgasi-3799448",
+      "tarih": "2027-01-02T14:19:48.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Küresel büyüme ve enflasyon senaryosu: Hürmüz Boğazı ve 130 dolarlık petrol riski",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırılarının ardından Bloomberg Başekonomisti Tom Orlik ile analistler Becca Wasser ve Jennifer Welch yeni bir değerlendirme yayımladı. Çatışmaların \"tırmanma senaryosuna\" geçmesi hâl...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/kuresel-buyume-ve-enflasyon-senaryosu-hurmuz-bogazi-ve-130-dolarlik-petrol-riski-2570117",
+      "tarih": "2027-01-02T14:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Son dakika: Körfez için bir saat süre vermişti... Arakçi: Boğazı kapattık!",
+      "ozet": "Son dakika...İran Devrim Muhafızları, Basra Körfezi ve Umman Denizi'ndeki iskelelerde bulunan petrol tankerlerini \"bir saat içerisinde bulundukları yerlerden uzaklaşmaları\" konusunda uyarmıştı",
+      "link": "https://www.haber7.com/dunya/haber/3689948-son-dakika-korfez-icin-bir-saat-sure-vermisti-arakci-bogazi-kapattik",
+      "tarih": "2027-01-02T13:41:00.000Z",
+      "kaynak": "HABER7"
+    },
+    {
       "baslik": "İran'dan petrol tankerlerine uyarı: Bir saat içinde uzaklaşın",
       "ozet": "İran Devrim Muhafızları Ordusu Deniz Kuvvetleri Komutanlığı, Basra Körfezi ve Umman Denizi'ndeki iskelelerde bulunan tüm petrol tankerlerine bulundukları yerlerden uzaklaşmaları için bir saat süre tanındığını duyurdu.",
       "link": "https://www.trthaber.com/haber/dunya/irandan-petrol-tankerlerine-uyari-bir-saat-icinde-uzaklasin-969009.html",
@@ -95,13 +121,6 @@
       "kaynak": "EKONOMIM"
     },
     {
-      "baslik": "Huzistan Valiliği: ABD ve İsrail, Abadan Petrol Rafinerisi'ne saldırdı",
-      "ozet": "İranın Huzistan eyaleti valiliği, Abadan Petrol Rafinerisinin ABD ve İsrail saldırılarının hedefi olduğunu duyurdu.",
-      "link": "https://www.trthaber.com/haber/dunya/huzistan-valiligi-abd-ve-israil-abadan-petrol-rafinerisine-saldirdi-968968.html",
-      "tarih": "2027-01-02T11:08:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
       "baslik": "Araç sahipleri dikkat! Akaryakıt fiyatlarında yeni değişiklik kapıda: LPG'ye 4 TL indirim bekleniyor",
       "ozet": "Sektör kaynaklarından edinilen bilgilere göre motorinin litre fiyatına 5 Ocak'tan itibaren 1,66 TL zam, LPG otogaz fiyatlarına ise 4 TL indirim bekleniyor. Motorinde 1 Ocak'ta yürürlüğe giren 1,80 TL'lik...Devamı için...",
       "link": "https://www.sabah.com.tr/ekonomi/arac-sahipleri-dikkat-akaryakit-fiyatlarinda-yeni-degisiklik-kapida-lpgye-4-tl-indirim-bekleniyor-7734890",
@@ -128,6 +147,13 @@
       "link": "https://www.bloomberght.com/kripto-turev-platformlarinda-petrol-kontratlari-sert-yukseldi-3799444",
       "tarih": "2027-01-02T10:05:30.000Z",
       "kaynak": "BLOOMBERGHT"
+    },
+    {
+      "baslik": "Motorinde indirim sevinci bitti! 5 TL düştü, şimdi zam geliyor",
+      "ozet": "Motorinin litre fiyatına iki günde toplam 5,06 TL indirim yapılmıştı. Sektör kaynaklarına göre 5 Ocak'tan itibaren 1,66 TL zam bekleniyor.",
+      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689898-motorinde-indirim-sevinci-bitti-5-tl-dustu-simdi-zam-geliyor",
+      "tarih": "2027-01-02T09:18:00.000Z",
+      "kaynak": "HABER7"
     },
     {
       "baslik": "Saldırılar piyasaları vurdu: Petrole dayalı hafta sonu işlemler yükseldi, Bitcoin geriledi",
@@ -235,25 +261,11 @@
       "kaynak": "BIRGUN"
     },
     {
-      "baslik": "Yeni petrol ve doğal gaz müjdeleri gelebilir! Bakan Bayraktar 2027'yi işaret etti",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye’nin yurt içi ve yurt dışındaki petrol ve doğal gaz arama faaliyetlerini sürdüreceğini belirterek günlük 1 milyon varil üretim hedefini açıkladı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689672-yeni-petrol-ve-dogal-gaz-mujdeleri-gelebilir-bakan-bayraktar-2027yi-isaret-etti",
-      "tarih": "2027-01-01T09:47:00.000Z",
-      "kaynak": "HABER7"
-    },
-    {
       "baslik": "Bakan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı verdi",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz arama faaliyetlerini yurt içinde ve yurt dışında kararlılıkla sürdüreceğini belirterek, \"Karadeniz'den netice aldık, başka coğrafya...",
       "link": "https://www.aa.com.tr/tr/ekonomi/bakan-bayraktar-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-verdi/4177859",
       "tarih": "2027-01-01T09:27:18.000Z",
       "kaynak": "AA"
-    },
-    {
-      "baslik": "Türkiye’den enerji diplomasisinde dev hamle! ABD’den Çin’e anlaşma yağmuru",
-      "ozet": "Türkiye, 2026 yılında enerji ve madencilikte uluslararası işbirliklerini genişletti. Petrol, doğal gaz, yenilenebilir enerji, nükleer teknoloji ve kritik mineraller alanında çok sayıda anlaşma imzalandı.",
-      "link": "https://ekonomi.haber7.com/ekonomi/haber/3689655-turkiyeden-enerji-diplomasisinde-dev-hamle-abdden-cine-anlasma-yagmuru",
-      "tarih": "2027-01-01T08:42:00.000Z",
-      "kaynak": "HABER7"
     },
     {
       "baslik": "Trafikte yeni dönem başladı: O motosikletlere sigorta şartı geldi!",
@@ -338,13 +350,6 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-31-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569475",
       "tarih": "2026-12-31T06:40:00.000Z",
       "kaynak": "CUMHURIYET"
-    },
-    {
-      "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
-      "ozet": "Akaryakıt tabelalarında aşağı yönlü güncelleme gerçekleşti. Motorinin litre fiyatına 3,10 TL indirim geldi ve yeni fiyatlar pompaya yansıdı. Küresel ölçekte motorin fiyatlarında yaşanan gevşemenin pompa satışlarına ya...",
-      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
-      "tarih": "2026-12-30T07:49:57.000Z",
-      "kaynak": "TAKVIM"
     }
   ]
 }
