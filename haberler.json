@@ -1,13 +1,13 @@
 {
-  "guncelleme": "2027-01-02T14:41:49.568Z",
+  "guncelleme": "2027-01-02T15:36:56.763Z",
   "kaynaklar": [
+    "DUNYA",
     "BLOOMBERGHT",
     "CUMHURIYET",
     "HABER7",
     "TRTHABER",
     "EKONOMIM",
     "SABAH",
-    "DUNYA",
     "BIRGUN",
     "HABERTURK",
     "YENISAFAK",
@@ -72,6 +72,13 @@
   "gundem": {},
   "haberler": [
     {
+      "baslik": "İran savaşı sonrası altında ters köşe: Pazartesi öncesi ilk sinyal geldi",
+      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları sonrası piyasalarda pazartesi açılışına ilişkin beklentiler şekillenmeye başladı. Hafta sonu işlemlerinde petrol fiyatları sert yükselirken güvenli liman olarak görülen altı...",
+      "link": "https://www.dunya.com/foto-galeri/ekonomi/iran-savasi-sonrasi-altinda-ters-kose-pazartesi-oncesi-ilk-sinyal-geldi-galeri-852933",
+      "tarih": "2027-01-02T15:22:00.000Z",
+      "kaynak": "DUNYA"
+    },
+    {
       "baslik": "Küresel hisse senetlerinde yapay zekâ damgası",
       "ozet": "2025'in son günlerinde küresel hisse senedi piyasalarının masasında üç dosya duruyordu: ABD ile Çin arasındaki ticaret savaşının seyri, yapay zekânın hisse performanslarına etkisi ve merkez bankalarının faiz indirim p...",
       "link": "https://www.bloomberght.com/kuresel-hisse-senetlerinde-yapay-zek-damgasi-3799448",
@@ -105,13 +112,6 @@
       "link": "https://www.ekonomim.com/ekonomi/tarladan-markete-fiyat-ucurumu-fark-yuzde-618i-asti-haberi-941234",
       "tarih": "2027-01-02T11:59:00.000Z",
       "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran'dan petrokimya altyapısına yönelik saldırı tehdidi",
-      "ozet": "İran Devrim Muhafızları Ordusu: ABD, petrokimya tesisi ve rafineriyi hedef alarak petrol rafinerileri ile petrokimya altyapısına yönelik saldırıların önünü açtı. Bu saldırılara karşılık verilecek",
-      "link": "https://www.trthaber.com/haber/dunya/irandan-petrokimya-altyapisina-yonelik-saldiri-tehdidi-968988.html",
-      "tarih": "2027-01-02T11:58:00.000Z",
-      "kaynak": "TRTHABER"
     },
     {
       "baslik": "Bloomberg analizi! İran savaşı petrolü uçurabilir: 130 dolar senaryosu masada",
@@ -210,13 +210,6 @@
       "link": "https://www.yenisafak.com/ekonomi/2026-enerjide-diplomasi-yili-oldu-4887839",
       "tarih": "2027-01-02T01:00:00.000Z",
       "kaynak": "YENISAFAK"
-    },
-    {
-      "baslik": "Bakan Bayraktar'dan yeni keşif mesajı",
-      "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin petrol ve doğal gaz aramalarına hem yurt içinde hem yurt dışında kararlılıkla devam edeceğini söyledi. Bayraktar, \"Karadeniz'den netice aldık, başka co...",
-      "link": "https://www.haberturk.com/ekonomi/bayraktar-karadeniz-den-netice-aldik-baska-cografyalarda-da-alacagiz-3939447",
-      "tarih": "2027-01-01T13:28:39.000Z",
-      "kaynak": "HABERTURK"
     },
     {
       "baslik": "Zorunlu trafik sigortası uygulaması başladı",
@@ -350,6 +343,13 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-31-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569475",
       "tarih": "2026-12-31T06:40:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
+      "ozet": "Akaryakıt tabelalarında aşağı yönlü güncelleme gerçekleşti. Motorinin litre fiyatına 3,10 TL indirim geldi ve yeni fiyatlar pompaya yansıdı. Küresel ölçekte motorin fiyatlarında yaşanan gevşemenin pompa satışlarına ya...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
+      "tarih": "2026-12-30T07:49:57.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
