@@ -1,15 +1,12 @@
 {
-  "guncelleme": "2027-01-02T08:15:24.181Z",
+  "guncelleme": "2027-01-02T09:10:38.082Z",
   "kaynaklar": [
+    "TRTHABER",
+    "BLOOMBERGHT",
     "HABERTURK",
     "CUMHURIYET",
     "YENISAFAK",
-    "BLOOMBERGHT",
     "SOZCU",
-    "EKONOMIM",
-    "TRTHABER",
-    "SABAH",
-    "DUNYA",
     "TAKVIM",
     "BIRGUN",
     "HABER7",
@@ -51,6 +48,20 @@
   },
   "haberler": [
     {
+      "baslik": "İran'a yönelik yenilenen saldırılar petrol fiyatlarında yeni yukarı yönlü baskı oluşturdu",
+      "ozet": "ABD ve İsrail'in İran'a düzenlediği hava saldırıları, 2026'da sert yükselen petrol fiyatları üzerinde yeni bir yukarı yönlü baskı oluşturdu. İran Devrim Muhafızları, Körfez ve Umman'daki petrol terminallerine tanker y...",
+      "link": "https://www.trthaber.com/haber/dunya/irana-yonelik-yenilenen-saldirilar-petrol-fiyatlarinda-yeni-yukari-yonlu-baski-olusturdu-968923.html",
+      "tarih": "2027-01-02T08:49:00.000Z",
+      "kaynak": "TRTHABER"
+    },
+    {
+      "baslik": "Bloomberg analizi: Savaş tırmanırsa petrol 130 doları görebilir",
+      "ozet": "ABD ve İsrail'in İran'a yeniden saldırmasının ardından değerlendirme yayımlayan Bloomberg uzmanları, çatışmaların tırmanma senaryosuna geçmesi halinde petrol fiyatlarının ilk çeyrekte varil başına 130 dolara ulaşabile...",
+      "link": "https://www.bloomberght.com/bloomberg-analizi-savas-tirmanirsa-petrol-130-dolari-gorebilir-3799439",
+      "tarih": "2027-01-02T08:40:59.000Z",
+      "kaynak": "BLOOMBERGHT"
+    },
+    {
       "baslik": "ABD'de petrol sondaj kulesi sayısı değişmedi",
       "ozet": "ABD'de faal petrol sondaj kulesi sayısı, 30 Aralık'ta sona eren haftada 477'de sabit kaldı. Baker Hughes'un verilerine göre kule sayısı bir yıl öncesine göre 65 arttı",
       "link": "https://www.haberturk.com/ekonomi/abd-de-sondaj-kulesi-sayisi-477-de-sabit-kaldi-3939572",
@@ -84,69 +95,6 @@
       "link": "https://www.sozcu.com.tr/motorine-yeni-zam-icin-tarih-verildi-p395611",
       "tarih": "2027-01-02T07:36:45.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "ABD'de sondaj faaliyetleri 477 kuleyle yatay seyrini korudu",
-      "ozet": "Petrol sahası hizmetleri kuruluşu Baker Hughes tarafından paylaşılan haftalık veriler, ABD'deki petrol arama ve üretim hazırlıklarında yılın son günlerinde değişim yaşanmadığını ortaya koydu. 30 Aralık ile tamamlanan ...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/abdde-sondaj-faaliyetleri-477-kuleyle-yatay-seyrini-korudu-haberi-941181",
-      "tarih": "2027-01-02T07:32:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "ABD-İsrail'in İran saldırıları petrolü 100 dolara taşır mı? Gözler Hürmüz Boğazı'nda",
-      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel enerji piyasalarında arz endişelerini yeniden gündeme taşıdı. Özellikle Hürmüz Boğazı'nda tanker geçişlerinin aksaması ve Körfez'deki enerji tesislerinin zarar görm...",
-      "link": "https://www.ekonomim.com/sektorler/enerji/abd-israilin-iran-saldirilari-petrolu-100-dolara-tasir-mi-gozler-hurmuz-bogazinda-haberi-941180",
-      "tarih": "2027-01-02T07:22:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Finans dünyasının 2027 öngörüleri: Hangi piyasada ne bekleniyor?",
-      "ozet": "Dünyanın önde gelen yatırım bankaları, varlık yönetim şirketleri ve araştırma kuruluşlarının beklentilerini içeren 230 kaynaklık derleme, 2027 yılına ilişkin küresel ekonomik görünümü ortaya koydu. Derleme kapsamında ...",
-      "link": "https://www.ekonomim.com/kuresel-ekonomi/finans-dunyasinin-2027-ongoruleri-hangi-piyasada-ne-bekleniyor-haberi-941179",
-      "tarih": "2027-01-02T07:11:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran'dan petrol tankerlerine yasak kararı! Uymayan terminaller hedef alınacak",
-      "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını açıkladı.",
-      "link": "https://www.ekonomim.com/dunya/irandan-petrol-tankerlerine-yasak-karari-uymayan-terminaller-hedef-alinacak-haberi-941166",
-      "tarih": "2027-01-02T06:19:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Petrolün kaderi Hürmüz Boğazı'nda: Fiyatlar 100 doları aşar mı?",
-      "ozet": "",
-      "link": "https://www.ekonomim.com/kose-yazisi/petrolun-kaderi-hurmuz-bogazinda-fiyatlar-100-dolari-asar-mi/941165",
-      "tarih": "2027-01-02T06:09:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "İran Devrim Muhafızları, Körfez'deki petrol terminallerine tankerlerin yanaşmasını yasakladığını duyurdu",
-      "ozet": "İran Devrim Muhafızları Ordusu, Basra Körfezi ve Umman Denizi'ndeki petrol terminallerine tankerlerin yanaşmasının yasaklandığını duyurarak yasağa uymayan terminallerin hedef alınacağını bildirdi.",
-      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-korfezdeki-petrol-terminallerine-tankerlerin-yanasmasini-yasakladigini-duyurdu-968868.html",
-      "tarih": "2027-01-02T05:53:00.000Z",
-      "kaynak": "TRTHABER"
-    },
-    {
-      "baslik": "SON DAKİKA | Petrolde yükseliş hızlandı! Hürmüz Boğazı endişesi fiyatları tetikledi:Brent ne kadar oldu?",
-      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları, küresel enerji piyasalarında arz endişelerini yeniden gündeme taşıdı. Hafta sonu işlemlerinde WTI tipi ham petrolün fiyatı yüzde 8'e yakın yükselirken, 2026...Devamı için t...",
-      "link": "https://www.sabah.com.tr/ekonomi/son-dakika-petrolde-yukselis-hizlandi-hurmuz-bogazi-endisesi-fiyatlari-tetikledibrent-ne-kadar-oldu-7734731",
-      "tarih": "2027-01-02T05:46:07.000Z",
-      "kaynak": "SABAH"
-    },
-    {
-      "baslik": "Benzin, motorin ve LPG fiyatları değişti mi? İşte 2 Ocak güncel akaryakıt fiyatları",
-      "ozet": "Yeni yılın ilk günlerinde araç sahipleri benzin, motorin ve LPG fiyatlarındaki değişimleri yakından takip ediyor. 2 Ocak 2027 Cumartesi günü akaryakıta zam veya indirim gelip gelmediği merak edilirken İstanbul, Ankara...",
-      "link": "https://www.ekonomim.com/foto-galeri/ekonomi/benzin-motorin-ve-lpg-fiyatlari-degisti-mi-iste-2-ocak-guncel-akaryakit-fiyatlari-galeri-941160",
-      "tarih": "2027-01-02T05:36:00.000Z",
-      "kaynak": "EKONOMIM"
-    },
-    {
-      "baslik": "Saldırılar enerji piyasalarını sarstı: Petrolde yeni yükseliş dalgası",
-      "ozet": "ABD ve İsrail'in İran'a yönelik saldırıları yeniden başlatması, küresel enerji piyasalarında arz endişelerini artırdı. ABD tipi ham petrolün (WTI) fiyatı, hafta sonu işlemlerinde yüzde 8'e yakın yükseldi. 2026 yılını ...",
-      "link": "https://www.dunya.com/enerji/saldirilar-enerji-piyasalarini-sarsti-petrolde-yeni-yukselis-dalgasi-haberi-852892",
-      "tarih": "2027-01-02T05:28:00.000Z",
-      "kaynak": "DUNYA"
     },
     {
       "baslik": "2026 enerjide diplomasi yılı oldu",
@@ -268,25 +216,11 @@
       "kaynak": "CUMHURIYET"
     },
     {
-      "baslik": "EPDK'den akıllı sayaç düzenlemesi",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu'nun elektrik dağıtım şirketlerinin yapacakları akıllı sayaç satın alma işlemlerine ilişkin usul ve esaslarını belirlediği kararı Resmi Gazete'de yayımlandı.",
-      "link": "https://www.birgun.net/haber/epdk-den-akilli-sayac-duzenlemesi-755121",
-      "tarih": "2026-12-31T18:14:00.000Z",
-      "kaynak": "BIRGUN"
-    },
-    {
       "baslik": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
       "ozet": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Gabar petrol sahasında günlük üretimin 86 bin 600 varile ulaşarak ...",
       "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
       "tarih": "2026-12-31T17:46:06.000Z",
       "kaynak": "SOZCU"
-    },
-    {
-      "baslik": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
-      "ozet": "Enerji Piyasası Düzenleme Kurumu (EPDK), elektrik dağıtım şirketlerinin Milli Akıllı Sayaç Sistemi (MASS) kapsamında yapacakları satın alma işlemlerine ilişkin usul ve esasları belirledi.",
-      "link": "https://www.aa.com.tr/tr/ekonomi/epdkden-akilli-sayac-alimlarina-iliskin-duzenleme/4177347",
-      "tarih": "2026-12-31T17:18:43.000Z",
-      "kaynak": "AA"
     },
     {
       "baslik": "Yılın son gününde Gabar'dan gelen haber gündem oldu: Üretim zirveye çıktı",
@@ -329,6 +263,69 @@
       "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-31-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569475",
       "tarih": "2026-12-31T06:40:00.000Z",
       "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıtta beklenen indirim pompaya yansıdı: Motorin 3,10 TL ucuzladı",
+      "ozet": "Akaryakıt tabelalarında aşağı yönlü güncelleme gerçekleşti. Motorinin litre fiyatına 3,10 TL indirim geldi ve yeni fiyatlar pompaya yansıdı. Küresel ölçekte motorin fiyatlarında yaşanan gevşemenin pompa satışlarına ya...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/30/motorine-310-tl-indirim-geldi-indirim-pompaya-yansidi",
+      "tarih": "2026-12-30T07:49:57.000Z",
+      "kaynak": "TAKVIM"
+    },
+    {
+      "baslik": "Motorine 1 Ocak 2027'den itibaren indirim bekleniyor: Litre fiyatı 1,50 TL ile 2 TL düşebilir",
+      "ozet": "Motorinin litre fiyatında 1 Ocak 2027'den itibaren indirim bekleniyor. Beklenti, küresel piyasalardaki gerilemeye dayanıyor. Hazine ve Maliye Bakanlığı'nın ocaktaki ÖTV zammını uygulamamayı planladığı belirtildi.",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/motorine-1-ocak-2027-den-itibaren-indirim-bekleniyor-litre-fiyati-1-50-tl-ile-2-tl-dusebilir-2569208",
+      "tarih": "2026-12-30T07:25:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 30 Aralık 2026 Çarşamba İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 30 Aralık 2026 Çarşamba günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-30-aralik-2026-carsamba-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2569178",
+      "tarih": "2026-12-30T06:20:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Elektrik tavan fiyatı 7 bin TL olabilir: EPDK yılın son toplantısını çarşamba günü yapacak",
+      "ozet": "EPDK'nin çarşamba günü yapması beklenen yılın son toplantısında elektrik tavan fiyatının megavat saat başına 4 bin 500 TL'den 7 bin TL'ye çıkarılması gündemde. Artıştan özellikle yıllık tüketimi 3 bin kilovatsaati aşa...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/elektrik-tavan-fiyati-7-bin-tl-olabilir-epdk-yilin-son-toplantisini-carsamba-gunu-yapacak-2569024",
+      "tarih": "2026-12-29T13:56:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıta ÖTV zammı gelecek mi? Ocak 2027’de benzin ve motorine zam yapılacak mı?",
+      "ozet": "Yeni yılın yaklaşmasıyla birlikte akaryakıt fiyatlarında yaşanabilecek değişiklikler gündeme geldi. Araç sahipleri, 1 Ocak 2027 itibarıyla benzin ve motorine ÖTV zammı gelip gelmeyeceğini araştırıyor. Peki, ocak ayınd...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakita-otv-zammi-gelecek-mi-ocak-2027-de-benzin-ve-motorine-zam-yapilacak-mi-2568998",
+      "tarih": "2026-12-29T12:43:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Akaryakıt fiyatlarına önce indirim sonra zam yolda: Tarih belli oldu",
+      "ozet": "Akaryakıt fiyatlarında yeni yılın ilk günlerinde hem indirim hem de zam beklentisi gündeme geldi. Küresel piyasalardaki gelişmeler motorin fiyatlarında düşüş beklentisi yaratırken enflasyon verilerinin ardından yapıla...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarina-once-indirim-sonra-zam-yolda-tarih-belli-oldu-2568853",
+      "tarih": "2026-12-29T07:03:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Benzin, motorin ve LPG fiyatları ne kadar oldu, kaç TL? 29 Aralık 2026 Salı İstanbul, Ankara, İzmir güncel akaryakıt fiyatları",
+      "ozet": "Benzin, motorin ve LPG fiyatları 29 Aralık 2026 Salı günü araç sahipleri tarafından yakından takip ediliyor. Yeni haftanın başlamasıyla birlikte İstanbul, Ankara ve İzmir'de akaryakıt litre fiyatları merak konusu oldu...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/benzin-motorin-ve-lpg-fiyatlari-ne-kadar-oldu-kac-tl-29-aralik-2026-sali-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2568833",
+      "tarih": "2026-12-29T06:27:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Milyonlarca  aboneyi ilgilendiren elektrik kararı 1 Ocak’ta başlıyor! İşte fatura sınırı ve destekten çıkış takvimi",
+      "ozet": "EPDK kararıyla elektrikte yıllık 3 bin kilovatsaatlik yeni kademe limiti 1 Ocak 2027’den itibaren uygulanmaya başlıyor. Mevcutta aylık ortalama 250 kilovatsaat tüketimle 820 lira ve üzerinde fatura gelen yaklaşık 6,5 ...",
+      "link": "https://www.cumhuriyet.com.tr/ekonomi/milyonlarca-aboneyi-ilgilendiren-elektrik-karari-1-ocak-ta-basliyor-iste-fatura-siniri-ve-destekten-cikis-takvimi-2568406",
+      "tarih": "2026-12-27T07:58:00.000Z",
+      "kaynak": "CUMHURIYET"
+    },
+    {
+      "baslik": "Bakan Bayraktar'dan hedef 2040 vurgusu: \"Türkiye enerjide bağımsız bir ülke olacak\"",
+      "ozet": "Enerji ve Tabii Kaynaklar Bakanlığının kuruluşunun 63'üncü yılı dolayısıyla düzenlenen törende konuşan Bakan Bayraktar, \"Milli Enerji 2040\" hedefini vurguladı. Petrol, doğal gaz, nükleer ve yenilenebilir enerji atılım...",
+      "link": "https://www.takvim.com.tr/ekonomi/2026/12/26/bakan-bayraktardan-milli-enerji-2040-vurgusu-enerjide-bagimsizlik",
+      "tarih": "2026-12-26T13:41:16.000Z",
+      "kaynak": "TAKVIM"
     }
   ]
 }
